@@ -1,0 +1,4193 @@
+-[1]-# Computer Networks
+-[2]-
+-[3]-Tanenbaum • Feamster • Wetherall
+-[4]-
+-[5]-SIXTH EDITION
+-[6]-
+-[7]-# Computer Networks
+-[8]-
+-[9]-Tanenbaum • Feamster • Wetherall
+-[10]-
+-[11]-SIXTH EDITION
+-[12]-
+-[13]-![](images/0588837f1d32d1f5b55a52e02d6bdd74c83d93394a36fff703eb2b10a7246955.jpg)
+-[14]-
+-[15]-# COMPUTER NETWORKS
+-[16]-
+-[17]-SIXTH EDITION
+-[18]-
+-[19]-This page is intentionally left blank
+-[20]-
+-[21]-# COMPUTER NETWORKS
+-[22]-
+-[23]-SIXTH EDITION
+-[24]-
+-[25]-Global Edition
+-[26]-
+-[27]-# ANDREW S. TANENBAUM
+-[28]-
+-[29]-Vrije Universiteit
+-[30]-Amsterdam, The Netherlands
+-[31]-
+-[32]-# NICK FEAMSTER
+-[33]-
+-[34]-University of Chicago
+-[35]-Chicago, IL
+-[36]-
+-[37]-# DAVID WETHERALL
+-[38]-
+-[39]-Google
+-[40]-
+-[41]-Pearson Education Limited
+-[42]-
+-[43]-KAO Two
+-[44]-
+-[45]-KAO Park
+-[46]-
+-[47]-Hockham Way
+-[48]-
+-[49]-Harlow
+-[50]-
+-[51]-CM17 9SR
+-[52]-
+-[53]-United Kingdom
+-[54]-
+-[55]-and Associated Companies throughout the world
+-[56]-
+-[57]-Visit us on the World Wide Web at: www.pearsonglobaleditions.com
+-[58]-
+-[59]-© Pearson Education Limited, 2021
+-[60]-
+-[61]-The rights of Andrew S. Tanenbaum, Nick Feamster, and David Wetherall to be identified as the authors of this work have been asserted by them in accordance with the Copyright, Designs and Patents Act 1988.
+-[62]-
+-[63]-Authorized adaptation from the United States edition, entitled Computer Networks, 6th Edition, ISBN 978-0-13-676405-2 by Andrew S. Tanenbaum, Nick Feamster, and David Wetherall, published by Pearson Education © 2020.
+-[64]-
+-[65]-All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording or otherwise, without either the prior written permission of the publisher or a license permitting restricted copying in the United Kingdom issued by the Copyright Licensing Agency Ltd, Saffron House, 6–10 Kirby Street, London EC 1N 8TS.
+-[66]-
+-[67]-All trademarks used herein are the property of their respective owners. The use of any trademark in this text does not vest in the author or publisher any trademark ownership rights in such trademarks, nor does the use of such trademarks imply any affiliation with or endorsement of this book by such owners. For information regarding permissions, request forms, and the appropriate contacts within the Pearson Education Global Rights and Permissions department, please visit www.pearsoned.com/permissions.
+-[68]-
+-[69]-This eBook is a standalone product and may or may not include all assets that were part of the print version. It also does not provide access to other Pearson digital products like MyLab and Mastering. The publisher reserves the right to remove any material in this eBook at any time.
+-[70]-
+-[71]-# British Library Cataloguing-in-Publication Data
+-[72]-
+-[73]-A catalogue record for this book is available from the British Library
+-[74]-
+-[75]-ISBN 10: 1-292-37406-3
+-[76]-
+-[77]-ISBN 13: 978-1-292-37406-2
+-[78]-
+-[79]-eBook ISBN 13: 9781292374017
+-[80]-
+-[81]-To Suzanne, Barbara, Daniel, Aron, Nathan, Marvin, Matilde, Olivia, and Mirte (AST)
+-[82]-
+-[83]-To Marshini, Mila, and Kira (NF)
+-[84]-
+-[85]-To Katrin, Lucy, and Pepper (DJW)
+-[86]-
+-[87]-This page is intentionally left blank
+-[88]-
+-[89]-# CONTENTS
+-[90]-
+-[91]-# PREFACE
+-[92]-
+-[93]-# xix
+-[94]-
+-[95]-# 1 INTRODUCTION
+-[96]-
+-[97]-# 1
+-[98]-
+-[99]-1.1 USES OF COMPUTER NETWORKS 1
+-[100]-
+-[101]-1.1.1 Access to Information 2   
+-[102]-1.1.2 Person-to-Person Communication 5   
+-[103]-1.1.3 Electronic Commerce 6   
+-[104]-1.1.4 Entertainment 6   
+-[105]-1.1.5 The Internet of Things 7
+-[106]-
+-[107]-1.2 TYPES OF COMPUTER NETWORKS 7
+-[108]-
+-[109]-1.2.1 Broadband Access Networks 8   
+-[110]-1.2.2 Mobile and Wireless Access Networks 8   
+-[111]-1.2.3 Content Provider Networks 11   
+-[112]-1.2.4 Transit Networks 12   
+-[113]-1.2.5 Enterprise Networks 13
+-[114]-
+-[115]-1.3 NETWORK TECHNOLOGY, FROM LOCAL TO GLOBAL 15
+-[116]-
+-[117]-1.3.1 Personal Area Networks 15   
+-[118]-1.3.2 Local Area Networks 16   
+-[119]-1.3.3 Home Networks 18   
+-[120]-1.3.4 Metropolitan Area Networks 20   
+-[121]-1.3.5 Wide Area Networks 21   
+-[122]-1.3.6 Internetworks 25
+-[123]-
+-[124]-# 1.4 EXAMPLES OF NETWORKS 26
+-[125]-
+-[126]-1.4.1 The Internet 26   
+-[127]-1.4.2 Mobile Networks 36   
+-[128]-1.4.3 Wireless Networks (WiFi) 43
+-[129]-
+-[130]-# 1.5 NETWORK PROTOCOLS 47
+-[131]-
+-[132]-1.5.1 Design Goals 47   
+-[133]-1.5.2 Protocol Layering 49   
+-[134]-1.5.3 Connections and Reliability 53   
+-[135]-1.5.4 Service Primitives 56   
+-[136]-1.5.5 The Relationship of Services to Protocols 58
+-[137]-
+-[138]-# 1.6 REFERENCE MODELS 59
+-[139]-
+-[140]-1.6.1 The OSI Reference Model 59   
+-[141]-1.6.2 The TCP/IP Reference Model 61   
+-[142]-1.6.3 A Critique of the OSI Model and Protocols 64   
+-[143]-1.6.4 A Critique of the TCP/IP Reference Model and Protocols 66   
+-[144]-1.6.5 The Model Used in This Book 67
+-[145]-
+-[146]-# 1.7 STANDARDIZATION 68
+-[147]-
+-[148]-1.7.1 Standardization and Open Source 68   
+-[149]-1.7.2 Who's Who in the Telecommunications World 69   
+-[150]-1.7.3 Who's Who in the International Standards World 71   
+-[151]-1.7.4 Who's Who in the Internet Standards World 72
+-[152]-
+-[153]-# 1.8 POLICY, LEGAL, AND SOCIAL ISSUES 75
+-[154]-
+-[155]-1.8.1 Online Speech 75   
+-[156]-1.8.2 Net Neutrality 76   
+-[157]-1.8.3 Security 77   
+-[158]-1.8.4 Privacy 78   
+-[159]-1.8.5 Disinformation 79
+-[160]-
+-[161]-# 1.9 METRIC UNITS 80
+-[162]-
+-[163]-# 1.10 OUTLINE OF THE REST OF THE BOOK 81
+-[164]-
+-[165]-# 1.11 SUMMARY 82
+-[166]-
+-[167]-# 2 THE PHYSICAL LAYER
+-[168]-
+-[169]-# 2.1 GUIDED TRANSMISSION MEDIA 90
+-[170]-
+-[171]-2.1.1 Persistent Storage 90   
+-[172]-2.1.2 Twisted Pairs 91   
+-[173]-2.1.3 Coaxial Cable 93   
+-[174]-2.1.4 Power Lines 94   
+-[175]-2.1.5 Fiber Optics 95
+-[176]-
+-[177]-# 2.2 WIRELESS TRANSMISSION 100
+-[178]-
+-[179]-2.2.1 The Electromagnetic Spectrum 101   
+-[180]-2.2.2 Frequency Hopping Spread Spectrum 103   
+-[181]-2.2.3 Direct Sequence Spread Spectrum 103   
+-[182]-2.2.4 Ultra-Wideband Communication 104
+-[183]-
+-[184]-# 2.3 USING THE SPECTRUM FOR TRANSMISSION 104
+-[185]-
+-[186]-2.3.1 Radio Transmission 104   
+-[187]-2.3.2 Microwave Transmission 106   
+-[188]-2.3.3 Infrared Transmission 107   
+-[189]-2.3.4 Light Transmission 108
+-[190]-
+-[191]-# 2.4 FROM WAVEFORMS TO BITS 109
+-[192]-
+-[193]-2.4.1 The Theoretical Basis for Data Communication 110   
+-[194]-2.4.2 The Maximum Data Rate of a Channel 114   
+-[195]-2.4.3 Digital Modulation 115   
+-[196]-2.4.4 Multiplexing 123
+-[197]-
+-[198]-# 2.5 THE PUBLIC SWITCHED TELEPHONE NETWORK 131
+-[199]-
+-[200]-2.5.1 Structure of the Telephone System 131   
+-[201]-2.5.2 The Local Loop: Telephone Modems, ADSL, and Fiber 134   
+-[202]-2.5.3 Trunks and Multiplexing 143   
+-[203]-2.5.4 Switching 149
+-[204]-
+-[205]-# 2.6 CELLULAR NETWORKS 154
+-[206]-
+-[207]-2.6.1 Common Concepts: Cells, Handoff, Paging 155   
+-[208]-2.6.2 First-Generation (1G) Technology: Analog Voice 156   
+-[209]-2.6.3 Second-Generation (2G) Technology: Digital Voice 158   
+-[210]-2.6.4 GSM: The Global System for Mobile Communications 159   
+-[211]-2.6.5 Third-Generation (3G) Technology: Digital Voice and Data 162   
+-[212]-2.6.6 Fourth-Generation (4G) Technology: Packet Switching 166   
+-[213]-2.6.7 Fifth-Generation (5G) Technology 168
+-[214]-
+-[215]-2.7 CABLE NETWORKS 169
+-[216]-
+-[217]-2.7.1 A History of Cable Networks: Community Antenna Television 170   
+-[218]-2.7.2 Broadband Internet Access Over Cable: HFC Networks 170   
+-[219]-2.7.3 DOCSIS 173   
+-[220]-2.7.4 Resource Sharing in DOCSIS Networks: Nodes and Minislots 174
+-[221]-
+-[222]-2.8 COMMUNICATION SATELLITES 176
+-[223]-
+-[224]-2.8.1 Geostationary Satellites 177   
+-[225]-2.8.2 Medium-Earth Orbit Satellites 181   
+-[226]-2.8.3 Low-Earth Orbit Satellites 181
+-[227]-
+-[228]-2.9 COMPARING DIFFERENT ACCESS NETWORKS 184
+-[229]-
+-[230]-2.9.1 Terrestrial Access Networks: Cable, Fiber, and ADSL 184   
+-[231]-2.9.2 Satellites Versus Terrestrial Networks 186
+-[232]-
+-[233]-2.10 POLICY AT THE PHYSICAL LAYER 187
+-[234]-
+-[235]-2.10.1 Spectrum Allocation 187   
+-[236]-2.10.2 The Cellular Network 190   
+-[237]-2.10.3 The Telephone Network 192
+-[238]-
+-[239]-2.11 SUMMARY 194
+-[240]-
+-[241]-# 3 THE DATA LINK LAYER
+-[242]-
+-[243]-201
+-[244]-
+-[245]-3.1 DATA LINK LAYER DESIGN ISSUES 202
+-[246]-
+-[247]-3.1.1 Services Provided to the Network Layer 203   
+-[248]-3.1.2 Framing 205   
+-[249]-3.1.3 Error Control 208   
+-[250]-3.1.4 Flow Control 209
+-[251]-
+-[252]-3.2 ERROR DETECTION AND CORRECTION 210
+-[253]-
+-[254]-3.2.1 Error-Correcting Codes 212   
+-[255]-3.2.2 Error-Detecting Codes 217
+-[256]-
+-[257]-3.3 ELEMENTARY DATA LINK PROTOCOLS 223
+-[258]-
+-[259]-3.3.1 Initial Simplifying Assumptions 223   
+-[260]-3.3.2 Basic Transmission and Receipt 224   
+-[261]-3.3.3 Simplex Link-Layer Protocols 228
+-[262]-
+-[263]-# 3.4 IMPROVING EFFICIENCY 234
+-[264]-
+-[265]-3.4.1 Goal: Bidirectional Transmission, Multiple Frames in Flight 234   
+-[266]-3.4.2 Examples of Full-Duplex, Sliding Window Protocols 238
+-[267]-
+-[268]-# 3.5 DATA LINK PROTOCOLS IN PRACTICE 252
+-[269]-
+-[270]-3.5.1 Packet over SONET 253   
+-[271]-3.5.2 ADSL (Asymmetric Digital Subscriber Loop) 256   
+-[272]-3.5.3 Data Over Cable Service Interface Specification (DOCSIS) 259
+-[273]-
+-[274]-# 3.6 SUMMARY 261
+-[275]-
+-[276]-# 4 THE MEDIUM ACCESS CONTROL SUBLAYER 267
+-[277]-
+-[278]-# 4.1 THE CHANNEL ALLOCATION PROBLEM 268
+-[279]-
+-[280]-4.1.1 Static Channel Allocation 268   
+-[281]-4.1.2 Assumptions for Dynamic Channel Allocation 270
+-[282]-
+-[283]-# 4.2 MULTIPLE ACCESS PROTOCOLS 271
+-[284]-
+-[285]-4.2.1 ALOHA 272   
+-[286]-4.2.2 Carrier Sense Multiple Access Protocols 276   
+-[287]-4.2.3 Collision-Free Protocols 279   
+-[288]-4.2.4 Limited-Contention Protocols 283   
+-[289]-4.2.5 Wireless LAN Protocols 287
+-[290]-
+-[291]-# 4.3 ETHERNET 290
+-[292]-
+-[293]-4.3.1 Classic Ethernet Physical Layer 290   
+-[294]-4.3.2 Classic Ethernet MAC Sublayer Protocol 292   
+-[295]-4.3.3 Ethernet Performance 296   
+-[296]-4.3.4 Switched Ethernet 297   
+-[297]-4.3.5 Fast Ethernet 300   
+-[298]-4.3.6 Gigabit Ethernet 302   
+-[299]-4.3.7 10-Gigabit Ethernet 306   
+-[300]-4.3.8 40- and 100-Gigabit Ethernet 307   
+-[301]-4.3.9 Retrospective on Ethernet 308
+-[302]-
+-[303]-# 4.4 WIRELESS LANS 309
+-[304]-
+-[305]-4.4.1 The 802.11 Architecture and Protocol Stack 310   
+-[306]-4.4.2 The 802.11 Physical Layer 311
+-[307]-
+-[308]-4.4.3 The 802.11 MAC Sublayer Protocol 314   
+-[309]-4.4.4 The 802.11 Frame Structure 321   
+-[310]-4.4.5 Services 322
+-[311]-
+-[312]-# 4.5 BLUETOOTH 324
+-[313]-
+-[314]-4.5.1 Bluetooth Architecture 325   
+-[315]-4.5.2 Bluetooth Applications 326   
+-[316]-4.5.3 The Bluetooth Protocol Stack 327   
+-[317]-4.5.4 The Bluetooth Radio Layer 328   
+-[318]-4.5.5 The Bluetooth Link Layers 329   
+-[319]-4.5.6 The Bluetooth Frame Structure 330   
+-[320]-4.5.7 Bluetooth 5 331
+-[321]-
+-[322]-# 4.6 DOCSIS 332
+-[323]-
+-[324]-4.6.1 Overview 332   
+-[325]-4.6.2 Ranging 333   
+-[326]-4.6.3 Channel Bandwidth Allocation 333
+-[327]-
+-[328]-# 4.7 DATA LINK LAYER SWITCHING 334
+-[329]-
+-[330]-4.7.1 Uses of Bridges 335   
+-[331]-4.7.2 Learning Bridges 336   
+-[332]-4.7.3 Spanning-Tree Bridges 339   
+-[333]-4.7.4 Repeaters, Hubs, Bridges, Switches, Routers, and Gateways 342   
+-[334]-4.7.5 Virtual LANs 345
+-[335]-
+-[336]-# 4.8 SUMMARY 351
+-[337]-
+-[338]-# 5 THE NETWORK LAYER
+-[339]-
+-[340]-359
+-[341]-
+-[342]-# 5.1 NETWORK LAYER DESIGN ISSUES 360
+-[343]-
+-[344]-5.1.1 Store-and-Forward Packet Switching 360   
+-[345]-5.1.2 Services Provided to the Transport Layer 361   
+-[346]-5.1.3 Implementation of Connectionless Service 362   
+-[347]-5.1.4 Implementation of Connection-Oriented Service 363   
+-[348]-5.1.5 Comparison of Virtual-Circuit and Datagram Networks 365
+-[349]-
+-[350]-# 5.2 ROUTING ALGORITHMS IN A SINGLE NETWORK 366
+-[351]-
+-[352]-5.2.1 The Optimality Principle 368   
+-[353]-5.2.2 Shortest Path Algorithm 370
+-[354]-
+-[355]-5.2.3 Flooding 372
+-[356]-
+-[357]-5.2.4 Distance Vector Routing 374
+-[358]-
+-[359]-5.2.5 Link State Routing 377
+-[360]-
+-[361]-5.2.6 Hierarchical Routing within a Network 382
+-[362]-
+-[363]-5.2.7 Broadcast Routing 384
+-[364]-
+-[365]-5.2.8 Multicast Routing 386
+-[366]-
+-[367]-5.2.9 Anycast Routing 389
+-[368]-
+-[369]-# 5.3 TRAFFIC MANAGEMENT AT THE NETWORK LAYER 390
+-[370]-
+-[371]-5.3.1 The Need for Traffic Management: Congestion 390
+-[372]-
+-[373]-5.3.2 Approaches to Traffic Management 393
+-[374]-
+-[375]-# 5.4 QUALITY OF SERVICE AND APPLICATION QOE 406
+-[376]-
+-[377]-5.4.1 Application QoS Requirements 406
+-[378]-
+-[379]-5.4.2 Overprovisioning 409
+-[380]-
+-[381]-5.4.3 Packet Scheduling 410
+-[382]-
+-[383]-5.4.4 Integrated Services 417
+-[384]-
+-[385]-5.4.5 Differentiated Services 420
+-[386]-
+-[387]-# 5.5 INTERNETWORKING 423
+-[388]-
+-[389]-5.5.1 Internetworks: An Overview 423
+-[390]-
+-[391]-5.5.2 How Networks Differ 424
+-[392]-
+-[393]-5.5.3 Connecting Heterogeneous Networks 425
+-[394]-
+-[395]-5.5.4 Connecting Endpoints Across Heterogeneous Networks 428
+-[396]-
+-[397]-5.5.5 Internetwork Routing: Routing Across Multiple Networks 430
+-[398]-
+-[399]-5.5.6 Supporting Different Packet Sizes: Packet Fragmentation 431
+-[400]-
+-[401]-# 5.6 SOFTWARE-DEFINED NETWORKING 435
+-[402]-
+-[403]-5.6.1 Overview 435
+-[404]-
+-[405]-5.6.2 The SDN Control Plane: Logically Centralized Software Control 436
+-[406]-
+-[407]-5.6.3 The SDN Data Plane: Programmable Hardware 438
+-[408]-
+-[409]-5.6.4 Programmable Network Telemetry 440
+-[410]-
+-[411]-# 5.7 THE NETWORK LAYER IN THE INTERNET 441
+-[412]-
+-[413]-5.7.1 The IP Version 4 Protocol 444
+-[414]-
+-[415]-5.7.2 IP Addresses 448
+-[416]-
+-[417]-5.7.3 IP Version 6 461
+-[418]-
+-[419]-5.7.4 Internet Control Protocols 470
+-[420]-
+-[421]-5.7.5 Label Switching and MPLS 476
+-[422]-
+-[423]-5.7.6 OSPF—An Interior Gateway Routing Protocol 479
+-[424]-
+-[425]-5.7.7 BGP—The Exterior Gateway Routing Protocol 484
+-[426]-
+-[427]-5.7.8 Internet Multicasting 491
+-[428]-
+-[429]-5.8 POLICY AT THE NETWORK LAYER 492
+-[430]-
+-[431]-5.8.1 Peering Disputes 492
+-[432]-
+-[433]-5.8.2 Traffic Prioritization 493
+-[434]-
+-[435]-5.9 SUMMARY 494
+-[436]-
+-[437]-# 6 THE TRANSPORT LAYER
+-[438]-
+-[439]-# 501
+-[440]-
+-[441]-6.1 THE TRANSPORT SERVICE 501
+-[442]-
+-[443]-6.1.1 Services Provided to the Upper Layers 502
+-[444]-
+-[445]-6.1.2 Transport Service Primitives 504
+-[446]-
+-[447]-6.1.3 Berkeley Sockets 506
+-[448]-
+-[449]-6.1.4 An Example of Socket Programming: An Internet File Server 509
+-[450]-
+-[451]-6.2 ELEMENTS OF TRANSPORT PROTOCOLS 513
+-[452]-
+-[453]-6.2.1 Addressing 514
+-[454]-
+-[455]-6.2.2 Connection Establishment 517
+-[456]-
+-[457]-6.2.3 Connection Release 523
+-[458]-
+-[459]-6.2.4 Error Control and Flow Control 528
+-[460]-
+-[461]-6.2.5 Multiplexing 533
+-[462]-
+-[463]-6.2.6 Crash Recovery 533
+-[464]-
+-[465]-6.3 CONGESTION CONTROL 536
+-[466]-
+-[467]-6.3.1 Desirable Bandwidth Allocation 536
+-[468]-
+-[469]-6.3.2 Regulating the Sending Rate 540
+-[470]-
+-[471]-6.3.3 Wireless Issues 544
+-[472]-
+-[473]-6.4 THE INTERNET TRANSPORT PROTOCOLS: UDP 546
+-[474]-
+-[475]-6.4.1 Introduction to UDP 547
+-[476]-
+-[477]-6.4.2 Remote Procedure Call 549
+-[478]-
+-[479]-6.4.3 Real-Time Transport Protocols 552
+-[480]-
+-[481]-6.5 THE INTERNET TRANSPORT PROTOCOLS: TCP 557
+-[482]-
+-[483]-6.5.1 Introduction to TCP 558
+-[484]-
+-[485]-6.5.2 The TCP Service Model 558
+-[486]-
+-[487]-6.5.3 The TCP Protocol 561
+-[488]-
+-[489]-6.5.4 The TCP Segment Header 562
+-[490]-
+-[491]-6.5.5 TCP Connection Establishment 565
+-[492]-
+-[493]-6.5.6 TCP Connection Release 567
+-[494]-
+-[495]-# CONTENTS
+-[496]-
+-[497]-6.5.7 TCP Connection Management Modeling 567
+-[498]-
+-[499]-6.5.8 TCP Sliding Window 570
+-[500]-
+-[501]-6.5.9 TCP Timer Management 573
+-[502]-
+-[503]-6.5.10 TCP Congestion Control 576
+-[504]-
+-[505]-6.5.11 TCP CUBIC 586
+-[506]-
+-[507]-6.6 TRANSPORT PROTOCOLS AND CONGESTION CONTROL 587
+-[508]-
+-[509]-6.6.1 QUIC: Quick UDP Internet Connections 587
+-[510]-
+-[511]-6.6.2 BBR: Congestion Control Based on Bottleneck Bandwidth 588
+-[512]-
+-[513]-6.6.3 The Future of TCP 590
+-[514]-
+-[515]-6.7 PERFORMANCE ISSUES 590
+-[516]-
+-[517]-6.7.1 Performance Problems in Computer Networks 591
+-[518]-
+-[519]-6.7.2 Network Performance Measurement 592
+-[520]-
+-[521]-6.7.3 Measuring Access Network Throughput 593
+-[522]-
+-[523]-6.7.4 Measuring Quality of Experience 594
+-[524]-
+-[525]-6.7.5 Host Design for Fast Networks 595
+-[526]-
+-[527]-6.7.6 Fast Segment Processing 598
+-[528]-
+-[529]-6.7.7 Header Compression 601
+-[530]-
+-[531]-6.7.8 Protocols for Long Fat Networks 603
+-[532]-
+-[533]-6.8 SUMMARY 607
+-[534]-
+-[535]-# 7 THE APPLICATION LAYER
+-[536]-
+-[537]-613
+-[538]-
+-[539]-7.1 THE DOMAIN NAME SYSTEM (DNS) 613
+-[540]-
+-[541]-7.1.1 History and Overview 614
+-[542]-
+-[543]-7.1.2 The DNS Lookup Process 614
+-[544]-
+-[545]-7.1.3 The DNS Name Space and Hierarchy 617
+-[546]-
+-[547]-7.1.4 DNS Queries and Responses 620
+-[548]-
+-[549]-7.1.5 Name Resolution 627
+-[550]-
+-[551]-7.1.6 Hands on with DNS 629
+-[552]-
+-[553]-7.1.7 DNS Privacy 629
+-[554]-
+-[555]-7.1.8 Contention Over Names 631
+-[556]-
+-[557]-7.2 ELECTRONIC MAIL 632
+-[558]-
+-[559]-7.2.1 Architecture and Services 633
+-[560]-
+-[561]-7.2.2 The User Agent 635
+-[562]-
+-[563]-7.2.3 Message Formats 637
+-[564]-
+-[565]-7.2.4 Message Transfer 642
+-[566]-
+-[567]-7.2.5 Final Delivery 647
+-[568]-
+-[569]-# 7.3 THE WORLD WIDE WEB 650
+-[570]-
+-[571]-7.3.1 Architectural Overview 651   
+-[572]-7.3.2 Static Web Objects 659   
+-[573]-7.3.3 Dynamic Web Pages and Web Applications 660   
+-[574]-7.3.4 HTTP and HTTPS 664   
+-[575]-7.3.5 Web Privacy 676
+-[576]-
+-[577]-# 7.4 STREAMING AUDIO AND VIDEO 680
+-[578]-
+-[579]-7.4.1 Digital Audio 682   
+-[580]-7.4.2 Digital Video 684   
+-[581]-7.4.3 Streaming Stored Media 687   
+-[582]-7.4.4 Real-Time Streaming 694
+-[583]-
+-[584]-# 7.5 CONTENT DELIVERY 703
+-[585]-
+-[586]-7.5.1 Content and Internet Traffic 705   
+-[587]-7.5.2 Server Farms and Web Proxies 707   
+-[588]-7.5.3 Content Delivery Networks 711   
+-[589]-7.5.4 Peer-to-Peer Networks 715   
+-[590]-7.5.5 Evolution of the Internet 721
+-[591]-
+-[592]-# 7.6 SUMMARY 725
+-[593]-
+-[594]-# 8 NETWORK SECURITY
+-[595]-
+-[596]-# 8.1 FUNDAMENTALS OF NETWORK SECURITY 733
+-[597]-
+-[598]-8.1.1 Fundamental Security Principles 734   
+-[599]-8.1.2 Fundamental Attack Principles 736   
+-[600]-8.1.3 From Threats to Solutions 738
+-[601]-
+-[602]-# 8.2 THE CORE INGREDIENTS OF AN ATTACK 739
+-[603]-
+-[604]-8.2.1 Reconnaissance 739   
+-[605]-8.2.2 Sniffing and Snooping (with a Dash of Spoofing) 742   
+-[606]-8.2.3 Spoofing (beyond ARP) 744   
+-[607]-8.2.4 Disruption 755
+-[608]-
+-[609]-8.3 FIREWALLS AND INTRUSION DETECTION SYSTEMS 759
+-[610]-
+-[611]-8.3.1 Firewalls 760
+-[612]-
+-[613]-8.3.2 Intrusion Detection and Prevention 762
+-[614]-
+-[615]-8.4 CRYPTOGRAPHY 766
+-[616]-
+-[617]-8.4.1 Introduction to Cryptography 767
+-[618]-
+-[619]-8.4.2 Two Fundamental Cryptographic Principles 769
+-[620]-
+-[621]-8.4.3 Substitution Ciphers 771
+-[622]-
+-[623]-8.4.4 Transposition Ciphers 773
+-[624]-
+-[625]-8.4.5 One-Time Pads 774
+-[626]-
+-[627]-8.5 SYMMETRIC-KEY ALGORITHMS 779
+-[628]-
+-[629]-8.5.1 The Data Encryption Standard 780
+-[630]-
+-[631]-8.5.2 The Advanced Encryption Standard 781
+-[632]-
+-[633]-8.5.3 Cipher Modes 783
+-[634]-
+-[635]-8.6 PUBLIC-KEY ALGORITHMS 787
+-[636]-
+-[637]-8.6.1 RSA 788
+-[638]-
+-[639]-8.6.2 Other Public-Key Algorithms 790
+-[640]-
+-[641]-8.7 DIGITAL SIGNATURES 791
+-[642]-
+-[643]-8.7.1 Symmetric-Key Signatures 791
+-[644]-
+-[645]-8.7.2 Public-Key Signatures 793
+-[646]-
+-[647]-8.7.3 Message Digests 795
+-[648]-
+-[649]-8.7.4 The Birthday Attack 797
+-[650]-
+-[651]-8.8 MANAGEMENT OF PUBLIC KEYS 799
+-[652]-
+-[653]-8.8.1 Certificates 799
+-[654]-
+-[655]-8.8.2 X.509 801
+-[656]-
+-[657]-8.8.3 Public Key Infrastructures 802
+-[658]-
+-[659]-8.9 AUTHENTICATION PROTOCOLS 805
+-[660]-
+-[661]-8.9.1 Authentication Based on a Shared Secret Key 806
+-[662]-
+-[663]-8.9.2 Establishing a Shared Key: The Diffie-Hellman Key Exchange 811
+-[664]-
+-[665]-8.9.3 Authentication Using a Key Distribution Center 813
+-[666]-
+-[667]-8.9.4 Authentication Using Kerberos 816
+-[668]-
+-[669]-8.9.5 Authentication Using Public-Key Cryptography 819
+-[670]-
+-[671]-8.10 COMMUNICATION SECURITY 819
+-[672]-
+-[673]-8.10.1 IPsec 820
+-[674]-
+-[675]-8.10.2 Virtual Private Networks 824
+-[676]-
+-[677]-8.10.3 Wireless Security 825
+-[678]-
+-[679]-8.11 EMAIL SECURITY 829
+-[680]-
+-[681]-8.11.1 Pretty Good Privacy 829
+-[682]-
+-[683]-8.11.2 S/MIME 833
+-[684]-
+-[685]-8.12 WEB SECURITY 834
+-[686]-
+-[687]-8.12.1 Threats 834
+-[688]-
+-[689]-8.12.2 Secure Naming and DNSSEC 835
+-[690]-
+-[691]-8.12.3 Transport Layer Security 838
+-[692]-
+-[693]-8.12.4 Running Untrusted Code 842
+-[694]-
+-[695]-8.13 SOCIAL ISSUES 844
+-[696]-
+-[697]-8.13.1 Confidential and Anonymous Communication 844
+-[698]-
+-[699]-8.13.2 Freedom of Speech 847
+-[700]-
+-[701]-8.13.3 Copyright 851
+-[702]-
+-[703]-8.14 SUMMARY 854
+-[704]-
+-[705]-# 9 READING LIST AND BIBLIOGRAPHY
+-[706]-
+-[707]-863
+-[708]-
+-[709]-9.1 SUGGESTIONS FOR FURTHER READING 863
+-[710]-
+-[711]-9.1.1 Introduction and General Works 864
+-[712]-
+-[713]-9.1.2 The Physical Layer 865
+-[714]-
+-[715]-9.1.3 The Data Link Layer 866
+-[716]-
+-[717]-9.1.4 The Medium Access Control Sublayer 867
+-[718]-
+-[719]-9.1.5 The Network Layer 868
+-[720]-
+-[721]-9.1.6 The Transport Layer 869
+-[722]-
+-[723]-9.1.7 The Application Layer 870
+-[724]-
+-[725]-9.1.8 Network Security 871
+-[726]-
+-[727]-9.2 ALPHABETICAL BIBLIOGRAPHY 872
+-[728]-
+-[729]-INDEX
+-[730]-
+-[731]-891
+-[732]-
+-[733]-# PREFACE
+-[734]-
+-[735]-This book is now in its sixth edition. Each edition has corresponded to a different phase in the way computer networks were used. When the first edition appeared in 1980, networks were an academic curiosity. When the second edition appeared in 1988, networks were used by universities and large businesses. When the third edition appeared in 1996, computer networks, especially the Internet, had become a daily reality for millions of people. By the fourth edition, in 2003, wireless networks and mobile computers had become commonplace for accessing the Web and the Internet. By the fifth edition, networks were about content distribution (especially videos using CDNs and peer-to-peer networks) and mobile phones. Now in the sixth edition, industry emphasis on is very high performance, with 5G cellular networks, 100-gigabit Ethernet, and 802.11ax WiFi at speeds up to 11 Gbps just around the corner.
+-[736]-
+-[737]-# New in the Sixth Edition
+-[738]-
+-[739]-Among the many changes in this book, the most important one is the addition of Prof. Nick Feamster as a co-author. Prof. Feamster has a Ph.D. from M.I.T. and is now a full professor at the University of Chicago.
+-[740]-
+-[741]-Another important change is that Chapter 8 (on security) has been very heavily modified by Prof. Herbert Bos of the Vrije Universiteit in Amsterdam. The focus has moved from cryptography to network security. The issues of hacking, DoS attacks and so much more is front-and-center in the news almost every day, so we are very grateful that Prof. Bos has redone the chapter to deal with these important issues in detail. The chapter discusses vulnerabilities, how to fix them, how hackers respond to the fixes, how the defenders react, and so on ad infinitum. The material on cryptography has been reduced somewhat to make room for the large amount of new material on network security.
+-[742]-
+-[743]-Of course, the book also has many other changes to keep up with the ever-changing world of computer networks. A chapter-by-chapter list of the major changes follows.
+-[744]-
+-[745]-Chapter 1 serves the same introductory function as in previous editions, but the contents have been revised and brought up to date. Specific updates including adding additional discussions on the Internet of Things and modern cellular architectures, including 4G and 5G networks. Much of the discussion on Internet policy has also been updated, particularly the discussion on net neutrality.
+-[746]-
+-[747]-Chapter 2 has been updated to include discussion of more prevalent physical media in access networks, such as DOCSIS and fiber architectures. Treatment of modern cellular network architectures and technologies was added, and the section on satellite networks was also substantially updated. Emerging technologies such as virtualization were added, including discussions on mobile virtual network operators and cellular network slicing. The policy discussion was reorganized and updated to include discussion on policy questions in the wireless arena, such as spectrum.
+-[748]-
+-[749]-Chapter 3 has been updated to include DOCSIS as a protocol example, as it is a widely used access technology. Much of the error correction codes are, of course, timeless.
+-[750]-
+-[751]-Chapter 4 has been brought up to date, with new material on 40- and 100-giga-bit Ethernet, 802.11.ac, 802.11ad, and 802.11ax. New material has been added on DOCSIS, explaining the MAC sublayer in cable networks. The material on 802.16 has been removed as it now appears that this technology is going to lose out to the cellular 4G and 5G technologies. The section on RFID has also been removed to make space for new material, but also because it was not directly network related.
+-[752]-
+-[753]-Chapter 5 has been updated to clarify and modernize the discussions on congestion management. The sections on traffic management have been updated and clarified, and the discussions on traffic shaping and traffic engineering have been updated. The chapter includes an entirely new section on software-defined networking (SDN), including OpenFlow and programmable hardware (e.g., Tofino). The chapter also includes discussion on emerging applications of SDN, such as in-band network telemetry. Some of the discussion on IPv6 has also been updated.
+-[754]-
+-[755]-Chapter 6 has been extensively edited to include new material on modern transport protocols, including TCP CUBIC, QUIC, and BBR. The material on performance measurement has been completely rewritten to focus on the measurement of throughput in computer networks, including an extensive discussion on the challenges of measuring access network throughout as speeds in access ISPs increase. The chapter also includes new material on measuring user quality of experience, an emerging area in performance measurement.
+-[756]-
+-[757]-Chapter 7 has been heavily edited. Over 60 pages of material that is no longer relevant to a book on computer networks has been removed. The material on DNS has been almost completely rewritten to reflect modern developments in DNS, including the ongoing trends to encrypt DNS and generally improve its privacy characteristics. Emerging protocols such as DNS-over-HTTPS and other privacy-preserving techniques for DNS are discussed. The discussion of the Web has been extensively updated, to reflect the increasing deployment of encryption on the Web,
+-[758]-
+-[759]-as well as extensive privacy issues (e.g., tracking) that are now pervasive on the Web. The chapter includes a completely new section on Web privacy, more extensive discussions of modern content delivery technology (e.g., content delivery networks), and an expanded discussion on peer-to-peer networks. The section on the evolution of the Internet has also been edited to reflect trends towards distributed cloud services.
+-[760]-
+-[761]-Chapter 8 has been completely overhauled. In previous editions, the focus of the security chapter was almost exclusively on information security by means of cryptography. However, cryptography is only one aspect of network security and if we look at security incidents in practice, it is generally not the aspect where the problems are. To remedy this, we added new content on security principles, fundamental attack techniques, defenses, and a wide range of systems-related security issues. Moreover, we updated the existing sections by dropping some encryption techniques that are now obsolete and introducing more modern versions of protocols and standards.
+-[762]-
+-[763]-Chapter 9 contains a renewed list of suggested readings and a comprehensive bibliography.
+-[764]-
+-[765]-In addition, dozens of new exercises and dozens of new references have been added.
+-[766]-
+-[767]-# List of Acronyms
+-[768]-
+-[769]-Computer books are full of acronyms. This one is no exception. By the time you are completely finished reading this one, the following should ring a bell: AES, AMI, ARP, ARQ, ASK, BGP, BSC, CCK, CDM, CDN, CRL, DCF, DES, DIS, DMT, DMZ, DNS, EAP, ECN, EDE, EPC, FDD, FDM, FEC, FSK, GEO, GSM, HFC, HLR, HLS, HSS, IAB, IDS, IGP, IKE, IPS, ISM, ISO, ISP, ITU, IXC, IXP, KDC, LAN, LCP, LEC, LEO, LER, LLD, LSR, LTE, MAN, MEO, MFJ, MGW, MIC, MME, MPD, MSC, MSS, MTU, NAP, NAT, NAV, NCP, NFC, NIC, NID, NRZ, ONF, OSI, PAR, PCF, PCM, PCS, PGP, PHP, PIM, PKI, PON, POP, PPP, PSK, RAS, RCP, RED, RIP, RMT, RNC, RPC, RPR, RTO, RTP, SCO, SDH, SDN, SIP, SLA, SNR, SPE, SSL, TCG, TCM, TCP, TDM, TLS, TPM, UDP, URL, USB, UTP, UWB, VLR, VPN, W3C, WAF, WAN, WDM, WEP, WFQ and WPA. But don’t worry. Each will appear in boldface type and be carefully defined before it is used. As a fun test, see how many you can identify before reading the book, write the number in the margin, then try again after reading the book.
+-[770]-
+-[771]-# Instructors' Resource Materials
+-[772]-
+-[773]-The following protected instructors' resource materials are available on the publisher's Web site at www.pearsonglobaleditions.com. For a user-name and password, please contact your local Pearson representative.
+-[774]-
+-[775]-- Solutions manual   
+-[776]-- PowerPoint lecture slides
+-[777]-
+-[778]-# Students' Resource Materials
+-[779]-
+-[780]-Resources for students are available through the open-access Companion Web site link on www.pearsonglobaleditions.com, including
+-[781]-
+-[782]-• Figures, tables, and programs from the book   
+-[783]-• Steganography demo   
+-[784]-- Protocol simulators
+-[785]-
+-[786]-# Acknowledgements
+-[787]-
+-[788]-Many people helped us during the course of the sixth edition. We would especially like to thank Phyllis Davis (St. Louis Community College), Farah Kandah (University of Tennessee, Chattanooga), Jason Livingood (Comcast), Louise Moser (University of California, Santa Barbara), Jennifer Rexford (Princeton), Paul Schmitt (Princeton), Doug Sicker (CMU), Wenye Wang (North Carolina State University), and Greg White (Cable Labs).
+-[789]-
+-[790]-Some of Prof. Tanenbaum's students have given valuable feedback on the manuscript, including: Ece Doganer, Yael Goede, Bruno Hoevelaken, Elena Ibi, Oskar Klonowski, Johanna Sänger, Theresa Schantz, Karlis Svilans, Mascha van der Marel, Anthony Wilkes, for providing ideas and feedback.
+-[791]-
+-[792]-Jesse Donkervliet (Vrije Universiteit) thought of many new end-of-chapter exercises to challenge the reader.
+-[793]-
+-[794]-Paul Nagin (Chimborazo Publishing, Inc.) produced the Power Point slides for instructors.
+-[795]-
+-[796]-Our editor at Pearson, Tracy Johnson, was her usual helpful self in many ways large and small. Without her advice, drive, and persistence, this edition might never have happened. Thank you Tracy. We really appreciate your help.
+-[797]-
+-[798]-Finally, we come to the most important people. Suzanne has been through this 23 times now and still has endless patience and love. Barbara and Marvin now know the difference between good textbooks and bad ones and are always an inspiration to produce good ones. Daniel and Matilde are wonderful additions to our family. Aron, Nathan, Olivia, and Mirte probably aren't going to read this edition, but they inspire me and make me hopeful about the future (AST). Marshini, Mila, and Kira: My favorite network is the one we have built together. Thank you for your support and love (NF). Katrin and Lucy provided endless support and always managed to keep a smile on my face. Thank you (DJW).
+-[799]-
+-[800]-ANDREW S. TANENBAUM
+-[801]-
+-[802]-NICK FEAMSTER
+-[803]-
+-[804]-DAVID J. WETHERALL
+-[805]-
+-[806]-# 1
+-[807]-
+-[808]-# INTRODUCTION
+-[809]-
+-[810]-Each of the past three centuries was dominated by a single new technology. The 18th century was the era of the great mechanical systems accompanying the Industrial Revolution. The 19th century was the age of the steam engine. During the 20th century, the key technology was information gathering, processing, and distribution. Among other developments, we saw the deployment of worldwide telephone networks, the invention of radio and television, the birth and unprecedented growth of the computer industry, the launching of communication satellites, and, of course, the Internet. Who knows what miracles the 21st century will bring?
+-[811]-
+-[812]-As a result of this rapid technological progress, these areas are rapidly converging in the 21st century, and the differences between collecting, transporting, storing, and processing information are quickly disappearing. Organizations with hundreds of offices spread over a wide geographical area routinely expect to be able to examine the current status of even their most remote outpost at the push of a button. As our ability to gather, process, and distribute information grows, the demand for more sophisticated information processing grows even faster.
+-[813]-
+-[814]-# 1.1 USES OF COMPUTER NETWORKS
+-[815]-
+-[816]-Although the computing industry is still young compared to other technical industries such as automobiles and air transportation, computers have made spectacular progress in a short time. During the first two decades of their existence,
+-[817]-
+-[818]-computer systems were highly centralized, usually within a single room. Often, this room had glass windows, through which visitors could gawk at the great electronic wonder inside. A medium-sized company or university might have had one or two computers, while large institutions had at most a few dozen. The idea that within fifty years vastly more powerful computers smaller than postage stamps would be mass produced by the billions was science fiction.
+-[819]-
+-[820]-The convergence of computers and communications has had a profound influence on the organization of computer systems. The once-dominant concept of the “computer center” as a room with a single large computer to which users bring their work for processing is now obsolete (although data centers holding hundreds of thousands of Internet servers are common). The old model of a single computer serving all of the organization’s computational needs has been replaced by one in which a large number of separate but interconnected computers do the job. These systems are called computer networks. The design and organization of these networks are the subjects of this book.
+-[821]-
+-[822]-Throughout the book, we will use the term “computer network” to mean a collection of interconnected, autonomous computing devices. Two computers are said to be interconnected if they can exchange information. Interconnection can take place over a variety of transmission media including copper wire, fiber optic cable, and radio waves (e.g., microwave, infrared, communication satellites). Networks come in many sizes, shapes, and forms, as we will explore throughout the book. They are usually connected to make larger networks, with the Internet being the most well-known example of a network of networks.
+-[823]-
+-[824]-# 1.1.1 Access to Information
+-[825]-
+-[826]-Access to information comes in many forms. A common method of accessing information via the Internet is using a Web browser, which allows a user to retrieve information from various Web sites, including increasingly popular social media sites. Mobile applications on smartphones now also allow users to access remote information. Topics include the arts, business, cooking, government, health, history, hobbies, recreation, science, sports, travel, and many others. Fun comes in too many ways to mention, plus some ways that are better left unmentioned.
+-[827]-
+-[828]-News organizations have largely migrated online, with some even ceasing print operations entirely. Access to information, including the news, is increasingly personalizable. Some online publications even allow you to tell them that you are interested in corrupt politicians, big fires, scandals involving celebrities, and epidemics, but no football, thank you. This trend certainly threatens the employment of 12-year-old paperboys, but online distribution has allowed the distribution of news to reach far larger and broader audiences.
+-[829]-
+-[830]-Increasingly, news is also being curated by social media platforms, where users can post and share news content from a variety of sources, and where the news that any given user sees is prioritized and personalized based on both explicit user
+-[831]-
+-[832]-preferences and complex machine learning algorithms that predict user preferences based on the user's history. Online publishing and content curation on social media platforms supports a funding model that depends largely on highly targeted behavioral advertising, which necessarily implies gathering data about the behavior of individual users. This information has sometimes been misused.
+-[833]-
+-[834]-Online digital libraries and retail sites now host digital versions of content ranging from academic journals to books. Many professional organizations, such as the ACM (www.acm.org) and the IEEE Computer Society (www.computer.org), already have all their journals and conference proceedings online. Electronic book readers and online libraries may someday make printed books obsolete. Skeptics should take note of the effect the printing press had on the medieval illuminated manuscript.
+-[835]-
+-[836]-Much information on the Internet is accessed using a client-server model, where a client explicitly requests information from a server that hosts that information, as illustrated in Fig. 1-1.
+-[837]-
+-[838]-![](images/4e90d3740f4fd10fe5ed5cacb6ea562ad8df89c163c33c4758d4e47ceb00accb.jpg)
+-[839]-
+-[840]-<details>
+-[841]-<summary>flowchart</summary>
+-[842]-
+-[843]-```mermaid
+-[844]-graph TD
+-[845]-    A["Client"] --> C["Network"]
+-[846]-    B["Client"] --> C["Network"]
+-[847]-    C --> D["Server"]
+-[848]-```
+-[849]-</details>
+-[850]-
+-[851]-Figure 1-1. A network with two clients and one server.
+-[852]-
+-[853]-The client-server model is widely used and forms the basis of much network usage. The most popular realization is that of a Web application, where a server generates Web pages based on its database in response to client requests that may update the database. The client-server model is applicable not only when the client and server are both in the same building (and belong to the same company), but also when they are far apart. For example, when a person at home accesses a page on the World Wide Web, the same model is employed, with the remote Web server being the server and the user's personal computer being the client. Under most conditions, one server can handle a large number (hundreds or thousands) of clients simultaneously.
+-[854]-
+-[855]-If we look at the client-server model, to a first approximation we see that two processes (running programs) are involved, one on the client machine and one on the server machine. Communication takes the form of the client process sending a
+-[856]-
+-[857]-message over the network to the server process. The client process then waits for a reply message. When the server process gets the request, it performs the requested work or looks up the requested data and sends back a reply. These messages are shown in Fig. 1-2.
+-[858]-
+-[859]-![](images/f36f91a69e324799b47a6213843211e7335fb6d6785b84214333c23da772c4ff.jpg)
+-[860]-
+-[861]-<details>
+-[862]-<summary>flowchart</summary>
+-[863]-
+-[864]-```mermaid
+-[865]-graph LR
+-[866]-    A["Client process"] -->|Request| B["Network"]
+-[867]-    B -->|Reply| C["Server process"]
+-[868]-    C --> D["Client machine"]
+-[869]-    D -->|Request| B
+-[870]-    B -->|Reply| C
+-[871]-```
+-[872]-</details>
+-[873]-
+-[874]-Figure 1-2. The client-server model involves requests and replies.
+-[875]-
+-[876]-Another popular model for accessing information is peer-to-peer communication (Parameswaran et al., 2001). In this form, individuals who form a loose group can communicate with others in the group, as shown in Fig. 1-3. Every person can, in principle, communicate with one or more other people; there is no fixed division into clients and servers.
+-[877]-
+-[878]-![](images/594655fa59321970a4c4effdd3e70a2a25d73a9e9e981aa26fbb10deb8a130fc.jpg)
+-[879]-
+-[880]-<details>
+-[881]-<summary>flowchart</summary>
+-[882]-
+-[883]-```mermaid
+-[884]-graph TD
+-[885]-    A["User"] --> B["Computer"]
+-[886]-    B --> C["Server"]
+-[887]-    C --> D["Computer"]
+-[888]-    D --> E["Server"]
+-[889]-    E --> F["Computer"]
+-[890]-    F --> G["Server"]
+-[891]-    G --> H["Computer"]
+-[892]-    H --> I["Server"]
+-[893]-    I --> J["Computer"]
+-[894]-    J --> K["Server"]
+-[895]-    K --> L["Computer"]
+-[896]-    L --> M["Server"]
+-[897]-    M --> N["Computer"]
+-[898]-    N --> O["Server"]
+-[899]-    O --> P["Computer"]
+-[900]-    P --> Q["Server"]
+-[901]-    Q --> R["Computer"]
+-[902]-    R --> S["Server"]
+-[903]-    S --> T["Computer"]
+-[904]-    T --> U["Server"]
+-[905]-    U --> V["Computer"]
+-[906]-    V --> W["Server"]
+-[907]-    W --> X["Computer"]
+-[908]-    X --> Y["Server"]
+-[909]-    Y --> Z["Computer"]
+-[910]-```
+-[911]-</details>
+-[912]-
+-[913]-Figure 1-3. In a peer-to-peer system, there are no fixed clients and servers.
+-[914]-
+-[915]-Many peer-to-peer systems, such as BitTorrent (Cohen, 2003), do not have a central database of content. Instead, each user maintains a local database of content, as well as a list of other members of the system. A new user can then go to any existing member to see what he has and get the names of other members to inspect for more content and more names. This lookup process can be repeated indefinitely to build up a large local database of what is out there. It is an activity that would get tedious for people, but computers excel at it.
+-[916]-
+-[917]-Peer-to-peer communication is often used to share music and videos. It really hit the big time around 2000 with a music sharing service called Napster, which was shut down after a monumental copyright infringement case (Lam and Tan, 2001; and Macedonia, 2000). Legal applications for peer-to-peer communication now exist. These include fans sharing public domain music, families sharing photos and movies, and users downloading public software packages. In fact, one of the most popular Internet applications of all, email, is (conceptually) peer-to-peer. This form of communication is likely to grow considerably in the future.
+-[918]-
+-[919]-# 1.1.2 Person-to-Person Communication
+-[920]-
+-[921]-Person-to-person communication is the 21st century's answer to the 19th century's telephone. Email is already used on a daily basis by millions of people all over the world and its use is growing rapidly. It already routinely contains audio and video as well as text and pictures. Smell may take a while.
+-[922]-
+-[923]-Many Internet users now rely on some form of instant messaging to communicate with other people on the Internet. This facility, derived from the UNIX talk program in use since around 1970, allows two people to type messages at each other in real time. There are also multi-person messaging services too, such as the Twitter service, which lets people send short messages (possibly including video) called “tweets” to their circle of friends or other followers or the whole world.
+-[924]-
+-[925]-The Internet can be used by applications to carry audio (e.g., Internet radio stations, streaming music services) and video (e.g., Netflix, YouTube). Besides being an inexpensive way to communicate with your distant friends, these applications can provide rich experiences such as distance learning, meaning attending 8 A.M. classes without the inconvenience of having to get out of bed first. In the long run, the use of networks to enhance human-to-human communication may prove more important than any of the others. It may become hugely important to people who are geographically challenged, giving them the same access to services as people living in the middle of a big city.
+-[926]-
+-[927]-Between person-to-person communications and accessing information are social network applications. In these applications, the flow of information is driven by the relationships that people declare between each other. One of the most popular social networking sites is Facebook. It lets people create and update their personal profiles and shares the updates with other people who they have declared to be their friends. Other social networking applications can make introductions via friends of friends, send news messages to friends, such as Twitter above, and much more.
+-[928]-
+-[929]-Even more loosely, groups of people can work together to create content. A wiki, for example, is a collaborative Web site that the members of a community edit. The most famous wiki is the Wikipedia, an encyclopedia anyone can read or edit, but there are thousands of other wikis.
+-[930]-
+-[931]-# 1.1.3 Electronic Commerce
+-[932]-
+-[933]-Online shopping is already popular; users can browse the online catalogs of thousands of companies and have products shipped right to their doorsteps. After the customer buys a product electronically but cannot figure out how to use it, online technical support may be consulted.
+-[934]-
+-[935]-Another area in which e-commerce is widely used is access to financial institutions. Many people already pay their bills, manage their bank accounts, and even handle their investments electronically. Financial technology or “fintech” applications allow users to conduct a wide variety of financial transactions online, including transferring money between bank accounts, or even between friends.
+-[936]-
+-[937]-Online auctions of second-hand goods have become a massive industry. Unlike traditional e-commerce, which follows the client-server model, online auctions are peer-to-peer in the sense that consumers can act as both buyers and sellers, although there is a central server that holds the database of products for sale.
+-[938]-
+-[939]-Some of these forms of e-commerce have acquired cute little tags based on the fact that “to” and “2” are pronounced the same. The most popular ones are listed in Fig. 1-4.
+-[940]-
+-[941]-<table><tr><td>Tag</td><td>Full name</td><td>Example</td></tr><tr><td>B2C</td><td>Business-to-consumer</td><td>Ordering books online</td></tr><tr><td>B2B</td><td>Business-to-business</td><td>Car manufacturer ordering tires from a supplier</td></tr><tr><td>G2C</td><td>Government-to-consumer</td><td>Government distributing tax forms electronically</td></tr><tr><td>C2C</td><td>Consumer-to-consumer</td><td>Auctioning second-hand products online</td></tr><tr><td>P2P</td><td>Peer-to-peer</td><td>Music or file sharing; Skype</td></tr></table>
+-[942]-
+-[943]-Figure 1-4. Some forms of e-commerce.
+-[944]-
+-[945]-# 1.1.4 Entertainment
+-[946]-
+-[947]-Our fourth category is entertainment. This has made huge strides in the home in recent years, with the distribution of music, radio and television programs, and movies over the Internet beginning to rival that of traditional mechanisms. Users can find, buy, and download MP3 songs and high-definition movies and add them to their personal collection. TV shows now reach many homes via IPTV (IP Television) systems that are based on IP technology instead of cable TV or radio transmissions. Media streaming applications let users tune to Internet radio stations or watch recent episodes of their favorite TV shows or movies. Naturally, all of this content can be moved around your house between different devices, displays, and speakers, usually via a wireless network.
+-[948]-
+-[949]-Soon, it may be possible to search for any movie or television program ever made, in any country, and have it be displayed on your screen instantly. New films
+-[950]-
+-[951]-may become interactive, where the user is occasionally prompted for the story direction (should Macbeth murder the king or just bide his time?) with alternative scenarios provided for all cases. Live television may also become interactive, with the audience participating in quiz shows, choosing among contestants, and so on.
+-[952]-
+-[953]-Another form of entertainment is game playing. Already we have multi-person real-time simulation games, like hide-and-seek in a virtual dungeon, and flight simulators with the players on one team trying to shoot down the players on the opposing team. Virtual worlds provide a persistent setting in which thousands of users can experience a shared reality with three-dimensional graphics.
+-[954]-
+-[955]-# 1.1.5 The Internet of Things
+-[956]-
+-[957]-Ubiquitous computing entails computing that is embedded in everyday life, as in the vision of Mark Weiser (1991). Many homes are already wired with security systems that include door and window sensors. Also, there are many more sensors that can be folded into a smart home monitor, such as energy consumption. Smart electricity, gas, and water meters report usage over the network. This functionality saves the company money as there is then no need to send people to read the meters. Smoke detectors can call the fire department instead of just making a big noise (which has little value if no one is home). Smart refrigerators could order more milk when it is almost gone. As the cost of sensing and communication drops, more and more measurement and reporting will be done with networks. This ongoing revolution, often referred to as the IoT (Internet of Things), is poised to connect just about every electronic device we purchase to the Internet.
+-[958]-
+-[959]-Increasingly, consumer electronic devices are networked. For example, some high-end cameras already have a wireless network capability and use it to send photos to a nearby display for viewing. Professional sports photographers can also send their photos to their editors in real-time, first wirelessly to an access point then over the Internet. Devices such as televisions that plug into the wall can use power-line networks to send information throughout the house over the wires that carry electricity. It may not be very surprising to have these objects on the network, but objects that we do not think of as computers may sense and communicate information too. For example, your shower may record water usage, give you visual feedback while you lather up, and report to a home environmental monitoring application when you are done to help save on your water bill.
+-[960]-
+-[961]-# 1.2 TYPES OF COMPUTER NETWORKS
+-[962]-
+-[963]-There are many distinct types of computer networks. This section provides an overview of a few of these networks, including those we commonly use to access the Internet (mobile and broadband access networks); those that house the data and
+-[964]-
+-[965]-applications we use every day (data-center networks); those that connect access networks to data centers (transit networks); and those that we use on a campus, office building, or other organization (enterprise networks).
+-[966]-
+-[967]-# 1.2.1 Broadband Access Networks
+-[968]-
+-[969]-In 1977, Ken Olsen was president of the Digital Equipment Corporation, then the number two computer vendor in the world (after IBM). When asked why Digital was not going after the personal computer market in a big way, he said: “There is no reason for any individual to have a computer in his home.” History showed otherwise and Digital no longer exists. People initially bought computers for word processing and games. Now the prevailing reason to buy a home computer is to get Internet access. Also, many consumer electronic devices, such as set-top boxes, game consoles, television sets, and even door locks, come with embedded computers that access computer networks, especially wireless networks. Home networks are broadly used for entertainment, including listening to, looking at, and creating music, photos, and videos.
+-[970]-
+-[971]-Internet access provides home users with connectivity to remote computers. As with companies, home users can access information, communicate with other people, and buy products and services. The main benefit now comes from connecting these devices to other destinations outside of the home. Bob Metcalfe, the inventor of Ethernet, hypothesized that the value of a network is proportional to the square of the number of users because this is roughly the number of different connections that may be made (Gilder, 1993). This hypothesis is known as “Metcalfe’s law.” It helps to explain how the tremendous popularity of the Internet comes from its size.
+-[972]-
+-[973]-Today, broadband access networks are proliferating. In many parts of the world, broadband access is delivered to homes through copper (e.g., telephone lines), coaxial cable (e.g., cable), or optical fiber. The speeds of broadband Internet access continue to increase as well, with many broadband access providers in developed countries delivering a gigabit per second to individual homes. In some parts of the world, particularly in developing regions, the predominant mode of Internet access is mobile.
+-[974]-
+-[975]-# 1.2.2 Mobile and Wireless Access Networks
+-[976]-
+-[977]-Mobile computers, such as laptops, tablets, and smartphones, are one of the fastest-growing segments of the computer industry. Their sales have already over-taken those of desktop computers. Why would anyone want one? People on the go often want to use their mobile devices to read and send email, tweet, watch movies, download music, play games, look at maps, or simply to surf the Web for information or fun. They want to do all of the things they do at home and in the office. Naturally, they want to do them from anywhere on land, sea, or in the air.
+-[978]-
+-[979]-Connectivity to the Internet enables many of these mobile uses. Since having a wired connection is impossible in cars, boats, and airplanes, there is a lot of interest in wireless networks. Cellular networks operated by telephone companies are one familiar kind of wireless network that blankets us with coverage for mobile phones. Wireless hotspots based on the 802.11 standard are another kind of wireless network for mobile computers and portable devices such as phones and tablets. They have sprung up everywhere that people go, resulting in a patchwork of coverage at cafes, hotels, airports, schools, trains, and planes. Anyone with a mobile device and a wireless modem can just turn on their computer and be connected to the Internet through the hotspot as though the computer were plugged into a wired network.
+-[980]-
+-[981]-Wireless networks are of great value to fleets of trucks, taxis, delivery vehicles, and repair-persons for keeping in contact with their home base. For example, in many cities, taxi drivers are independent businessmen, rather than being employees of a taxi company. In some of these cities, the taxis have a display the driver can see. When a customer calls up, a central dispatcher types in the pickup and destination points. This information is displayed on the drivers' displays and a beep sounds. The first driver to hit a button on the display gets the call. The rise of mobile and wireless networking has also led to a revolution in ground transportation itself, with the “sharing economy” allowing drivers to use their on phones as a dispatch device, as with ride-sharing companies such as Uber and Lyft.
+-[982]-
+-[983]-Wireless networks are also important to the military. If you have to be able to fight a war anywhere on Earth at short notice, counting on using the local networking infrastructure is probably not a good idea. It is better to bring your own.
+-[984]-
+-[985]-Although wireless networking and mobile computing are often related, they are not identical, as Fig. 1-5 shows. Here, we see a distinction between fixed wireless and mobile wireless networks. Even notebook computers are sometimes wired. For example, if a traveler plugs a laptop computer into the wired network jack in a hotel room, he has mobility without a wireless network. The growing pervasiveness of wireless networks is making this situation increasingly rare, although for high performance, wired networks are always better.
+-[986]-
+-[987]-<table><tr><td>Wireless</td><td>Mobile</td><td>Typical applications</td></tr><tr><td>No</td><td>No</td><td>Desktop computers in offices</td></tr><tr><td>No</td><td>Yes</td><td>A laptop computer used in a hotel room</td></tr><tr><td>Yes</td><td>No</td><td>Networks in unwired buildings</td></tr><tr><td>Yes</td><td>Yes</td><td>Store inventory with a handheld computer</td></tr></table>
+-[988]-
+-[989]-Figure 1-5. Combinations of wireless networks and mobile computing.
+-[990]-
+-[991]-Conversely, some wireless computers are not mobile. In people's homes, and in offices or hotels that lack suitable cabling, it can be more convenient to connect desktop computers or media players wirelessly than to install wires. Installing a
+-[992]-
+-[993]-wireless network may require simply buying a small box with some electronics in it, unpacking it, and plugging it in. This solution may be far cheaper than having workmen put in cable ducts to wire the building.
+-[994]-
+-[995]-Finally, there are also true mobile, wireless applications, such as people walking around stores with handheld computers recording inventory. At many busy airports, car rental return clerks work in the parking lot with wireless mobile computers. They scan the barcodes or RFID chips of returning cars, and their mobile device, which has a built-in printer, calls the main computer, gets the rental information, and prints out the bill on the spot.
+-[996]-
+-[997]-A key driver of mobile, wireless applications is the mobile phone. The convergence between telephones and the Internet is accelerating the growth of mobile applications. Smartphones, such as Apple's iPhone and Samsung's Galaxy, combine aspects of mobile phones and mobile computers. These phones connect to wireless hotspots, too, and automatically switch between networks to choose the best option for the user. Text messaging or texting (or Short Message Service as it is known outside the U.S.) over the cellular network was tremendously popular at its outset. It lets a mobile phone user type a short message that is then delivered by the cellular network to another mobile subscriber. Texting is extremely profitable since it costs the carrier but a tiny fraction of one cent to relay a text message, a service for which it charges far more. Typing short text messages on mobile phones was, for a time, an immense money maker for mobile carriers. Now, many alternatives that use either the phone's cellular data plan or wireless network, including WhatsApp, Signal, and Facebook Messenger, have overtaken SMS.
+-[998]-
+-[999]-Other consumer electronics devices can also use cellular and hotspot networks to stay connected to remote computers. Tablets and electronic book readers can download a newly purchased book or the next edition of a magazine or today's newspaper wherever they roam. Electronic picture frames can update their displays on cue with fresh images.
+-[1000]-
+-[1001]-Mobile phones typically know their own locations. GPS (Global Positioning System) can directly locate a device, and mobile phones often also triangulate between Wi-Fi hotspots with known locations to determine their location. Some applications are location-dependent. Mobile maps and directions are an obvious candidate as your GPS-enabled phone and car probably have a better idea of where you are than you do. So, too, are searches for a nearby bookstore or Chinese restaurant, or a local weather forecast. Other services may record location, such as annotating photos and videos with the place at which they were made. This annotation is known as geo-tagging.
+-[1002]-
+-[1003]-Mobile phones are being increasingly used in m-commerce (mobile-commerce) (Senn, 2000). Short text messages from the mobile are used to authorize payments for food in vending machines, movie tickets, and other small items instead of cash and credit cards. The charge then appears on the mobile phone bill. When equipped with NFC (Near Field Communication), technology the mobile can act as an RFID smartcard and interact with a nearby reader for payment. The
+-[1004]-
+-[1005]-driving forces behind this phenomenon are the mobile device makers and network operators, who are trying hard to figure out how to get a piece of the e-commerce pie. From the store's point of view, this scheme may save them most of the credit card company's fee, which can be several percent. Of course, this plan may back-fire, since customers in a store might use the RFID or barcode readers on their mobile devices to check out competitors' prices before buying and use them to get a detailed report on where else an item can be purchased nearby and at what price.
+-[1006]-
+-[1007]-One huge thing that m-commerce has going for it is that mobile phone users are accustomed to paying for everything (in contrast to Internet users, who expect everything to be free). If an Internet Web site charged a fee to allow its customers to pay by credit card, there would be an immense bellowing from the users. If, however, a mobile phone operator let its customers pay for items in a store by waving the phone at the cash register and then tacks on a small fee for this convenience, it would probably be accepted as normal. Time will tell.
+-[1008]-
+-[1009]-The uses of mobile and wireless computers will grow rapidly in the future as the size of computers shrinks, probably in ways no one can now foresee. Let us take a quick look at some possibilities. Sensor networks have nodes that gather and relay information they sense about the state of the physical world. The nodes may be embedded in familiar devices such as cars or phones, or they may be small separate devices. For example, your car might gather data on its location, speed, vibration, and fuel efficiency from its on-board diagnostic system and upload this information to a database (Hull et al., 2006). Those data can help find potholes, plan trips around congested roads, and tell you if you are a “gas guzzler” compared to other drivers on the same stretch of road.
+-[1010]-
+-[1011]-Sensor networks are revolutionizing science by providing a wealth of data on behavior that could not previously be observed. One example is tracking the migration of individual zebras by placing a small sensor on each animal (Juang et al., 2002). Researchers have packed a wireless computer into a single square cubic millimeter (Warneke et al., 2001). With mobile computers this small, even small birds, rodents, and insects can be tracked.
+-[1012]-
+-[1013]-Wireless parking meters can accept credit or debit card payments with instant verification over the wireless link. They can also report when they are in use, which can let drivers download a recent parking map to their car so they can find an available spot more easily. Of course, when a meter expires, it might also check for the presence of a car (by bouncing a signal off it) and report the expiration to parking enforcement. It has been estimated that city governments in the U.S. alone could collect an additional \$10 billion this way (Harte et al., 2000).
+-[1014]-
+-[1015]-# 1.2.3 Content Provider Networks
+-[1016]-
+-[1017]-Many Internet services are now served from “the cloud,” or a data-center network. Modern data center networks have hundreds of thousands or millions of servers in a single location, usually in a very dense configuration of rows of racks
+-[1018]-
+-[1019]-in buildings that can be more than a kilometer long. Data center networks serve the increasingly growing demands of cloud computing and are designed to move large amounts of data between servers in the data center, as well as between the data center and the rest of the Internet.
+-[1020]-
+-[1021]-Today, many of the applications and services you use, ranging from the Web sites you visit to the cloud-based document editor you use to take notes, store data in a data center network. Data center networks face challenges of scale, both for network throughput and for energy usage. One of the main network throughput challenges is the so-called “cross-section bandwidth,” which is the data rate that can be delivered between any two servers in the network. Early data-center network designs were based on a simple tree topology, with three layers of switches: access, aggregate, and core; this simple design did not scale well, and was also to be subject to faults.
+-[1022]-
+-[1023]-Many popular Internet services need to deliver content to users around the world. To do so, many sites and services on the Internet use a CDN (Content Delivery Network). A CDN is a large collection of servers that are geographically distributed in such a way that content is placed as close as possible to the users that are requesting it. Large content providers such as Google, Facebook, and Netflix operate their own CDNs. Some CDNs, such as Akamai and Cloudflare, offer hosting services to smaller services that do not have their own CDN.
+-[1024]-
+-[1025]-Content that users want to access, ranging from static files to streaming video, may be replicated in many locations across a single CDN. When a user requests content, the CDN must decide which replica it should serve to that user. This process must consider the distance from each replica to the client, the load on each CDN server, and traffic load and congestion on the network itself.
+-[1026]-
+-[1027]-# 1.2.4 Transit Networks
+-[1028]-
+-[1029]-Internet travels over many independently operated networks. The network run by your Internet service provider is typically not the same network as the one that hosts the content for the Web sites that you commonly visit. Typically, content and applications are hosted in data-center networks, and you may be accessing that content from an access network. Content must thus traverse the Internet from the data center to the access network, and ultimately to your device.
+-[1030]-
+-[1031]-When the content provider and your ISP (Internet Service Provider) are not directly connected, they often rely on a transit network to carry the traffic between them. Transit networks typically charge both the ISP and the content provider for carrying traffic from end-to-end. If the network hosting the content and the access network exchange enough traffic between them, they may decide to interconnect directly. One example where direct interconnection is common is between large ISPs and large content providers, such as Google or Netflix. In these cases, the ISP and the content provider must build and maintain network infrastructure to facilitate interconnecting directly, often in many geographic locations.
+-[1032]-
+-[1033]-Transit networks are traditionally called backbone networks because they have had the role of carrying traffic between two endpoints. Many years ago, transit networks were hugely profitable because every other network would rely on them (and pay them) to connect to the rest of the Internet.
+-[1034]-
+-[1035]-The last decade, however, has witnessed two trends. The first trend is the consolidation of content in a handful of large content providers, spawned by the proliferation of cloud-hosted services and large content delivery networks. The second trend is the expansion of the footprint of individual access ISP networks: whereas access ISPs may have once been small and regional, many access ISPs have national (or even international) footprints, which has increased both the range of geographic locations where they can connect to other networks as well as their subscriber base. As the size (and negotiating power) of the access networks and the content provider networks continues to increase, the larger networks have come to rely less on transit networks to deliver their traffic, preferring often to directly interconnect and rely on the transit network only as a backup.
+-[1036]-
+-[1037]-# 1.2.5 Enterprise Networks
+-[1038]-
+-[1039]-Most organizations (e.g., companies, universities) have many computers. Each employee may use a computer to perform tasks ranging from product design to payroll. In the common case, these machines are connected on a common network, which allows the employees to share data, information, and compute resources with one another.
+-[1040]-
+-[1041]-Resource sharing makes programs, equipment, and especially data available to other users on the network without regard to the physical location of the resource or the user. One widespread example is having a group of office workers share a common printer. Many employees do not need a private printer and a high-volume networked printer is often less expensive, faster, and easier to maintain than a large collection of individual printers.
+-[1042]-
+-[1043]-Probably, even more important than sharing physical resources such as printers and backup systems is sharing information. Most companies have customer records, product information, inventories, financial statements, tax information, and much more online. If all of its computers suddenly went down, a bank could not last more than five minutes. A modern manufacturing plant, with a computer-controlled assembly line, would not last even five seconds. Even a small travel agency or three-person law firm is now highly dependent on computer networks for allowing employees to access relevant information and documents instantly.
+-[1044]-
+-[1045]-For smaller companies, the computers may be located in a single office even a single building; in the case of larger companies, the computers and employees may be scattered over dozens of offices and plants in many countries. Nevertheless, a salesperson in New York might sometimes need access to a product inventory database in Singapore. Networks called VPNs (Virtual Private Networks) connect
+-[1046]-
+-[1047]-the individual networks at different sites into one logical network. In other words, the mere fact that a user happens to be 15,000 km away from his data should not prevent him from using the data as though they were local. This goal may be summarized by saying that it is an attempt to end the “tyranny of geography.”
+-[1048]-
+-[1049]-In the simplest of terms, one can imagine a company's information system as consisting of one or more databases with company information and some number of employees who need to access them remotely. In this model, the data are stored on powerful computers called servers. Often, these are centrally housed and maintained by a system administrator. In contrast, the employees have simpler machines, called clients, on their desks, with which they access remote data, for example, to include in spreadsheets they are constructing. (Sometimes we will refer to the human user of the client machine as the “client,” but it should be clear from the context whether we mean the computer or its user.) The client and server machines are connected by a network, as illustrated in Fig. 1-1. Note that we have shown the network as a simple oval, without any detail. We will use this form when we mean a network in the most abstract sense. When more detail is required, it will be provided.
+-[1050]-
+-[1051]-A second goal of setting up an enterprise computer network has to do with people rather than information or even computers. A computer network can provide a powerful communication medium among employees. Virtually every company that has two or more computers now has email (electronic mail), which employees generally use for a great deal of daily communication. In fact, a common gripe around the water cooler is how much email everyone has to deal with, much of it quite meaningless because bosses have discovered that they can send the same (often content-free) message to all their subordinates at the push of a button.
+-[1052]-
+-[1053]-Telephone calls between employees may be carried by the computer network instead of by the phone company. This technology is called IP telephony or VoIP (Voice over IP) when Internet technology is used. The microphone and speaker at each end may belong to a VoIP-enabled phone or the employee's computer. Companies find this a wonderful way to save on their telephone bills.
+-[1054]-
+-[1055]-Other, much richer forms of communication are made possible by computer networks. Video can be added to audio so that multiple employees at distant locations can see and hear each other as they hold a meeting. This technique is a powerful tool for eliminating the cost and time previously devoted to travel. Desktop sharing lets remote workers see and interact with a graphical computer screen. This makes it easy for two or more people who work far apart to read and write a shared blackboard or write a report together. When one worker makes a change to an online document, the others can see the change immediately, instead of waiting several days for a letter. Such a speedup makes cooperation among far-flung groups of people easy where it previously had been impossible. More ambitious forms of remote coordination such as telemedicine are only now starting to be used (e.g., remote patient monitoring) but may become much more important. It is
+-[1056]-
+-[1057]-sometimes said that communication and transportation are having a race, and whichever wins will make the other obsolete.
+-[1058]-
+-[1059]-A third goal for many companies is doing business electronically, especially with customers and also suppliers. Airlines, bookstores, and other retailers have discovered that many customers like the convenience of shopping from home. Consequently, many companies provide catalogs of their goods and services online and take orders online. Manufacturers of automobiles, aircraft, and computers, among others, buy subsystems from many suppliers and then assemble the parts. Using computer networks, manufacturers can place orders electronically as needed. This reduces the need for large inventories and enhances efficiency.
+-[1060]-
+-[1061]-# 1.3 NETWORK TECHNOLOGY, FROM LOCAL TO GLOBAL
+-[1062]-
+-[1063]-Networks can range from small and personal to large and global. In this section, we explore the various networking technologies that implement networks at different sizes and scales.
+-[1064]-
+-[1065]-# 1.3.1 Personal Area Networks
+-[1066]-
+-[1067]-PANs (Personal Area Networks) let devices communicate over the range of a person. A common example is a wireless network that connects a computer with its peripherals. Other examples include the network that connects your wireless headphones and your watch to your smartphone. It is also often used to connect a headset to a mobile phone without cords, and it can allow your digital music player to connect to your car merely being brought within range.
+-[1068]-
+-[1069]-Almost every computer has an attached monitor, keyboard, mouse, and printer. Without using wireless, this connection must be done with cables. Many new users have so much trouble finding the right cables and plugging them into the right little holes (even though they are usually shape and color coded) that most computer vendors offer the option of sending a technician to the user's home to do it. To help these users, some companies got together to design a short-range wireless network called Bluetooth to connect these components without wires. The idea is that if your devices have Bluetooth, then you do not need to deal with cables. You just put them down, turn them on, and they begin communicating. For many people, this ease of operation is a big plus.
+-[1070]-
+-[1071]-In the simplest form, Bluetooth networks use the master-slave paradigm shown in Fig. 1-6. The system unit (the PC) is normally the master, talking to the mouse or keyboard as slaves. The master tells the slaves what addresses to use, when they can transmit, how long they can transmit, what frequencies they can use, and so on. We will discuss Bluetooth in more detail in Chap. 4.
+-[1072]-
+-[1073]-PANs can also be built with a variety of other technologies that communicate over short ranges, as we will discuss in Chap. 4.
+-[1074]-
+-[1075]-![](images/21117acce8e1c260d4bbbc0c76606b5c12dfbcc489534b74cb946b10ac9b0e58.jpg)
+-[1076]-
+-[1077]-<details>
+-[1078]-<summary>natural_image</summary>
+-[1079]-
+-[1080]-Illustration of a desktop computer setup with monitor, keyboard, mouse, and printer (no text or symbols)
+-[1081]-</details>
+-[1082]-
+-[1083]-Figure 1-6. Bluetooth PAN configuration.
+-[1084]-
+-[1085]-# 1.3.2 Local Area Networks
+-[1086]-
+-[1087]-A LAN (Local Area Network) is a private network that operates within and nearby a single building such as a home, office, or factory. LANs are widely used to connect personal computers and consumer electronics to let them share resources (e.g., printers) and exchange information.
+-[1088]-
+-[1089]-Wireless LANs are pervasive today. They initially gained popularity in homes, older office buildings, cafeterias, and other places where installing cables introduced too much cost. In these systems, every computer has a radio modem and an antenna that it uses to communicate with other computers. In most cases, each computer talks to a device called an AP (Access Point), wireless router, or base station, as shown in Fig. 1-7(a). This device relays packets between the wireless computers and also between them and the Internet. Being the AP is like being the popular kid at school because everyone wants to talk to you. Another common scenario entails nearby devices relaying packets for one another in a so-called mesh network configuration. In some cases, the relays are the same nodes as the endpoints; more commonly, however, a mesh network will include a separate collection of nodes whose sole responsibility is relaying traffic. Mesh network settings are common in developing regions where deploying connectivity across a region may be cumbersome or costly. They are also becoming increasingly popular for home networks, particularly in large homes.
+-[1090]-
+-[1091]-There is a popular standard for wireless LANs called IEEE 802.11, commonly called WiFi. It runs at speeds from 11 Mbps (802.11b) to 7 Gbps (802.11ad). Please note that in this book we will adhere to tradition and measure line speeds in megabits/sec, where 1 Mbps is 1,000,000 bits/sec, and gigabits/sec, where 1 Gbps is 1,000,000,000 bits/sec. Powers of two are used only for storage, where a 1 MB memory is
+-[1092]-
+-[1093]-/$2^{20}$
+-[1094]-/
+-[1095]-or 1,048,576 bytes. We will discuss 802.11 in Chap. 4.
+-[1096]-
+-[1097]-![](images/d40866fa0b59f21fb025025084d647426ca485c3234f937cb1750cb7c8f731f3.jpg)
+-[1098]-
+-[1099]-<details>
+-[1100]-<summary>flowchart</summary>
+-[1101]-
+-[1102]-```mermaid
+-[1103]-graph TD
+-[1104]-    A["Access point"] --> B["To wired network"]
+-[1105]-    B --> C["Laptop 1"]
+-[1106]-    B --> D["Laptop 2"]
+-[1107]-    B --> E["Laptop 3"]
+-[1108]-    B --> F["Laptop 4"]
+-[1109]-```
+-[1110]-</details>
+-[1111]-
+-[1112]-![](images/c92872891c69fec0ecc28694e18a5008e437954dafc437a2c61c7b836199029b.jpg)
+-[1113]-
+-[1114]-<details>
+-[1115]-<summary>flowchart</summary>
+-[1116]-
+-[1117]-```mermaid
+-[1118]-graph TD
+-[1119]-    A["Ethernet switch"] --> B["Ports"]
+-[1120]-    A --> C["To rest of network"]
+-[1121]-    A --> D["Computer 1"]
+-[1122]-    A --> E["Computer 2"]
+-[1123]-    A --> F["Computer 3"]
+-[1124]-```
+-[1125]-</details>
+-[1126]-
+-[1127]-Figure 1-7. Wireless and wired LANs. (a) 802.11. (b) Switched Ethernet.
+-[1128]-
+-[1129]-Wired LANs use many different transmission technologies; common physical modes of transmission are copper, coaxial cable, and optical fiber. LANs have limited size, which means that the worst-case transmission time is bounded and known in advance. Knowing these bounds helps with the task of designing network protocols. Typically, wired LANs can run at speeds ranging from 100 Mbps to 40 Gbps. They also have low latency (never more than tens of milliseconds, and often much less) and transmission errors are infrequent. Wired LANs typically have lower latency, lower packet loss, and higher throughput than wireless LANs, but over time this performance gap has narrowed. It is far easier to send signals over a wire or through a fiber than through the air.
+-[1130]-
+-[1131]-Many wired LANs comprise point-to-point wired links. IEEE 802.3, popularly called Ethernet, is by far the most common type of wired LAN. Fig. 1-7(b) shows an example switched Ethernet topology. Each computer speaks the Ethernet protocol and connects to a device called a switch with a point-to-point link. The job of the switch is to relay packets between computers that are attached to it, using the address in each packet to determine which computer to send it to.
+-[1132]-
+-[1133]-A switch has multiple ports, each of which can connect to one other device, such as a computer or even another switch. To build larger LANs, switches can be plugged into each other using their ports. What happens if you plug them together in a loop? Will the network still work? Luckily, someone thought of this case, and now all switches in the world use her anti-looping algorithm (Perlman, 1985). It is the job of the protocol to sort out what paths packets should travel to safely reach the intended computer. We will see how this works in Chap. 4.
+-[1134]-
+-[1135]-It is also possible to divide one large physical LAN into two smaller logical LANs. You might wonder why this would be useful. Sometimes, the layout of the network equipment does not match the organization's structure. For example, the engineering and finance departments of a company might have computers on the same physical LAN because they are in the same wing of the building, but it might be easier to manage the system if engineering and finance logically each had its
+-[1136]-
+-[1137]-own network VLAN (Virtual LAN). In this design, each port is tagged with a “color,” say green for engineering and red for finance. The switch then forwards packets so that computers attached to the green ports are separated from the computers attached to the red ports. Broadcast packets sent on a red port, for example, will not be received on a green port, just as though there were two separate physical LANs. We will cover VLANs at the end of Chap. 4.
+-[1138]-
+-[1139]-There are other wired LAN topologies, too. In fact, switched Ethernet is a modern version of the original Ethernet design that broadcasts all packets over a single linear cable. At most one machine could successfully transmit at a time, and a distributed arbitration mechanism was used to resolve conflicts. It used a simple algorithm: computers could transmit whenever the cable was idle. If two or more packets collided, each computer just waited a random time and tried later. We will call that version classic Ethernet for clarity, and as you no doubt suspected, you will learn about it in Chap. 4.
+-[1140]-
+-[1141]-Both wireless and wired broadcast LANs can allocate resources statically or dynamically. A typical static allocation would be to divide time into discrete intervals and use a round-robin algorithm, allowing each machine to broadcast only when its time slot comes up. Static allocation wastes channel capacity when a machine has nothing to transmit or receive during its allocated slot, so most systems attempt to allocate the channel dynamically (i.e., on demand).
+-[1142]-
+-[1143]-Dynamic allocation methods for a common channel are either centralized or decentralized. In a centralized channel allocation method, there is a single entity, for example, the base station in cellular networks, which determines who goes next. It might do so by accepting multiple packets and prioritizing them according to some internal algorithm. In a decentralized channel allocation method, there is no central entity; each machine must decide for itself whether to transmit. You might think that this approach would lead to chaos, but later we will study many algorithms designed to bring order out of the potential chaos—provided, of course, that all the machines obey the rules.
+-[1144]-
+-[1145]-# 1.3.3 Home Networks
+-[1146]-
+-[1147]-It is worth giving specific attention to LANs in the home, or home networks. Home networks are a type of LAN; they may have a broad, diverse range of Internet-connected devices, and must be particularly easy to manage, dependable, and secure, especially in the hands of nontechnical users.
+-[1148]-
+-[1149]-Many years ago, a home network would probably have consisted of a few laptops on a wireless LAN. Today, a home network may include devices such as smartphones, wireless printers, thermostats, burglar alarms, smoke detectors, lightbulbs, cameras, televisions, stereos, smart speakers, refrigerators, and so on. The proliferation of Internet-connected appliances and consumer electronics, often called the Internet of things, makes it possible to connect just about any electronic
+-[1150]-
+-[1151]-device (including sensors of many types) to the Internet. This huge scale and diversity of Internet connected devices introduces new challenges for designing, managing, and securing a home network. Remote monitoring of the home is becoming increasingly common, with applications ranging from security monitoring to maintenance to aging in place, as many grown children are willing to spend some money to help their aging parents live safely in their own homes.
+-[1152]-
+-[1153]-Although the home network is just another LAN, in practice it is likely to have different properties than other LANs, for several reasons. First, the devices that people connect to their home network need to be easy to install and maintain. Wireless routers were at one point very commonly returned to stores because people bought them expecting to have a wireless network work “out of the box” but instead found themselves confronted with the prospect of many calls to technical support. The devices need to be foolproof and work without requiring the user to read and fully understand a 50-page manual.
+-[1154]-
+-[1155]-Second, security and reliability have higher stakes because insecurity of the devices may introduce direct threats to consumer health and safety. Losing a few files to an email virus is one thing; having a burglar disarm your security system from his phone and then plunder your house is something quite different. The past few years have seen countless examples of insecure or malfunctioning IoT devices that have resulted in everything from frozen pipes to remote control of devices through malicious third-party scripts. The lack of serious security on many of these devices has made it possible for an eavesdropper to observe details about user activity in the home; even when the contents of the communication are encrypted, simply knowing the type of device that is communicating and the volumes and times of traffic can reveal a lot about private user behavior.
+-[1156]-
+-[1157]-Third, home networks evolve organically, as people buy various consumer electronics devices and connect them to the network. As a result, in contrast to a more homogeneous enterprise LAN, the set of technologies connected to the home network may be significantly more diverse. Yet, despite this diversity, people expect these devices to be able to interact (e.g., they want to be able to use the voice assistant manufactured by one vendor to control the lights from another vendor). Once installed, the devices may remain connected for years (or decades). This means no interface wars: Telling consumers to buy peripherals with IEEE 1394 (FireWire) interfaces and a few years later retracting that and saying USB 3.0 is the interface-of-the-month and then switching that to 802.11g—oops, no, make that 802.11n—no wait, 802.11ac—sorry, we mean 802.11ax, is not tenable.
+-[1158]-
+-[1159]-Finally, profit margins are small in consumer electronics, so many devices aim to be as inexpensive as possible. When confronted with a choice about which Internet-connected digital photo frame to buy, many users may opt for the less-expensive one. The pressure to reduce consumer device costs makes achieving the above goals even more difficult. Security, reliability, and interoperability all ultimately cost money. In some cases, manufacturers or consumers may need powerful incentives to make and stick to recognized standards.
+-[1160]-
+-[1161]-Home networks typically operate over wireless networks. Convenience and cost favors wireless networking because there are no wires to fit, or worse, retrofit. As Internet-connected devices proliferate, it becomes increasingly inconvenient to drop a wired network port everywhere in the home where there is a power outlet. Wireless networks are more convenient and more cost-effective. Reliance on wireless networks in the home, however, does introduce unique performance and security challenges. First, as users exchange more traffic on their home networks and connect more devices to them, the home wireless network is increasingly becoming a performance bottleneck. When the home network is performing poorly, a common pastime is to blame the ISP for the poor performance. ISPs tend not to like this so much.
+-[1162]-
+-[1163]-Second, wireless radio waves can travel through walls (in the popular 2.4 GHz band, but less so at 5 GHz). Although wireless security has improved substantially over the last decade, it still has been subject to many attacks that allow eavesdropping, and certain aspects of the traffic, such as device hardware addresses and traffic volume, remain unencrypted. In Chap. 8, we will study how encryption can be used to provide security, but it is easier said than done with inexperienced users.
+-[1164]-
+-[1165]-Power-line networks can also let devices that plug into outlets broadcast information throughout the house. You have to plug in the TV anyway, and this way it can get Internet connectivity at the same time. These networks carry both power and data signals at the same time; part of the solution is to run these two functions on different frequency bands.
+-[1166]-
+-[1167]-# 1.3.4 Metropolitan Area Networks
+-[1168]-
+-[1169]-A MAN (Metropolitan Area Network) covers a city. The best-known examples of MANs are the cable television networks. These systems grew from earlier community antenna systems used in areas with poor over-the-air television reception. In those early systems, a large antenna was placed on top of a nearby hill and a signal was then piped to the subscribers' houses.
+-[1170]-
+-[1171]-At first, these networks were locally designed, ad hoc systems. Then, companies began jumping into the business, getting contracts from local governments to wire up entire cities. The next step was television programming and even entire channels designed for cable only. Often, these channels were highly specialized, such as all news, all sports, all cooking, all gardening, and so on. But from their inception until the late 1990s, they were intended for television reception only.
+-[1172]-
+-[1173]-When the Internet began attracting a mass audience, the cable TV network operators began to realize that with some changes to the system, they could provide two-way Internet service in unused parts of the spectrum. At that point, the cable TV system began to morph from simply a way to distribute television to a metropolitan area network. To a first approximation, a MAN might look something like the system shown in Fig. 1-8. In this figure, we see both television signals and Internet being fed into the centralized cable head-end, (or cable modem termination
+-[1174]-
+-[1175]-system) for subsequent distribution to people's homes. We will come back to this subject in detail in Chap. 2.
+-[1176]-
+-[1177]-![](images/a13d8a31f4ed7bcd13a959b50ac9a14a27ec116cce72979a68809e00cbdcfc42.jpg)
+-[1178]-
+-[1179]-<details>
+-[1180]-<summary>flowchart</summary>
+-[1181]-
+-[1182]-```mermaid
+-[1183]-graph TD
+-[1184]-    A["Antenna"] --> B["Head end"]
+-[1185]-    B --> C["Internet"]
+-[1186]-    B --> D["Junction box"]
+-[1187]-    D --> E["House 1"]
+-[1188]-    D --> F["House 2"]
+-[1189]-    D --> G["House 3"]
+-[1190]-    D --> H["House 4"]
+-[1191]-    D --> I["House 5"]
+-[1192]-    D --> J["House 6"]
+-[1193]-    D --> K["House 7"]
+-[1194]-    D --> L["House 8"]
+-[1195]-    D --> M["House 9"]
+-[1196]-    D --> N["House 10"]
+-[1197]-```
+-[1198]-</details>
+-[1199]-
+-[1200]-Figure 1-8. A metropolitan area network based on cable TV.
+-[1201]-
+-[1202]-Cable television is not the only MAN. Recent developments in high-speed wireless Internet access have resulted in another MAN, which has been standardized as IEEE 802.16 and is popularly known as WiMAX. It does not seem to be catching on, however. Other wireless technologies, LTE (Long Term Evolution) and 5G, will also be covered there.
+-[1203]-
+-[1204]-# 1.3.5 Wide Area Networks
+-[1205]-
+-[1206]-A WAN (Wide Area Network) spans a large geographical area, often a country, a continent, or even multiple continents. A WAN may serve a private organization, as in the case of an enterprise WAN, or it may be a commercial service offering, as in the case of a transit network.
+-[1207]-
+-[1208]-We will begin our discussion with wired WANs, using the example of a company with branch offices in different cities. The WAN in Fig. 1-9 connects offices in Perth, Melbourne, and Brisbane. Each of these offices contains computers intended for running user (i.e., application) programs. We will follow conventional usage and call these machines hosts. The rest of the network that connects these hosts is then called the communication subnet, or just subnet for short. The subnet carries messages from host to host, just as the telephone system carries words (really just sounds) from speaker to listener.
+-[1209]-
+-[1210]-In most WANs, the subnet consists of two distinct components: transmission lines and switching elements. Transmission lines move bits between machines.
+-[1211]-
+-[1212]-![](images/06c0e93b5cbbd96a64169fa3f4b872434ef1c0ef9e18b0efe9e67ce49f1e1049.jpg)
+-[1213]-
+-[1214]-<details>
+-[1215]-<summary>flowchart</summary>
+-[1216]-
+-[1217]-```mermaid
+-[1218]-graph TD
+-[1219]-    Perth["Perth"] -->|Router| Central["Central Line"]
+-[1220]-    Melbourne["Melbourne"] -->|Subnet| Brisbane["Brisbane"]
+-[1221]-    Brisbane -->|Transmission line| Subnet
+-[1222]-    Subnet -->|Transmission line| Perth
+-[1223]-    Perth -->|Subnet| Melbourne
+-[1224]-    Melbourne -->|Subnet| Brisbane
+-[1225]-    Melbourne -->|Subnet| Perth
+-[1226]-```
+-[1227]-</details>
+-[1228]-
+-[1229]-Figure 1-9. WAN that connects three branch offices in Australia.
+-[1230]-
+-[1231]-They can be made of copper wire, coaxial cable, optical fiber, or radio links. Most organizations do not have transmission lines lying about, so instead they use the lines from a telecommunications company. Switching elements, or switches, are specialized devices that connect two or more transmission lines. When data arrive on an incoming line, the switching element must choose an outgoing line on which to forward them. These switching computers have been called by various names in the past; the name router is now most commonly used. Unfortunately, some people pronounce it “rooter” while others have it rhyme with “doubter.” Determining the correct pronunciation will be left as an exercise for the reader. (Note: the perceived correct answer may depend on where you live.)
+-[1232]-
+-[1233]-In most WANs, the network contains many transmission lines, each connecting a pair of routers. Two routers that do not share a transmission line must do so via other routers. There may be many paths in the network that connect these two routers. How the network makes the decision as to which path to use is called a routing algorithm. How each router makes the decision as to where to send a packet next is called a forwarding algorithm. We will study some of both types in detail in Chap. 5.
+-[1234]-
+-[1235]-A short comment about the term “subnet” is in order here. Originally, its only meaning was the collection of routers and communication lines that moved packets from the source host to the destination host. Readers should be aware that it has acquired a second, more recent meaning in conjunction with network addressing.
+-[1236]-
+-[1237]-We will discuss that meaning in Chap. 5 and stick with the original meaning (a collection of lines and routers) until then.
+-[1238]-
+-[1239]-The WAN as we have described it looks similar to a large wired LAN, but there are some important differences that go beyond long wires. Usually in a WAN, the hosts and subnet are owned and operated by different people. In our example, the employees might be responsible for their own computers, while the company's IT department is in charge of the rest of the network. We will see clearer boundaries in the coming examples, in which the network provider or telephone company operates the subnet. Separation of the pure communication aspects of the network (the subnet) from the application aspects (the hosts) greatly simplifies the overall network design.
+-[1240]-
+-[1241]-A second difference is that the routers will usually connect different kinds of networking technology. The networks inside the offices may be switched Ethernet, for example, while the long-distance transmission lines may be SONET links (which we will cover in Chap. 2). Some device needs to join them. The astute reader will notice that this goes beyond our definition of a network. This means that many WANs will in fact be internetworks, or composite networks that comprise more than one network. We will have more to say about internetworks in the next section.
+-[1242]-
+-[1243]-A final difference is in what is connected to the subnet. This could be individual computers, as was the case for connecting to LANs, or it could be entire LANs. This is how larger networks are built from smaller ones. As far as the subnet is concerned, it does the same job.
+-[1244]-
+-[1245]-# Virtual Private Networks and SD-WANs
+-[1246]-
+-[1247]-Rather than lease dedicated transmission lines, an organization might rely on Internet connectivity to connect its offices. This allows connections to be made between the offices as virtual links that use the underlying capacity of the Internet. As mentioned earlier, this arrangement, shown in Fig. 1-10, is called a virtual private network. In contrast to a network with dedicated physical links, a VPN has the usual advantage of virtualization, which is that it provides flexible reuse of a resource (Internet connectivity). A VPN also has the usual disadvantage of virtualization, which is a lack of control over the underlying resources. With a dedicated line, the capacity is clear. With a VPN, performance may vary with that of the underlying Internet connectivity. The network itself may also be operated by a commercial Internet service provider (ISP). Fig. 1-11 shows this structure, which connects the WAN sites to each other, as well as to the rest of the Internet.
+-[1248]-
+-[1249]-Other kinds of WANs make heavy use of wireless technologies. In satellite systems, each computer on the ground has an antenna through which it can exchange data with a satellite in orbit. All computers can hear the output from the satellite, and in some cases, they can also hear the upward transmissions of their
+-[1250]-
+-[1251]-![](images/1b109a6782b8b29bab4e44c7c993c526e3e8a2589c455152f73e8658afdb0dd4.jpg)
+-[1252]-
+-[1253]-<details>
+-[1254]-<summary>flowchart</summary>
+-[1255]-
+-[1256]-```mermaid
+-[1257]-graph TD
+-[1258]-    A["Perth"] --> B["Link via the internet"]
+-[1259]-    C["Brisbane"] --> B
+-[1260]-    D["Melbourne"] --> B
+-[1261]-    B --> E["Internet"]
+-[1262]-    style A fill:#f9f,stroke:#333
+-[1263]-    style C fill:#ccf,stroke:#333
+-[1264]-    style D fill:#cfc,stroke:#333
+-[1265]-    style E fill:#ffc,stroke:#333
+-[1266]-```
+-[1267]-</details>
+-[1268]-
+-[1269]-Figure 1-10. WAN using a virtual private network.
+-[1270]-
+-[1271]-fellow computers to the satellite as well. Satellite networks are inherently broadcast and are most useful when broadcast is important or no ground-based infrastructure is present (think: oil companies exploring in an isolated desert).
+-[1272]-
+-[1273]-The cellular telephone network is another example of a WAN that uses wireless technology. This system has already gone through five generations. The first generation was analog and for voice only. The second generation was digital and for voice only. The third generation is digital and is for both voice and data. The fourth generation is purely digital, even for voice. The fifth generation is also pure digital and much faster than the fourth, with lower delays as well.
+-[1274]-
+-[1275]-Each cellular base station covers a distance much larger than a wireless LAN, with a range measured in kilometers rather than tens of meters. The base stations are connected to each other by a backbone network that is usually wired. The data rates of cellular networks are often on the order of 100 Mbps, much smaller than a wireless LAN that can range up to on the order of 7 Gbps. We will have a lot to say about these networks in Chap. 2.
+-[1276]-
+-[1277]-More recently, organizations that are distributed across geographic regions and need to connect sites are designing and deploying so-called software-defined WANs or SD-WANs, which use different, complementary technologies to connect disjoint sites but provide a single SLA (Service-Level Agreement) across the network. For example, a network might possibly use a combination of more-expensive dedicated leased lines to connect multiple remote locations and complementary,
+-[1278]-
+-[1279]-![](images/aff2670014d5c2fd6e613c829a45a20e56a0ae7bd30dcb9f6773ac76d004070c.jpg)
+-[1280]-
+-[1281]-<details>
+-[1282]-<summary>flowchart</summary>
+-[1283]-
+-[1284]-```mermaid
+-[1285]-graph TD
+-[1286]-    Perth["Perth"] -->|Customer network| ISP["ISP network"]
+-[1287]-    Perth -->|Transmission line| Melbourne["Melbourne"]
+-[1288]-    Melbourne -->|Brisbane| Brisbane["Brisbane"]
+-[1289]-    Brisbane -->|Transmission line| Melbourne
+-[1290]-    Melbourne -->|Transmission line| Perth
+-[1291]-    Perth -->|Transmission line| Melbourne
+-[1292]-    Melbourne -->|Transmission line| Brisbane
+-[1293]-    Brisbane -->|Transmission line| Perth
+-[1294]-```
+-[1295]-</details>
+-[1296]-
+-[1297]-Figure 1-11. WAN using an ISP network.
+-[1298]-
+-[1299]-less-expensive commodity Internet connectivity to connect these locations. Logic written in software reprograms the switching elements in real time to optimize the network for both cost and performance. SD-WANs are one example of an SDN (Software-Defined Network), a technology that has gained momentum over the last decade and generally describes network architectures that control the network using a combination of programmable switches with control logic implemented as a separate software program.
+-[1300]-
+-[1301]-# 1.3.6 Internetworks
+-[1302]-
+-[1303]-Many networks exist in the world, and they often use different hardware and software technologies. People connected to one network often want to communicate with people attached to a different one. The fulfillment of this desire requires that different, and frequently incompatible, networks be connected. A collection of interconnected networks is called an internetwork or internet. We will use these terms in a generic sense, in contrast to the global Internet (which is one specific internet), which we will always capitalize. The Internet connects content providers, access networks, enterprise networks, home networks, and many other networks to one another. We will look at the Internet in great detail later in this book.
+-[1304]-
+-[1305]-A network comprises the combination of a subnet and its hosts. However, the word “network” is often used in a loose (and confusing) sense as well. A subnet might be described as a network, as in the case of the “ISP network” of Fig. 1-11.
+-[1306]-
+-[1307]-An internetwork might also be described as a network, as in the case of the WAN in Fig. 1-9. We will follow similar practice, and if we are distinguishing a network from other arrangements, we will stick with our original definition of a collection of computers interconnected by a single technology.
+-[1308]-
+-[1309]-An internet entails the interconnection of distinct, independently operated networks. In our view, connecting a LAN and a WAN or connecting two LANs is the usual way to form an internetwork, but there is little agreement over terminology in this area. Generally speaking, if two or more independently operated networks pay to interconnect, or if two or more networks use fundamentally different underlying technology (e.g., broadcast versus point-to-point and wired versus wireless), we probably have an internetwork.
+-[1310]-
+-[1311]-The device that makes a connection between two or more networks and provides the necessary translation, both in terms of hardware and software, is a gateway. Gateways are distinguished by the layer at which they operate in the protocol hierarchy. We will have much more to say about layers and protocol hierarchies in the next section, but for now imagine that higher layers are more tied to applications, such as the Web, and lower layers are more tied to transmission links, such as Ethernet. Because the benefit of forming an internet is to connect computers across networks, we do not want to use too low-level a gateway or we will be unable to make connections between different kinds of networks. We do not want to use too high-level a gateway either, or the connection will only work for particular applications. The level in the middle that is “just right” is often called the network layer, and a router is a gateway that switches packets at the network layer. Generally speaking, an internetwork will be connected by network-layer gateways, or routers; however, even a single large network often contains many routers.
+-[1312]-
+-[1313]-# 1.4 EXAMPLES OF NETWORKS
+-[1314]-
+-[1315]-The subject of computer networking covers many different kinds of networks, large and small, well known and less well known. They have different goals, scales, and technologies. In the following sections, we will look at some examples, to get an idea of the variety one finds in the area of computer networking.
+-[1316]-
+-[1317]-We will start with the Internet, probably the best-known “network,” and look at its history, evolution, and technology. Then, we will consider the mobile phone network. Technically, it is quite different from the Internet. Next, we will introduce IEEE 802.11, the dominant standard for wireless LANs.
+-[1318]-
+-[1319]-# 1.4.1 The Internet
+-[1320]-
+-[1321]-The Internet is a vast collection of different networks that use certain common protocols and provide certain common services. It is an unusual system in that it was not planned by any single organization, and it is not controlled by any single
+-[1322]-
+-[1323]-organization, either. To better understand it, let us start from the beginning and see how it has developed and why. For a wonderful history of how the Internet developed, John Naughton's (2000) book is highly recommended. It is one of those rare books that is not only fun to read but also has 20 pages of ibid.'s and op. cit.'s for the serious historian. Some of the material in this section is based on this book. For a more recent history, try Brian McCullough's book (2018).
+-[1324]-
+-[1325]-Of course, countless technical books have been written about the Internet, its history, and its protocols as well. For more information, see, for example, Severance (2015).
+-[1326]-
+-[1327]-# The ARPANET
+-[1328]-
+-[1329]-The story begins in the late 1950s. At the height of the Cold War, the U.S. DoD (Department of Defense) wanted a command-and-control network that could survive a nuclear war. At that time, all military communications used the public telephone network, which was considered vulnerable. The reason for this belief can be gleaned from Fig. 1-12(a). Here the black dots represent telephone switching offices, each of which was connected to thousands of telephones. These switching offices were, in turn, connected to higher-level switching offices (toll offices), to form a national hierarchy with only a small amount of redundancy. The vulnerability of the system was that the destruction of a few key toll offices could fragment it into many isolated islands so that generals in the Pentagon could not call a base in Los Angeles.
+-[1330]-
+-[1331]-![](images/00cc1fa9d80cb5c397e378156676266f6d80fbeb2bb3328a708754c07f871f6e.jpg)
+-[1332]-
+-[1333]-<details>
+-[1334]-<summary>flowchart</summary>
+-[1335]-
+-[1336]-```mermaid
+-[1337]-graph TD
+-[1338]-    A["Switching office"] --> B["Node"]
+-[1339]-    C["Toll office"] --> D["Node"]
+-[1340]-    B --> E["Node"]
+-[1341]-    D --> F["Node"]
+-[1342]-    E --> G["Node"]
+-[1343]-    F --> H["Node"]
+-[1344]-    G --> I["Node"]
+-[1345]-    H --> J["Node"]
+-[1346]-    I --> K["Node"]
+-[1347]-    J --> L["Node"]
+-[1348]-    K --> M["Node"]
+-[1349]-    L --> N["Node"]
+-[1350]-    M --> O["Node"]
+-[1351]-    N --> P["Node"]
+-[1352]-    O --> Q["Node"]
+-[1353]-    P --> R["Node"]
+-[1354]-    Q --> S["Node"]
+-[1355]-    R --> T["Node"]
+-[1356]-    S --> U["Node"]
+-[1357]-    T --> V["Node"]
+-[1358]-    U --> W["Node"]
+-[1359]-    V --> X["Node"]
+-[1360]-    W --> Y["Node"]
+-[1361]-    X --> Z["Node"]
+-[1362]-    Y --> AA["Node"]
+-[1363]-    Z --> AB["Node"]
+-[1364]-```
+-[1365]-</details>
+-[1366]-
+-[1367]-(a)
+-[1368]-
+-[1369]-![](images/c969a514c846d3d666e35e6aa8c86fc4ba5288e756cfa5a9297b8dafc65f9265.jpg)
+-[1370]-
+-[1371]-<details>
+-[1372]-<summary>natural_image</summary>
+-[1373]-
+-[1374]-Abstract geometric pattern composed of interconnected nodes and lines (no text or symbols)
+-[1375]-</details>
+-[1376]-
+-[1377]-(b)   
+-[1378]-Figure 1-12. (a) Structure of the telephone system. (b) Baran's proposal.
+-[1379]-
+-[1380]-Around 1960, the DoD awarded a contract to the RAND Corporation to find a solution. One of its employees, Paul Baran, came up with the highly distributed
+-[1381]-
+-[1382]-and fault-tolerant design of Fig. 1-12(b). Since the paths between any two switching offices were now much longer than analog signals could travel without distortion, Baran proposed using digital packet-switching technology. Baran wrote several reports for the DoD describing his ideas in detail (Baran, 1964). Officials at the Pentagon liked the concept and asked AT&T, then the U.S.' national telephone monopoly, to build a prototype. AT&T dismissed Baran's ideas out of hand. The biggest and richest corporation in the world was not about to allow some young whippersnapper (out in California, no less—AT&T was then an East Coast company) tell it how to build a telephone system. They said Baran's network could not be built and the idea was killed.
+-[1383]-
+-[1384]-Several years went by and still the DoD did not have a better command-and-control system. To understand what happened next, we have to go back all the way to October 1957, when the Soviet Union beat the U.S. into space with the launch of the first artificial satellite, Sputnik. When President Dwight Eisenhower tried to find out who was asleep at the switch, he was appalled to find the Army, Navy, and Air Force squabbling over the Pentagon's research budget. His immediate response was to create a single defense research organization, ARPA, the Advanced Research Projects Agency. ARPA had no scientists or laboratories; in fact, it had nothing more than an office and a small (by Pentagon standards) budget. It did its work by issuing grants and contracts to universities and companies whose ideas looked promising to it.
+-[1385]-
+-[1386]-For the first few years, ARPA tried to figure out what its mission should be. In 1967, the attention of Larry Roberts, a program manager at ARPA who was trying to figure out how to provide remote access to computers, turned to networking. He contacted various experts to decide what to do. One of them, Wesley Clark, suggested building a packet-switched subnet, connecting each host to its own router.
+-[1387]-
+-[1388]-After some initial skepticism, Roberts bought the idea and presented a somewhat vague paper about it at the ACM SIGOPS Symposium on Operating System Principles held in Gatlinburg, Tennessee, in late 1967 (Roberts, 1967). Much to Roberts' surprise, another paper at the conference described a similar system that had not only been designed but actually fully implemented under the direction of Donald Davies at the National Physical Laboratory in England. The NPL system was not a national system by any means. It just connected several computers on the NPL campus. Nevertheless, it convinced Roberts that packet switching could be made to work. Furthermore, it cited Baran's now discarded earlier work. Roberts came away from Gatlinburg determined to build what later became known as the ARPANET.
+-[1389]-
+-[1390]-In the plan that was developed, the subnet would consist of minicomputers called IMPs (Interface Message Processors) connected by then-state-of-the-art 56-kbps transmission lines. For high reliability, each IMP would be connected to at least two other IMPs. Each packet sent across the subnet was to contain the full destination address, so if some lines and IMPs were destroyed, subsequent packets could be automatically rerouted along alternative paths.
+-[1391]-
+-[1392]-Each node of the network was to consist of an IMP and a host, in the same room, connected by a short wire. A host could send messages of up to 8063 bits to its IMP, which would then break these up into packets of at most 1008 bits and forward them independently toward the destination. Each packet was received in its entirety before being forwarded, so the subnet was the first electronic store-and--forward packet-switching network.
+-[1393]-
+-[1394]-ARPA then put out a tender for building the subnet. Twelve companies bid for it. After evaluating all the proposals, ARPA selected BBN, a consulting firm based in Cambridge, Massachusetts, and in December 1968 awarded it a contract to build the subnet and write the subnet software. BBN chose to use specially modified Honeywell DDP-316 minicomputers with 12K 16-bit words of magnetic core memory as the IMPs. The IMPs did not have disks since moving parts were considered unreliable. The IMPs were interconnected by 56-kbps lines leased from telephone companies. Although 56 kbps is now often the only choice of people in rural areas, back then, it was the best money could buy.
+-[1395]-
+-[1396]-The software was split into two parts: subnet and host. The subnet software consisted of the IMP end of the host-IMP connection, the IMP-IMP protocol, and a source IMP to destination IMP protocol designed to improve reliability. The original ARPANET design is shown in Fig. 1-13.
+-[1397]-
+-[1398]-![](images/7fdf562e5ad5a3b132722de26bc7ffbc117c9ec69b7143deff08e40f050676bb.jpg)
+-[1399]-
+-[1400]-<details>
+-[1401]-<summary>flowchart</summary>
+-[1402]-
+-[1403]-```mermaid
+-[1404]-graph TD
+-[1405]-    A["Host-IMP protocol"] -->|Source IMP to destination IMP protocol| B["Host"]
+-[1406]-    B --> C["IMP-IMP protocol"]
+-[1407]-    C --> D["IMP-IMP protocol"]
+-[1408]-    D --> E["Subnet"]
+-[1409]-    E --> F["IMP"]
+-[1410]-    F --> G["Host-host protocol"]
+-[1411]-    G --> H["Host-IMP protocol"]
+-[1412]-```
+-[1413]-</details>
+-[1414]-
+-[1415]-Figure 1-13. The original ARPANET design.
+-[1416]-
+-[1417]-Outside the subnet, software was also needed, namely, the host end of the host-IMP connection, the host-host protocol, and the application software. It soon became clear that BBN was of the opinion that when it had accepted a message on a host-IMP wire and placed it on the host-IMP wire at the destination, its job was done.
+-[1418]-
+-[1419]-Roberts had a problem, though: the hosts needed software too. To deal with it, he convened a meeting of network researchers, mostly graduate students, at Snowbird, Utah, in the summer of 1969. The graduate students expected some network
+-[1420]-
+-[1421]-expert to explain the grand design of the network and its software to them and then assign each of them the job of writing part of it. They were astounded when there was no network expert and no grand design. They had to figure out what to do on their own.
+-[1422]-
+-[1423]-Nevertheless, somehow an experimental network went online in December 1969 with four nodes: at UCLA, UCSB, SRI, and the University of Utah. These four were chosen because all had a large number of ARPA contracts, and all had different and completely incompatible host computers (just to make it more fun). The first host-to-host message had been sent two months earlier from the UCLA node by a team led by Len Kleinrock (a pioneer of the theory of packet switching) to the SRI node. The network grew quickly as more IMPs were delivered and installed; it soon spanned the United States. Figure 1-14 shows how rapidly the ARPANET grew in the first 3 years.
+-[1424]-
+-[1425]-![](images/b43a9281614465fd127efecf26ae306ea7db56e1a90fb8d2ecfefb95c3ad72de.jpg)
+-[1426]-
+-[1427]-<details>
+-[1428]-<summary>flowchart</summary>
+-[1429]-
+-[1430]-```mermaid
+-[1431]-graph TD
+-[1432]-    UCSB --> SRI
+-[1433]-    UCSB --> UCLA
+-[1434]-    SRI --> UTAH
+-[1435]-```
+-[1436]-</details>
+-[1437]-
+-[1438]-(a)
+-[1439]-
+-[1440]-![](images/05b248961cdfe05fe47520a9c6c2d44366f7f1792fa72ff3a8b33cc11a7085ca.jpg)
+-[1441]-
+-[1442]-<details>
+-[1443]-<summary>flowchart</summary>
+-[1444]-
+-[1445]-```mermaid
+-[1446]-graph TD
+-[1447]-    UCSB --> SRI
+-[1448]-    UCSB --> UCLA
+-[1449]-    UCLA --> RAND
+-[1450]-    RAND --> BBN
+-[1451]-    RAND --> SDC
+-[1452]-    SRC --> UTAH
+-[1453]-    SRC --> MIT
+-[1454]-    SRI --> MIT
+-[1455]-    UCLA --> MIT
+-[1456]-    RAND --> MIT
+-[1457]-    BBN --> MIT
+-[1458]-```
+-[1459]-</details>
+-[1460]-
+-[1461]-(b)
+-[1462]-
+-[1463]-![](images/e02be2025f231224f15d1ed54fe6bf0ad334acd992c821988cff1690a44b89fd.jpg)
+-[1464]-
+-[1465]-<details>
+-[1466]-<summary>flowchart</summary>
+-[1467]-
+-[1468]-```mermaid
+-[1469]-graph TD
+-[1470]-    UCSB -->|STAN| UCLA
+-[1471]-    UCLA --> RAND
+-[1472]-    RAND --> BBN
+-[1473]-    BBN --> HARVARD
+-[1474]-    HARVARD --> BURROUGHS
+-[1475]-    BURROUGHS --> CARN
+-[1476]-    SRI --> UTAH
+-[1477]-    UTAH --> ILLINOIS
+-[1478]-    ILLINOIS --> MIT
+-[1479]-    MIT --> LINCOLN
+-[1480]-    LINCOLN --> CASE
+-[1481]-    RAND --> SDC
+-[1482]-```
+-[1483]-</details>
+-[1484]-
+-[1485]-(c)
+-[1486]-
+-[1487]-![](images/c7d663e41e4323a7a9a8fba24a2b0bbe2039bd7ac67a291f04b826e3990ac1d6.jpg)
+-[1488]-
+-[1489]-<details>
+-[1490]-<summary>flowchart</summary>
+-[1491]-
+-[1492]-```mermaid
+-[1493]-graph TD
+-[1494]-    A["UCLA"] --> B["RAND"]
+-[1495]-    B --> C["TINKER"]
+-[1496]-    C --> D["BBN"]
+-[1497]-    D --> E["Harvard"]
+-[1498]-    E --> F["NBS"]
+-[1499]-    G["STAN O"] --> H["USC"]
+-[1500]-    I["UCSB"] --> J["AMES O"]
+-[1501]-    K["SRI"] --> L["UTAH"]
+-[1502]-    M["NCAR"] --> N["ILLINOIS"]
+-[1503]-    O["GWC"] --> P["MIT"]
+-[1504]-    Q["LINC"] --> R["RADC"]
+-[1505]-    S["CARN"] --> T["CASE"]
+-[1506]-    U["ETAC"] --> V["MITRE"]
+-[1507]-    W["MCCLLELLAN"] --> X["LINE"]
+-[1508]-    Y["UNICOLN"] --> Z["LINE"]
+-[1509]-    style A fill:#f9f,stroke:#333
+-[1510]-    style B fill:#f9f,stroke:#333
+-[1511]-    style C fill:#f9f,stroke:#333
+-[1512]-    style D fill:#f9f,stroke:#333
+-[1513]-    style E fill:#f9f,stroke:#333
+-[1514]-    style F fill:#f9f,stroke:#333
+-[1515]-    style G fill:#f9f,stroke:#333
+-[1516]-    style H fill:#f9f,stroke:#333
+-[1517]-    style I fill:#f9f,stroke:#333
+-[1518]-    style J fill:#f9f,stroke:#333
+-[1519]-    style K fill:#f9f,stroke:#333
+-[1520]-    style L fill:#f9f,stroke:#333
+-[1521]-    style M fill:#f9f,stroke:#333
+-[1522]-    style N fill:#f9f,stroke:#333
+-[1523]-    style O fill:#f9f,stroke:#333
+-[1524]-    style P fill:#f9f,stroke:#333
+-[1525]-    style Q fill:#f9f,stroke:#333
+-[1526]-    style R fill:#f9f,stroke:#333
+-[1527]-    style S fill:#f9f,stroke:#333
+-[1528]-    style T fill:#f9f,stroke:#333
+-[1529]-    style U fill:#f9f,stroke:#333
+-[1530]-    style V fill:#f9f,stroke:#333
+-[1531]-```
+-[1532]-</details>
+-[1533]-
+-[1534]-(d)
+-[1535]-
+-[1536]-![](images/94cc2b5ecef7f71a0c40ca8255478ae80bb9185d4e98d937a403f802e016d413.jpg)
+-[1537]-
+-[1538]-<details>
+-[1539]-<summary>flowchart</summary>
+-[1540]-
+-[1541]-```mermaid
+-[1542]-graph TD
+-[1543]-    SRI --> LBL
+-[1544]-    LBL --> MCCLELLAN
+-[1545]-    MCCLELLAN --> UTAH
+-[1546]-    UTAH --> ILLINOIS
+-[1547]-    ILLINOIS --> MIT
+-[1548]-    MIT --> CCA
+-[1549]-    CCA --> BBN
+-[1550]-    BBN --> HARVARD
+-[1551]-    HARVARD --> LINC
+-[1552]-    X-PARC --> AMES TIP
+-[1553]-    X-PARC --> AMES IMP
+-[1554]-    X-PARC --> STANFORD
+-[1555]-    STANFORD --> RAND
+-[1556]-    RAND --> TINKER
+-[1557]-    TINKER --> ETAC
+-[1558]-    ETAC --> NBS
+-[1559]-    NBS --> HARVARD
+-[1560]-    HARVARD --> BERN
+-[1561]-    BERN --> LINC
+-[1562]-    LINC --> RADC
+-[1563]-    RADC --> SAAC
+-[1564]-    SAAC --> BELVOIR
+-[1565]-    BELVOIR --> CMU
+-[1566]-    CMU --> CASE
+-[1567]-    CASE --> GWC
+-[1568]-    GWC --> NOAA
+-[1569]-    NOAA --> USC
+-[1570]-    USC --> UCLA
+-[1571]-    UCLA --> UCSD
+-[1572]-    UCSD --> UCSB
+-[1573]-    UCSB --> FNVCC
+-[1574]-    FNVCC --> X-PARC
+-[1575]-```
+-[1576]-</details>
+-[1577]-
+-[1578]-(e)   
+-[1579]-Figure 1-14. Growth of the ARPANET. (a) December 1969. (b) July 1970.   
+-[1580]-(c) March 1971. (d) April 1972. (e) September 1972.
+-[1581]-
+-[1582]-In addition to helping the fledgling ARPANET grow, ARPA also funded research on the use of satellite networks and mobile packet radio networks. In one now-famous demonstration, a big truck driving around in California used the packet radio network to send messages to SRI, which were then forwarded over the ARPANET to the East Coast, where they were then shipped to University College
+-[1583]-
+-[1584]-in London over the satellite network. This allowed a researcher in the truck to use a computer in London while driving around in California.
+-[1585]-
+-[1586]-This experiment also demonstrated that the existing ARPANET protocols were not suitable for running over different networks. This observation led to more research on protocols, culminating with the invention of the TCP/IP protocols (Cerf and Kahn, 1974). TCP/IP was specifically designed to handle communication over internetworks, something becoming increasingly important as more and more networks were hooked up to the ARPANET.
+-[1587]-
+-[1588]-To encourage adoption of these new protocols, ARPA awarded several contracts to implement TCP/IP on different computer platforms, including IBM, DEC, and HP systems, as well as for Berkeley UNIX. Researchers at the University of California at Berkeley rewrote TCP/IP with a new programming interface called sockets for the upcoming 4.2BSD release of Berkeley UNIX. They also wrote many application, utility, and management programs to show how convenient it was to use the network with sockets.
+-[1589]-
+-[1590]-The timing was perfect. Many universities had just acquired a second or third VAX computer and a LAN to connect them, but they had no networking software. When 4.2BSD came along, with TCP/IP, sockets, and many network utilities, the complete package was adopted immediately. Furthermore, with TCP/IP, it was easy for the LANs to connect to the ARPANET, and many did. As a result, TCP/IP use grew rapidly during the mid-1970s.
+-[1591]-
+-[1592]-# NSFNET
+-[1593]-
+-[1594]-By the late 1970s, NSF (the U.S. National Science Foundation) saw the enormous impact the ARPANET was having on university research, allowing scientists across the country to share data and collaborate on research projects. However, to get on the ARPANET a university had to have a research contract with the DoD. Many did not have a contract. NSF's initial response was to fund CSNET (Computer Science Network) in 1981. It connected computer science departments and industrial research labs to the ARPANET via dial-up and leased lines. In the late 1980s, the NSF went further and decided to design a successor to the ARPANET that would be open to all university research groups.
+-[1595]-
+-[1596]-To have something concrete to start with, NSF decided to build a backbone network to connect its six supercomputer centers, in San Diego, Boulder, Champaign, Pittsburgh, Ithaca, and Princeton. Each supercomputer was given a little brother, consisting of an LSI-11 microcomputer called a fuzzball. The fuzzballs were connected with 56-kbps leased lines and formed the subnet, the same hardware technology the ARPANET used. The software technology was different, however: the fuzzballs spoke TCP/IP right from the start, making it the first TCP/IP WAN.
+-[1597]-
+-[1598]-NSF also funded some (eventually about 20) regional networks that connected to the backbone to allow users at thousands of universities, research labs, libraries,
+-[1599]-
+-[1600]-and museums to access any of the supercomputers and to communicate with one another. The complete network, including backbone and the regional networks, was called NSFNET (National Science Foundation Network). It connected to the ARPANET through a link between an IMP and a fuzzball in the Carnegie-Mellon machine room. The first NSFNET backbone is illustrated in Fig. 1-15 superimposed on a map of the United States.
+-[1601]-
+-[1602]-![](images/61e874082bed13278772389e7d57a0cd80085229ae9f742df08001f67e75dee4.jpg)
+-[1603]-
+-[1604]-<details>
+-[1605]-<summary>flowchart</summary>
+-[1606]-
+-[1607]-```mermaid
+-[1608]-graph TD
+-[1609]-    A["NSF Supercomputer center"] --> B["NSF Midlevel network"]
+-[1610]-    B --> C["Both"]
+-[1611]-    D["NSF Midlevel network"] --> E["All"]
+-[1612]-    F["NSF Supercomputer center"] --> G["All"]
+-[1613]-    H["NSF Midlevel network"] --> I["All"]
+-[1614]-    J["All"] --> K["All"]
+-[1615]-    style A fill:#fff,stroke:#000
+-[1616]-    style B fill:#fff,stroke:#000
+-[1617]-    style C fill:#fff,stroke:#000
+-[1618]-    style D fill:#fff,stroke:#000
+-[1619]-    style E fill:#fff,stroke:#000
+-[1620]-    style F fill:#fff,stroke:#000
+-[1621]-    style G fill:#fff,stroke:#000
+-[1622]-    style H fill:#fff,stroke:#000
+-[1623]-    style I fill:#fff,stroke:#000
+-[1624]-    style J fill:#fff,stroke:#000
+-[1625]-    style K fill:#fff,stroke:#000
+-[1626]-```
+-[1627]-</details>
+-[1628]-
+-[1629]-Figure 1-15. The NSFNET backbone in 1988.
+-[1630]-
+-[1631]-NSFNET was an instantaneous success and was overloaded from the word go. NSF immediately began planning its successor and awarded a contract to the Michigan-based MERIT consortium to run it. Fiber optic channels at 448 kbps were leased from MCI (which was purchased by Verizon in 2006) to provide the version 2 backbone. IBM PC-RTs were used as routers. This, too, was soon overwhelmed, and by 1990, the second backbone was upgraded to 1.5 Mbps.
+-[1632]-
+-[1633]-As growth continued, NSF realized that the government could not continue financing networking forever. Furthermore, commercial organizations wanted to join but were forbidden by NSF's charter from using networks NSF paid for. Consequently, NSF encouraged MERIT, MCI, and IBM to form a nonprofit corporation, ANS (Advanced Networks and Services), as the first step along the road to commercialization. In 1990, ANS took over NSFNET and upgraded the 1.5-Mbps links to 45 Mbps to form ANSNET. This network operated for 5 years and was then sold to America Online. But by then, various companies were offering commercial IP service and it was clear that the government should now get out of the networking business.
+-[1634]-
+-[1635]-To ease the transition and make sure every regional network could communicate with every other regional network, NSF awarded contracts to four different network operators to establish a NAP (Network Access Point). These operators
+-[1636]-
+-[1637]-were PacBell (San Francisco), Ameritech (Chicago), MFS (Washington, D.C.), and Sprint (New York City, where for NAP purposes, Pennsauken, New Jersey counts as New York City). Every network operator that wanted to provide backbone service to the NSF regional networks had to connect to all the NAPs.
+-[1638]-
+-[1639]-This arrangement meant that a packet originating on any regional network had a choice of backbone carriers to get from its NAP to the destination's NAP. Consequently, the backbone carriers were forced to compete for the regional networks' business on the basis of service and price, which was the idea, of course. As a result, the concept of a single default backbone was replaced by a commercially driven competitive infrastructure. Many people like to criticize the federal government for not being innovative, but in the area of networking, it was DoD and NSF that created the infrastructure that formed the basis for the Internet and then handed it over to industry to operate. This happened because when DoD asked AT&T to build the ARPANET, it saw no value in computer networks and refused to do it.
+-[1640]-
+-[1641]-During the 1990s, many other countries and regions also built national research networks, often patterned on the ARPANET and NSFNET. These included EuropaNET and EBONE in Europe, which started out with 2-Mbps lines and then upgraded to 34-Mbps lines. Eventually, the network infrastructure in Europe was handed over to industry as well.
+-[1642]-
+-[1643]-The Internet has changed a great deal since those early days. It exploded in size with the emergence of the World Wide Web (WWW) in the early 1990s. Recent data from the Internet Systems Consortium puts the number of visible Internet hosts at over 600 million. This guess is only a low-ball estimate, but it far exceeds the few million hosts that were around when the first conference on the WWW was held at CERN in 1994.
+-[1644]-
+-[1645]-The way we use the Internet has also changed radically. Initially, applications such as email-for-academics, newsgroups, remote login, and file transfer dominated. Later, it switched to email-for-everyman, then the Web, and peer-to-peer content distribution, such as the now-shuttered Napster. Now real-time media distribution and social media (e.g., Twitter, Facebook) are mainstays. The dominant form of traffic on the Internet now is, by far, streaming video (e.g., Netflix and YouTube). These developments brought richer kinds of media to the Internet and hence much more traffic, which have also had implications for the Internet architecture itself.
+-[1646]-
+-[1647]-# The Internet Architecture
+-[1648]-
+-[1649]-The architecture of the Internet has also changed a great deal as it has grown explosively. In this section, we will attempt to give a brief overview of what it looks like today. The picture is complicated by continuous upheavals in the businesses of telephone companies (telcos), cable companies, and ISPs that often make it hard to tell who is doing what. One driver of these upheavals is convergence in
+-[1650]-
+-[1651]-the telecommunications industry, in which one network is used for previously different uses. For example, in a “triple play,” one company sells you telephony, TV, and Internet service over the same network connection for a lower price than the three services would cost individually. Consequently, the description given here will be a simplified version of reality. And what is true today may not be true tomorrow.
+-[1652]-
+-[1653]-Fig. 1-16 shows a high-level overview of the Internet architecture. Let us examine this figure piece by piece, starting with a computer at home (at the edges of the figure). To join the Internet, the computer is connected to an internet service provider from whom the user purchases Internet access. This lets the computer exchange packets with all of the other accessible hosts on the Internet. There are many kinds of Internet access, and they are usually distinguished by how much bandwidth they provide and how much they cost, but the most important attribute is connectivity.
+-[1654]-
+-[1655]-![](images/a4e7689cf4f341ff3b24b32828ff3d55cf2ccb17b8a200268a7415404fb534ab.jpg)
+-[1656]-
+-[1657]-<details>
+-[1658]-<summary>flowchart</summary>
+-[1659]-
+-[1660]-```mermaid
+-[1661]-graph TD
+-[1662]-    A["DSL"] -->|DSL modem| B["Fiber (FTTX)"]
+-[1663]-    A -->|DSLAM| C["Data Center"]
+-[1664]-    A -->|Point of Presence (POP)| D["Content Delivery Network/Distributed Cloud"]
+-[1665]-    A -->|Interconnection (Peering)| E["Internet Service Provider"]
+-[1666]-    A -->|Data path| F["Cable"]
+-[1667]-    A --> G["CMTS"]
+-[1668]-    A --> H["Cable modem"]
+-[1669]-    A --> I["Mobile Device"]
+-[1670]-    A --> J["Backbone Network"]
+-[1671]-    A --> K["Router"]
+-[1672]-```
+-[1673]-</details>
+-[1674]-
+-[1675]-Figure 1-16. Overview of the Internet architecture.
+-[1676]-
+-[1677]-A common method for connecting to the Internet from your home is to send signals over the cable television infrastructure. The cable network, sometimes called an HFC (Hybrid Fiber-Coaxial) network, is a single integrated infrastructure that uses a packet-based transport called DOCSIS (Data Over Cable Service Interface Specification) to transmit a variety of data services, including television channels, high-speed data, and voice. The device at the home end is called a cable modem, and the device at the cable headend is called the CMTS (Cable Modem Termination System). The word modem is short for “modulator demodulator” and refers to any device that converts between digital bits and analog signals.
+-[1678]-
+-[1679]-Access networks are limited by the bandwidth of the “last mile” or last leg of transmission. Over the last decade, the DOCSIS standard has advanced to enable
+-[1680]-
+-[1681]-significantly higher throughput to home networks. The most recent standard, DOCSIS 3.1 full duplex, introduces support for symmetric upstream and downstream data rates, with a maximum capacity of 10 Gbps. Another option for last-mile deployment involves running optical fiber to residences using a technology called FTTH (Fiber to the Home). For businesses in commercial areas, it may make sense to lease a dedicated high-speed transmission line from the offices to the nearest ISP. In large cities in some parts of the world, leased lines of up to 10 Gbps are available; lower speeds are also available. For example, a T3 line runs at roughly 45 Mbps. In other parts of the world, especially in developing regions, there is neither cable nor fiber deployed; some of these regions are jumping straight to higher-speed wireless or mobile networks as the predominant means of Internet access. We will provide an overview of mobile Internet access in the next section.
+-[1682]-
+-[1683]-We can now move packets between the home and the ISP. We call the location at which customer packets enter the ISP network for service the ISP's POP (Point of Presence). We will next explain how packets are moved between the POPs of different ISPs. From this point on, the system is fully digital and packet switched.
+-[1684]-
+-[1685]-ISP networks may be regional, national, or international. We have already seen that their architecture includes long-distance transmission lines that interconnect routers at POPs in the different cities that the ISPs serve. This equipment is called the backbone of the ISP. If a packet is destined for a host served directly by the ISP, that packet is routed over the backbone and delivered to the host. Otherwise, it must be handed over to another ISP.
+-[1686]-
+-[1687]-ISPs connect their networks to exchange traffic at IXPs (Internet eXchange Points). The connected ISPs are said to peer with each other. There are many IXPs in cities around the world. They are drawn vertically in Fig. 1-16 because ISP networks overlap geographically. Basically, an IXP is a building full of routers, at least one per ISP. A very fast optical LAN in the room connects all the routers, so packets can be forwarded from any ISP backbone to any other ISP backbone. IXPs can be large and independently owned facilities that compete with each other for business. One of the largest is the Amsterdam Internet Exchange (AMS-IX), to which over 800 ISPs connect and through which they exchange over 4000 gigabits (4 terabits) worth of traffic every second.
+-[1688]-
+-[1689]-Peering at IXPs depends on the business relationships between ISPs. There are many possible relationships. For example, a small ISP might pay a larger ISP for Internet connectivity to reach distant hosts, much as a customer purchases service from an Internet provider. In this case, the small ISP is said to pay for transit. Alternatively, two large ISPs might decide to exchange traffic so that each ISP can deliver some traffic to the other ISP without having to pay for transit. One of the many paradoxes of the Internet is that ISPs who publicly compete with one another for customers often privately cooperate to do peering (Metz, 2001).
+-[1690]-
+-[1691]-The path a packet takes through the Internet depends on the peering choices of the ISPs. If the ISP that is delivering a packet peers with the destination ISP, it might deliver the packet directly to its peer. Otherwise, it might route the packet to
+-[1692]-
+-[1693]-the nearest place at which it connects to a paid transit provider so that provider can deliver the packet. Two example paths across ISPs are shown in Fig. 1-16. Often, the path a packet takes will not be the shortest path through the Internet. It could be the least congested or the cheapest for the ISPs.
+-[1694]-
+-[1695]-A small handful of transit providers, including AT&T and Level 3, operate large international backbone networks with thousands of routers connected by high-bandwidth fiber-optic links. These ISPs do not pay for transit. They are usually called tier-1 ISPs and are said to form the backbone of the Internet, since everyone else must connect to them to be able to reach the entire Internet.
+-[1696]-
+-[1697]-Companies that provide lots of content, such as Facebook and Netflix, locate their servers in data centers that are well-connected to the rest of the Internet. These data centers are designed for computers, not humans, and may be filled with rack upon rack of machines. Such an installation is called a server farm. Colocation or hosting data centers let customers put equipment such as servers at ISP POPs so that short, fast connections can be made between the servers and the ISP backbones. The Internet hosting industry has become increasingly virtualized so that it is now common to rent a virtual machine that is run on a server farm instead of installing a physical computer. These data centers are so large (hundreds of thousands or millions of machines) that electricity is a major cost, so data centers are sometimes built in areas where electricity is cheap. For example, Google built a \$2 billion data center in The Dalles, Oregon, because it is close to a huge hydroelectric dam on the mighty Columbia River that supplies it with cheap green electric power.
+-[1698]-
+-[1699]-Conventionally, the Internet architecture has been viewed as a hierarchy, with the tier-1 providers at the top of the hierarchy and other networks further down the hierarchy, depending on whether they are large regional networks or smaller access networks, as shown in Fig. 1-17. Over the past decade, however, this hierarchy has evolved and “flattened” dramatically, as shown in Fig. 1-18. The impetus for this shakeup has been the rise of “hyper-giant” content providers, including Google, Netflix, Twitch, and Amazon, as well as large, globally distributed CDNs such as Akamai, Limelight, and Cloudflare. They have changed the Internet architecture once again. Whereas in the past, these content providers would have had to rely on transit networks to deliver content to local access ISPs, both the access ISPs and the content providers have proliferated and become so large that they often connect directly to one another in many distinct locations. In many cases, the common Internet path will be directly from your access ISP to the content provider. In some cases, the content provider will even host servers inside the access ISP’s network.
+-[1700]-
+-[1701]-# 1.4.2 Mobile Networks
+-[1702]-
+-[1703]-Mobile networks have more than five billion subscribers worldwide. To put this number in perspective, it is roughly
+-[1704]-
+-[1705]-/$65\%$
+-[1706]-/
+-[1707]-of the world's population. Many, if not most, of these subscribers have Internet access using their mobile device (ITU,
+-[1708]-
+-[1709]-![](images/0216c880ee70e94c5eb6a5e3c8aabf019d4784ad1a0656fa0dc97b9384792fa8.jpg)
+-[1710]-
+-[1711]-<details>
+-[1712]-<summary>flowchart</summary>
+-[1713]-
+-[1714]-```mermaid
+-[1715]-graph TD
+-[1716]-    A["National Backbone Operators"] --> B["Backbone Provider"]
+-[1717]-    A --> C["Regional ISP"]
+-[1718]-    A --> D["Regional ISP"]
+-[1719]-    A --> E["Regional ISP"]
+-[1720]-    B --> F["ISP 1"]
+-[1721]-    B --> G["ISP 2"]
+-[1722]-    C --> H["ISP 3"]
+-[1723]-    C --> I["ISP 4"]
+-[1724]-    D --> J["..."]
+-[1725]-    E --> K["..."]
+-[1726]-    L["Local Access Providers"] --> M["ISP 1"]
+-[1727]-    L --> N["ISP 2"]
+-[1728]-    L --> O["ISP 3"]
+-[1729]-    L --> P["ISP 4"]
+-[1730]-    L --> Q["..."]
+-[1731]-    R["Customer IP Networks"] --> S["..."]
+-[1732]-    style A fill:#f9f,stroke:#333
+-[1733]-    style L fill:#ccf,stroke:#333
+-[1734]-    style R fill:#cfc,stroke:#333
+-[1735]-    style S fill:#fcc,stroke:#333
+-[1736]-    style T fill:#ffc,stroke:#333
+-[1737]-    style U fill:#cfc,stroke:#333
+-[1738]-    style V fill:#cfc,stroke:#333
+-[1739]-    style W fill:#cfc,stroke:#333
+-[1740]-    style X fill:#cfc,stroke:#333
+-[1741]-    style Y fill:#cfc,stroke:#333
+-[1742]-    style Z fill:#cfc,stroke:#333
+-[1743]-```
+-[1744]-</details>
+-[1745]-
+-[1746]-Figure 1-17. The Internet architecture through the 1990s followed a hierarchical structure.
+-[1747]-
+-[1748]-2016). In 2018, mobile Internet traffic became more than half of global online traffic. Consequently, studying the mobile phone system is up next.
+-[1749]-
+-[1750]-# Mobile Network Architecture
+-[1751]-
+-[1752]-The architecture of the mobile phone network is very different than that of the Internet. It has several parts, as shown in the simplified version of the 4G LTE architecture in Fig. 1-19. This is one of the more common mobile network standards and will continue to be until it is replaced by 5G, the fifth generation network. We will discuss the history of the various generations shortly.
+-[1753]-
+-[1754]-First, there is the E-UTRAN (Evolved UMTS Terrestrial Radio Access Network) which is a fancy name for the radio communication protocol that is used over the air between the mobile device (e.g., the cell phone) and the cellular base station, which is now called an eNodeB. UMTS (Universal Mobile Telecommunications System) is the formal name for the cellular phone network. Advances in the air interface over the past decades have greatly increased wireless data rates (and are still increasing them). The air interface is based on CDMA (Code Division Multiple Access), a technique that we will study in Chap. 2.
+-[1755]-
+-[1756]-![](images/7a4fd6e89d5bfae2b78c3f2b624c541539fa983da694ad39bffcd3a01fba38b0.jpg)
+-[1757]-
+-[1758]-<details>
+-[1759]-<summary>flowchart</summary>
+-[1760]-
+-[1761]-```mermaid
+-[1762]-graph TD
+-[1763]-    subgraph "National Backbone Operators"
+-[1764]-        A["Backbone Provider"] --> B["Backbone Provider"]
+-[1765]-        C["Regional ISP"] --> D["Regional ISP"]
+-[1766]-        E["Regional ISP"] --> F["Regional ISP"]
+-[1767]-    end
+-[1768]-
+-[1769]-    subgraph "Regional Access Providers"
+-[1770]-        G["National ISP"] --> H["Regional ISP"]
+-[1771]-        I["Regional ISP"] --> J["Regional ISP"]
+-[1772]-    end
+-[1773]-
+-[1774]-    subgraph "Customer IP Networks"
+-[1775]-        K["Peering"] --> L["Consumers and Business Customers"]
+-[1776]-        M["Transit"] --> N["Consumers and Business Customers"]
+-[1777]-    end
+-[1778]-
+-[1779]-    A -.-> G
+-[1780]-    A -.-> I
+-[1781]-    A -.-> K
+-[1782]-    B -.-> G
+-[1783]-    B -.-> I
+-[1784]-    B -.-> M
+-[1785]-    B -.-> N
+-[1786]-    C -.-> G
+-[1787]-    C -.-> I
+-[1788]-    C -.-> M
+-[1789]-    C -.-> N
+-[1790]-    D -.-> G
+-[1791]-    D -.-> I
+-[1792]-    D -.-> M
+-[1793]-    D -.-> N
+-[1794]-    E -.-> G
+-[1795]-    E -.-> I
+-[1796]-    E -.-> M
+-[1797]-    E -.-> N
+-[1798]-    F -.-> G
+-[1799]-    F -.-> I
+-[1800]-    F -.-> M
+-[1801]-    F -.-> N
+-[1802]-    G -.-> K
+-[1803]-    G -.-> L
+-[1804]-    G -.-> M
+-[1805]-    H -.-> K
+-[1806]-    H -.-> L
+-[1807]-    H -.-> M
+-[1808]-    I -.-> K
+-[1809]-    I -.-> L
+-[1810]-    I -.-> M
+-[1811]-    J -.-> K
+-[1812]-    J -.-> L
+-[1813]-    J -.-> M
+-[1814]-    K -.-> L
+-[1815]-    L -.-> M
+-[1816]-```
+-[1817]-</details>
+-[1818]-
+-[1819]-Figure 1-18. Flattening of the Internet hierarchy.
+-[1820]-
+-[1821]-The cellular base station together with its controller forms the radio access network. This part is the wireless side of the mobile phone network. The controller node or RNC (Radio Network Controller) controls how the spectrum is used. The base station implements the air interface.
+-[1822]-
+-[1823]-The rest of the mobile phone network carries the traffic for the radio access network. It is called the core network. In 4G networks, the core network became packet-switched, and is now called the EPC (Evolved Packet Core). The 3G UMTS core network evolved from the core network used for the 2G GSM system that came before it; the 4G EPC completed the transition to a fully packet-switched core network. The 5G system is also fully digital, too. There is no going back now. Analog is as dead as the dodo.
+-[1824]-
+-[1825]-Data services have become a much more important part of the mobile phone network than they used to be, starting with text messaging and early packet data services such as GPRS (General Packet Radio Service) in the GSM system. These older data services ran at tens of kbps, but users wanted even higher speeds.. Newer mobile phone networks support rates of multiple Mbps. For comparison, a voice call is carried at a nominal rate of 64 kbps, typically 3–4x less with compression.
+-[1826]-
+-[1827]-To carry all of this data, the UMTS core network nodes connect directly to a packet-switched network. The S-GW (Serving Network Gateway) and the P-GW (Packet Data Network Gateway) deliver data packets to and from mobiles and interface to external packet networks such as the Internet.
+-[1828]-
+-[1829]-Figure 1-19. Simplified 4G LTE network architecture.
+-[1830]-
+-[1831]-This transition is set to continue in future mobile phone networks. Internet protocols are even used on mobiles to set up connections for voice calls over a packet data network, in the manner of voice over IP. IP and packets are used all the way from the radio access through to the core network. Of course, the way that IP networks are designed is also changing to support better quality of service. If it did not, then problems with chopped-up audio and jerky video would not impress paying customers. We will return to this subject in Chap. 5.
+-[1832]-
+-[1833]-Another difference between mobile phone networks and the conventional Internet is mobility. When a user moves out of the range of one cellular base station and into the range of another one, the flow of data must be re-routed from the old to the new cell base station. This technique is known as handover or handoff, and it is illustrated in Fig. 1-20.
+-[1834]-
+-[1835]-![](images/8779c8198fc8b74df8609cfd5a93ff0e8a847dedb6e40050071d17fc8bad157f.jpg)
+-[1836]-
+-[1837]-<details>
+-[1838]-<summary>text_image</summary>
+-[1839]-
+-[1840]-Diagram showing power transmission between a house and motorcyclist with two turbines and a cyclist, connected by lines.
+-[1841]-</details>
+-[1842]-
+-[1843]-(a)
+-[1844]-
+-[1845]-![](images/ee8ed56f5630a1308a906b2da3f806b4dcc1337411f57505bbb0dc4824beb2e1.jpg)
+-[1846]-
+-[1847]-<details>
+-[1848]-<summary>text_image</summary>
+-[1849]-
+-[1850]-Diagram showing power transmission between a house and two wind turbines, with a motorcycle below.
+-[1851]-</details>
+-[1852]-
+-[1853]-(b)   
+-[1854]-Figure 1-20. Mobile phone handover (a) before. (b) after.
+-[1855]-
+-[1856]-Either the mobile device or the base station may request a handover when the quality of the signal drops. In some cell networks, usually those based on CDMA
+-[1857]-
+-[1858]-technology, it is possible to connect to the new base station before disconnecting from the old base station. This improves the connection quality for the mobile because there is no break in service; the mobile is actually connected to two base stations for a short while. This way of doing a handover is called a soft handover to distinguish it from a hard handover, in which the mobile disconnects from the old base station before connecting to the new one.
+-[1859]-
+-[1860]-A related issue is how to find a mobile in the first place when there is an incoming call. Each mobile phone network has a HSS (Home Subscriber Server) in the core network that knows the location of each subscriber, as well as other profile information that is used for authentication and authorization. In this way, each mobile can be found by contacting the HSS.
+-[1861]-
+-[1862]-A final area to discuss is security. Historically, phone companies have taken security much more seriously than Internet companies because they needed to bill for service and avoid (payment) fraud. Unfortunately, that is not saying much. Nevertheless, in the evolution from 1G through 5G technologies, mobile phone companies have been able to roll out some basic security mechanisms for mobiles.
+-[1863]-
+-[1864]-Starting with the 2G GSM system, the mobile phone was divided into a handset and a removable chip containing the subscriber's identity and account information. The chip is informally called a SIM card, short for Subscriber Identity Module. SIM cards can be switched to different handsets to activate them, and they provide a basis for security. When GSM customers travel to other countries on vacation or business, they often bring their handsets but buy a new SIM card for few dollars upon arrival in order to make local calls with no roaming charges.
+-[1865]-
+-[1866]-To reduce fraud, information on SIM cards is also used by the mobile phone network to authenticate subscribers and check that they are allowed to use the network. With UMTS, the mobile also uses the information on the SIM card to check that it is talking to a legitimate network.
+-[1867]-
+-[1868]-Privacy is another important consideration. Wireless signals are broadcast to all nearby receivers, so to make it difficult to eavesdrop on conversations, cryptographic keys on the SIM card are used to encrypt transmissions. This approach provides much better privacy than in 1G systems, which were easily tapped, but is not a panacea due to weaknesses in the encryption schemes.
+-[1869]-
+-[1870]-# Packet Switching and Circuit Switching
+-[1871]-
+-[1872]-Since the beginning of networking, a war has been going on between the people who support packet-switched networks (which are connectionless) and the people who support circuit-switched networks (which are connection-oriented). The main proponents of packet switching come from the Internet community. In a connectionless design, every packet is routed independently of every other packet. As a consequence, if some routers go down during a session, no harm will be done as long as the system can dynamically reconfigure itself so that subsequent packets can find some other route to the destination, even if it is different from that which
+-[1873]-
+-[1874]-previous packets used. In a packet-switched network, if too many packets arrive at the a router during a particular time interval, the router will choke and probably lose packets. The sender will eventually notice this and resend the data, but the quality of service may be poor unless the applications account for this variability.
+-[1875]-
+-[1876]-The circuit switching camp comes from the world of telephone companies. In the telephone system, a caller must dial the called party's number and wait for a connection before talking or sending data. This connection setup establishes a route through the telephone system that is maintained until the call is terminated. All words or packets follow the same route. If a line or switch on the path goes down, the call is aborted, making it less fault tolerant than a connectionless design.
+-[1877]-
+-[1878]-Circuit switching can support quality of service more easily. By setting up a connection in advance, the subnet can reserve link bandwidth, switch buffer space, and CPU time. If an attempt is made to set up a call and insufficient resources are available, the call is rejected and the caller gets a kind of busy signal. In this way, once a connection has been set up, the connection will get good service.
+-[1879]-
+-[1880]-The surprise in Fig. 1-19 is that there is both packet- and circuit-switched equipment in the core network. This shows that the mobile phone network is in transition, with mobile phone companies able to implement one or sometimes both of the alternatives. Older mobile phone networks used a circuit-switched core in the style of the traditional phone network to carry voice calls. This legacy is seen in the UMTS network with the MSC (Mobile Switching Center), GMSC (Gateway Mobile Switching Center), and MGW (Media Gateway) elements that set up connections over a circuit-switched core network such as the PSTN (Public Switched Telephone Network).
+-[1881]-
+-[1882]-# Early Generation Mobile Networks: 1G, 2G, and 3G
+-[1883]-
+-[1884]-The architecture of the mobile network has changed greatly over the past 50 years along with its tremendous growth. First-generation mobile phone systems transmitted voice calls as continuously varying (analog) signals rather than sequences of (digital) bits. AMPS (Advanced Mobile Phone System), which was deployed in the United States in 1982, was a widely used first-generation system. Second-generation mobile phone systems switched to transmitting voice calls in digital form to increase capacity, improve security, and offer text messaging. GSM (Global System for Mobile communications), which was deployed starting in 1991 and has become widely used worldwide. It is a 2G system.
+-[1885]-
+-[1886]-The third generation, or 3G, systems were initially deployed in 2001 and offer both digital voice and broadband digital data services. They also come with a lot of jargon and many different standards to choose from. 3G is loosely defined by the ITU (an international standards body we will discuss later on in this chapter)) as providing rates of at least 2 Mbps for stationary or walking users and 384 kbps in a moving vehicle. UMTS is the main 3G system that is deployed worldwide. It is also the basis for its various successors. It can provide up to 14 Mbps on the
+-[1887]-
+-[1888]-downlink and almost 6 Mbps on the uplink. Future releases will use multiple antennas and radios to provide even greater speeds for users.
+-[1889]-
+-[1890]-The scarce resource in 3G systems, as in 2G and 1G systems before them, is radio spectrum. Governments license the right to use parts of the spectrum to the mobile phone network operators, often using a spectrum auction in which network operators submit bids. Having a piece of licensed spectrum makes it easier to design and operate systems, since no one else is allowed to transmit on that spectrum, but it often costs a serious amount of money. In the United Kingdom in 2000, for example, five 3G licenses were auctioned for a total of about \$40 billion.
+-[1891]-
+-[1892]-It is the scarcity of spectrum that led to the cellular network design shown in Fig. 1-21 that is now used for mobile phone networks. To manage the radio interference between users, the coverage area is divided into cells. Within a cell, users are assigned channels that do not interfere with each other and do not cause too much interference for adjacent cells. This allows for good reuse of the spectrum, or frequency reuse, in the neighboring cells, which increases the capacity of the network. In 1G systems, which carried each voice call on a specific frequency band, the frequencies were carefully chosen so that they did not conflict with neighboring cells. In this way, a given frequency might only be reused once in several cells. Modern 3G systems allow each cell to use all frequencies, but in a way that results in a tolerable level of interference to the neighboring cells. There are variations on the cellular design, including the use of directional or sectored antennas on cell towers to further reduce interference, but the basic idea is the same.
+-[1893]-
+-[1894]-![](images/568f1045edc6edb4d3dc8bbb0ef0d4e95b165a661aeb8ffc6d958280c5292d06.jpg)
+-[1895]-
+-[1896]-<details>
+-[1897]-<summary>flowchart</summary>
+-[1898]-
+-[1899]-```mermaid
+-[1900]-graph TD
+-[1901]-    A["Cells"] --> B["Cell 1"]
+-[1902]-    B --> C["Cell 2"]
+-[1903]-    C --> D["Cell 3"]
+-[1904]-    D --> E["Cell 4"]
+-[1905]-    E --> F["Cell 5"]
+-[1906]-    F --> G["Cell 6"]
+-[1907]-    G --> H["Cell 7"]
+-[1908]-    H --> I["Cell 8"]
+-[1909]-    I --> J["Base station"]
+-[1910]-```
+-[1911]-</details>
+-[1912]-
+-[1913]-Figure 1-21. Cellular design of mobile phone networks.
+-[1914]-
+-[1915]-# Modern Mobile Networks: 4G and 5G
+-[1916]-
+-[1917]-Mobile phone networks are destined to play a big role in future networks. They are now more about mobile broadband applications (e.g., accessing the Web from a phone) than voice calls, and this has major implications for the air interfaces, core
+-[1918]-
+-[1919]-network architecture, and security of future networks. The 4G, later 4G (LTE (Long Term Evolution) technologies offer faster speeds, emerged in the late 2000s.
+-[1920]-
+-[1921]-4G LTE networks very quickly became the predominant mode of mobile Internet access in the late 2000s, outpacing competitors like 802.16, sometimes called WiMAX. 5G technologies are promising faster speeds—up to 10 Gbps—and are now set for large-scale deployment in the early 2020s. One of the main distinctions between these technologies is the frequency spectrum that they rely on. For example, 4G uses frequency bands up to 20 MHz; in contrast, 5G is designed to operate in much higher frequency bands, of up to 6 GHz. The challenge when moving to higher frequencies is that the higher frequency signals do not travel as far as lower frequencies, so the technology must account for signal attenuation, interference, and errors using newer algorithms and technologies, including multiple input multiple output (MIMO) antenna arrays. The short microwaves at these frequencies are also absorbed easily by water, requiring special efforts to have them work when it is raining.
+-[1922]-
+-[1923]-# 1.4.3 Wireless Networks (WiFi)
+-[1924]-
+-[1925]-Almost as soon as laptops appeared, many people dreamed of walking into an office and magically having their laptop computer be connected to the Internet. Various groups worked for years to accomplish this goal. The most practical approach is to equip both the office and the laptop computers with short-range radio transmitters and receivers to allow them to talk.
+-[1926]-
+-[1927]-Work in this field rapidly led to wireless LANs being marketed by a variety of companies. The trouble was that no two of them were compatible. The proliferation of standards meant that a computer equipped with a brand
+-[1928]-
+-[1929]-/$X$
+-[1930]-/
+-[1931]-radio would not work in a room equipped with a brand
+-[1932]-
+-[1933]-/$Y$
+-[1934]-/
+-[1935]-base station. In the mid 1990s, the industry decided that a wireless LAN standard might be a good idea, so the IEEE committee that had standardized wired LANs was given the task of drawing up a wireless LAN standard.
+-[1936]-
+-[1937]-The first decision was the easiest: what to call it. All the other LAN standards produced by IEEE's 802 standards committee had numbers like 802.1, 802.2, and 802.3, up to 802.10, so the wireless LAN standard was dubbed 802.11. Truly brilliant. A common slang name for it is WiFi, but it is an important standard and deserves respect, so we will call it by its more formal name, 802.11. Many variants and versions of the 802.11 standard have emerged and evolved over the years.
+-[1938]-
+-[1939]-After settling on the name, the rest was harder. The first problem was to find a suitable frequency band that was available, preferably worldwide. The approach taken was the opposite of that used in mobile phone networks. Instead of expensive, licensed spectrum, 802.11 systems operate in unlicensed bands such as the ISM (Industrial, Scientific, and Medical) bands defined by ITU-R (e.g., 902-928 MHz, 2.4-2.5 GHz, 5.725-5.825 GHz). All devices are allowed to use this
+-[1940]-
+-[1941]-spectrum provided that they limit their transmit power to let different devices coexist. Of course, this means that 802.11 radios may find themselves competing with cordless phones, garage door openers, and microwave ovens. So unless designers think people want to call to their garage doors, it is important to get this right.
+-[1942]-
+-[1943]-802.11 networks have clients, such as laptops and mobile phones, as well as infrastructure called APs (access points) that is installed in buildings. Access points are sometimes called base stations. The access points connect to the wired network, and all communication between clients goes through an access point. It is also possible for clients that are in radio range to talk directly, such as two computers in an office without an access point. This arrangement is called an ad hoc network. It is used much less often than the access point mode. Both modes are shown in Fig. 1-22.
+-[1944]-
+-[1945]-![](images/eb207c65cd06d64c8ad0474a19eee8dd1b67e2811c2b27cf712cf66d39d32991.jpg)
+-[1946]-
+-[1947]-<details>
+-[1948]-<summary>flowchart</summary>
+-[1949]-
+-[1950]-```mermaid
+-[1951]-graph TD
+-[1952]-    A["Access point"] --> B["Laptop 1"]
+-[1953]-    A --> C["Laptop 2"]
+-[1954]-    A --> D["Laptop 3"]
+-[1955]-    B --> E["Wireless Link"]
+-[1956]-    C --> F["Wireless Link"]
+-[1957]-    D --> G["Wireless Link"]
+-[1958]-    style A fill:#f9f,stroke:#333
+-[1959]-    style B fill:#ccf,stroke:#333
+-[1960]-    style C fill:#ccf,stroke:#333
+-[1961]-    style D fill:#ccf,stroke:#333
+-[1962]-```
+-[1963]-</details>
+-[1964]-
+-[1965]-(a)
+-[1966]-
+-[1967]-![](images/bf655efb138fa201427f4cc7d195a5c6652e60086d49ef6d9438d132650e86aa.jpg)
+-[1968]-
+-[1969]-<details>
+-[1970]-<summary>flowchart</summary>
+-[1971]-
+-[1972]-```mermaid
+-[1973]-graph TD
+-[1974]-    A["Laptop"] --> B["Laptop"]
+-[1975]-    B --> C["Laptop"]
+-[1976]-    C --> D["Wireless Link"]
+-[1977]-    style A fill:#f9f,stroke:#333
+-[1978]-    style B fill:#ccf,stroke:#333
+-[1979]-    style C fill:#cfc,stroke:#333
+-[1980]-    style D fill:#fcc,stroke:#333
+-[1981]-```
+-[1982]-</details>
+-[1983]-
+-[1984]-(b)   
+-[1985]-Figure 1-22. (a) Wireless network with an access point. (b) Ad hoc network.
+-[1986]-
+-[1987]-802.11 transmission is complicated by wireless conditions that vary with even small changes in the environment. At the frequencies used for 802.11, radio signals can be reflected off solid objects so that multiple echoes of a transmission may reach a receiver along different paths. The echoes can cancel or reinforce each other, causing the received signal to fluctuate greatly. This phenomenon is called multipath fading, and it is shown in Fig. 1-23.
+-[1988]-
+-[1989]-The key idea for overcoming variable wireless conditions is path diversity, or the sending of information along multiple, independent paths. In this way, the information is likely to be received even if one of the paths happens to be poor due to a fade. These independent paths are typically built into the digital modulation scheme used in the hardware. Options include using different frequencies across the allowed band, following different spatial paths between different pairs of antennas, or repeating bits over different periods of time.
+-[1990]-
+-[1991]-Different versions of 802.11 have used all of these techniques. The initial (1997) standard defined a wireless LAN that ran at either 1 Mbps or 2 Mbps by hopping between frequencies or spreading the signal across the allowed spectrum. Almost immediately, people complained that it was too slow, so work began on faster standards. The spread spectrum design was later extended and became the
+-[1992]-
+-[1993]-![](images/ceb09f492e1a5cbc93699de53f021198c07b76a93621448a4fd1ad1f93822405.jpg)
+-[1994]-
+-[1995]-<details>
+-[1996]-<summary>flowchart</summary>
+-[1997]-
+-[1998]-```mermaid
+-[1999]-graph TD
+-[2000]-    A["Wireless transmitter"] -->|Multiple paths| B["Reflector"]
+-[2001]-    A --> C["Non-faded signal"]
+-[2002]-    A --> D["Faded signal"]
+-[2003]-    B --> E["Wireless receiver"]
+-[2004]-    C --> E
+-[2005]-    D --> E
+-[2006]-```
+-[2007]-</details>
+-[2008]-
+-[2009]-Figure 1-23. Multipath fading.
+-[2010]-
+-[2011]-802.11b standard (1999) running at rates up to 11 Mbps. The 802.11a (1999) and 802.11g (2003) standards then switched to a different modulation scheme called OFDM (Orthogonal Frequency Division Multiplexing). It divides a wide band of spectrum into many narrow slices over which different bits are sent in parallel. This improved scheme, which we will study in Chap. 2, boosted the 802.11a/g bit rates up to 54 Mbps. That is a significant increase, but people still wanted more throughput to support more demanding uses. More recent versions of the standard offer higher data rates. The commonly deployed 802.11ac can run at 3.5 Gbps. The newer 802.11ad can run at 7 Gbps, but only indoors within a single room since the radio waves at the frequencies it uses do not penetrate walls very well.
+-[2012]-
+-[2013]-Since wireless is inherently a broadcast medium, 802.11 radios also have to deal with the problem that multiple transmissions that are sent at the same time will collide, which may interfere with reception. To handle this problem, 802.11 uses a CSMA (Carrier Sense Multiple Access) scheme that draws on ideas from classic wired Ethernet, which, ironically, drew from an early wireless network developed in Hawaii called ALOHA. Computers wait for a short random interval before transmitting and defer their transmissions if they hear that someone else is already transmitting. This scheme makes it less likely that two computers will send at the same time. It does not work as well as in the case of wired networks, though. To see why, examine Fig. 1-24. Suppose that computer
+-[2014]-
+-[2015]-/$A$
+-[2016]-/
+-[2017]-is transmitting to computer
+-[2018]-
+-[2019]-/$B$
+-[2020]-/
+-[2021]-, but the radio range of
+-[2022]-
+-[2023]-/$A$
+-[2024]-/
+-[2025]-'s transmitter is too short to reach computer
+-[2026]-
+-[2027]-/$C$
+-[2028]-/
+-[2029]-. If
+-[2030]-
+-[2031]-/$C$
+-[2032]-/
+-[2033]-wants to transmit to
+-[2034]-
+-[2035]-/$B$
+-[2036]-/
+-[2037]-, it can listen before starting, but the fact that it does not hear anything does not mean that its transmission will succeed. The inability of
+-[2038]-
+-[2039]-/$C$
+-[2040]-/
+-[2041]-to hear
+-[2042]-
+-[2043]-/$A$
+-[2044]-/
+-[2045]-before starting causes some collisions to occur. After any collision, the sender then waits another, longer, random delay and retransmits the packet. Despite this and some other issues, the scheme works well enough in practice.
+-[2046]-
+-[2047]-Mobility presents another challenge. If a mobile client is moved away from the access point it is using and into the range of a different access point, some way
+-[2048]-
+-[2049]-![](images/bb77217d830a18eb5b36d45346b0f7ee41469de8927612bd9a90b665ab060eb9.jpg)
+-[2050]-
+-[2051]-<details>
+-[2052]-<summary>text_image</summary>
+-[2053]-
+-[2054]-Range of A's radio
+-[2055]-A
+-[2056]-B
+-[2057]-C
+-[2058]-Range of C's radio
+-[2059]-</details>
+-[2060]-
+-[2061]-Figure 1-24. The range of a single radio may not cover the entire system.
+-[2062]-
+-[2063]-of handing it off is needed. The solution is that an 802.11 network can consist of multiple cells, each with its own access point, and a distribution system that connects the cells. The distribution system is often switched Ethernet, but it can use any technology. As the clients move, they may find another access point with a better signal than the one they are currently using and change their association. From the outside, the entire system looks like a single wired LAN.
+-[2064]-
+-[2065]-That said, mobility in 802.11 has been of limited value so far compared to mobility in the mobile phone network. Typically, 802.11 is used by nomadic clients that go from one fixed location to another, rather than being used on-the-go. Mobility is not really needed for nomadic usage. Even when 802.11 mobility is used, it extends over a single 802.11 network, which might cover at most a large building. Future schemes will need to provide mobility across different networks and across different technologies (e.g., 802.21, which deals with the handover between wired and wireless networks).
+-[2066]-
+-[2067]-Finally, there is the problem of security. Since wireless transmissions are broadcast, it is easy for nearby computers to receive packets of information that were not intended for them. To prevent this, the 802.11 standard included an encryption scheme known as WEP (Wired Equivalent Privacy). The idea was to make wireless security like that of wired security. It is a good idea, but unfortunately, the scheme was flawed and soon broken (Borisov et al., 2001). It has since been replaced with newer schemes that have different cryptographic details in the 802.11i standard, called WiFi Protected Access, initially called WPA (WiFi Protected Access) but now replaced by WPA2, and even more sophisticated protocols such as 802.1X, which allows certificated-based authentication of the access point to the client, as well as a variety of different ways for the client to authenticate itself to the access point.
+-[2068]-
+-[2069]-802.11 has caused a revolution in wireless networking that is set to continue. Beyond buildings, it is now prevalent in trains, planes, boats, and automobiles so that people can surf the Internet wherever they go. Mobile phones and all manner
+-[2070]-
+-[2071]-of consumer electronics, from game consoles to digital cameras, can communicate with it. There is even a convergence of 802.11 with other types of mobile technologies; a prominent example of this convergence is LTE-Unlicensed (LTE-U) which is an adaptation of 4G LTE cellular network technology that would allow it to operate in the unlicensed spectrum, as an alternative to ISP-owned WiFi “hotspots.” We will return to all of these mobile and cellular network technologies in Chap. 4.
+-[2072]-
+-[2073]-# 1.5 NETWORK PROTOCOLS
+-[2074]-
+-[2075]-We begin this section with a discussion of the design goals of various network protocols. We then explore a central concept in network protocol design: layering. Then, we talk about connection-oriented vs. connectionless services, as well as the specific service primitives that support these services.
+-[2076]-
+-[2077]-# 1.5.1 Design Goals
+-[2078]-
+-[2079]-Network protocols often share a common set of design goals, which include reliability (the ability to recover from errors, faults, or failures); resource allocation (sharing access to a common, limited resource); evolvability (allowing for incremental deployment of protocol improvements over time); and security (defending the network against various types of attacks). In this section, we explore each of these goals at a high level.
+-[2080]-
+-[2081]-# Reliability
+-[2082]-
+-[2083]-Some of the key design issues that occur in computer networks will come up in layer after layer. Below, we will briefly mention the more important ones.
+-[2084]-
+-[2085]-Reliability is the design issue of making a network that operates correctly even though it is comprised of a collection of components that are themselves unreliable. Think about the bits of a packet traveling through the network. There is a chance that some of these bits will be received damaged (inverted) due to fluke electrical noise, random wireless signals, hardware flaws, software bugs, and so on. How is it possible that we find and fix these errors?
+-[2086]-
+-[2087]-One mechanism for finding errors in received information uses codes for error detection. Information that is incorrectly received can then be retransmitted until it is received correctly. More powerful codes allow for error correction, where the correct message is recovered from the possibly incorrect bits that were originally received. Both of these mechanisms work by adding redundant information. They are used at low layers, to protect packets sent over individual links, and high layers, to check that the right contents were received.
+-[2088]-
+-[2089]-Another reliability issue is finding a working path through a network. Often, there are multiple paths between a source and destination, and in a large network,
+-[2090]-
+-[2091]-there may be some links or routers that are broken. Suppose for example, that the network is down in Berlin. Packets sent from London to Rome via Berlin will not get through, but we could instead send packets from London to Rome via Paris. The network should automatically make this decision. This topic is called routing.
+-[2092]-
+-[2093]-# Resource Allocation
+-[2094]-
+-[2095]-A second design issue is resource allocation. When networks get large, new problems arise. Cities can have traffic jams, a shortage of telephone numbers, and it is easy to get lost. Not many people have these problems in their own neighborhood, but citywide they may be a big issue. Designs that continue to work well when the network gets large are said to be scalable. Networks provide a service to hosts using their underlying resources, such as the capacity of transmission lines. To do this well, they need mechanisms that divide their resources so that one host does not interfere with another too much.
+-[2096]-
+-[2097]-Many designs share network bandwidth dynamically, according to the short-term needs of hosts, rather than by giving each host a fixed fraction of the bandwidth that it may or may not use. This design is called statistical multiplexing, meaning sharing based on the statistics of demand. It can be applied at low layers for a single link, or at high layers for a network or even applications that use the network.
+-[2098]-
+-[2099]-An allocation problem that occurs at every level is how to keep a fast sender from swamping a slow receiver with data. Feedback from the receiver to the sender is often used. This subject is called flow control. Sometimes the problem is that the network is oversubscribed because too many computers want to send too much traffic, and the network cannot deliver it all. This overloading of the network is called congestion. One strategy is for each computer to reduce its demand for resources (e.g., bandwidth) when it experiences congestion. It, too, can be used in all layers.
+-[2100]-
+-[2101]-It is interesting to observe that the network has more resources to offer than simply bandwidth. For uses such as carrying live video, the timeliness of delivery matters a great deal. Most networks must provide service to applications that want this real-time delivery at the same time that they provide service to applications that want high throughput. Quality of service is the name given to mechanisms that reconcile these competing demands.
+-[2102]-
+-[2103]-# Evolvability
+-[2104]-
+-[2105]-Another design issue concerns the evolution of the network. Over time, networks grow larger and new designs emerge that need to be connected to the existing network. We have recently seen the key structuring mechanism used to support change by dividing the overall problem and hiding implementation details: protocol layering. There are many other strategies available to designers as well.
+-[2106]-
+-[2107]-Since there are many computers on the network, every layer needs a mechanism for identifying the senders and receivers that are involved in a particular message. This mechanism is called addressing or naming, in the low and high layers, respectively.
+-[2108]-
+-[2109]-An aspect of growth is that different network technologies often have different limitations. For example, not all communication channels preserve the order of messages sent on them, leading to solutions that number messages. Another example is differences in the maximum size of a message that the networks can transmit. This leads to mechanisms for disassembling, transmitting, and then reassembling messages. This overall topic is called internetworking.
+-[2110]-
+-[2111]-# Security
+-[2112]-
+-[2113]-The last major design issue is to secure the network by defending it against different kinds of threats. One of the threats we have mentioned previously is that of eavesdropping on communications. Mechanisms that provide confidentiality defend against this threat, and they are used in multiple layers. Mechanisms for authentication prevent someone from impersonating someone else. They might be used to tell fake banking Web sites from the real one, or to let the cellular network check that a call is really coming from your phone so that you will pay the bill. Other mechanisms for integrity prevent surreptitious changes to messages, such as altering “debit my account \
+-[2114]-
+-[2115]-/$10” to “debit my account \$
+-[2116]-/
+-[2117]-1000.” All of these designs are based on cryptography, which we shall study in Chap. 8.
+-[2118]-
+-[2119]-# 1.5.2 Protocol Layering
+-[2120]-
+-[2121]-To reduce their design complexity, most networks are organized as a stack of layers or levels, each one built upon the one below it. The number of layers, the name of each layer, the contents of each layer, and the function of each layer differ from network to network. The purpose of each layer is to offer certain services to the higher layers while shielding those layers from the details of how the offered services are actually implemented. In a sense, each layer is a kind of virtual machine, offering certain services to the layer above it.
+-[2122]-
+-[2123]-This concept is actually a familiar one and is used throughout computer science, where it is variously known as information hiding, abstract data types, data encapsulation, and object-oriented programming. The fundamental idea is that a particular piece of software (or hardware) provides a service to its users but keeps the details of its internal state and algorithms hidden from them.
+-[2124]-
+-[2125]-When layer
+-[2126]-
+-[2127]-/$n$
+-[2128]-/
+-[2129]-on one machine carries on a conversation with layer
+-[2130]-
+-[2131]-/$n$
+-[2132]-/
+-[2133]-on another machine, the rules and conventions used in this conversation are collectively known as the layer
+-[2134]-
+-[2135]-/$n$
+-[2136]-/
+-[2137]-protocol. Basically, a protocol is an agreement between the communicating parties on how communication is to proceed. As an analogy, when a woman is introduced to a man, she may choose to stick out her hand. He, in turn,
+-[2138]-
+-[2139]-may decide to either shake it or kiss it, depending, for example, on whether she is an American lawyer at a business meeting or a European princess at a formal ball. Violating the protocol will make communication more difficult, if not completely impossible.
+-[2140]-
+-[2141]-A five-layer network is illustrated in Fig. 1-25. The entities comprising the corresponding layers on different machines are called peers. The peers may be software processes, hardware devices, or even human beings. In other words, it is the peers that communicate by using the protocol to talk to each other.
+-[2142]-
+-[2143]-![](images/78c65272a23bcc34953ccb66c58e7c002f71ab736abbf064ec77f60f816c6726.jpg)
+-[2144]-
+-[2145]-<details>
+-[2146]-<summary>flowchart</summary>
+-[2147]-
+-[2148]-```mermaid
+-[2149]-graph TD
+-[2150]-    subgraph Host_1
+-[2151]-        A["Layer 5"] -->|Layer 4/5 interface| B["Layer 4"]
+-[2152]-        B --> C["Layer 3"]
+-[2153]-        C --> D["Layer 2"]
+-[2154]-        D --> E["Layer 1"]
+-[2155]-    end
+-[2156]-
+-[2157]-    subgraph Host_2
+-[2158]-        F["Layer 5"] -->|Layer 4 protocol| G["Layer 4"]
+-[2159]-        G --> H["Layer 3"]
+-[2160]-        H --> I["Layer 2"]
+-[2161]-        I --> J["Layer 1"]
+-[2162]-    end
+-[2163]-
+-[2164]-    C <-->|Layer 3 protocol| H
+-[2165]-    D <-->|Layer 2 protocol| I
+-[2166]-    E <-->|Layer 1 protocol| J
+-[2167]-    style Host_1 fill:#f9f,stroke:#333
+-[2168]-    style Host_2 fill:#f9f,stroke:#333
+-[2169]-    note right of H "Layer 3 protocol"
+-[2170]-    note right of I "Layer 1 protocol"
+-[2171]-    note right of J "Layer 1 protocol"
+-[2172]-    note right of I "Physical medium"
+-[2173]-```
+-[2174]-</details>
+-[2175]-
+-[2176]-Figure 1-25. Layers, protocols, and interfaces.
+-[2177]-
+-[2178]-In reality, no data are directly transferred from layer n on one machine to layer n on another machine. Instead, each layer passes data and control information to the layer immediately below it, until the lowest layer is reached. Below layer 1 is the physical medium through which actual communication occurs. In Fig. 1-25, virtual communication is shown by dashed lines and physical communication by solid lines.
+-[2179]-
+-[2180]-Between each pair of adjacent layers is an interface. The interface defines which primitive operations and services the lower layer makes available to the upper one. When network designers decide how many layers to include in a network and what each one should do, one of the most important considerations is defining clean interfaces between the layers. Doing so, in turn, requires that each layer performs a specific collection of well-understood functions. In addition to minimizing the amount of information that must be passed between layers, clear
+-[2181]-
+-[2182]-interfaces also make it simpler to replace one layer with a completely different protocol or implementation. For example, imagine replacing all the telephone lines by satellite channels because all that is required of the new protocol or implementation is that it offers exactly the same set of services to its upstairs neighbor as the old one did. It is common that different hosts use different implementations of the same protocol (often written by different companies) In fact, the protocol itself can change in some layer without the layers above and below it even noticing.
+-[2183]-
+-[2184]-A set of layers and protocols is called a network architecture. The specification of an architecture must contain enough information to allow an implementer to write the program or build the hardware for each layer so that it will correctly obey the appropriate protocol. However, neither the details of the implementation nor the specification of the interfaces is part of the architecture because these are hidden away inside the machines and not visible from the outside. It is not even necessary that the interfaces on all machines in a network be the same, provided that each machine can correctly use all the protocols. A list of the protocols used by a certain system, one protocol per layer, is called a protocol stack. Network architectures, protocol stacks, and the protocols themselves are the principal subjects of this book.
+-[2185]-
+-[2186]-An analogy may help explain the idea of multilayer communication. Imagine two philosophers (peer processes in layer 3), one of whom speaks Urdu and English and one of whom speaks Chinese and French. Since they have no common language, they each engage a translator (peer processes at layer 2), each of whom in turn contacts a secretary (peer processes in layer 1). Philosopher 1 wishes to convey his affection for oryctolagus cuniculus to his peer. To do so, he passes a message (in English) across the 2/3 interface to his translator, saying “I like rabbits,” as illustrated in Fig. 1-26. The translators have agreed on a neutral language known to both of them, Dutch, so the message is converted to “Ik vind konijnen leuk.” The choice of the language is the layer 2 protocol and is up to the layer 2 peer processes.
+-[2187]-
+-[2188]-The translator then gives the message to a secretary for transmission, for example, by fax (the layer 1 protocol). When the message arrives at the other secretary, it is passed to the local translator, who translates it into French and passes it across the 2/3 interface to the second philosopher. Note that each protocol is completely independent of the other ones as long as the interfaces are not changed. The translators can switch from Dutch to, say, Finnish, at will, provided that they both agree and neither changes his interface with either layer 1 or layer 3. Similarly, the secretaries can switch from email to telephone without disturbing (or even informing) the other layers. Each process may add some information intended only for its peer. This information is not passed up to the layer above.
+-[2189]-
+-[2190]-Now consider a more technical example: how to provide communication to the top layer of the five-layer network in Fig. 1-27. A message, M, is produced by an application process running in layer 5 and given to layer 4 for transmission. Layer 4 puts a header in front of the message to identify the message and then passes the
+-[2191]-
+-[2192]-![](images/f9b7dfa6eafc27d87cbad7d7fd1f943d90dad22612c6dde7c86ee74c8f8e8a30.jpg)
+-[2193]-
+-[2194]-<details>
+-[2195]-<summary>flowchart</summary>
+-[2196]-
+-[2197]-```mermaid
+-[2198]-graph TD
+-[2199]-    subgraph_Location_A["Location A"]
+-[2200]-        I["I like rabbits"] --> Message["Message"]
+-[2201]-        L["L: Dutch<br>Ik vind konijnen leuk"] --> Information["Information for the remote translator"]
+-[2202]-        Fax["#---L: Dutch<br>Ik vind konijnen leuk"] --> Information["Information for the remote secretary"]
+-[2203]-        I --> Philosopher["J'aime bien les lapins"]
+-[2204]-        L --> Translator["L: Dutch<br>Ik vind konijnen leuk"]
+-[2205]-        Fax --> Secretary["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2206]-    end
+-[2207]-    subgraph_Location_B["Location B"]
+-[2208]-        J["'Philosopher'"] --> Translator
+-[2209]-        L --> Translator
+-[2210]-        Secretary --> Secretary
+-[2211]-    end
+-[2212]-    I --> J["'Philosopher'"]
+-[2213]-    J --> L["'Philosopher'"]
+-[2214]-    L --> Scott["Secretary"]
+-[2215]-    Scott --> Fax["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2216]-    Scott --> Scott["Secretary"]
+-[2217]-    Scott --> J["'Philosopher'"]
+-[2218]-    J --> J["'Philosopher'"]
+-[2219]-    style Location_A fill:#f9f,stroke:#333
+-[2220]-    style Location_B fill:#bbf,stroke:#333
+-[2221]-```
+-[2222]-</details>
+-[2223]-
+-[2224]-Figure 1-26. The philosopher-translator-secretary architecture.
+-[2225]-
+-[2226]-result to layer 3. The header includes control information, such as addresses, to allow layer 4 on the destination machine to deliver the message. Other examples of control information used in some layers are sequence numbers (in case the lower layer does not preserve message order), sizes, and times.
+-[2227]-
+-[2228]-In many networks, no limit is placed on the size of messages transmitted in the layer 4 protocol, but there is nearly always a limit imposed by the layer 3 protocol. Consequently, layer 3 must break up the incoming messages into smaller units, packets, prepending a layer 3 header to each packet. In this example, M is split into two parts,
+-[2229]-
+-[2230]-/$M_{1}$
+-[2231]-/
+-[2232]-and
+-[2233]-
+-[2234]-/$M_{2}$
+-[2235]-/
+-[2236]-, that will be transmitted separately.
+-[2237]-
+-[2238]-Layer 3 decides which of the outgoing lines to use and passes the packets to layer 2. Layer 2 adds to each piece not only a header but also a trailer and gives the resulting unit to layer 1 for physical transmission. At the receiving machine, the message moves upward, from layer to layer, with headers being stripped off as it progresses. None of the headers for layers below n are passed up to layer n.
+-[2239]-
+-[2240]-![](images/1423afb15f62736a2d78f0a98e2745bbb0733fb052f325ef80c5aa97b61030e5.jpg)
+-[2241]-
+-[2242]-<details>
+-[2243]-<summary>flowchart</summary>
+-[2244]-
+-[2245]-```mermaid
+-[2246]-graph TD
+-[2247]-    A["Source machine"] --> B["Layer 1"]
+-[2248]-    A --> C["Layer 2"]
+-[2249]-    A --> D["Layer 3"]
+-[2250]-    A --> E["Layer 4"]
+-[2251]-    A --> F["Layer 5"]
+-[2252]-    B --> G["H2 H3 H4 M1 T2"]
+-[2253]-    C --> H["H2 H3 M2 T2"]
+-[2254]-    D --> I["H3 H4 M1"]
+-[2255]-    E --> J["H3 H4 M1 T2"]
+-[2256]-    F --> K["H3 M2"]
+-[2257]-    G --> L["H4 M1"]
+-[2258]-    H --> M["H4 M2"]
+-[2259]-    I --> N["H4 M1"]
+-[2260]-    J --> O["H4 M2"]
+-[2261]-    K --> P["H4 M1"]
+-[2262]-    L --> Q["H4 M2"]
+-[2263]-    M --> R["H4 M1"]
+-[2264]-    N --> S["H4 M2"]
+-[2265]-    O --> T["H4 M1"]
+-[2266]-    P --> U["H4 M2"]
+-[2267]-    Q --> V["H4 M1"]
+-[2268]-    R --> W["H4 M2"]
+-[2269]-    S --> X["H4 M1"]
+-[2270]-    T --> Y["H4 M2"]
+-[2271]-    U --> Z["H4 M1"]
+-[2272]-    V --> AA["H4 M2"]
+-[2273]-    W --> AB["H4 M1"]
+-[2274]-    X --> AC["H4 M2"]
+-[2275]-    Y --> AD["H4 M1"]
+-[2276]-    Z --> AE["H4 M2"]
+-[2277]-```
+-[2278]-</details>
+-[2279]-
+-[2280]-Figure 1-27. Example information flow supporting virtual communication in layer 5.
+-[2281]-
+-[2282]-The important thing to understand about Fig. 1-27 is the relation between the virtual and actual communication and the difference between protocols and interfaces. The peer processes in layer 4, for example, conceptually think of their communication as being “horizontal,” using the layer 4 protocol. Each one is likely to have procedures called something like SendToOtherSide and GetFromOtherSide, even though these procedures actually communicate with lower layers across the 3/4 interface, and not with the other side.
+-[2283]-
+-[2284]-The peer process abstraction is crucial to all network design. Using it, the unmanageable task of designing the complete network can be broken into several smaller, manageable design problems, namely, the design of the individual layers. As a consequence, all real networks use layering.
+-[2285]-
+-[2286]-It is worth pointing out that the lower layers of a protocol hierarchy are frequently implemented in hardware or firmware. Nevertheless, complex protocol algorithms are involved, even if they are embedded (in whole or in part) in hardware.
+-[2287]-
+-[2288]-# 1.5.3 Connections and Reliability
+-[2289]-
+-[2290]-Layers offer two types of service to the layers above them: connection-oriented and connectionless. They may also offer various levels of reliability.
+-[2291]-
+-[2292]-# Connection-Oriented Service
+-[2293]-
+-[2294]-Connection-oriented service is modeled after the telephone system. To talk to someone, you pick up the phone, key in the number, talk, and then hang up. Similarly, to use a connection-oriented network service, the service user first establishes a connection, uses the connection, and then releases the connection. The essential aspect of a connection is that it acts like a tube: the sender pushes objects (bits) in at one end, and the receiver takes them out at the other end. In most cases, the order is preserved so that the bits arrive in the order they were sent.
+-[2295]-
+-[2296]-In some cases when a connection is established, the sender, receiver, and subnet conduct a negotiation about the parameters to be used, such as maximum message size, quality of service required, and other issues. Typically, one side makes a proposal and the other side can accept it, reject it, or make a counterproposal. A circuit is another name for a connection with associated resources, such as a fixed bandwidth. This dates from the telephone network in which a circuit was a path over copper wire that carried a phone conversation.
+-[2297]-
+-[2298]-# Connectionless Service
+-[2299]-
+-[2300]-In contrast to connection-oriented service, connectionless service is modeled after the postal system. Each message (letter) carries the full destination address, and each one is routed through the intermediate nodes inside the system independent of all the subsequent messages. There are different names for messages in different contexts; a packet is a message at the network layer. When the intermediate nodes receive a message in full before sending it on to the next node, this is called store-and-forward switching. The alternative, in which the onward transmission of a message at a node starts before it is completely received by the node, is called cut-through switching. Normally, when two messages are sent to the same destination, the first one sent will be the first one to arrive. However, it is possible that the first one sent can be delayed so that the second one arrives first.
+-[2301]-
+-[2302]-Not all applications require connections. For example, spammers send electronic junk mail to many recipients. Unreliable (meaning not acknowledged) connectionless service is often called datagram service, in analogy with telegram service, which also does not return an acknowledgement to the sender.
+-[2303]-
+-[2304]-# Reliability
+-[2305]-
+-[2306]-Connection-oriented and connectionless services can each be characterized by their reliability. Some services are reliable in the sense that they never lose data. Usually, a reliable service is implemented by having the receiver acknowledge the receipt of each message so the sender is sure that it arrived. The acknowledgement process introduces overhead and delays, which are often worth it but sometimes the price that has to be paid for reliability is too high.
+-[2307]-
+-[2308]-A typical situation when a reliable connection-oriented service is appropriate is file transfer. The owner of the file wants to be sure that all the bits arrive correctly and in the same order they were sent. Very few file transfer customers would prefer a service that occasionally scrambles or loses a few bits, even if it were much faster.
+-[2309]-
+-[2310]-Reliable connection-oriented service has two minor variations: message sequences and byte streams. In the former variant, the message boundaries are preserved. When two 1024-byte messages are sent, they arrive as two distinct 1024-byte messages, never as one 2048-byte message. In the latter, the connection is simply a stream of bytes, with no message boundaries. When 2048 bytes arrive at the receiver, there is no way to tell if they were sent as one 2048-byte message, two 1024-byte messages, or 2048 1-byte messages. If the pages of a book are sent over a network to a photo-typesetter as separate messages, it might be important to preserve the message boundaries. On the other hand, to download a movie, a byte stream from the server to the user's computer is all that is needed. Message boundaries (different scenes) within the movie are not relevant.
+-[2311]-
+-[2312]-In some situations, the convenience of not having to establish a connection to send one message is desired, but reliability is essential. The acknowledged data-gram service can be provided for these applications. It is like sending a registered letter and requesting a return receipt. When the receipt comes back, the sender is absolutely sure that the letter was delivered to the intended party and not lost along the way. Text messaging on mobile phones is an example.
+-[2313]-
+-[2314]-The concept of using unreliable communication may be confusing at first. After all, why would anyone actually prefer unreliable communication to reliable communication? First of all, reliable communication (in our sense, that is, acknowledged) may not be available in a given layer. For example, Ethernet does not provide reliable communication. Packets can occasionally be damaged in transit. It is up to higher protocol levels to recover from this problem. In particular, many reliable services are built on top of an unreliable datagram service. Second, the delays inherent in providing a reliable service may be unacceptable, especially in real-time applications such as multimedia. For these reasons, both reliable and unreliable communication coexist.
+-[2315]-
+-[2316]-In some applications, the transit delays introduced by acknowledgements are unacceptable. One such application is digitized voice traffic (VoIP). It is less disruptive for VoIP users to hear a bit of noise on the line from time to time than to experience a delay waiting for acknowledgements. Similarly, when transmitting a video conference, having a few pixels wrong is no problem, but having the image jerk along as the flow stops and starts to correct errors, or having to wait longer for a perfect video stream to arrive, is irritating.
+-[2317]-
+-[2318]-Still another service is the request-reply service. In this service, the sender transmits a single datagram containing a request; the reply contains the answer. Request-reply is commonly used to implement communication in the client-server model: the client issues a request and then the server responds to it. For example, a
+-[2319]-
+-[2320]-mobile phone client might send a query to a map server asking for a list of nearby Chinese restaurants, with the server sending the list.
+-[2321]-
+-[2322]-Figure 1-28 summarizes the types of services discussed above.
+-[2323]-
+-[2324]-![](images/e4ac29e03b5f4f9e9271f61395c62543f9167923a8c3cecc58e431c4846e2da6.jpg)
+-[2325]-
+-[2326]-<details>
+-[2327]-<summary>text_image</summary>
+-[2328]-
+-[2329]-Service
+-[2330]-Reliable message stream
+-[2331]-Reliable byte stream
+-[2332]-Unreliable connection
+-[2333]-Unreliable datagram
+-[2334]-Acknowledged datagram
+-[2335]-Request-reply
+-[2336]-Example
+-[2337]-Sequence of pages
+-[2338]-Movie download
+-[2339]-Voice over IP
+-[2340]-Electronic junk mail
+-[2341]-Text messaging
+-[2342]-Database query
+-[2343]-</details>
+-[2344]-
+-[2345]-Figure 1-28. Six different types of service.
+-[2346]-
+-[2347]-# 1.5.4 Service Primitives
+-[2348]-
+-[2349]-A service is formally specified by a set of primitives (operations) available to user processes to access the service. These primitives tell the service to perform some action or report on an action taken by a peer entity. If the protocol stack is located in the operating system, as it often is, the primitives are normally system calls. These calls cause a trap to kernel mode, which then turns control of the machine over to the operating system to send the necessary packets.
+-[2350]-
+-[2351]-The set of primitives available depends on the nature of the service being provided. The primitives for connection-oriented service are different from those of connectionless service. As a minimal example of the service primitives that might provide a reliable byte stream, consider the primitives listed in Fig. 1-29. They will be familiar to fans of the Berkeley socket interface, as the primitives are a simplified version of that interface.
+-[2352]-
+-[2353]-These primitives might be used for a request-reply interaction in a client-server environment. To illustrate how, we sketch a simple protocol that implements the service using acknowledged datagrams.
+-[2354]-
+-[2355]-First, the server executes LISTEN to indicate that it is prepared to accept incoming connections. A common way to implement LISTEN is to make it a blocking system call. After executing the primitive, the server process is blocked (suspended) until a request for connection appears.
+-[2356]-
+-[2357]-Next, the client process executes CONNECT to establish a connection with the server. The CONNECT call needs to specify who to connect to, so it might have a parameter giving the server's address. The operating system then typically sends a
+-[2358]-
+-[2359]-<table><tr><td>Primitive</td><td>Meaning</td></tr><tr><td>LISTEN</td><td>Block waiting for an incoming connection</td></tr><tr><td>CONNECT</td><td>Establish a connection with a waiting peer</td></tr><tr><td>ACCEPT</td><td>Accept an incoming connection from a peer</td></tr><tr><td>RECEIVE</td><td>Block waiting for an incoming message</td></tr><tr><td>SEND</td><td>Send a message to the peer</td></tr><tr><td>DISCONNECT</td><td>Terminate a connection</td></tr></table>
+-[2360]-
+-[2361]-Figure 1-29. Six service primitives that provide a simple connection-oriented service.
+-[2362]-
+-[2363]-packet to the peer asking it to connect, as shown by (1) in Fig. 1-30. The client process is suspended until there is a response.
+-[2364]-
+-[2365]-![](images/135deea2d622eec22b7d5154bb0a2bd105ed388b64197e1365364d79d497a75d.jpg)
+-[2366]-
+-[2367]-<details>
+-[2368]-<summary>flowchart</summary>
+-[2369]-
+-[2370]-```mermaid
+-[2371]-graph TD
+-[2372]-    A["Client machine"] -->|Connect request| B["Server machine"]
+-[2373]-    A -->|Accept response| B
+-[2374]-    A -->|Request for data| B
+-[2375]-    A -->|Reply| B
+-[2376]-    A -->|Disconnect| B
+-[2377]-    A -->|Disconnect| B
+-[2378]-    C["Operating system"] --> D["Kernel"]
+-[2379]-    C --> E["Protocol stack"]
+-[2380]-    C --> F["Drivers"]
+-[2381]-    G["System process"] --> H["Kernel"]
+-[2382]-    G --> I["Protocol stack"]
+-[2383]-    G --> J["Drivers"]
+-[2384]-    style A fill:#f9f,stroke:#333
+-[2385]-    style B fill:#ccf,stroke:#333
+-[2386]-    style C fill:#cfc,stroke:#333
+-[2387]-```
+-[2388]-</details>
+-[2389]-
+-[2390]-Figure 1-30. A simple client-server interaction using acknowledged datagrams.
+-[2391]-
+-[2392]-When the packet arrives at the server, the operating system sees that the packet is requesting a connection. It checks to see if there is a listener, and if so, it unblocks the listener. The server process can then establish the connection with the ACCEPT call. This sends a response (2) back to the client process to accept the connection. The arrival of this response then releases the client. At this point, the client and server are both running and they have a connection established.
+-[2393]-
+-[2394]-An obvious analogy between this protocol and real life is a customer (client) calling a company's customer service manager. At the start of the day, the service manager sits next to her telephone in case it rings. Later, a client places a call. When the manager picks up the phone, the connection is established.
+-[2395]-
+-[2396]-The next step is for the server to execute RECEIVE to prepare to accept the first request. Normally, the server does this immediately upon being released from the LISTEN, before the acknowledgement can get back to the client. The RECEIVE call blocks the server.
+-[2397]-
+-[2398]-Then the client executes SEND to transmit its request (3) followed by the execution of RECEIVE to get the reply. The arrival of the request packet at the server machine unblocks the server so it can handle the request. After it has done the work,
+-[2399]-
+-[2400]-the server uses SEND to return the answer to the client (4). The arrival of this packet unblocks the client, which can now inspect the answer. If the client has additional requests, it can make them now.
+-[2401]-
+-[2402]-When the client is done, it executes DISCONNECT to terminate the connection (5). Usually, an initial DISCONNECT is a blocking call, suspending the client, and sending a packet to the server saying that the connection is no longer needed. When the server gets the packet, it also issues a DISCONNECT of its own, acknowledging the client and releasing the connection (6). When the server's packet gets back to the client machine, the client process is released and the connection is broken. In a nutshell, this is how connection-oriented communication works.
+-[2403]-
+-[2404]-Of course, life is not so simple. Many things can go wrong here. The timing can be wrong (e.g., the CONNECT is done before the LISTEN), packets can get lost, and much more. We will look at these issues in great detail later, but for the moment, Fig. 1-30 briefly summarizes how client-server communication might work with acknowledged datagrams so that we can ignore lost packets.
+-[2405]-
+-[2406]-Given that six packets are required to complete this protocol, one might wonder why a connectionless protocol is not used instead. The answer is that in a perfect world it could be, in which case only two packets would be needed: one for the request and one for the reply. However, in the face of large messages in either direction (e.g., a megabyte file), transmission errors, and lost packets, the situation changes. If the reply consisted of hundreds of packets, some of which could be lost during transmission, how would the client know if some pieces were missing? How would the client know whether the last packet actually received was really the last packet sent? Suppose the client wanted a second file. How could it tell packet 1 from the second file from a lost packet 1 from the first file that suddenly found its way to the client? In short, in the real world, a simple request-reply protocol over an unreliable network is often inadequate. In Chap. 3, we will study a variety of protocols in detail that overcome these and other problems. For the moment, suffice it to say that having a reliable, ordered byte stream between processes is sometimes very convenient.
+-[2407]-
+-[2408]-# 1.5.5 The Relationship of Services to Protocols
+-[2409]-
+-[2410]-Services and protocols are distinct concepts. This distinction is so important that we emphasize it again here. A service is a set of primitives (operations) that a layer provides to the layer above it. The service defines what operations the layer is able to perform on behalf of its users, but it says nothing at all about how these operations are implemented. A service relates to an interface between two layers, with the lower layer being the service provider and the upper layer being the service user. The service uses the lower layer to allow the upper layer to do its work.
+-[2411]-
+-[2412]-A protocol, in contrast, is a set of rules governing the format and meaning of the packets, or messages that are exchanged by the peer entities within a layer. Entities use protocols in order to implement their service definitions. They are free
+-[2413]-
+-[2414]-to change their protocols at will, provided they do not change the service visible to their users. In this way, the service and the protocol are completely decoupled. This is a key concept that any network designer should understand well.
+-[2415]-
+-[2416]-To repeat this crucial point, services relate to the interfaces between layers, as illustrated in Fig. 1-31. In contrast, protocols relate to the packets sent between peer entities on different machines. It is very important not to confuse the two.
+-[2417]-
+-[2418]-![](images/1b5ed590885c47075739e101c6d6bca76e9f829b5ed7ebcf5beb2df5164a257a.jpg)
+-[2419]-
+-[2420]-<details>
+-[2421]-<summary>flowchart</summary>
+-[2422]-
+-[2423]-```mermaid
+-[2424]-graph TD
+-[2425]-    A["Layer k"] -->|Service provided by layer k| B["Layer k + 1"]
+-[2426]-    B -->|Protocol| C["Layer k"]
+-[2427]-    C -->|Service provided by layer k| A
+-[2428]-    A -->|Service provision by layer k| D["Layer k - 1"]
+-[2429]-    D -->|Service provision by layer k| A
+-[2430]-```
+-[2431]-</details>
+-[2432]-
+-[2433]-Figure 1-31. The relationship between a service and a protocol.
+-[2434]-
+-[2435]-An analogy with programming languages is worth making. A service is like an abstract data type or an object in an object-oriented language. It defines operations that can be performed on an object but does not specify how these operations are implemented. In contrast, a protocol relates to the implementation of the service and as such is not visible to the user of the service.
+-[2436]-
+-[2437]-Many older protocols did not distinguish the service from the protocol. In effect, a typical layer might have had a service primitive SEND PACKET with the user providing a pointer to a fully assembled packet. This arrangement meant that all changes to the protocol were immediately visible to the users. Most network designers now regard such a design as a serious blunder.
+-[2438]-
+-[2439]-# 1.6 REFERENCE MODELS
+-[2440]-
+-[2441]-Layered protocol design is one of the key abstractions in network design. One of the main questions is defining the functionality of each layer and the interactions between them. Two prevailing models are the TCP/IP reference model and the OSI reference model. We discuss each of them below, as well as the model we use for the rest of this book, which strikes a middle ground between them.
+-[2442]-
+-[2443]-# 1.6.1 The OSI Reference Model
+-[2444]-
+-[2445]-The OSI model (minus the physical medium) is shown in Fig. 1-32. This model is based on a proposal developed by the International Standards Organization (ISO) as a first step toward international standardization of the protocols used
+-[2446]-
+-[2447]-in the various layers (Day and Zimmermann, 1983). It was revised in 1995 (Day, 1995). It is called the ISO OSI (Open Systems Interconnection) Reference Model because it deals with connecting open systems—that is, systems that are open for communication with other systems. We will call it the OSI model for short.
+-[2448]-
+-[2449]-![](images/2baadebf37d9403d7159670b2f000751c4069baa44917caeef970b142fb3e362.jpg)
+-[2450]-
+-[2451]-<details>
+-[2452]-<summary>flowchart</summary>
+-[2453]-
+-[2454]-```mermaid
+-[2455]-graph TD
+-[2456]-    A["1: Physical Host A"] --> B["2: Data link"]
+-[2457]-    B --> C["3: Network"]
+-[2458]-    C --> D["4: Transport"]
+-[2459]-    D --> E["5: Session"]
+-[2460]-    E --> F["6: Presentation"]
+-[2461]-    F --> G["7: Application"]
+-[2462]-    
+-[2463]-    subgraph Layer
+-[2464]-        H["Network"] --> I["Data link"]
+-[2465]-    end
+-[2466]-    
+-[2467]-    subgraph Host_A
+-[2468]-        J["Physical Host A"] --> K["Data link"]
+-[2469]-    end
+-[2470]-    
+-[2471]-    subgraph Host_B
+-[2472]-        L["Physical Router"] --> M["Data link"]
+-[2473]-    end
+-[2474]-    
+-[2475]-    N["Internal subnet protocol"] --> O["Network"]
+-[2476]-    O --> P["Data link"]
+-[2477]-    P --> Q["Data link"]
+-[2478]-    Q --> R["Network"]
+-[2479]-    R --> S["Transport"]
+-[2480]-    S --> T["SPDU"]
+-[2481]-    T --> U["PPDU"]
+-[2482]-    U --> V["APDU"]
+-[2483]-    
+-[2484]-    style A fill:#f9f,stroke:#333
+-[2485]-    style B fill:#f9f,stroke:#333
+-[2486]-    style C fill:#f9f,stroke:#333
+-[2487]-    style D fill:#f9f,stroke:#333
+-[2488]-    style E fill:#f9f,stroke:#333
+-[2489]-    style F fill:#f9f,stroke:#333
+-[2490]-    style G fill:#f9f,stroke:#333
+-[2491]-    style H fill:#f9f,stroke:#333
+-[2492]-    style I fill:#f9f,stroke:#333
+-[2493]-    style J fill:#f9f,stroke:#333
+-[2494]-    style K fill:#f9f,stroke:#333
+-[2495]-    style L fill:#f9f,stroke:#333
+-[2496]-    style M fill:#f9f,stroke:#333
+-[2497]-    style N fill:#f9f,stroke:#333
+-[2498]-    style O fill:#f9f,stroke:#333
+-[2499]-    style P fill:#f9f,stroke:#333
+-[2500]-    style Q fill:#f9f,stroke:#333
+-[2501]-    style R fill:#f9f,stroke:#333
+-[2502]-    style S fill:#f9f,stroke:#333
+-[2503]-    style T fill:#f9f,stroke:#333
+-[2504]-    style U fill:#f9f,stroke:#333
+-[2505]-    style V fill:#f9f,stroke:#333
+-[2506]-```
+-[2507]-</details>
+-[2508]-
+-[2509]-Figure 1-32. The OSI reference model.
+-[2510]-
+-[2511]-The OSI model has seven layers. The principles that were applied to arrive at the seven layers can be briefly summarized as follows:
+-[2512]-
+-[2513]-1. A layer should be created where a different abstraction is needed.   
+-[2514]-2. Each layer should perform a well-defined function.   
+-[2515]-3. The function of each layer should be chosen with an eye toward defining internationally standardized protocols.   
+-[2516]-4. The layer boundaries should be chosen to minimize the information flow across the interfaces.
+-[2517]-
+-[2518]-5. The number of layers should be large enough that distinct functions need not be thrown together in the same layer out of necessity and small enough that the architecture does not become unwieldy.
+-[2519]-
+-[2520]-Three concepts are central to the OSI model:
+-[2521]-
+-[2522]-1. Services.   
+-[2523]-2. Interfaces.   
+-[2524]-3. Protocols.
+-[2525]-
+-[2526]-Probably, the biggest contribution of the OSI model is that it makes the distinction between these three concepts explicit. Each layer performs some services for the layer above it. The service definition tells what the layer does, not how entities above it access it or how the layer works.
+-[2527]-
+-[2528]-The TCP/IP model did not originally clearly distinguish between services, interfaces, and protocols, although people have tried to retrofit it after the fact to make it more OSI-like.
+-[2529]-
+-[2530]-# 1.6.2 The TCP/IP Reference Model
+-[2531]-
+-[2532]-The TCP/IP reference model is used in the grandparent of all wide area computer networks, the ARPANET, and its successor, the worldwide Internet. As described earlier, the ARPANET was a research network sponsored by the DoD. It eventually connected hundreds of universities and government installations, using leased telephone lines. When satellite and radio networks were added later, the existing protocols had trouble interworking with them, so a new reference architecture was needed. Thus, from nearly the beginning, the ability to connect multiple networks in a seamless way was one of the major design goals. This architecture later became known as the TCP/IP Reference Model, after its two primary protocols. It was first described by Cerf and Kahn (1974), and later refined and defined as a standard in the Internet community (Braden, 1989). The design philosophy behind the model is discussed by Clark (1988).
+-[2533]-
+-[2534]-Given the DoD's worry that some of its precious hosts, routers, and internetwork gateways might get blown to pieces at a moment's notice by an attack from the Soviet Union, another major goal was that the network be able to survive the loss of subnet hardware, without existing conversations being broken off. In other words, the DoD wanted connections to remain intact as long as the source and destination machines were functioning, even if some of the machines or transmission lines in between were suddenly put out of operation. Furthermore, since applications with divergent requirements were envisioned, ranging from transferring files to real-time speech transmission, a flexible architecture was needed.
+-[2535]-
+-[2536]-# The Link Layer
+-[2537]-
+-[2538]-These requirements led to the choice of a packet-switching network based on a connectionless layer that runs across different networks. The lowest layer in the model, the link layer, describes what links such as serial lines and classic Ethernet must do to meet the needs of this connectionless internet layer. It is not really a layer at all, in the normal sense of the term, but rather an interface between hosts and transmission links. Early material on the TCP/IP model ignored it.
+-[2539]-
+-[2540]-# The Internet Layer
+-[2541]-
+-[2542]-The internet layer is the linchpin that holds the whole architecture together. It is shown in Fig. 1-33. Its job is to permit hosts to inject packets into any network and have them travel independently to the destination (potentially on a different network). They may even arrive in a completely different order than they were sent, in which case it is the job of higher layers to rearrange them, if in-order delivery is desired. Note that “internet” is used here in a generic sense, even though this layer is present in the Internet.
+-[2543]-
+-[2544]-![](images/2b79c1cb282675ac52752d4366ca0decfa8936d46ed38725a77bdf9d5a792c6f.jpg)
+-[2545]-
+-[2546]-<details>
+-[2547]-<summary>flowchart</summary>
+-[2548]-
+-[2549]-```mermaid
+-[2550]-graph TD
+-[2551]-    subgraph OSI
+-[2552]-        A["Application"] --> B["Presentation"]
+-[2553]-        C["Session"] --> D["Transport"]
+-[2554]-        E["Network"] --> F["Data link"]
+-[2555]-        G["Physical"] --> H["Link"]
+-[2556]-    end
+-[2557]-    subgraph TCP/IP
+-[2558]-        I["Application"] --> J["Transport"]
+-[2559]-        K["Internet"] --> L["Link"]
+-[2560]-    end
+-[2561]-    style OSI fill:#f9f,stroke:#333
+-[2562]-    style TCP/IP fill:#ccf,stroke:#333
+-[2563]-    note right of J: Not present in the model
+-[2564]-```
+-[2565]-</details>
+-[2566]-
+-[2567]-Figure 1-33. The TCP/IP reference model.
+-[2568]-
+-[2569]-The analogy here is with the (snail) mail system. A person can drop a sequence of international letters into a mailbox in one country, and with a little luck, most of them will be delivered to the correct address in the destination country. The letters will probably travel through one or more international mail gateways along the way, but this is transparent to the users. Furthermore, the fact that each country (i.e., each network) has its own stamps, preferred envelope sizes, and delivery rules is hidden from the users.
+-[2570]-
+-[2571]-The internet layer defines an official packet format and protocol called IP (Internet Protocol), plus a companion protocol called ICMP (Internet Control Message Protocol) that helps it function. The job of the internet layer is to deliver IP packets where they are supposed to go. Packet routing is clearly a major issue
+-[2572]-
+-[2573]-here, as is congestion management. The routing problem has largely been solved, but congestion can only be handled with help from higher layers.
+-[2574]-
+-[2575]-# The Transport Layer
+-[2576]-
+-[2577]-The layer above the internet layer in the TCP/IP model is now usually called the transport layer. It is designed to allow peer entities on the source and destination hosts to carry on a conversation, just as in the OSI transport layer. Two end-to-end transport protocols have been defined here. The first one, TCP (Transmission Control Protocol), is a reliable connection-oriented protocol that allows a byte stream originating on one machine to be delivered without error on any other machine in the internet. It segments the incoming byte stream into discrete messages and passes each one on to the internet layer. At the destination, the receiving TCP process reassembles the received messages into the output stream. TCP also handles flow control to make sure a fast sender cannot swamp a slow receiver with more messages than it can handle.
+-[2578]-
+-[2579]-The second protocol in this layer, UDP (User Datagram Protocol), is an unreliable, connectionless protocol for applications that do not want TCP's sequencing or flow control and wish to provide their own (if any). It is also widely used for one-shot, client-server-type request-reply queries and applications in which prompt delivery is more important than accurate delivery, such as transmitting speech or video. The relation of IP, TCP, and UDP is shown in Fig. 1-34. Since the model was developed, IP has been implemented on many other networks.
+-[2580]-
+-[2581]-![](images/7437e69370d86d76ee426f579e4137a12d1f465e53d018ff37e25cdcdc7cc9f2.jpg)
+-[2582]-
+-[2583]-<details>
+-[2584]-<summary>flowchart</summary>
+-[2585]-
+-[2586]-```mermaid
+-[2587]-graph TD
+-[2588]-    A["Application"] --> B["HTTP"]
+-[2589]-    A --> C["SMTP"]
+-[2590]-    A --> D["RTP"]
+-[2591]-    A --> E["DNS"]
+-[2592]-    F["Transport"] --> G["TCP"]
+-[2593]-    F --> H["UDP"]
+-[2594]-    I["Internet"] --> J["IP"]
+-[2595]-    I --> K["ICMP"]
+-[2596]-    L["Link"] --> M["DSL"]
+-[2597]-    L --> N["SONET"]
+-[2598]-    L --> O["802.11"]
+-[2599]-    L --> P["Ethernet"]
+-[2600]-    Q["Protocols"] --> R["HTTPS"]
+-[2601]-    Q --> S["SMTP"]
+-[2602]-    Q --> T["RTP"]
+-[2603]-    Q --> U["DNS"]
+-[2604]-```
+-[2605]-</details>
+-[2606]-
+-[2607]-Figure 1-34. The TCP/IP model with some protocols we will study.
+-[2608]-
+-[2609]-# The Application Layer
+-[2610]-
+-[2611]-The TCP/IP model does not have session or presentation layers. No need for them was perceived. Instead, applications simply include any session and presentation functions that they require. Experience has proven this view correct: these layers are of little use to most applications so they are basically gone forever.
+-[2612]-
+-[2613]-On top of the transport layer is the application layer. It contains all the higher-level protocols. The early ones included virtual terminal (TELNET), file transfer (FTP), and electronic mail (SMTP). Many other protocols have been added to these over the years. Some important ones that we will study, shown in Fig. 1-34, include the Domain Name System (DNS), for mapping host names onto their network addresses, HTTP, the protocol for fetching pages on the World Wide Web, and RTP, the protocol for delivering real-time media such as voice or movies.
+-[2614]-
+-[2615]-# 1.6.3 A Critique of the OSI Model and Protocols
+-[2616]-
+-[2617]-Neither the OSI model and its protocols nor the TCP/IP model and its protocols are perfect. Quite a bit of criticism can be, and has been, directed at both of them. In this section, and the next one, we will look at some of these criticisms. We will begin with OSI and examine TCP/IP afterward.
+-[2618]-
+-[2619]-At the time the second edition of this book was published (1989), it appeared to many experts in the field that the OSI model and its protocols were going to take over the world and push everything else out of their way. This did not happen. Why? A look back at some of the reasons may be useful. They can be summarized as: bad timing, bad design, bad implementations, and bad politics.
+-[2620]-
+-[2621]-# Bad Timing
+-[2622]-
+-[2623]-First let us look at reason one: bad timing. The time at which a standard is established is absolutely critical to its success. David Clark of M.I.T. has a theory of standards that he calls the apocalypse of the two elephants, which is illustrated in Fig. 1-35.
+-[2624]-
+-[2625]-![](images/536dc6bbbe9a680923817220141c34a2725003869b45d6b323ecfed3630741dc.jpg)
+-[2626]-
+-[2627]-<details>
+-[2628]-<summary>line</summary>
+-[2629]-
+-[2630]-| Time Point | Activity |
+-[2631]-| ---------- | -------- |
+-[2632]-| Research   | High     |
+-[2633]-| Standards  | Low      |
+-[2634]-| Billion dollar investment | High    |
+-[2635]-</details>
+-[2636]-
+-[2637]-Figure 1-35. The apocalypse of the two elephants.
+-[2638]-
+-[2639]-This figure shows the amount of activity surrounding a new subject. When the subject is first discovered, there is a giant burst of research activity in the form of
+-[2640]-
+-[2641]-research, discussions, papers, and meetings. After a while this activity subsides, corporations discover the subject, and the billion-dollar wave of investment hits.
+-[2642]-
+-[2643]-It is essential that the standards be written in the trough in between the two “elephants.” If they are written too early (before the research results are well established), the subject may still be poorly understood; the result is a bad standard. If they are written too late, so many companies may have already made major investments in different ways of doing things that the standards are effectively ignored. If the interval between the two elephants is very short (because everyone is in a hurry to get started), the people developing the standards may get crushed.
+-[2644]-
+-[2645]-It now appears that the standard OSI protocols got crushed. The competing TCP/IP protocols were already in widespread use by research universities by the time the OSI protocols appeared. While the billion-dollar wave of investment had not yet hit, the academic market was large enough that many vendors had begun cautiously offering TCP/IP products. When OSI came around, they did not want to support a second protocol stack until they were forced to, so there were no initial offerings. With every company waiting for every other company to go first, no company went first and OSI never happened.
+-[2646]-
+-[2647]-# Bad Design
+-[2648]-
+-[2649]-The second reason that OSI never caught on is that both the model and the protocols are flawed. The choice of seven layers was more political than technical, and two of the layers (session and presentation) are nearly empty, whereas two other ones (data link and network) are overfull.
+-[2650]-
+-[2651]-The OSI model, along with its associated service definitions and protocols, is extraordinarily complex. When piled up, the printed standards occupy a significant fraction of a meter of paper. They are also difficult to implement and inefficient in operation. In this context, a riddle posed by Paul Mockapetris and cited by Rose (1993) comes to mind:
+-[2652]-
+-[2653]-Q: What do you get when you cross a mobster with an international standard?
+-[2654]-
+-[2655]-A: Someone who makes you an offer you can't understand.
+-[2656]-
+-[2657]-In addition to being incomprehensible, another problem with OSI is that some functions, such as addressing, flow control, and error control, reappear again and again in each layer. Saltzer et al. (1984), for example, have pointed out that to be effective, error control must be done in the highest layer, so that repeating it over and over in each of the lower layers is often unnecessary and inefficient.
+-[2658]-
+-[2659]-# Bad Implementations
+-[2660]-
+-[2661]-Given the enormous complexity of the model and the protocols, it will come as no surprise that the initial implementations were huge, unwieldy, and slow. Everyone who tried them got burned. It did not take long for people to associate “OSI”
+-[2662]-
+-[2663]-with “poor quality.” Although the products improved in the course of time, the image stuck. Once people think something is bad, its goose is cooked.
+-[2664]-
+-[2665]-In contrast, one of the first implementations of TCP/IP was part of Berkeley UNIX and was quite good (not to mention, free). People began using it quickly, which led to a large user community, which led to improvements and which led to an even larger community. Here, the spiral was upward instead of downward.
+-[2666]-
+-[2667]-# Bad Politics
+-[2668]-
+-[2669]-On account of the initial implementation, many people, especially in academia, thought of TCP/IP as part of UNIX, and UNIX in the 1980s in academia was not unlike parenthood (then incorrectly called motherhood) and apple pie.
+-[2670]-
+-[2671]-OSI, on the other hand, was widely thought to be the creature of the European telecommunication ministries, the European Community, and later the U.S. Government. This belief was only partly true, but the very idea of a bunch of government bureaucrats trying to shove a technically inferior standard down the throats of the poor researchers and programmers down in the trenches actually developing computer networks did not aid OSI's cause. Some people viewed this development in the same light as IBM announcing in the 1960s that PL/I was the language of the future, or the DoD correcting this later by announcing that it was actually Ada.
+-[2672]-
+-[2673]-# 1.6.4 A Critique of the TCP/IP Reference Model and Protocols
+-[2674]-
+-[2675]-The TCP/IP model and protocols also have their problems. First, the model does not clearly distinguish the concepts of services, interfaces, and protocols. Good software engineering practice requires differentiating between the specification and the implementation, something that OSI does very carefully, but TCP/IP does not. Consequently, the TCP/IP model is not much of a guide for designing new networks using new technologies.
+-[2676]-
+-[2677]-Second, the TCP/IP model is not at all general and is poorly suited to describing any protocol stack other than TCP/IP. Trying to use the TCP/IP model to describe Bluetooth, for example, is completely impossible.
+-[2678]-
+-[2679]-Third, the link layer is not really a layer at all in the normal sense of the term as used in the context of layered protocols. It is an interface (between the network and data link layers). The distinction between an interface and a layer is crucial, and one should not be sloppy about it.
+-[2680]-
+-[2681]-Fourth, the TCP/IP model does not distinguish between the physical and data link layers. These are completely different. The physical layer has to do with the transmission characteristics of copper wire, fiber optics, and wireless communication. The data link layer's job is to delimit the start and end of frames and get them from one side to the other with the desired degree of reliability. A proper model should include both as separate layers. The TCP/IP model does not do this.
+-[2682]-
+-[2683]-Finally, although the IP and TCP protocols were carefully thought out and well implemented, many of the other early protocols were ad hoc, generally produced
+-[2684]-
+-[2685]-by a couple of graduate students hacking away until they got tired. The protocol implementations were then distributed free, which resulted in them becoming widely used, deeply entrenched, and thus hard to replace. Some of them are a bit of an embarrassment now. For example, the virtual terminal protocol, TELNET was designed for a ten-character-per-second mechanical Teletype terminal. It knows nothing of graphical user interfaces and mice. Nevertheless, it is still in use 50 years later.
+-[2686]-
+-[2687]-# 1.6.5 The Model Used in This Book
+-[2688]-
+-[2689]-As mentioned earlier, the strength of the OSI reference model is the model itself (minus the presentation and session layers), which has proven to be exceptionally useful for discussing computer networks. In contrast, the strength of the TCP/IP reference model is the protocols, which have been widely used for many years. Since computer scientists like to have their cake and eat it, too, we will use the hybrid model of Fig. 1-36 as the framework for this book.
+-[2690]-
+-[2691]-<table><tr><td>5</td><td>Application</td></tr><tr><td>4</td><td>Transport</td></tr><tr><td>3</td><td>Network</td></tr><tr><td>2</td><td>Link</td></tr><tr><td>1</td><td>Physical</td></tr></table>
+-[2692]-
+-[2693]-Figure 1-36. The reference model used in this book.
+-[2694]-
+-[2695]-This model has five layers, running from the physical layer up through the link, network and transport layers to the application layer. The physical layer specifies how to transmit bits across different kinds of media as electrical (or other analog) signals. The link layer is concerned with how to send finite-length messages between directly connected computers with specified levels of reliability. Ethernet and 802.11 are examples of link layer protocols.
+-[2696]-
+-[2697]-The network layer deals with how to combine multiple links into networks, and networks of networks, into internetworks so that we can send packets between distant computers. This includes the task of finding the path along which to send the packets. IP is the main example protocol we will study for this layer. The transport layer strengthens the delivery guarantees of the Network layer, usually with increased reliability, and provide delivery abstractions, such as a reliable byte stream, that match the needs of different applications. TCP is an important example of a transport layer protocol.
+-[2698]-
+-[2699]-Finally, the application layer contains programs that make use of the network. Many, but not all, networked applications have user interfaces, such as a Web browser. Our concern, however, is with the portion of the program that uses the network. This is the HTTP protocol in the case of the Web browser. There are also
+-[2700]-
+-[2701]-important support programs in the application layer, such as the DNS, that are used by many applications. These form the glue that makes the network function.
+-[2702]-
+-[2703]-Our chapter sequence is based on this model. In this way, we retain the value of the OSI model for understanding network architectures, but concentrate primarily on protocols that are important in practice, from TCP/IP and related protocols to newer ones such as 802.11, SONET, and Bluetooth.
+-[2704]-
+-[2705]-# 1.7 STANDARDIZATION
+-[2706]-
+-[2707]-Innovation in Internet technology often depends as much on policy and legal issues as it does on the technology itself. Traditionally, Internet protocols have advanced through a standardization process, which we will now explore.
+-[2708]-
+-[2709]-# 1.7.1 Standardization and Open Source
+-[2710]-
+-[2711]-Many network vendors and suppliers exist, each with its own ideas of how things should be done. Without coordination, there would be complete chaos, and users would get nothing done. The only way out is to agree on some network standards. Not only do good standards allow different computers to communicate, but they also increase the market for products adhering to the standards. A larger market leads to mass production, economies of scale in manufacturing, better implementations, and other benefits that decrease price and further increase acceptance.
+-[2712]-
+-[2713]-In this section, we will take a quick look at the important but little-known, world of international standardization. But let us first discuss what belongs in a standard. A reasonable person might assume that a standard tells you how a protocol should work so that you can do a good job of implementing it. That person would be wrong.
+-[2714]-
+-[2715]-Standards define what is needed for interoperability: no more, no less. That lets the larger market emerge and also lets companies compete on the basis of how good their products are. For example, the 802.11 standard defines many transmission rates but does not say when a sender should use which rate, which is a key factor in good performance. That is up to whoever makes the product. Often getting to interoperability this way is difficult, since there are many implementation choices and standards that usually define many options. For 802.11, there were so many problems that, in a strategy that has become common practice, a trade group called the WiFi Alliance was started to work on interoperability within the 802.11 standard. In the context of software-defined networking, the ONF (Open Networking Foundation) aims to develop both standards and open-source software implementations of those standards to ensure the interoperability of protocols to control programmable network switches.
+-[2716]-
+-[2717]-A protocol standard defines the protocol over the wire but not the service interface inside the box, except to help explain the protocol. Real service interfaces are
+-[2718]-
+-[2719]-often proprietary. For example, the way TCP interfaces to IP within a computer does not matter for talking to a remote host. It only matters that the remote host speaks TCP/IP. In fact, TCP and IP are commonly implemented together without any distinct interface. That said, good service interfaces, like good APIs (Application Programming Interfaces). are valuable for getting protocols used, and the best ones (such as Berkeley sockets) can become very popular.
+-[2720]-
+-[2721]-Standards fall into two categories: de facto and de jure. De facto (Latin for “from the fact”) standards are those that have just happened, without any formal plan. HTTP, the protocol on which the Web runs, started life as a de facto standard. It was part of early WWW browsers developed by Tim Berners-Lee at CERN, and its use took off with the growth of the Web. Bluetooth is another example. It was originally developed by Ericsson but now everyone is using it.
+-[2722]-
+-[2723]-De jure (Latin for “by law”) standards, in contrast, are adopted through the rules of some formal standardization body. International standardization authorities are generally divided into two classes: those established by treaty among national governments and those comprising voluntary, non-treaty organizations. In the area of computer network standards, there are several organizations of each type, notably ITU, ISO, IETF, and IEEE, all of which we will discuss below.
+-[2724]-
+-[2725]-In practice, the relationships between standards, companies, and standardization bodies are complicated. De facto standards often evolve into de jure standards, especially if they are successful. This happened in the case of HTTP, which was quickly picked up by IETF. Standards bodies often ratify each others' standards, in what looks like patting one another on the back, to increase the market for a technology. These days, many ad hoc business alliances that are formed around particular technologies also play a significant role in developing and refining network standards. For example, 3GPP (Third Generation Partnership Project) was a collaboration among telecommunications associations that drives the UMTS 3G mobile phone standards.
+-[2726]-
+-[2727]-# 1.7.2 Who's Who in the Telecommunications World
+-[2728]-
+-[2729]-The legal status of the world's telephone companies varies considerably from country to country. At one extreme is the United States, which has many (mostly very small) privately owned telephone companies. A few more were added with the breakup of AT&T in 1984 (which was then the world's largest corporation, providing telephone service to about 80 percent of America's telephones), and the Telecommunications Act of 1996 that overhauled regulation to foster competition. The idea of fostering competition didn't turn out as planned though. Large telephone companies bought up smaller ones until in most areas there was only one (or at most, two) left.
+-[2730]-
+-[2731]-At the other extreme are countries in which the national government has a complete legal monopoly on all communication, including the mail, telegraph,
+-[2732]-
+-[2733]-telephone, and often radio and television. Much of the world falls into this category. In some cases, the telecommunication authority is a nationalized company, and in others it is simply a branch of the government, usually known as the PTT (Post, Telegraph & Telephone administration). Worldwide, the trend is toward liberalization and competition and away from government monopoly. Most European countries have now (partially) privatized their PTTs, but elsewhere the process is still only slowly gaining steam.
+-[2734]-
+-[2735]-With all these different suppliers of services, there is clearly a need to provide compatibility on a worldwide scale to ensure that people (and computers) in one country can call their counterparts in another one. Actually, this need has existed for a long time. In 1865, representatives from many European governments met to form the predecessor to today's ITU (International Telecommunication Union). Its job was to standardize international telecommunications, which in those days meant telegraphy.
+-[2736]-
+-[2737]-Even then it was clear that if half the countries used Morse code and the other half used some other code, there was going to be a problem. When the telephone was put into international service, ITU took over the job of standardizing telephony (pronounced te-LEF-only) as well. In 1947, ITU became an agency of the United Nations.
+-[2738]-
+-[2739]-ITU has about 200 governmental members, including almost every member of the United Nations. Since the United States does not have a PTT, somebody else had to represent it in ITU. This task fell to the State Department, probably on the grounds that ITU had to do with foreign countries, the State Department's specialty. ITU also has more than 700 sector and associate members. They include telephone companies (e.g., AT&T, Vodafone, Sprint), telecom equipment manufacturers (e.g., Cisco, Nokia, Nortel), computer vendors (e.g., Microsoft, Dell, Toshiba), chip manufacturers (e.g., Intel, Motorola, TI), and other interested companies (e.g., Boeing, CBS, VeriSign).
+-[2740]-
+-[2741]-ITU has three main sectors. We will focus primarily on ITU-T, the Telecommunications Standardization Sector, which is concerned with telephone and data communication systems. Before 1993, this sector was called CCITT, which is an acronym for its French name, Comité Consultatif International Télégraphique et Téléphonique. ITU-R, the Radiocommunications Sector, is concerned with coordinating the use by competing interest groups of radio frequencies worldwide. The other sector is ITU-D, the Development Sector. It promotes the development of information and communication technologies in order to narrow the “digital divide” among countries with effective access to the information technologies and countries with limited access.
+-[2742]-
+-[2743]-ITU-T's task is to make technical recommendations about telephone, telegraph, and data communication interfaces. These often become internationally recognized standards, though technically the recommendations are only suggestions that governments can adopt or ignore, as they wish (because governments are like 13-year-old boys—they do not take kindly to being given orders). In practice,
+-[2744]-
+-[2745]-a country that wishes to adopt a telephone standard different from that used by the rest of the world is free to do so, but at the price of cutting itself off from everyone else so no one can call in and no one can call out. This might work for North Korea, but elsewhere it would be a real problem.
+-[2746]-
+-[2747]-The real work of ITU-T is done in its Study Groups. There are currently 11 Study Groups, often as large as 400 people, that cover topics ranging from telephone billing to multimedia services to security. SG 15, for example, standardizes fiber-optic connections to the home. This makes it possible for manufacturers to produce products that work anywhere. To make it possible to get anything at all done, the Study Groups are divided into Working Parties, which are in turn divided into Expert Teams, which are in turn divided into ad hoc groups. Once a bureaucracy, always a bureaucracy.
+-[2748]-
+-[2749]-Despite all this, ITU-T actually does get things done. Since its inception, it has produced more than 3000 recommendations, many of which are widely used in practice. For example, Recommendation H.264 (also an ISO standard known as MPEG-4 AVC) is widely used for video compression, and X.509 public key certificates are used for secure Web browsing and digitally signed email.
+-[2750]-
+-[2751]-As the field of telecommunications completes the transition started in the 1980s from being entirely national to being entirely global, standards will become increasingly important, and more and more organizations will want to become involved in setting them. For more information about ITU, see Irmer (1994).
+-[2752]-
+-[2753]-# 1.7.3 Who's Who in the International Standards World
+-[2754]-
+-[2755]-International standards are produced and published by ISO (International Standards Organization
+-[2756]-
+-[2757]-/$^{\dagger}$
+-[2758]-/
+-[2759]-), a voluntary non-treaty organization founded in 1946. Its members are the national standards organizations of the 161 member countries. These members include ANSI (U.S.), BSI (Great Britain), AFNOR (France), DIN (Germany), and 157 others.
+-[2760]-
+-[2761]-ISO issues standards on a truly vast number of subjects, ranging from nuts and bolts (literally) to telephone pole coatings [not to mention cocoa beans (ISO 2451), fishing nets (ISO 1530), women's underwear (ISO 4416), and quite a few other subjects one might not think were subject to standardization]. On issues of telecommunication standards, ISO and ITU-T often cooperate (ISO is a member of ITU-T) to avoid the irony of two official and mutually incompatible international standards.
+-[2762]-
+-[2763]-Over 21,000 standards have been issued, including the OSI standards. ISO has over 200 Technical Committees (TCs), numbered in the order of their creation, each dealing with some specific subject. TC1 literally deals with the nuts and bolts (standardizing screw thread pitches). JTC1 deals with information technology, including networks, computers, and software. It is the first (and so far only) Joint Technical Committee, created in 1987 by merging TC97 with activities in IEC, yet
+-[2764]-
+-[2765]-another standardization body. Each TC has multiple subcommittees (SCs) that are divided into working groups (WGs).
+-[2766]-
+-[2767]-The real work is done largely in the WGs by over 100,000 volunteers worldwide. Many of these “volunteers” are assigned to work on ISO matters by their employers, whose products are being standardized. Others are government officials keen on having their country’s way of doing things become the international standard. Academic experts also are active in many of the WGs.
+-[2768]-
+-[2769]-The procedure used by ISO for adopting standards has been designed to achieve as broad a consensus as possible. The process begins when one of the national standards organizations feels the need for an international standard in some area. A working group is then formed to come up with a CD (Committee Draft). The CD is then circulated to all the member bodies, which get 6 months to criticize it. If a substantial majority approves, a revised document, called a DIS (Draft International Standard), is produced and circulated for comments and voting. Based on the results of this round, the final text of the IS (International Standard) is prepared, approved, and published. In areas of great controversy, a CD or DIS may have to go through several versions before acquiring enough votes. The whole process can take years.
+-[2770]-
+-[2771]-NIST (National Institute of Standards and Technology) is part of the U.S. Department of Commerce. It used to be called the National Bureau of Standards. It issues standards that are mandatory for purchases made by the U.S. Government, except for those of the Department of Defense, which defines its own standards.
+-[2772]-
+-[2773]-Another major player in the standards world is IEEE (Institute of Electrical and Electronics Engineers), the largest professional organization in the world. In addition to publishing scores of journals and running hundreds of conferences each year, IEEE has a standardization group that develops standards in the area of electrical engineering and computing. IEEE's 802 committee has standardized many kinds of LANs. We will study some of its output later in this book. The actual work is done by a collection of working groups, which are listed in Fig. 1-37. The success rate of the various 802 working groups has been low; having an 802.x number is no guarantee of success. Still, the impact of the success stories (especially 802.3 and 802.11) on the industry and the world has been enormous.
+-[2774]-
+-[2775]-# 1.7.4 Who's Who in the Internet Standards World
+-[2776]-
+-[2777]-The worldwide Internet has its own standardization mechanisms, very different from those of ITU-T and ISO. The difference can be crudely summed up by saying that the people who come to ITU or ISO standardization meetings wear suits, while the people who come to Internet standardization meetings wear jeans (except when they meet in San Diego, when they wear shorts and T-shirts).
+-[2778]-
+-[2779]-ITU-T and ISO meetings are populated by corporate officials and government civil servants for whom standardization is their job. They regard standardization as
+-[2780]-
+-[2781]-<table><tr><td>Number</td><td>Topic</td></tr><tr><td>802.1</td><td>Overview and architecture of LANs</td></tr><tr><td>802.2</td><td>Logical link control</td></tr><tr><td>802.3 *</td><td>Ethernet</td></tr><tr><td>802.4 †</td><td>Token bus (was briefly used in manufacturing plants)</td></tr><tr><td>802.5 †</td><td>Token ring (IBM&#x27;s entry into the LAN world)</td></tr><tr><td>802.6 †</td><td>Dual queue dual bus (early metropolitan area network)</td></tr><tr><td>802.7 †</td><td>Technical advisory group on broadband technologies</td></tr><tr><td>802.8 †</td><td>Technical advisory group on fiber-optic technologies</td></tr><tr><td>802.9 †</td><td>Isochronous LANs (for real-time applications)</td></tr><tr><td>802.10 †</td><td>Virtual LANs and security</td></tr><tr><td>802.11 *</td><td>Wireless LANs (WiFi)</td></tr><tr><td>802.12 †</td><td>Demand priority (Hewlett-Packard&#x27;s AnyLAN)</td></tr><tr><td>802.13</td><td>Unlucky number; nobody wanted it</td></tr><tr><td>802.14 †</td><td>Cable modems (defunct: an industry consortium got there first)</td></tr><tr><td>802.15 *</td><td>Personal area networks (Bluetooth, Zigbee)</td></tr><tr><td>802.16 †</td><td>Broadband wireless (WiMAX)</td></tr><tr><td>802.17 †</td><td>Resilient packet ring</td></tr><tr><td>802.18</td><td>Technical advisory group on radio regulatory issues</td></tr><tr><td>802.19</td><td>Technical advisory group on coexistence of all these standards</td></tr><tr><td>802.20</td><td>Mobile broadband wireless (similar to 802.16e)</td></tr><tr><td>802.21</td><td>Media independent handoff (for roaming over technologies)</td></tr><tr><td>802.22</td><td>Wireless regional area network</td></tr></table>
+-[2782]-
+-[2783]-Figure 1-37. The 802 working groups. The important ones are marked with \*. The ones marked with
+-[2784]-
+-[2785]-/$\dagger$
+-[2786]-/
+-[2787]-gave up and stopped.
+-[2788]-
+-[2789]-a Good Thing and devote their lives to it. Internet people, on the other hand, prefer anarchy as a matter of principle. However, with hundreds of millions of people all doing their own thing, little communication can occur. Thus, standards, however regrettable, are sometimes needed. In this context, David Clark of M.I.T. once made a now-famous remark about Internet standardization consisting of “rough consensus and running code.”
+-[2790]-
+-[2791]-When the ARPANET was set up, DoD created an informal committee to oversee it. In 1983, the committee was renamed the IAB (Internet Activities Board) and was given a slighter broader mission, namely, to keep the researchers involved with the ARPANET and the Internet pointed more or less in the same direction, an activity not unlike herding cats. The meaning of the acronym “IAB” was later changed to Internet Architecture Board.
+-[2792]-
+-[2793]-Each of the approximately ten members of the IAB headed a task force on some issue of importance. The IAB met several times a year to discuss results and
+-[2794]-
+-[2795]-to give feedback to the DoD and NSF, which were providing most of the funding at this time. When a standard was needed (e.g., a new routing algorithm), the IAB members would thrash it out and then announce the change so the graduate students (who were the heart of the software effort) could implement it. Communication was done by a series of technical reports called RFCs (Request For Comments). RFCs are stored online and can be fetched by anyone interested in them from www.ietf.org/rfc. They are numbered in chronological order of creation. Over 8000 now exist. We will refer to many RFCs in this book.
+-[2796]-
+-[2797]-By 1989, the Internet had grown so large that this highly informal style no longer worked. Many vendors by then offered TCP/IP products and did not want to change them just because ten researchers had thought of a better idea. In the summer of 1989, the IAB was reorganized again. The researchers were moved to the IRTF (Internet Research Task Force), which was made subsidiary to IAB, along with the IETF (Internet Engineering Task Force). The IAB was populated with people representing a broader range of organizations than just the research community. It was initially a self-perpetuating group, with members serving for a 2-year term and new members being appointed by the old ones. Later, the Internet Society was created, populated by people interested in the Internet. The Internet Society is thus in a sense comparable to ACM or IEEE. It is governed by elected trustees who appoint the IAB's members.
+-[2798]-
+-[2799]-The idea of this split was to have the IETF concentrate on long-term research while the IETF dealt with short-term engineering issues. That way they would stay outof each other's way. The IETF was divided up into working groups, each with a specific problem to solve. The chairs of these working groups initially met as a steering committee to direct the engineering effort. The working group topics include new applications, user information, OSI integration, routing and addressing, security, network management, and standards. Eventually, so many working groups were formed (more than 70) that they were grouped into areas and the area chairs met as the steering committee.
+-[2800]-
+-[2801]-In addition, a more formal standardization process was adopted, patterned after ISOs. To become a Proposed Standard, the basic idea must be explained in an RFC and have sufficient interest in the community to warrant consideration. To advance to the Draft Standard stage, a working implementation must have been rigorously tested by at least two independent sites for at least 4 months. If the IAB is convinced that the idea is sound and the software works, it can declare the RFC to be an Internet Standard. Some Internet Standards have become DoD standards (MIL-STD), making them mandatory for DoD suppliers.
+-[2802]-
+-[2803]-For Web standards, the World Wide Web Consortium (W3C) develops protocols and guidelines to facilitate the long-term growth of the Web. It is an industry consortium led by Tim Berners-Lee and set up in 1994 as the Web really begun to take off. W3C now has almost 500 companies, universities, and other organizations as members and has produced well over 100 W3C Recommendations, as its standards are called, covering topics such as HTML and Web privacy.
+-[2804]-
+-[2805]-# 1.8 POLICY, LEGAL, AND SOCIAL ISSUES
+-[2806]-
+-[2807]-Like the printing press 500 years ago, computer networks allow ordinary citizens to distribute and view content in ways that were not previously possible. But along with the good comes the bad, as these new capabilities are accompanied by many unsolved social, political, and ethical issues. We will provide a brief survey in this section; in each chapter in the book, we will provide some specific policy, legal, and social issues that pertain to specific technologies, where appropriate. Here, we introduce some of the higher level policy and legal concerns that are now affecting a range of areas in Internet technology, including traffic prioritization, data collection and privacy, and control over free speech online.
+-[2808]-
+-[2809]-# 1.8.1 Online Speech
+-[2810]-
+-[2811]-Social networks, message boards, content sharing sites, and a host of other applications allow people to share their views with like-minded individuals. As long as the subjects are restricted to technical topics or hobbies like gardening, not too many problems will arise.
+-[2812]-
+-[2813]-The trouble comes with topics that people actually care about, like politics, religion, or sex. Views that are publicly posted may be deeply offensive to some people. Furthermore, opinions need not be limited to text; people can easily share high-resolution color photographs and video clips on these platforms. In some cases, such as child pornography or incitement to terrorism, the speech may also be illegal.
+-[2814]-
+-[2815]-The ability of social media and so-called user-generated content platforms to act as a conduit for illegal or offensive speech has raised important questions concerning the role of these platforms in moderating the content that is hosted on these platforms. For a long time, platforms such as Facebook, Twitter, YouTube, and other user-generated content platforms have enjoyed considerable immunity from prosecution when this content is hosted on their sites. In the United States, for example, Section 230 of the Communications Decency Act protects these platforms from federal criminal prosecution should any illegal content be found on their sites. For many years, these social media platforms have claimed that they are merely a platform for information, akin to a printing press, and should not be held liable for the content that they host. As these platforms have increasingly curated, prioritized, and personalized the content that they show to individual users, however, the argument that these sites are merely “platforms” has begun to erode.
+-[2816]-
+-[2817]-In both the United States and Europe, for example, the pendulum is beginning to swing, with laws being passed that would hold these platforms accountable for certain genres of illegal online content, such as that related to online sex trafficking. The rise of automated, machine-learning-based content classification algorithms is also leading some advocates to hold the social media platforms accountable for a wider range of content, since these algorithms purport to be able to
+-[2818]-
+-[2819]-automatically detect unwanted content, from copyright violations to hate speech. The reality, however, is more complicated because these algorithms can generate false positives. If a platform's algorithm falsely classifies content as offensive or illegal and automatically takes it down, this action may be considered an censorship or an affront to free speech. If the laws mandate that the platforms take these types of automated actions, then they may ultimately be automating censorship.
+-[2820]-
+-[2821]-The recording and film industries often advocate for laws that would require the use of automated content moderation technologies. In the United States, representatives from these industries regularly issue DMCA takedown notices (after the Digital Millennium Copyright Act), which threaten legal action if the party in question does not take action and remove the content. Importantly, the ISP or content provider is not held liable for copyright infringement if they pass on the takedown notice to the person who infringed. The ISP or content provider does not actively have to seek out content that violates copyright—that onus falls on the copyright holder (e.g., the record label or movie producer). Because it is challenging to find and identify copyrighted content, the copyright holders understandably continue to push for laws that would shift the onus back to the ISPs and content providers.
+-[2822]-
+-[2823]-# 1.8.2 Net Neutrality
+-[2824]-
+-[2825]-One of the more prominent legal and policy questions over the past fifteen years has been the extent to which ISPs can block or prioritize content on their own networks. The notion that ISPs should provide equal quality of service to a given type of application traffic, regardless of who is sending that content, is often referred to as network neutrality (Wu, 2003).
+-[2826]-
+-[2827]-The basic tenets of net neutrality amount to the following four rules: (1) No blocking, (2) No throttling, (3) No paid prioritization, and (4) Transparency about reasonable network management practices that might be seen as violating any of the first three rules. Note that net neutrality does not prevent an ISP from prioritizing any traffic. As we will see in later chapters, in some cases it may make sense for an ISP to prioritize real-time traffic (e.g., gaming and video conferencing) over other non-interactive traffic (e.g., a large file backup). The rules typically make exception for such “reasonable network management practices.” What is a “reasonable” network management practice may be arguable, of course. What the rules are intended to prevent are situations where an ISP blocks or throttles traffic as an anti-competitive practice. Specifically, the rules are intended to prevent an ISP from blocking or throttling VoIP traffic if it competes with its own Internet telephony offering (as occurred when AT&T blocked Apple’s FaceTime), or when a video service (e.g., Netflix) competes with its own video-on-demand offering.
+-[2828]-
+-[2829]-Although at first the principle of net neutrality may appear straightforward, the legal and policy nuances are significantly more complicated, especially given how
+-[2830]-
+-[2831]-laws and networks differ between countries. For example, one of the legal questions in the United States concerns who has the authority to enforce net neutrality rules. For example, various court rulings over the past decade have granted and subsequently revoked the authority of the Federal Communications Commission (FCC) to enforce net neutrality rules on ISPs. Much of the debate in the United States centers on whether an ISP should be classified as a “common carrier” service, akin to a public utility, or whether it should be considered an information service, with the likes of Google and Facebook. As many of these companies offer products in an increasingly diverse set of markets, it is becoming harder to classify a company into one category or another. On June 11, 2018, net neutrality was abolished in the entire United States by order of the FCC. However, some states may adopt their own net neutrality rules statewide.
+-[2832]-
+-[2833]-A topic that relates to network neutrality and is prominent in many countries around the world is the practice of zero rating, whereby an ISP might charge its subscribers according to data usage but grant an exemption (i.e., “zero rate”) for a particular service. For example, the ISP might charge its subscribers for streaming Netflix, but allow unlimited streaming of other video services that it wants to promote. In some countries, mobile carriers use zero rating as a differentiator: for example, a mobile carrier might zero rate Twitter as a promotion to try to attract subscribers from other carriers. Another example of zero rating is Facebook’s “Free Basics” service, which allows ISP subscribers free, unmetered access to a bundle of sites and services that Facebook packages as part of a free offering. Many parties see these offerings as running afoul of net neutrality, since they offer preferential access to some services and applications over others.
+-[2834]-
+-[2835]-# 1.8.3 Security
+-[2836]-
+-[2837]-The Internet was designed so that anyone could easily connect to it and begin sending traffic. This open design not only spurred a wave of innovation, but it also has made the Internet a platform for attacks of unprecedented scale and scope. We will explore security in detail in Chap. 8.
+-[2838]-
+-[2839]-One of the most prevalent and pernicious type of attack is a DDoS (Distributed Denial of Service) attack, whereby many machines on the network send traffic towards a victim machine in an attempt to exhaust its resources. There are many different types of DDoS attacks. The simplest form of DDoS attack is one where a large number of compromised machines, sometimes referred to as a botnet, all send traffic towards a single victim. DDoS attacks have typically been launched from compromised general-purpose machines (e.g., laptops and servers), but the proliferation of insecure IoT devices has now created a brand-new vector for launching DDoS attacks. Can a coordinated attack by a million Internet-connected smart toasters take down Google? Unfortunately, much of the IoT industry in particular is unconcerned with software security, and so defending against attacks coming from these highly insecure devices currently falls on network operators.
+-[2840]-
+-[2841]-New incentive or regulatory structures may be necessary to discourage users from connecting insecure IoT devices to the network. In general, many Internet security problems are related to incentives.
+-[2842]-
+-[2843]-Spam email (or unwanted electronic mail) now constitutes more than 90% of all email traffic because spammers have collected millions of email addresses and would-be marketers can cheaply send computer-generated messages to them. Fortunately, filtering software is able to read and discard the spam generated by other computers. Early spam filtering software relied largely on the contents of email messages to differentiate unwanted spam from legitimate emails, but spammers quickly found their way around those filters, since it is relatively easy to generate 100 ways of spelling Viagra. On the other hand, properties of the email message such as the IP address of the sender and receiver, as well as email sending patterns, turn out to be useful distinguishing characteristics that are much more robust to evasion.
+-[2844]-
+-[2845]-Some email spam is simply annoying. Other email messages, on the other hand, may be attempts to launch large-scale scams or steal your personal information, such as your passwords or bank account information. Phishing messages masquerade as originating from a trustworthy party, for example, your bank, to try to trick you into revealing sensitive information, for example, credit card numbers. Identity theft is becoming a serious problem as thieves collect enough information about a victim to obtain credit cards and other documents in the victim's name.
+-[2846]-
+-[2847]-# 1.8.4 Privacy
+-[2848]-
+-[2849]-As computer networks and the devices that we connect to them proliferate, it is becoming increasingly easier for various parties to collect data about how each of us uses the network. Computer networks make it very easy to communicate, but they also make it easy for the people who run the network to snoop on the traffic. A wide range of parties can collect data about your Internet use, including your Internet service provider, your mobile phone carrier, applications, Web sites, cloud hosting services, content delivery networks, device manufacturers, advertisers, and Web tracking software vendors.
+-[2850]-
+-[2851]-One prominent practice by many Web sites and application providers is the practice of profiling and tracking users by collecting data about their network behavior over time. One way that advertisers track users is by placing small files called cookies that Web browsers store on users' computers. Cookies allow advertisers and tracking companies to track users' browsing behavior and activities from one site to another. More sophisticated tracking mechanisms have also been developed in recent years, such as browser fingerprinting; it turns out that the configuration of your browser is unique enough to you that a company can use code on its Web page to extract your browser settings and determine your unique identity with high probability. Companies that provide Web-based services also maintain large amounts of personal information about their users that allows them to study user
+-[2852]-
+-[2853]-activities directly. For example, Google can read your email and show you advertisements based on your interests if you use its email service, Gmail.
+-[2854]-
+-[2855]-The rise of mobile services has also made location privacy a growing concern (Beresford and Stajano, 2003). Your mobile operating system vendor has access to precise location information, including your geographic coordinates and even your altitude, by virtue of the readings from the phone's barometric pressure sensor. For example, a vendor of the Android mobile phone operating system, Google, can determine that your precise location within a building or shopping mall so that it can serve you advertisements based on the store that you're walking past. Mobile carriers can also get information about your geographic location by determining which cellular tower that your phone is communicating with.
+-[2856]-
+-[2857]-Various technologies, ranging from VPNs to anonymous browsing software such as the Tor browser, aim to improve user privacy by obfuscating the source of user traffic. The level of protection that each of these systems provides depends on the properties of the system. For example, a VPN provider may prevent your ISP from seeing any of your unencrypted Internet traffic, but the operator of the VPN service can still see the unencrypted traffic. Tor may offer an additional layer of protection, but there are varying assessments of its effectiveness, and many researchers have noted its weaknesses, particularly when a single entity controls large parts of the infrastructure. Anonymous communication may provide students, employees, and citizens a way to blow the whistle on illegal behavior without fear of reprisal. On the other hand, in the United States and most other democracies, the law specifically permits an accused person the right to confront and challenge his accuser in court so anonymous accusations cannot be used as evidence. Computer networks raise new legal problems when they interact with old laws. One interesting ongoing legal question concerns access to data. For example, what determines whether a government should be able to access data about its citizens? If the data resides in another country, is that data protected from search? If data traverses a country, to what extent does it become subject to those countries' laws? Microsoft grappled with these questions in a Supreme Court case, where the U.S. government is attempting to gain access about U.S. citizens on Microsoft servers located in Ireland. It is likely that the “borderless” nature of the Internet will continue to raise questions at the intersection of law and technology for years to come.
+-[2858]-
+-[2859]-# 1.8.5 Disinformation
+-[2860]-
+-[2861]-The Internet makes it possible to find information quickly, but a great deal of it is ill-considered, misleading, or downright wrong. That medical advice you plucked from the Internet about the pain in your chest may have come from a Nobel Prize winner or from a high-school dropout. There is increasing concern about how citizens around the world find information about news and current events. The 2016 presidential election in the United States, for example, saw the
+-[2862]-
+-[2863]-rise of so-called “fake news,” whereby certain parties explicitly crafted false stories with the goal of tricking readers into believing things that never happened. Disinformation campaigns have presented network and platform operators with new challenges. First, how does one define disinformation in the first place? Second, can disinformation be reliably detected? Finally, what should a network or platform operator do about it once it is detected?
+-[2864]-
+-[2865]-# 1.9 METRIC UNITS
+-[2866]-
+-[2867]-To avoid any confusion, it is worth stating explicitly that in this book, as in computer science in general, metric units are used instead of traditional English units (the furlong-stone-fortnight system). The principal metric prefixes are listed in Fig. 1-38. The prefixes are typically abbreviated by their first letters, with the units greater than 1 capitalized (KB, MB, etc.). One exception (for historical reasons) is kbps for kilobits/sec. Thus, a 1-Mbps communication line transmits
+-[2868]-
+-[2869]-/$10^{6}$
+-[2870]-/
+-[2871]-bits/sec and a 100-psec (or 100-ps) clock ticks every
+-[2872]-
+-[2873]-/$10^{-10}$
+-[2874]-/
+-[2875]-seconds. Since milli and micro both begin with the letter “m,” a choice had to be made. Normally, “m” is used for milli and “
+-[2876]-
+-[2877]-/$\mu$
+-[2878]-/
+-[2879]-” (the Greek letter mu) is used for micro.
+-[2880]-
+-[2881]-<table><tr><td>Exp.</td><td>Explicit</td><td>Prefix</td><td>Exp.</td><td>Explicit</td><td>Prefix</td></tr><tr><td>
+-[2882]-
+-[2883]-/$10^{-3}$
+-[2884]-/
+-[2885]-</td><td>0.001</td><td>milli</td><td>
+-[2886]-
+-[2887]-/$10^{3}$
+-[2888]-/
+-[2889]-</td><td>1,000</td><td>Kilo</td></tr><tr><td>
+-[2890]-
+-[2891]-/$10^{-6}$
+-[2892]-/
+-[2893]-</td><td>0.000001</td><td>micro</td><td>
+-[2894]-
+-[2895]-/$10^{6}$
+-[2896]-/
+-[2897]-</td><td>1,000,000</td><td>Mega</td></tr><tr><td>
+-[2898]-
+-[2899]-/$10^{-9}$
+-[2900]-/
+-[2901]-</td><td>0.000000001</td><td>nano</td><td>
+-[2902]-
+-[2903]-/$10^{9}$
+-[2904]-/
+-[2905]-</td><td>1,000,000,000</td><td>Giga</td></tr><tr><td>
+-[2906]-
+-[2907]-/$10^{-12}$
+-[2908]-/
+-[2909]-</td><td>0.000000000001</td><td>pico</td><td>
+-[2910]-
+-[2911]-/$10^{12}$
+-[2912]-/
+-[2913]-</td><td>1,000,000,000,000</td><td>Tera</td></tr><tr><td>
+-[2914]-
+-[2915]-/$10^{-15}$
+-[2916]-/
+-[2917]-</td><td>0.000000000000001</td><td>femto</td><td>
+-[2918]-
+-[2919]-/$10^{15}$
+-[2920]-/
+-[2921]-</td><td>1,000,000,000,000,000</td><td>Peta</td></tr><tr><td>
+-[2922]-
+-[2923]-/$10^{-18}$
+-[2924]-/
+-[2925]-</td><td>0.000000000000000001</td><td>atto</td><td>
+-[2926]-
+-[2927]-/$10^{18}$
+-[2928]-/
+-[2929]-</td><td>1,000,000,000,000,000,000</td><td>Exa</td></tr><tr><td>
+-[2930]-
+-[2931]-/$10^{-21}$
+-[2932]-/
+-[2933]-</td><td>0.0000000000000000000001</td><td>zepto</td><td>
+-[2934]-
+-[2935]-/$10^{21}$
+-[2936]-/
+-[2937]-</td><td>1,000,000,000,000,000,000,000</td><td>Zetta</td></tr><tr><td>
+-[2938]-
+-[2939]-/$10^{-24}$
+-[2940]-/
+-[2941]-</td><td>0.000000000000000000000001</td><td>yocto</td><td>
+-[2942]-
+-[2943]-/$10^{24}$
+-[2944]-/
+-[2945]-</td><td>1,000,000,000,000,000,000,000,000</td><td>Yotta</td></tr></table>
+-[2946]-
+-[2947]-Figure 1-38. The principal metric prefixes.
+-[2948]-
+-[2949]-It is also worth pointing out that for measuring memory, disk, file, and database sizes, in common industry practice, the units have slightly different meanings. There, kilo means
+-[2950]-
+-[2951]-/$2^{10}$
+-[2952]-/
+-[2953]-(1024) rather than
+-[2954]-
+-[2955]-/$10^{3}$
+-[2956]-/
+-[2957]-(1000) because memories are always a power of two. Thus, a 1-KB memory contains 1024 bytes, not 1000 bytes. Note also the capital “B” in that usage to mean “bytes” (units of eight bits), instead of a lowercase “b” that means “bits.” Similarly, a 1-MB memory contains
+-[2958]-
+-[2959]-/$2^{20}$
+-[2960]-/
+-[2961]-(1,048,576) bytes, a 1-GB memory contains
+-[2962]-
+-[2963]-/$2^{30}$
+-[2964]-/
+-[2965]-(1,073,741,824) bytes, and a 1-TB database contains
+-[2966]-
+-[2967]-/$2^{40}$
+-[2968]-/
+-[2969]-(1,099,511,627,776) bytes. However, a 1-kbps communication line transmits 1000 bits per second and a 10-Mbps LAN runs at 10,000,000 bits/sec because these speeds are not powers of two. Unfortunately, many people
+-[2970]-
+-[2971]-tend to mix up these two systems, especially for disk sizes. To avoid ambiguity, in this book, we will use the symbols KB, MB, GB, and TB for
+-[2972]-
+-[2973]-/$2^{10}$
+-[2974]-/
+-[2975]-,
+-[2976]-
+-[2977]-/$2^{20}$
+-[2978]-/
+-[2979]-,
+-[2980]-
+-[2981]-/$2^{30}$
+-[2982]-/
+-[2983]-, and
+-[2984]-
+-[2985]-/$2^{40}$
+-[2986]-/
+-[2987]-bytes, respectively, and the symbols kbps, Mbps, Gbps, and Tbps for
+-[2988]-
+-[2989]-/$10^{3}$
+-[2990]-/
+-[2991]-,
+-[2992]-
+-[2993]-/$10^{6}$
+-[2994]-/
+-[2995]-,
+-[2996]-
+-[2997]-/$10^{9}$
+-[2998]-/
+-[2999]-, and
+-[3000]-
+-[3001]-/$10^{12}$
+-[3002]-/
+-[3003]-bits/sec, respectively.
+-[3004]-
+-[3005]-# 1.10 OUTLINE OF THE REST OF THE BOOK
+-[3006]-
+-[3007]-This book discusses both the principles and practice of computer networking. Most chapters start with a discussion of the relevant principles, followed by a number of examples that illustrate these principles. These examples are usually taken from the Internet and wireless networks such as the mobile phone network since these are both important and very different. Other examples will be given where relevant.
+-[3008]-
+-[3009]-The book is structured according to the hybrid model of Fig. 1-36. Starting with Chapyer 2, we begin working our way up the protocol hierarchy beginning at the bottom. We provide some background in the field of data communication that covers both wired and wireless transmission systems. This material is concerned with how to deliver information over physical channels, although we cover only the architectural rather than the hardware aspects. Several examples of the physical layer, such as the public switched telephone network, the mobile telephone network, and the cable television network are also discussed.
+-[3010]-
+-[3011]-Chapters 3 and 4 discuss the data link layer in two parts. Chapter 3 looks at the problem of how to send packets across a link, including error detection and correction. We look at DSL (used for broadband Internet access over phone lines) as a real-world example of a data link protocol.
+-[3012]-
+-[3013]-In Chapter 4, we examine the medium access sublayer. This is the part of the data link layer that deals with how to share a channel between multiple computers. The examples we look at include wireless, such as 802.11 and wired LANs such as Ethernet. Link layer switches that connect LANs, such as switched Ethernet, are also discussed here.
+-[3014]-
+-[3015]-Chapter 5 deals with the network layer, especially routing. Many routing algorithms, both static and dynamic, are covered. Even with good routing algorithms, though, if more traffic is offered than the network can handle, some packets will be delayed or discarded. We discuss this issue from how to prevent congestion to how to guarantee a certain quality of service. Connecting heterogeneous networks to form internetworks also leads to numerous problems that are discussed here. The network layer in the Internet is given extensive coverage.
+-[3016]-
+-[3017]-Chapter 6 deals with the transport layer. Much of the emphasis is on connection-oriented protocols and reliability, since many applications need these. Both Internet transport protocols, UDP and TCP, are covered in detail, as are their performance issues, especially that of TCP, one of the Internet's key protocols.
+-[3018]-
+-[3019]-Chapter 7 deals with the application layer, its protocols, and its applications. The first topic is DNS, which is the Internet's telephone book. Next comes email, including a discussion of its protocols. Then we move on to the Web, with detailed discussions of static and dynamic content, and what happens on the client and server sides. We follow this with a look at networked multimedia, including streaming audio and video. Finally, we discuss content-delivery networks, including peer-to-peer technology.
+-[3020]-
+-[3021]-Chapter 8 is about network security. This topic has aspects that relate to all layers, so it is easiest to treat it after all the layers have been thoroughly explained. The chapter starts with an introduction to cryptography. Later, it shows how cryptography can be used to secure communication, email, and the Web. The chapter ends with a discussion of some areas in which security collides with privacy, freedom of speech, censorship, and other social issues.
+-[3022]-
+-[3023]-Chapter 9 contains an annotated list of suggested readings arranged by chapter. It is intended to help those readers who would like to pursue their study of networking further. The chapter also has an alphabetical bibliography of all the references cited in this book.
+-[3024]-
+-[3025]-The authors' Web sites:
+-[3026]-
+-[3027]-https://www.pearsonhighered.com/tanenbaum (https://www.pearsonhighered.com/tanenbau
+-[3028]-
+-[3029]-https://computernetworksbook.com
+-[3030]-
+-[3031]-have additional information that may be of interest.
+-[3032]-
+-[3033]-# 1.11 SUMMARY
+-[3034]-
+-[3035]-Computer networks have many uses, both for companies and for individuals, in the home and while on the move. Companies use networks of computers to share corporate information, typically using the client-server model with employee desktops acting as clients accessing powerful servers in the machine room. For individuals, networks offer access to a variety of information and entertainment resources, as well as a way to buy and sell products and services. Individuals often access the Internet via their phone or cable providers at home, though increasingly wireless access is used for laptops and phones. Technology advances are enabling new kinds of mobile applications and networks with computers embedded in appliances and other consumer devices. The same advances raise social issues such as privacy concerns.
+-[3036]-
+-[3037]-Roughly speaking, networks can be divided into LANs, MANs, WANs, and internetworks. LANs typically cover a building and operate at high speeds. MANs usually cover a city. An example is the cable television system, which is now used by many people to access the Internet. WANs may cover a country or a continent. Some of the technologies used to build these networks are point-to-point (e.g., a cable) while others are broadcast (e.g., wireless). Networks can be interconnected with routers to form internetworks, of which the Internet is the largest and most
+-[3038]-
+-[3039]-important example. Wireless networks, for example, 802.11 LANs and 4G mobile telephony, are also becoming extremely popular.
+-[3040]-
+-[3041]-Network software is built around protocols, which are rules by which processes communicate. Most networks support protocol hierarchies, with each layer providing services to the layer above it and insulating them from the details of the protocols used in the lower layers. Protocol stacks are typically based either on the OSI model or on the TCP/IP model. Both have link, network, transport, and application layers, but they differ on the other layers. Design issues include reliability, resource allocation, growth, security, and more. Much of this book deals with protocols and their design.
+-[3042]-
+-[3043]-Networks provide various services to their users. These services can range from connectionless best-efforts packet delivery to connection-oriented guaranteed delivery. In some networks, connectionless service is provided in one layer and connection-oriented service is provided in the layer above it.
+-[3044]-
+-[3045]-Well-known networks include the Internet, the mobile telephone network, and 802.11 LANs. The Internet evolved from the ARPANET, to which other networks were added to form an internetwork. The present-day Internet is actually a collection of many thousands of networks that use the TCP/IP protocol stack. The mobile telephone network provides wireless and mobile access to the Internet at speeds of multiple Mbps, and, of course, carries voice calls as well. Wireless LANs based on the IEEE 802.11 standard are deployed in many homes, hotels, airports, and restaurants, and can provide connectivity at rates of 1 Gbps or more. Wireless networks are also seeing an element of convergence, as evident in proposals such as LTE-U, which would allow cellular network protocols to operate in the unlicensed spectrum alongside 802.11.
+-[3046]-
+-[3047]-Enabling multiple computers to talk to each other requires a large amount of standardization, both in the hardware and software. Organizations such as ITU-T, ISO, IEEE, and IAB manage different parts of the standardization process.
+-[3048]-
+-[3049]-# PROBLEMS
+-[3050]-
+-[3051]-1. Imagine that you have trained your St. Bernard, Bernie, to carry a box of three 8-mm tapes instead of a flask of brandy. (When your disk fills up, you consider that an emergency.) These tapes each contain 10 gigabytes. The dog can travel to your side, wherever you may be, at 18 km/hour. For what range of distances does Bernie have a higher data rate than a transmission line whose data rate (excluding overhead) is 150 Mbps? How does your answer change if (i) Bernie's speed is doubled; (ii) each tape capacity is doubled; (iii) the data rate of the transmission line is doubled.   
+-[3052]-2. An alternative to a LAN is simply a big timesharing system with terminals for all users. Give two advantages of a client-server system using a LAN.   
+-[3053]-3. The performance of a client-server system is strongly influenced by two major network characteristics: the bandwidth of the network (i.e., how many bits/sec it can transport) and the latency (i.e., how many seconds it takes for the first bit to get from the client to
+-[3054]-
+-[3055]-the server). Give an example of a network that exhibits high bandwidth but also high latency. Then give an example of one that has both low bandwidth and low latency.
+-[3056]-
+-[3057]-4. Besides bandwidth and latency, what other parameter is needed to give a good characterization of the quality of service offered by a network used for (i) digitized voice traffic? (ii) video traffic? (iii) financial transaction traffic?   
+-[3058]-5. A factor in the delay of a store-and-forward packet-switching system is how long it takes to store and forward a packet through a switch. If switching time is
+-[3059]-
+-[3060]-/$20 \mu sec$
+-[3061]-/
+-[3062]-, is this likely to be a major factor in the response of a client-server system where the client is in New York and the server is in California? Assume the propagation speed in copper and fiber to be 2/3 the speed of light in vacuum.   
+-[3063]-6. A client-server system uses a satellite network, with the satellite at a height of 40,000 km. What is the best-case delay in response to a request?   
+-[3064]-7. Now that almost everyone has a home computer or mobile device connected to a computer network, instant public referendums on important pending legislation will become possible. Ultimately, existing legislatures could be eliminated, to let the will of the people be expressed directly. The positive aspects of such a direct democracy are fairly obvious; discuss some of the negative aspects.   
+-[3065]-8. Five routers are to be connected in a point-to-point subnet. Between each pair of routers, the designers may put a high-speed line, a medium-speed line, a low-speed line, or no line. If it takes 50 ms of computer time to generate and inspect each topology, how long will it take to inspect all of them?   
+-[3066]-9. A group of
+-[3067]-
+-[3068]-/$2^{n} - 1$
+-[3069]-/
+-[3070]-routers are interconnected in a centralized binary tree, with a router at each tree node. Router i communicates with router j by sending a message to the root of the tree. The root then sends the message back down to j. Derive an approximate expression for the mean number of hops per message for large n, assuming that all router pairs are equally likely.   
+-[3071]-10. A disadvantage of a broadcast subnet is the capacity wasted when multiple hosts attempt to access the channel at the same time. As a simplistic example, suppose that time is divided into discrete slots, with each of the
+-[3072]-
+-[3073]-/$n$
+-[3074]-/
+-[3075]-hosts attempting to use the channel with probability
+-[3076]-
+-[3077]-/$p$
+-[3078]-/
+-[3079]-during each slot. What fraction of the slots will be wasted due to collisions?   
+-[3080]-11. What are two reasons for using layered protocols? What is one possible disadvantage of using layered protocols?   
+-[3081]-12. Match the layers—Link, Network, and Transport—with the guarantees that each layer could provide to higher layers.
+-[3082]-
+-[3083]-<table><tr><td>Guarantee</td><td>Layer</td></tr><tr><td>Best effort delivery</td><td>Network</td></tr><tr><td>Reliable Delivery</td><td>Transport</td></tr><tr><td>In-order Delivery</td><td>Transport</td></tr><tr><td>Byte-stream abstraction</td><td>Transport</td></tr><tr><td>Point-to-point link abstraction</td><td>Data link</td></tr></table>
+-[3084]-
+-[3085]-13. Suppose that two network endpoints have a round-trip time of 100 milliseconds, and that the sender transmits five packets every round trip. What will be the sender's transmission rate for this round-trip time, assuming 1500-byte packets? Give your answer in bytes per second   
+-[3086]-14. The president of the Specialty Paint Corp. gets the idea to work with a local beer brewer to produce an invisible beer can (as an anti-litter measure). The president tells her legal department to look into it, and they in turn ask engineering for help. As a result, the chief engineer calls his counterpart at the brewery to discuss the technical aspects of the project. The engineers then report back to their respective legal departments, which then confer by telephone to arrange the legal aspects. Finally, the two corporate presidents discuss the financial side of the deal. What principle of a multilayer protocol in the sense of the OSI model does this communication mechanism violate?   
+-[3087]-15. What is the principal difference between connectionless communication and connection-oriented communication? Give one example of a protocol that uses (i) connectionless communication; (ii) connection-oriented communication.   
+-[3088]-16. Two networks each provide reliable connection-oriented service. One of them offers a reliable byte stream and the other offers a reliable message stream. Are these identical? If so, why is the distinction made? If not, give an example of how they differ.   
+-[3089]-17. What does “negotiation” mean when discussing network protocols? Give an example.   
+-[3090]-18. In Fig. 1-31, a service is shown. Are any other services implicit in this figure? If so, where? If not, why not?   
+-[3091]-19. In some networks, the data link layer handles transmission errors by requesting that damaged frames be retransmitted. If the probability of a frame's being damaged is
+-[3092]-
+-[3093]-/$p$
+-[3094]-/
+-[3095]-, what is the mean number of transmissions required to send a frame? Assume that acknowledgements are never lost.   
+-[3096]-20. Which of the OSI layers and TCP/IP layers handles each of the following:
+-[3097]-
+-[3098]-(a) Dividing the transmitted bit stream into frames.
+-[3099]-
+-[3100]-(b) Determining which route through the subnet to use.
+-[3101]-
+-[3102]-21. If the unit exchanged at the data link level is called a frame and the unit exchanged at the network level is called a packet, do frames encapsulate packets or do packets encapsulate frames? Explain your answer.
+-[3103]-
+-[3104]-22. A system has an
+-[3105]-
+-[3106]-/$n$
+-[3107]-/
+-[3108]--layer protocol hierarchy. Applications generate messages of length
+-[3109]-
+-[3110]-/$M$
+-[3111]-/
+-[3112]-bytes. At each of the layers, an
+-[3113]-
+-[3114]-/$h$
+-[3115]-/
+-[3116]--byte header is added. What fraction of the network bandwidth is filled with headers?
+-[3117]-
+-[3118]-23. List two ways in which the OSI reference model and the TCP/IP reference model are the same. Now list two ways in which they differ.
+-[3119]-
+-[3120]-24. What is the main difference between TCP and UDP?
+-[3121]-
+-[3122]-25. The subnet of Fig. 1-12(b) was designed to withstand a nuclear war. How many bombs would it take to partition the nodes into two disconnected sets? Assume that any bomb wipes out a node and all of the links connected to it.
+-[3123]-
+-[3124]-26. The Internet is roughly doubling in size every 18 months. Although no one really knows for sure, one estimate put the number of hosts on it a 1 billion in 2018. Use these data to compute the expected number of Internet hosts in the year 2027. Do you believe this? Explain why or why not.   
+-[3125]-27. When a file is transferred between two computers, two acknowledgement strategies are possible. In the first one, the file is chopped up into packets, which are individually acknowledged by the receiver, but the file transfer as a whole is not acknowledged. In the second one, the packets are not acknowledged individually, but the entire file is acknowledged when it arrives. Discuss these two approaches.   
+-[3126]-28. Mobile phone network operators need to know where their subscribers' mobile phones (hence their users) are located. Explain why this is bad for users. Now give reasons why this is good for users.   
+-[3127]-29. How long was a bit in the original 802.3 standard in meters? Use a transmission speed of 10 Mbps and assume the propagation speed of the signal in coax is
+-[3128]-
+-[3129]-/$2/3$
+-[3130]-/
+-[3131]-the speed of light in vacuum.   
+-[3132]-30. An image is
+-[3133]-
+-[3134]-/$1600 \times 1200$
+-[3135]-/
+-[3136]-pixels with 3 bytes/pixel. Assume the image is uncompressed. How long does it take to transmit it over a 56-kbps modem channel? Over a 1-Mbps cable modem? Over a 10-Mbps Ethernet? Over 100-Mbps Ethernet? Over gigabit Ethernet?   
+-[3137]-31. Ethernet and wireless networks have some similarities and some differences. One property of Ethernet is that only one frame at a time can be transmitted on an Ethernet. Does 802.11 share this property with Ethernet? Discuss your answer.   
+-[3138]-32. Wireless networks are easy to install, which makes them inexpensive since installation costs usually far overshadow equipment costs. Nevertheless, they also have some disadvantages. Name two of them.   
+-[3139]-33. List two advantages and two disadvantages of having international standards for network protocols.   
+-[3140]-34. When a system has a permanent part and a removable part (such as a CD-ROM drive and the CD-ROM), it is important that the system be standardized, so that different companies can make both the permanent and removable parts and everything still works together. Give three examples outside the computer industry where such international standards exist. Now give three areas outside the computer industry where they do not exist.   
+-[3141]-35. Suppose the algorithms used to implement the operations at layer
+-[3142]-
+-[3143]-/$k$
+-[3144]-/
+-[3145]-is changed. How does this impact operations at layers
+-[3146]-
+-[3147]-/$k - 1$
+-[3148]-/
+-[3149]-and
+-[3150]-
+-[3151]-/$k + 1$
+-[3152]-/
+-[3153]-?   
+-[3154]-36. Suppose there is a change in the service (set of operations) provided by layer k. How does this impact services at layers k-1 and
+-[3155]-
+-[3156]-/$\mathrm{k + 1}$
+-[3157]-/
+-[3158]-?   
+-[3159]-37. Match each of the protocols visible in Fig. 1-0 with the correct layer in Fig. 1-36. Explain your answers.   
+-[3160]-38. Provide a list of reasons for why the response time of a client may be larger than the best-case delay.
+-[3161]-
+-[3162]-39. Find out what networks are used at your school or place of work. Describe the network types, topologies, and switching methods used there.   
+-[3163]-40. The ping program allows you to send a test packet to a given location and see how long it takes to get there and back. Try using ping to see how long it takes to get from your location to several known locations. From these data, plot the one-way transit time over the Internet as a function of distance. It is best to use universities since the location of their servers is known very accurately. For example, berkeley.edu is in Berkeley, California; mit.edu is in Cambridge, Massachusetts; vu.nl is in Amsterdam; The Netherlands; www.usyd.edu.au is in Sydney, Australia; and www.uct.ac.za is in Cape Town, South Africa.   
+-[3164]-41. Go to IETF's Web site, www.ietf.org, to see what they are doing. Pick a project you like and write a half-page report on the problem and the proposed solution.   
+-[3165]-42. Standardization is very important in the network world. ITU and ISO are the main official standardization organizations. Go to their respective Web sites, www.itu.org and www.iso.org, and learn about their standardization work. Write a short report about the kinds of things they have standardized.   
+-[3166]-43. The Internet has a large number of networks. Their arrangement determines the topology of the Internet. A considerable amount of information about the Internet topology is available on line. Use a search engine to find out more about the Internet topology and write a short report summarizing your findings.   
+-[3167]-44. Search the Internet to find out some of the important peering points used for routing packets in the Internet at present.   
+-[3168]-45. Write a program that implements message flow from the top layer to the bottom layer of the 7-layer protocol model. Your program should include a separate protocol function for each layer. Protocol headers are sequence up to 64 characters. Each protocol function has two parameters: a message passed from the higher layer protocol (a char buffer) and the size of the message. This function attaches its header in front of the message, prints the new message on the standard output, and then invokes the protocol function of the lower-layer protocol. Program input is an application message.
+-[3169]-
+-[3170]-This page is intentionally left blank
+-[3171]-
+-[3172]-# 2
+-[3173]-
+-[3174]-# THE PHYSICAL LAYER
+-[3175]-
+-[3176]-In this chapter, we look at the lowest layer in our reference model, the physical layer. It defines the electrical, timing, and other interfaces by which bits are sent as signals over channels. The physical layer is the foundation on which the network is built. The properties of different kinds of physical channels determine the performance (e.g., throughput, latency, and error rate) so it is a good place to start our journey into network-land.
+-[3177]-
+-[3178]-We will begin by introducing three kinds of transmission media: guided or wired (e.g., copper, coaxial cable, fiber optics), wireless (terrestrial radio), and satellite. Each of these technologies has different properties that affect the design and performance of the networks that use them. This material provides background information on the key transmission technologies used in modern networks.
+-[3179]-
+-[3180]-We then cover a theoretical analysis of data transmission, only to discover that Mother (Parent?) Nature puts some limits on what can be sent over a communications channel (i.e., a physical transmission medium used to send bits). Next comes digital modulation, which is all about how analog signals are converted into digital bits and back. After that we will look at multiplexing schemes, exploring how multiple conversations can be put on the same transmission medium at the same time without interfering with one another.
+-[3181]-
+-[3182]-Finally, we will look at three examples of communication systems used in practice for wide area computer networks: the (fixed) telephone system, the mobile phone system, and the cable television system. Each of these is important in practice, so we will devote a fair amount of space to each one.
+-[3183]-
+-[3184]-# 2.1 GUIDED TRANSMISSION MEDIA
+-[3185]-
+-[3186]-The purpose of the physical layer is to transport bits from one machine to another. Various physical media can be used for the actual transmission. Transmission media that rely on a physical cable or wire are often called guided transmission media because the signal transmissions are guided along a path with a physical cable or wire. The most common guided transmission media are copper cable (in the form of coaxial cable or twisted pair) and fiber optics. Each type of guided transmission media has its own set of trade-offs in terms of frequency, bandwidth, delay, cost, and ease of installation and maintenance. Bandwidth is a measure of the carrying capacity of a medium. It is measured in Hz (or MHz or GHz). It is named in honor of the German physicist Heinrich Hertz. We will discuss this in detail later in this chapter.
+-[3187]-
+-[3188]-# 2.1.1 Persistent Storage
+-[3189]-
+-[3190]-One of the most common ways to transport data from one device to another is to write them onto persistent storage, such as magnetic or solid-state storage (e.g., recordable DVDs), physically transport the tape or disks to the destination machine, and read them back in again. Although this method is not as sophisticated as using a geosynchronous communication satellite, it is often more cost effective, especially for applications where a high data rate or cost per bit transported is the key factor.
+-[3191]-
+-[3192]-A simple calculation will make this point clear. An industry-standard Ultrium tape can hold 30 terabytes. A box
+-[3193]-
+-[3194]-/$60 \times 60 \times 60$
+-[3195]-/
+-[3196]-cm can hold about 1000 of these tapes, for a total capacity of 800 terabytes, or 6400 terabits (6.4 petabits). A box of tapes can be delivered anywhere in the United States in 24 hours by Federal Express and other companies. The effective bandwidth of this transmission is 6400 terabits/86,400 sec, or a bit over 70 Gbps. If the destination is only an hour away by road, the bandwidth is increased to over 1700 Gbps. No computer network can even approach this. Of course, networks are getting faster, but tape densities are increasing, too.
+-[3197]-
+-[3198]-If we now look at cost, we get a similar picture. The cost of an Ultrium tape is around \
+-[3199]-
+-[3200]-/$40 when bought in bulk. A tape can be reused at least 10 times, so the tape cost is maybe \$
+-[3201]-/
+-[3202]-4000 per box per usage. Add to this another \
+-[3203]-
+-[3204]-/$1000 for shipping (probably much less), and we have a cost of roughly \$
+-[3205]-/
+-[3206]-5000 to ship 800 TB. This amounts to shipping a gigabyte for a little over half a cent. No network can beat that. The moral of the story is:
+-[3207]-
+-[3208]-Never underestimate the bandwidth of a station wagon full of tapes hurtling down the highway.
+-[3209]-
+-[3210]-For moving very large amounts of data, this is often the best solution. Amazon has what it calls the “Snowmobile,” which is a large truck filled with thousands of
+-[3211]-
+-[3212]-hard disks, all connected to a high-speed network inside the truck. The total capacity of the truck is 100 PB (100,000 TB or 100 million GB). When a company has a huge amount of data to move, it can have the truck come to its premises and plug into the company's fiber-optic network, then suck out all the data into the truck. Once that it is done, the truck drives to another location and disgorges all the data. For example, a company wishing to replace its own massive datacenter with the Amazon cloud might be interested in this service. For very large volumes of data, no other method of data transport can even approach this.
+-[3213]-
+-[3214]-# 2.1.2 Twisted Pairs
+-[3215]-
+-[3216]-Although the bandwidth characteristics of persistent storage are excellent, the delay characteristics are poor: Transmission time is measured in hours or days, not milliseconds. Many applications, including the Web, video conferencing, and online gaming, rely on transmitting data with low delay. One of the oldest and still most common transmission media is twisted pair. A twisted pair consists of two insulated copper wires, typically about 1 mm thick. The wires are twisted together in a helical form, similar to a DNA molecule. Two parallel wires constitute a fine antenna; when the wires are twisted, the waves from different twists cancel out, so the wire radiates less effectively. A signal is usually carried as the difference in voltage between the two wires in the pair. Transmitting the signal as the difference between the two voltage levels, as opposed to an absolute voltage, provides better immunity to external noise because the noise tends to affect the voltage traveling through both wires in the same way, leaving the differential relatively unchanged.
+-[3217]-
+-[3218]-The most common application of the twisted pair is the telephone system. Nearly all telephones are connected to the telephone company (telco) office by a twisted pair. Both telephone calls and ADSL Internet access run over these lines. Twisted pairs can run several kilometers without amplification, but for longer distances the signal becomes too attenuated and repeaters are needed. When many twisted pairs run in parallel for a substantial distance, such as all the wires coming from an apartment building to the telephone company office, they are bundled together and encased in a protective sheath. The pairs in these bundles would interfere with one another if it were not for the twisting. In parts of the world where telephone lines run on poles above ground, it is common to see bundles several centimeters in diameter.
+-[3219]-
+-[3220]-Twisted pairs can be used for transmitting either analog or digital information. The bandwidth depends on the thickness of the wire and the distance traveled, but hundreds of megabits/sec can be achieved for a few kilometers, in many cases, and more when various tricks are used. Due to their adequate performance, widespread availability, and low cost, twisted pairs are widely used and are likely to remain so for years to come.
+-[3221]-
+-[3222]-Twisted-pair cabling comes in several varieties. One common variety of twisted-pair cables now deployed in many buildings is called Category 5e cabling, or
+-[3223]-
+-[3224]-“Cat 5e.” A Category 5e twisted pair consists of two insulated wires gently twisted together. Four such pairs are typically grouped in a plastic sheath to protect the wires and keep them together. This arrangement is shown in Fig. 2-1.
+-[3225]-
+-[3226]-Twisted pair
+-[3227]-
+-[3228]-![](images/659ed4ac51c8b990030bbc148435c34f8fc4bbee8e09a1839cea453b5e9ee6aa.jpg)
+-[3229]-
+-[3230]-<details>
+-[3231]-<summary>natural_image</summary>
+-[3232]-
+-[3233]-Simple wavy line drawing without any text, numbers, or symbols
+-[3234]-</details>
+-[3235]-
+-[3236]-Figure 2-1. Category 5e UTP cable with four twisted pairs. These cables can be used for local area networks.
+-[3237]-
+-[3238]-Different LAN standards may use the twisted pairs differently. For example, 100-Mbps Ethernet uses two (out of the four) pairs, one pair for each direction. To reach higher speeds, 1-Gbps Ethernet uses all four pairs in both directions simultaneously, which requires the receiver to factor out the signal that is transmitted.
+-[3239]-
+-[3240]-Some general terminology is now in order. Links that can be used in both directions at the same time, like a two-lane road, are called full-duplex links. In contrast, links that can be used in either direction, but only one way at a time, like a single-track railroad line, are called half-duplex links. A third category consists of links that allow traffic in only one direction, like a one-way street. They are called simplex links.
+-[3241]-
+-[3242]-Returning to twisted pair, Cat 5 replaced earlier Category 3 cables with a similar cable that uses the same connector, but has more twists per meter. More twists result in less crosstalk and a better-quality signal over longer distances, making the cables more suitable for high-speed computer communication, especially 100-Mbps and 1-Gbps Ethernet LANs.
+-[3243]-
+-[3244]-New wiring is more likely to be Category 6 or even Category 7. These categories have more stringent specifications to handle signals with greater bandwidths. Some cables in Category 6 and above can support the 10-Gbps links that are now commonly deployed in many networks, such as in new office buildings. Category 8 wiring runs at higher speeds than the lower categories, but operates only at short distances of around 30 meters and is thus only suitable in data centers. The Category 8 standard has two options: Class I, which is compatible with Category 6A; and Class II, which is compatible with Category 7A.
+-[3245]-
+-[3246]-Through Category 6, these wiring types are referred to as UTP (Unshielded Twisted Pair) as they consist simply of wires and insulators. In contrast to these, Category 7 cables have shielding on the individual twisted pairs, as well as around the entire cable (but inside the plastic protective sheath). Shielding reduces the susceptibility to external interference and crosstalk with other nearby cables to meet demanding performance specifications. The cables are reminiscent of the
+-[3247]-
+-[3248]-high-quality, but bulky and expensive shielded twisted pair cables that IBM introduced in the early 1980s. However, these did not prove popular outside of IBM installations. Evidently, it is time to try again.
+-[3249]-
+-[3250]-# 2.1.3 Coaxial Cable
+-[3251]-
+-[3252]-Another common transmission medium is the coaxial cable (known to its many friends as just “coax” and pronounced “co-ax”). It has better shielding and greater bandwidth than unshielded twisted pairs, so it can span longer distances at higher speeds. Two kinds of coaxial cable are widely used. One kind, 50-ohm cable, is commonly used when it is intended for digital transmission from the start. The other kind, 75-ohm cable, is commonly used for analog transmission and cable television. This distinction is based on historical, rather than technical, factors (e.g., early dipole antennas had an impedance of 300 ohms, and it was easy to use existing 4:1 impedance-matching transformers). Starting in the mid-1990s, cable TV operators began to provide Internet access over cable, which has made 75-ohm cable more important for data communication.
+-[3253]-
+-[3254]-A coaxial cable consists of a stiff copper wire as the core, surrounded by an insulating material. The insulator is encased by a cylindrical conductor, often as a closely woven braided mesh. The outer conductor is covered in a protective plastic sheath. A cutaway view of a coaxial cable is shown in Fig. 2-2.
+-[3255]-
+-[3256]-![](images/941df23ccaa86a344f04f3db4f91b37b5c58040271e317f30eae168f20a2c8c9.jpg)
+-[3257]-
+-[3258]-<details>
+-[3259]-<summary>text_image</summary>
+-[3260]-
+-[3261]-Copper
+-[3262]-core
+-[3263]-Insulating
+-[3264]-material
+-[3265]-Braided
+-[3266]-outer
+-[3267]-conductor
+-[3268]-Protective
+-[3269]-plastic
+-[3270]-covering
+-[3271]-</details>
+-[3272]-
+-[3273]-Figure 2-2. A coaxial cable.
+-[3274]-
+-[3275]-The construction and shielding of the coaxial cable give it a good combination of high bandwidth and excellent noise immunity (e.g., from garage door openers, microwave ovens, and more). The bandwidth possible depends on the cable quality and length. Coaxial cable has extremely wide bandwidth; modern cables have a bandwidth of up to 6 GHz, thus allowing many conversations to be simultaneously transmitted over a single coaxial cable (a single television program might occupy approximately 3.5 MHz). Coaxial cables were once widely used within the telephone system for long-distance lines but have now largely been replaced by fiber optics on long-haul routes. Coax is still widely used for cable television and metropolitan area networks and is also used for delivering high-speed Internet connectivity to homes in many parts of the world.
+-[3276]-
+-[3277]-# 2.1.4 Power Lines
+-[3278]-
+-[3279]-The telephone and cable television networks are not the only sources of wiring that can be reused for data communication. There is a yet more common kind of wiring: electrical power lines. Power lines deliver electrical power to houses, and electrical wiring within houses distributes the power to electrical outlets.
+-[3280]-
+-[3281]-The use of power lines for data communication is an old idea. Power lines have been used by electricity companies for low-rate communication such as remote metering for many years, as well in the home to control devices (e.g., the X10 standard). In recent years there has been renewed interest in high-rate communication over these lines, both inside the home as a LAN and outside the home for broadband Internet access. We will concentrate on the most common scenario: using electrical wires inside the home.
+-[3282]-
+-[3283]-The convenience of using power lines for networking should be clear. Simply plug a TV and a receiver into the wall, which you must do anyway because they need power, and they can send and receive movies over the electrical wiring. This configuration is shown in Fig. 2-3. There is no other plug or radio. The data signal is superimposed on the low-frequency power signal (on the active or “hot” wire) as both signals use the wiring at the same time.
+-[3284]-
+-[3285]-![](images/7c4101374eb2bb25052abe28803cef132013a07de23484cbb73f23493d12bb66.jpg)
+-[3286]-
+-[3287]-<details>
+-[3288]-<summary>flowchart</summary>
+-[3289]-
+-[3290]-```mermaid
+-[3291]-graph LR
+-[3292]-    A["Electric cable"] --> B["Data signal"]
+-[3293]-    B --> C["Power signal"]
+-[3294]-    C --> D["TV screen"]
+-[3295]-```
+-[3296]-</details>
+-[3297]-
+-[3298]-Figure 2-3. A network that uses household electrical wiring.
+-[3299]-
+-[3300]-The difficulty with using household electrical wiring for a network is that it was designed to distribute power signals. This task is quite distinct from distributing data signals, at which household wiring does a horrible job. Electrical signals are sent at 50–60 Hz and the wiring attenuates the much higher frequency (MHz) signals needed for high-rate data communication. The electrical properties of the wiring vary from one house to the next and change as appliances are turned on and off, which causes data signals to bounce around the wiring. Transient currents when appliances switch on and off create electrical noise over a wide range of frequencies. And without the careful twisting of twisted pairs, electrical wiring acts as a fine antenna, picking up external signals and radiating signals of its own. This behavior means that to meet regulatory requirements, the data signal must avoid licensed frequencies such as the amateur radio bands.
+-[3301]-
+-[3302]-Despite these difficulties, it is practical to send at least 500 Mbps short distances over typical household electrical wiring by using communication schemes that resist impaired frequencies and bursts of errors. Many products use proprietary standards for power-line networking, but standards are being developed.
+-[3303]-
+-[3304]-# 2.1.5 Fiber Optics
+-[3305]-
+-[3306]-More than a few people in the computer industry take enormous pride in how fast computer technology is improving as it follows Moore's law, which predicts a doubling of the number of transistors per chip roughly every 2 years (Kuszyk and Hammoudeh, 2018). The original (1981) IBM PC ran at a clock speed of 4.77 MHz. Forty years later, PCs could run a four-core CPU at 3 GHz. This increase is of a factor of around 2500. Impressive.
+-[3307]-
+-[3308]-In the same period, wide area communication links went from 45 Mbps (a T3 line in the telephone system) to 100 Gbps (a modern long-distance line). This gain is similarly impressive, more than a factor of 2000, while at the same time the error rate went from
+-[3309]-
+-[3310]-/$10^{-5}$
+-[3311]-/
+-[3312]-per bit to almost zero. In the past decade, single CPUs have approached physical limits, which is why the number of CPU cores per chip is being increased. In contrast, the achievable bandwidth with fiber technology is in excess of 50,000 Gbps (50 Tbps) and we are nowhere near reaching these limits. The current practical limit of around 100 Gbps is simply due to our inability to convert between electrical and optical signals any faster. To build higher-capacity links, many channels are simply carried in parallel over a single fiber.
+-[3313]-
+-[3314]-In this section, we will study fiber optics to learn how that transmission technology works. In the ongoing race between computing and communication, communication may yet win because of fiber-optic networks. The implication of this would be essentially infinite bandwidth and a new conventional wisdom that computers are hopelessly slow so that networks should try to avoid computation at all costs, no matter how much bandwidth that wastes. This change will take a while to sink in to a generation of computer scientists and engineers taught to think in terms of the low transmission limits imposed by copper wires.
+-[3315]-
+-[3316]-Of course, this scenario does not tell the whole story because it does not include cost. The cost to install fiber over the last mile to reach consumers and bypass the low bandwidth of wires and limited availability of spectrum is tremendous. It also costs more energy to move bits than to compute. We may always have islands of inequities where either computation or communication is essentially free. For example, at the edge of the Internet we apply computation and storage to the problem of compressing and caching content, all to make better use of Internet access links. Within the Internet, we may do the reverse, with companies such as Google moving huge amounts of data across the network to where it is cheaper to perform storage or computation.
+-[3317]-
+-[3318]-Fiber optics are used for long-haul transmission in network backbones, high-speed LANs (although so far, copper has often managed to catch up eventually),
+-[3319]-
+-[3320]-and high-speed Internet access such as fiber to the home. An optical transmission system has three key components: the light source, the transmission medium, and the detector. Conventionally, a pulse of light indicates a 1 bit and the absence of light indicates a 0 bit. The transmission medium is an ultra-thin fiber of glass. The detector generates an electrical pulse when light falls on it. By attaching a light source to one end of an optical fiber and a detector to the other, we have a unidirectional (i.e., simplex) data transmission system that accepts an electrical signal, converts and transmits it by light pulses, and then reconverts the output to an electrical signal at the receiving end.
+-[3321]-
+-[3322]-This transmission system would leak light and be useless in practice were it not for an interesting principle of physics. When a light ray passes from one medium to another—for example, from fused silica (glass) to air—the ray is refracted (bent) at the silica/air boundary, as shown in Fig. 2-4(a). Here we see a light ray incident on the boundary at an angle
+-[3323]-
+-[3324]-/$\alpha_{1}$
+-[3325]-/
+-[3326]-emerging at an angle
+-[3327]-
+-[3328]-/$\beta_{1}$
+-[3329]-/
+-[3330]-. The amount of refraction depends on the properties of the two media (in particular, their indices of refraction). For angles of incidence above a certain critical value, the light is refracted back into the silica; none of it escapes into the air. Thus, a light ray incident at or above the critical angle is trapped inside the fiber, as shown in Fig. 2-4(b), and can propagate for many kilometers with virtually no loss.
+-[3331]-
+-[3332]-![](images/b0d09fac34188546141995919e00cbf111fad0b346c67b31d9f18256f2d80c54.jpg)  
+-[3333]-Figure 2-4. (a) Three examples of a light ray from inside a silica fiber impinging on the air/silica boundary at different angles. (b) Light trapped by total internal reflection.
+-[3334]-
+-[3335]-The sketch of Fig. 2-4(b) shows only one trapped ray, but since any light ray incident on the boundary above the critical angle will be reflected internally, many different rays will be bouncing around at different angles. Each ray is said to have a different mode, so a fiber having this property is called a multimode fiber. If the fiber's diameter is reduced to a few wavelengths of light (less than 10 microns, as opposed to more than 50 microns for multimode fiber), the fiber acts like a waveguide and the light can propagate only in a straight line, without bouncing, yielding a single-mode fiber. Single-mode fibers are more expensive but are widely used for longer distances; they can transmit signals approximately 50 times
+-[3336]-
+-[3337]-farther than multimode fibers. Currently available single-mode fibers can transmit data at 100 Gbps for 100 km without amplification. Even higher data rates have been achieved in the laboratory for shorter distances. The choice between single-mode or multimode fiber depends on the application. Multimode fiber can be used for transmissions of up to about 15 km and can allow the use of relatively less expensive fiber-optic equipment. On the other hand, the bandwidth of multimode fiber becomes more limited as distance increases.
+-[3338]-
+-[3339]-# Transmission of Light Through Fiber
+-[3340]-
+-[3341]-Optical fibers are made of glass, which, in turn, is made from sand, an inexpensive raw material available in unlimited amounts. Glassmaking was known to the ancient Egyptians, but their glass had to be no more than 1 mm thick or the light could not shine through. Glass transparent enough to be useful for windows was developed during the Renaissance. The glass used for modern optical fibers is so transparent that if the oceans were full of it instead of water, the seabed would be as visible from the surface as the ground is from an airplane on a clear day.
+-[3342]-
+-[3343]-The attenuation of light through glass depends on the wavelength of the light (as well as on some of the physical properties of the glass). It is defined as the ratio of input to output signal power. For the kind of glass used in fibers, the attenuation is shown in Fig. 2-5 in units of decibels (dB) per linear kilometer of fiber. As an example, a factor of two loss of signal power corresponds to an attenuation of
+-[3344]-
+-[3345]-/$10\log_{10}2 = 3$
+-[3346]-/
+-[3347]-dB. We will discuss decibels shortly. In brief, it is a logarithmic way to measure power ratios, with 3 dB meaning a factor of two power ratio. The figure shows the near-infrared part of the spectrum, which is what is used in practice. Visible light has slightly shorter wavelengths, from about 0.4 to 0.7 microns. (1 micron is
+-[3348]-
+-[3349]-/$10^{-6}$
+-[3350]-/
+-[3351]-meters.) The true metric purist would refer to these wavelengths as
+-[3352]-
+-[3353]-/$400~\mathrm{nm}$
+-[3354]-/
+-[3355]-to
+-[3356]-
+-[3357]-/$700~\mathrm{nm}$
+-[3358]-/
+-[3359]-, but we will stick with traditional usage.
+-[3360]-
+-[3361]-Three wavelength bands are most commonly used at present for optical communication. They are centered at 0.85, 1.30, and 1.55 microns, respectively. All three bands are 25,000 to 30,000 GHz wide. The 0.85-micron band was used first. It has higher attenuation and so is used for shorter distances, but at that wavelength the lasers and electronics could be made from the same material (gallium arsenide). The last two bands have good attenuation properties (less than
+-[3362]-
+-[3363]-/$5\%$
+-[3364]-/
+-[3365]-loss per kilometer). The 1.55-micron band is now widely used with erbium-doped amplifiers that work directly in the optical domain.
+-[3366]-
+-[3367]-Light pulses sent down a fiber spread out in length as they propagate. This spreading is called chromatic dispersion. The amount of it is wavelength dependent. One way to keep these spread-out pulses from overlapping is to increase the distance between them, but this can be done only by reducing the signaling rate. Fortunately, it has been discovered that making the pulses in a special shape related to the reciprocal of the hyperbolic cosine causes nearly all the dispersion effects to cancel out, so it is now possible to send pulses for thousands of kilometers without
+-[3368]-
+-[3369]-![](images/4f882beca1df64f66004a440417d947bf0f1e7ae47f02f0587f65f3583b7e64d.jpg)
+-[3370]-
+-[3371]-<details>
+-[3372]-<summary>line</summary>
+-[3373]-
+-[3374]-| Wavelength (microns) | Attenuation (dB/km) |
+-[3375]-| --------------------- | ------------------- |
+-[3376]-| 0.85                  | 2.0                 |
+-[3377]-| 1.30                  | 0.7                 |
+-[3378]-| 1.55                  | 0.2                 |
+-[3379]-</details>
+-[3380]-
+-[3381]-Figure 2-5. Attenuation of light through fiber in the infrared region.
+-[3382]-
+-[3383]-appreciable shape distortion. These pulses are called solitons. They are starting to be widely used in practice.
+-[3384]-
+-[3385]-# Fiber Cables
+-[3386]-
+-[3387]-Fiber-optic cables are similar to coax, except without the braid. Figure 2-6(a) shows a single fiber viewed from the side. At the center is the glass core through which the light propagates. In multimode fibers, the core is typically around 50 microns in diameter, about the thickness of a human hair. In single-mode fibers, the core is 8 to 10 microns.
+-[3388]-
+-[3389]-![](images/50dbb33be9e0f81a12901df08d2380a79f5f64791a6c4955e28cb176dbba4afe.jpg)
+-[3390]-
+-[3391]-<details>
+-[3392]-<summary>text_image</summary>
+-[3393]-
+-[3394]-Core
+-[3395]-(glass)
+-[3396]-Cladding
+-[3397]-(glass)
+-[3398]-Jacket
+-[3399]-(plastic)
+-[3400]-(a)
+-[3401]-</details>
+-[3402]-
+-[3403]-![](images/747f27b22db665fbda5c550f70b97468ab3cc8e10be7949a1441d15c39463e0f.jpg)
+-[3404]-
+-[3405]-<details>
+-[3406]-<summary>text_image</summary>
+-[3407]-
+-[3408]-Sheath
+-[3409]-Jacket
+-[3410]-Core
+-[3411]-Cladding
+-[3412]-(b)
+-[3413]-</details>
+-[3414]-
+-[3415]-Figure 2-6. (a) Side view of a single fiber. (b) End view of a sheath with three fibers.
+-[3416]-
+-[3417]-The core is surrounded by a glass cladding with a lower index of refraction than the core, to keep all the light in the core. Next comes a thin plastic jacket to
+-[3418]-
+-[3419]-protect the cladding. Fibers are typically grouped in bundles, protected by an outer sheath. Figure 2-6(b) shows a sheath with three fibers.
+-[3420]-
+-[3421]-Terrestrial fiber sheaths are normally laid in the ground within a meter of the surface, where they are occasionally subject to attacks by backhoes or gophers. Near the shore, transoceanic fiber sheaths are buried in trenches by a kind of seaplow. In deep water, they just lie on the bottom, where they can be snagged by fishing trawlers or attacked by a giant squid.
+-[3422]-
+-[3423]-Fibers can be connected in three different ways. First, they can terminate in connectors and be plugged into fiber sockets. Connectors lose about 10 to
+-[3424]-
+-[3425]-/$20\%$
+-[3426]-/
+-[3427]-of the light, but they make it easy to reconfigure systems. Second, they can be spliced mechanically. Mechanical splices just lay the two carefully cut ends next to each other in a special sleeve and clamp them in place. Alignment can be improved by passing light through the junction and then making small adjustments to maximize the signal. Mechanical splices take trained personnel about 5 minutes and result in a
+-[3428]-
+-[3429]-/$10\%$
+-[3430]-/
+-[3431]-light loss. Third, two pieces of fiber can be fused (melted) to form a solid connection. A fusion splice is almost as good as a single drawn fiber, but even here, a small amount of attenuation occurs. For all three kinds of splices, reflections can occur at the point of the splice and the reflected energy can interfere with the signal.
+-[3432]-
+-[3433]-Two kinds of light sources are typically used to do the signaling: LEDs (Light Emitting Diodes) and semiconductor lasers. They have different properties, as shown in Fig. 2-7. They can be tuned in wavelength by inserting Fabry-Perot or Mach-Zehnder interferometers between the source and the fiber. Fabry-Perot interferometers are simple resonant cavities consisting of two parallel mirrors. The light is incident perpendicular to the mirrors. The length of the cavity selects out those wavelengths that fit inside an integral number of times. Mach-Zehnder interferometers separate the light into two beams. The two beams travel slightly different distances. They are recombined at the end and are in phase for only certain wavelengths.
+-[3434]-
+-[3435]-<table><tr><td>Item</td><td>LED</td><td>Semiconductor laser</td></tr><tr><td>Data rate</td><td>Low</td><td>High</td></tr><tr><td>Fiber type</td><td>Multi-mode</td><td>Multi-mode or single-mode</td></tr><tr><td>Distance</td><td>Short</td><td>Long</td></tr><tr><td>Lifetime</td><td>Long life</td><td>Short life</td></tr><tr><td>Temperature sensitivity</td><td>Minor</td><td>Substantial</td></tr><tr><td>Cost</td><td>Low cost</td><td>Expensive</td></tr></table>
+-[3436]-
+-[3437]-Figure 2-7. A comparison of semiconductor diodes and LEDs as light sources.
+-[3438]-
+-[3439]-The receiving end of an optical fiber consists of a photodiode, which gives off an electrical pulse when struck by light. The response time of photodiodes, which convert the signal from the optical to the electrical domain, limits data rates to
+-[3440]-
+-[3441]-about 100 Gbps. Thermal noise is also an issue, so a pulse of light must carry enough energy to be detected. By making the pulses powerful enough, the error rate can be made arbitrarily small.
+-[3442]-
+-[3443]-# Comparison of Fiber Optics and Copper Wire
+-[3444]-
+-[3445]-It is instructive to compare fiber to copper. Fiber has many advantages. To start with, it can handle much higher bandwidths than copper. This alone would require its use in high-end networks. Due to the low attenuation, repeaters are needed only about every 50 km on long lines, versus about every 5 km for copper, resulting in a big cost saving. Fiber also has the advantage of not being affected by power surges, electromagnetic interference, or power failures. Nor is it affected by corrosive chemicals in the air, important for harsh factory environments.
+-[3446]-
+-[3447]-Oddly enough, telephone companies like fiber for a completely different reason: it is thin and lightweight. Many existing cable ducts are completely full, so there is no room to add new capacity. Removing all the copper and replacing it with fiber empties the ducts, and the copper has excellent resale value to copper refiners who regard it as very high-grade ore. Also, fiber is much lighter than copper. One thousand twisted pairs 1 km long weigh 8000 kg. Two fibers have more capacity and weigh only 100 kg, which reduces the need for expensive mechanical support systems that must be maintained. For new routes, fiber wins hands down due to its much lower installation cost. Finally, fibers do not leak light and are difficult to tap. These properties give fiber good security against wiretappers.
+-[3448]-
+-[3449]-On the downside, fiber is a less familiar technology requiring skills not all engineers have, and fibers can be damaged easily by being bent too much. Since optical transmission is inherently unidirectional, two-way communication requires either two fibers or two frequency bands on one fiber. Finally, fiber interfaces cost more than electrical interfaces. Nevertheless, the future of all fixed data communication over more than short distances is clearly with fiber. For a discussion of many aspects of fiber optics and their networks, see Pearson (2015).
+-[3450]-
+-[3451]-# 2.2 WIRELESS TRANSMISSION
+-[3452]-
+-[3453]-Many people now have wireless connectivity to many devices, from laptops and smartphones, to smart watches and smart refrigerators. All of these devices rely on wireless communication to transmit information to other devices and endpoints on the network.
+-[3454]-
+-[3455]-In the following sections, we will look at wireless communication in general, which has many other important applications besides providing connectivity to users who want to surf the Web from the beach. Wireless has advantages for even fixed devices in some circumstances. For example, if running a fiber to a building is difficult due to the terrain (mountains, jungles, swamps, etc.), wireless may be
+-[3456]-
+-[3457]-more appropriate. It is noteworthy that modern wireless digital communication began as a research project of Prof. Norman Abramson of the University of Hawaii in the 1970s where the Pacific Ocean separated the users from their computer center, and the telephone system was inadequate. We will discuss this system, ALOHA, in Chap. 4.
+-[3458]-
+-[3459]-# 2.2.1 The Electromagnetic Spectrum
+-[3460]-
+-[3461]-When electrons move, they create electromagnetic waves that can propagate through space (even in a vacuum). These waves were predicted by the British physicist James Clerk Maxwell in 1865 and first observed by the German physicist Heinrich Hertz in 1887. The number of oscillations per second of a wave is called its frequency,
+-[3462]-
+-[3463]-/$f$
+-[3464]-/
+-[3465]-, and is measured in Hz. The distance between two consecutive maxima (or minima) is called the wavelength, which is universally designated by the Greek letter
+-[3466]-
+-[3467]-/$\lambda$
+-[3468]-/
+-[3469]-(lambda).
+-[3470]-
+-[3471]-When an antenna of the appropriate size is attached to an electrical circuit, the electromagnetic waves can be broadcast efficiently and received by a receiver some distance away. All wireless communication is based on this principle.
+-[3472]-
+-[3473]-In a vacuum, all electromagnetic waves travel at the same speed, no matter what their frequency. This speed, usually called the speed of light,
+-[3474]-
+-[3475]-/$c$
+-[3476]-/
+-[3477]-, is approximately
+-[3478]-
+-[3479]-/$3 \times 10^{8}$
+-[3480]-/
+-[3481]-m/sec, or about 1 foot (30 cm) per nanosecond. (A case could be made for redefining the foot as the distance light travels in a vacuum in 1 nsec rather than basing it on the shoe size of some long-dead king.) In copper or fiber, the speed slows to about 2/3 of this value and becomes slightly frequency dependent. The speed of light is the universe's ultimate speed limit. No object or signal can ever move faster than it.
+-[3482]-
+-[3483]-The fundamental relation between
+-[3484]-
+-[3485]-/$f, \lambda$
+-[3486]-/
+-[3487]-, and
+-[3488]-
+-[3489]-/$c$
+-[3490]-/
+-[3491]-(in a vacuum) is
+-[3492]-
+-[3493]-$$\lambda f = c \tag {2-1}$$
+-[3494]-
+-[3495]-Since
+-[3496]-
+-[3497]-/$c$
+-[3498]-/
+-[3499]-is a constant, if we know
+-[3500]-
+-[3501]-/$f$
+-[3502]-/
+-[3503]-, we can find
+-[3504]-
+-[3505]-/$\lambda$
+-[3506]-/
+-[3507]-, and vice versa. As a rule of thumb, when
+-[3508]-
+-[3509]-/$\lambda$
+-[3510]-/
+-[3511]-is in meters and
+-[3512]-
+-[3513]-/$f$
+-[3514]-/
+-[3515]-is in MHz,
+-[3516]-
+-[3517]-/$\lambda f \approx 300$
+-[3518]-/
+-[3519]-. For example, 100-MHz waves are about 3 meters long, 1000-MHz waves are 0.3 meters long, and 0.1-meter waves have a frequency of 3000 MHz.
+-[3520]-
+-[3521]-The electromagnetic spectrum is shown in Fig. 2-8. The radio, microwave, infrared, and visible light portions of the spectrum can all be used for transmitting information by modulating the amplitude, frequency, or phase of the waves. Ultraviolet light, X-rays, and gamma rays would be even better, due to their higher frequencies, but they are hard to produce and modulate, do not propagate well through buildings, and are dangerous to living things.
+-[3522]-
+-[3523]-The bands listed at the bottom of Fig. 2-8 are the official ITU (International Telecommunication Union) names and are based on the wavelengths, so the LF band goes from 1 km to 10 km (approximately 30 kHz to 300 kHz). The terms LF,
+-[3524]-
+-[3525]-![](images/55b0c4ee01ffbab168578dd3249fdeb2239d117b9078345ee7abec0feb428b79.jpg)
+-[3526]-
+-[3527]-<details>
+-[3528]-<summary>bar_stacked</summary>
+-[3529]-
+-[3530]-| Band | Band Label       | Frequency Range (Hz) |
+-[3531]-|------|------------------|----------------------|
+-[3532]-| LF   |               | 10^4                 |
+-[3533]-| MF   |               | 10^5                 |
+-[3534]-| HF   |               | 10^6                 |
+-[3535]-| VHF  |               | 10^7                 |
+-[3536]-| UHF  |               | 10^8                 |
+-[3537]-| SHF  |               | 10^9                 |
+-[3538]-| EHF  |               | 10^10                |
+-[3539]-| THF  |               | 10^11                |
+-[3540]-| Fiber optics |             | 10^12                |
+-[3541]-| Visible light |             | 10^13                |
+-[3542]-| UV   |               | 10^14                |
+-[3543]-| X-ray |               | 10^15                |
+-[3544]-| Gamma ray |             | 10^16                |
+-[3545]-</details>
+-[3546]-
+-[3547]-Figure 2-8. The electromagnetic spectrum and its uses for communication.
+-[3548]-
+-[3549]-MF, and HF refer to Low, Medium, and High Frequency, respectively. Clearly, when the names were assigned nobody expected to go above 10 MHz, so the higher bands were later named the Very, Ultra, Super, Extremely, and Tremendously High Frequency bands. Beyond that, there are no names, but Incredibly, Astonishingly, and Prodigiously High Frequency (IHF, AHF, and PHF) would sound nice. Above
+-[3550]-
+-[3551]-/$10^{12}$
+-[3552]-/
+-[3553]-Hz, we get into the infrared, where the comparison is typically to light, not radio.
+-[3554]-
+-[3555]-The theoretical basis for communication, which we will discuss later in this chapter, tells us the amount of information that a signal such as an electromagnetic wave can carry depends on the received power and is proportional to its bandwidth. From Fig. 2-8, it should now be obvious why networking people like fiber optics so much. Many GHz of bandwidth are available to tap for data transmission in the microwave band, and even more bandwidth is available in fiber because it is further to the right in our logarithmic scale. As an example, consider the 1.30-micron band of Fig. 2-5, which has a width of 0.17 microns. If we use Eq. (2-1) to find the start and end frequencies from the start and end wavelengths, we find the frequency range to be about 30,000 GHz. With a reasonable signal-to-noise ratio of 10 dB, this is 300 Tbps.
+-[3556]-
+-[3557]-Most transmissions use a relatively narrow frequency band, in other words,
+-[3558]-
+-[3559]-/$\Delta f/f \ll 1$
+-[3560]-/
+-[3561]-. They concentrate their signal power in this narrow band to use the spectrum efficiently and obtain reasonable data rates by transmitting with enough power. The rest of this section describes three different types of transmission that make use of wider frequency bands.
+-[3562]-
+-[3563]-# 2.2.2 Frequency Hopping Spread Spectrum
+-[3564]-
+-[3565]-In frequency hopping spread spectrum, a transmitter hops from frequency to frequency hundreds of times per second. It is popular for military communication because it makes transmissions hard to detect and next to impossible to jam. It also offers good resistance to fading due to signals taking different paths from source to destination and interfering after recombining. It also offers resistance to narrowband interference because the receiver will not be stuck on an impaired frequency for long enough to shut down communication. This robustness makes it useful for crowded parts of the spectrum, such as the ISM bands we will describe shortly. This technique is used commercially, for example, in Bluetooth and older versions of 802.11.
+-[3566]-
+-[3567]-As a curious footnote, the technique was co-invented by the Austrian-born film star Hedy Lamarr, who was famous for acting in European films in the 1930s under her birth name of Hedwig (Hedy) Kiesler. Her first husband was a wealthy armaments manufacturer who told her how easy it was to block the radio signals then used to control torpedoes. When she discovered that he was selling weapons to Hitler, she was horrified, disguised herself as a maid to escape him, and fled to Hollywood to continue her career as a movie actress. In her spare time, she invented frequency hopping to help the Allied war effort.
+-[3568]-
+-[3569]-Her scheme used 88 frequencies, the number of keys (and frequencies) on the piano. For their invention, she and her friend, the musical composer George Antheil, received U.S. patent 2,292,387. However, they were unable to convince the U.S. Navy that their invention had any practical use and never received any royalties. Only years after the patent expired was the technique rediscovered and used in mobile electronic devices rather than for blocking signals to torpedoes during war time.
+-[3570]-
+-[3571]-# 2.2.3 Direct Sequence Spread Spectrum
+-[3572]-
+-[3573]-A second form of spread spectrum, direct sequence spread spectrum, uses a code sequence to spread the data signal over a wider frequency band. It is widely used commercially as a spectrally efficient way to let multiple signals share the same frequency band. These signals can be given different codes, a method called code division multiple access that we will return to later in this chapter. This method is shown in contrast with frequency hopping in Fig. 2-9. It forms the basis of 3G mobile phone networks and is also used in GPS (Global Positioning System). Even without different codes, direct sequence spread spectrum, like frequency hopping spread spectrum, can tolerate interference and fading because only a fraction of the desired signal is lost. It is used in this role in older versions of the 802.11b wireless LANs protocol. For a fascinating and detailed history of spread spectrum communication, see Walters (2013).
+-[3574]-
+-[3575]-![](images/b956e77014eda570df1890f0e562c09a5a06a60878902253564fe6bcaae185e2.jpg)
+-[3576]-
+-[3577]-<details>
+-[3578]-<summary>flowchart</summary>
+-[3579]-
+-[3580]-```mermaid
+-[3581]-graph LR
+-[3582]-    A["Ultrawideband underlay"] --> B["(CDMA user with different code)"]
+-[3583]-    B --> C["(CDMA user with different code)"]
+-[3584]-    C --> D["Direct sequence spread spectrum"]
+-[3585]-    D --> E["Frequency hopping spread spectrum"]
+-[3586]-    E --> F["Output"]
+-[3587]-```
+-[3588]-</details>
+-[3589]-
+-[3590]-Figure 2-9. Spread spectrum and ultra-wideband (UWB) communication.
+-[3591]-
+-[3592]-# 2.2.4 Ultra-Wideband Communication
+-[3593]-
+-[3594]-UWB (Ultra-WideBand) communication sends a series of low-energy rapid pulses, varying their carrier frequencies to communicate information. The rapid transitions lead to a signal that is spread thinly over a very wide frequency band. UWB is defined as signals that have a bandwidth of at least 500 MHz or at least 20% of the center frequency of their frequency band. UWB is also shown in Fig. 2-9. With this much bandwidth, UWB has the potential to communicate at several hundred megabits per second. Because it is spread across a wide band of frequencies, it can tolerate a substantial amount of relatively strong interference from other narrowband signals. Just as importantly, since UWB has very little energy at any given frequency when used for short-range transmission, it does not cause harmful interference to those other narrowband radio signals. In contrast to spread spectrum transmission, UWB transmits in ways that do not interfere with the carrier signals in the same frequency band. It can also be used for imaging through solid objects (ground, walls, and bodies) or as part of precise location systems. The technology is popular for short-distance indoor applications, as well as precision radar imaging and location-tracking technologies.
+-[3595]-
+-[3596]-# 2.3 USING THE SPECTRUM FOR TRANSMISSION
+-[3597]-
+-[3598]-We will now discuss how the various parts of the electromagnetic spectrum of Fig. 2-8 are used, starting with radio. We will assume that all transmissions use a narrow frequency band unless otherwise stated.
+-[3599]-
+-[3600]-# 2.3.1 Radio Transmission
+-[3601]-
+-[3602]-Radio frequency (RF) waves are easy to generate, can travel long distances, and can penetrate buildings easily, so they are widely used for communication, both indoors and outdoors. Radio waves also are omnidirectional, meaning that
+-[3603]-
+-[3604]-they travel in all directions from the source, so the transmitter and receiver do not have to be carefully aligned physically.
+-[3605]-
+-[3606]-Sometimes omni-directional radio is good, but sometimes it is bad. In the 1970s, General Motors decided to equip all its new Cadillacs with computer-controlled anti-lock brakes. When the driver stepped on the brake pedal, the computer pulsed the brakes on and off instead of locking them on hard. One fine day an Ohio Highway Patrolman began using his new mobile radio to call headquarters, and suddenly the Cadillac next to him began behaving like a bucking bronco. When the officer pulled the car over, the driver claimed that he had done nothing and that the car had gone crazy.
+-[3607]-
+-[3608]-Eventually, a pattern began to emerge: Cadillacs would sometimes go berserk, but only on major highways in Ohio and then only when the Highway Patrol was there watching. For a long, long time General Motors could not understand why Cadillacs worked fine in all the other states and also on minor roads in Ohio. Only after much searching did they discover that the Cadillac's wiring made a fine antenna for the frequency used by the Ohio Highway Patrol's new radio system.
+-[3609]-
+-[3610]-The properties of radio waves are frequency dependent. At low frequencies, radio waves pass through obstacles well, but the power falls off sharply with distance from the source—at least as fast as
+-[3611]-
+-[3612]-/$1/r^{2}$
+-[3613]-/
+-[3614]-in air—as the signal energy is spread more thinly over a larger surface. This attenuation is called path loss. At high frequencies, radio waves tend to travel in straight lines and bounce off obstacles. Path loss still reduces power, though the received signal can depend strongly on reflections as well. High-frequency radio waves are also absorbed by rain and other obstacles to a larger extent than are low-frequency ones. At all frequencies, radio waves are subject to interference from motors and other electrical equipment.
+-[3615]-
+-[3616]-It is interesting to compare the attenuation of radio waves to that of signals in guided media. With fiber, coax, and twisted pair, the signal drops by the same fraction per unit distance, for example, 20 dB per 100 m for twisted pair. With radio, the signal drops by the same fraction as the distance doubles, for example 6 dB per doubling in free space. This behavior means that radio waves can travel long distances, and interference between users is a problem. For this reason, all governments tightly regulate the use of radio transmitters, with few notable exceptions, which are discussed later in this chapter.
+-[3617]-
+-[3618]-In the VLF, LF, and MF bands, radio waves follow the ground, as illustrated in Fig. 2-10(a). These waves can be detected for perhaps 1000 km at the lower frequencies, less at the higher ones. AM radio broadcasting uses the MF band, which is why the ground waves from Boston AM radio stations cannot be heard easily in New York. Radio waves in these bands pass through buildings easily, which is why radios work indoors. The main problem with using these bands for data communication is their low bandwidth.
+-[3619]-
+-[3620]-In the HF and VHF bands, the ground waves tend to be absorbed by the earth. However, the waves that reach the ionosphere, a layer of charged particles circling the earth at a height of 100 to 500 km, are refracted by it and sent back to earth, as
+-[3621]-
+-[3622]-![](images/a18f0397ea71e6fecd807259e7ed87bd7b1afa97f98a35ee0fc92a3c3711370a.jpg)
+-[3623]-
+-[3624]-<details>
+-[3625]-<summary>text_image</summary>
+-[3626]-
+-[3627]-Ground wave
+-[3628]-Earth's surface
+-[3629]-</details>
+-[3630]-
+-[3631]-(a)
+-[3632]-
+-[3633]-![](images/abecd44e7fa285a004af23c58c32472e5c32669f889192430a0b7944544ec31a.jpg)
+-[3634]-
+-[3635]-<details>
+-[3636]-<summary>text_image</summary>
+-[3637]-
+-[3638]-Ionosphere
+-[3639]-( (((+) ) )
+-[3640]-Earth's surface
+-[3641]-(b)
+-[3642]-</details>
+-[3643]-
+-[3644]-Figure 2-10. (a) In the VLF, LF, and MF bands, radio waves follow the curvature of the earth. (b) In the HF band, they bounce off the ionosphere.
+-[3645]-
+-[3646]-shown in Fig. 2-10(b). Under certain atmospheric conditions, the signals can bounce several times. Amateur radio operators (hams) use these bands to talk long distance. The military also uses the HF and VHF bands for communication.
+-[3647]-
+-[3648]-# 2.3.2 Microwave Transmission
+-[3649]-
+-[3650]-Above 100 MHz, the waves travel in nearly straight lines and can therefore be narrowly focused. Concentrating all the energy into a small beam by means of a parabolic antenna (like the familiar satellite TV dish) gives a much higher signal-to-noise ratio, but the transmitting and receiving antennas must be accurately aligned with each other. In addition, this directionality allows multiple transmitters lined up in a row to communicate with multiple receivers in a row without interference, provided some minimum spacing rules are observed. Before fiber optics, for decades these microwaves formed the heart of the long-distance telephone transmission system. In fact, MCI, one of AT&T's first competitors after it was deregulated, built its entire system with microwave communications passing between towers tens of kilometers apart. Even the company's name reflected this (MCI stood for Microwave Communications, Inc.). MCI has since gone over to fiber and through a long series of corporate mergers and bankruptcies in the telecommunications shuffle has become part of Verizon.
+-[3651]-
+-[3652]-Microwaves are directional: they travel in a straight line, so if the towers are too far apart, the earth will get in the way (think about a Seattle-to-Amsterdam link). Thus, repeaters are needed periodically. The higher the towers are, the farther apart they can be. The distance between repeaters goes up roughly with the square root of the tower height. For 100-meter towers, repeaters can be 80 km apart.
+-[3653]-
+-[3654]-Unlike radio waves at lower frequencies, microwaves do not pass through buildings well. In addition, even though the beam may be well focused at the transmitter, there is still some divergence in space. Some waves may be refracted off low-lying atmospheric layers and may take slightly longer to arrive than the
+-[3655]-
+-[3656]-direct waves. The delayed waves may arrive out of phase with the direct wave and thus cancel the signal. This effect is called multipath fading and is often a serious problem. It is weather and frequency dependent. Some operators keep 10% of their channels idle as spares to switch on when multipath fading temporarily wipes out a particular frequency band.
+-[3657]-
+-[3658]-The demand for higher data rates is driving wireless network operators to yet higher frequencies. Bands up to 10 GHz are now in routine use, but at around 4 GHz, a new problem sets in: absorption by water. These waves are only a few centimeters long and are absorbed by rain. This effect would be fine if one were planning to build a huge outdoor microwave oven for roasting passing birds, but for communication it is a severe problem. As with multipath fading, the only solution is to shut off links that are being rained on and route around them.
+-[3659]-
+-[3660]-In summary, microwave communication is so widely used for long-distance telephone communication, mobile phones, television distribution, and other purposes that a severe shortage of spectrum has developed. It has several key advantages over fiber. The main one is that no right of way is needed to lay down cables. By buying a small plot of ground every 50 km and putting a microwave tower on it, one can bypass the telephone system entirely. This is how MCI managed to get started as a new long-distance telephone company so quickly. (Sprint, another early competitor to the deregulated AT&T, went a completely different route: it was formed by the Southern Pacific Railroad, which already owned a large amount of right of way and just buried fiber next to the tracks.)
+-[3661]-
+-[3662]-Microwave is also relatively inexpensive. Putting up two simple towers (which can be just big poles with four guy wires) and putting antennas on each one may be cheaper than burying 50 km of fiber through a congested urban area or up over a mountain, and it may also be cheaper than leasing the telephone company's fiber, especially if the telephone company has not yet even fully paid for the copper it ripped out when it put in the fiber.
+-[3663]-
+-[3664]-# 2.3.3 Infrared Transmission
+-[3665]-
+-[3666]-Unguided infrared waves are widely used for short-range communication. The remote controls used for televisions, Blu-ray players, and stereos all use infrared communication. They are relatively directional, cheap, and easy to build but have a major drawback: they do not pass through solid objects. (Try standing between your remote control and your television and see if it still works.) In general, as we go from long-wave radio toward visible light, the waves behave more and more like light and less and less like radio.
+-[3667]-
+-[3668]-On the other hand, the fact that infrared waves do not pass through solid walls well is also a plus. It means that an infrared system in one room of a building will not interfere with a similar system in adjacent rooms or buildings: you cannot control your neighbor's television with your remote control. Furthermore, security of infrared systems against eavesdropping is better than that of radio systems on
+-[3669]-
+-[3670]-account of this reason. Therefore, no government license is needed to operate an infrared system, in contrast to radio systems, which must be licensed outside the ISM bands. Infrared communication has a limited use on the desktop, for example, to connect notebook computers and printers with the IrDA (Infrared Data Association) standard, but it is not a major player in the communication game.
+-[3671]-
+-[3672]-# 2.3.4 Light Transmission
+-[3673]-
+-[3674]-Unguided optical signaling or free-space optics has been in use for centuries. Paul Revere used binary optical signaling from the Old North Church just prior to his famous ride. A more modern application is to connect the LANs in two buildings via lasers mounted on their rooftops. Optical signaling using lasers is inherently unidirectional, so each end needs its own laser and its own photodetector. This scheme offers very high bandwidth at very low cost and is relatively secure because it is difficult to tap a narrow laser beam. It is also relatively easy to install and, unlike microwave transmission, does not require a license from the FCC (Federal Communications Commission) in the United States and analogous government bodies in other countries.
+-[3675]-
+-[3676]-The laser's strength, a very narrow beam, is also its weakness here. Aiming a laser beam
+-[3677]-
+-[3678]-/$1\mathrm{mm}$
+-[3679]-/
+-[3680]-wide at a target the size of a pin head 500 meters away requires the marksmanship of a latter-day Annie Oakley. Usually, lenses are put into the system to defocus the beam slightly. To add to the difficulty, wind and temperature changes can distort the beam and laser beams also cannot penetrate rain or thick fog, although they normally work well on sunny days. However, many of these factors are not an issue when the use is to connect two spacecraft.
+-[3681]-
+-[3682]-One of the authors (AST) once attended a conference at a modern hotel in Europe in the 1990s at which the conference organizers thoughtfully provided a room full of terminals to allow the attendees to read their email during boring presentations. Since the local phone company was unwilling to install a large number of telephone lines for just 3 days, the organizers put a laser on the roof and aimed it at their university's computer science building a few kilometers away. They tested it the night before the conference and it worked perfectly. At 9 A.M. the next day, which was bright and sunny, the link failed completely and stayed down all day. The pattern repeated itself the next 2 days. It was not until after the conference that the organizers discovered the problem: heat from the sun during the daytime caused convection currents to rise up from the roof of the building, as shown in Fig. 2-11. This turbulent air diverted the beam and made it dance around the detector, much like a shimmering road on a hot day. The lesson here is that to work well in difficult conditions as well as good conditions, unguided optical links need to be engineered with a sufficient margin of error.
+-[3683]-
+-[3684]-Unguided optical communication may seem like an exotic networking technology today, but it might soon become much more prevalent. In many places, we are surrounded by cameras (that sense light) and displays (that emit light using LEDs
+-[3685]-
+-[3686]-![](images/7c4e9be7baa70fccbf482c7958eb32e11be20024798618707cfdd2049e47a7e1.jpg)
+-[3687]-
+-[3688]-![](images/a10444540597e546b3ed7eb5761c144a220c4f70c69da495c09158998832e18d.jpg)
+-[3689]-
+-[3690]-<details>
+-[3691]-<summary>text_image</summary>
+-[3692]-
+-[3693]-Photodetector
+-[3694]-Region of
+-[3695]-turbulent seeing
+-[3696]-Heat rising
+-[3697]-off the building
+-[3698]-Laser beam
+-[3699]-misses the detector
+-[3700]-Laser
+-[3701]-</details>
+-[3702]-
+-[3703]-Figure 2-11. Convection currents can interfere with laser communication systems. A bidirectional system with two lasers is pictured here.
+-[3704]-
+-[3705]-and other technology). Data communication can be layered on top of these displays by encoding information in the pattern at which LEDs turn on and off that is below the threshold of human perception. Communicating with visible light in this way is inherently safe and creates a low-speed network in the immediate vicinity of the display. This could enable all sorts of fanciful ubiquitous computing scenarios. The flashing lights on emergency vehicles might alert nearby traffic lights and vehicles to help clear a path. Informational signs might broadcast maps. Even festive lights might broadcast songs that are synchronized with their display.
+-[3706]-
+-[3707]-# 2.4 FROM WAVEFORMS TO BITS
+-[3708]-
+-[3709]-In this section, we describe how signals are transmitted over the physical media we have discussed. We begin with a discussion of the theoretical basis for data communication, and follow with a discussion of modulation (the process of converting analog waveforms to bits) and multiplexing (which allows a single physical medium to carry multiple simultaneous transmissions).
+-[3710]-
+-[3711]-# 2.4.1 The Theoretical Basis for Data Communication
+-[3712]-
+-[3713]-Information can be transmitted on wires by varying some physical property such as voltage or current. By representing the value of this voltage or current as a single-valued function of time,
+-[3714]-
+-[3715]-/$f(t)$
+-[3716]-/
+-[3717]-, we can model the behavior of the signal and analyze it mathematically. This analysis is the subject of the following sections.
+-[3718]-
+-[3719]-# Fourier Analysis
+-[3720]-
+-[3721]-In the early 19th century, the French mathematician Jean-Baptiste Fourier proved that any reasonably behaved periodic function,
+-[3722]-
+-[3723]-/$g(t)$
+-[3724]-/
+-[3725]-with period T, can be constructed as the sum of a (possibly infinite) number of sines and cosines:
+-[3726]-
+-[3727]-$$g (t) = \frac {1}{2} c + \sum_ {n = 1} ^ {\infty} a _ {n} \sin (2 \pi n f t) + \sum_ {n = 1} ^ {\infty} b _ {n} \cos (2 \pi n f t) \tag {2-2}$$
+-[3728]-
+-[3729]-where
+-[3730]-
+-[3731]-/$f = 1 / T$
+-[3732]-/
+-[3733]-is the fundamental frequency,
+-[3734]-
+-[3735]-/$a_{n}$
+-[3736]-/
+-[3737]-and
+-[3738]-
+-[3739]-/$b_{n}$
+-[3740]-/
+-[3741]-are the sine and cosine amplitudes of the
+-[3742]-
+-[3743]-/$n$
+-[3744]-/
+-[3745]-th harmonics (terms), and
+-[3746]-
+-[3747]-/$c$
+-[3748]-/
+-[3749]-is a constant that determines the mean value of the function. Such a decomposition is called a Fourier series. From the Fourier series, the function can be reconstructed. That is, if the period,
+-[3750]-
+-[3751]-/$T$
+-[3752]-/
+-[3753]-, is known and the amplitudes are given, the original function of time can be found by performing the sums of Eq. (2-2).
+-[3754]-
+-[3755]-A data signal that has a finite duration, which all of them do, can be handled by just imagining that it repeats the entire pattern over and over forever (i.e., the interval from T to 2T is the same as from 0 to T, etc.).
+-[3756]-
+-[3757]-The
+-[3758]-
+-[3759]-/$a_{n}$
+-[3760]-/
+-[3761]-amplitudes can be computed for any given
+-[3762]-
+-[3763]-/$g(t)$
+-[3764]-/
+-[3765]-by multiplying both sides of Eq. (2-2) by
+-[3766]-
+-[3767]-/$\sin(2\pi kft)$
+-[3768]-/
+-[3769]-and then integrating from 0 to T. Since
+-[3770]-
+-[3771]-$$\int_ {0} ^ {T} \sin (2 \pi k f t) \sin (2 \pi n f t) d t = \left\{ \begin{array}{l} 0 \text {   for   } k \neq n \\ T / 2 \text {   for   } k = n \end{array} \right.$$
+-[3772]-
+-[3773]-only one term of the summation survives:
+-[3774]-
+-[3775]-/$a_{n}$
+-[3776]-/
+-[3777]-. The
+-[3778]-
+-[3779]-/$b_{n}$
+-[3780]-/
+-[3781]-summation vanishes completely. Similarly, by multiplying Eq. (2-2) by
+-[3782]-
+-[3783]-/$\cos(2\pi kft)$
+-[3784]-/
+-[3785]-and integrating between 0 and T, we can derive
+-[3786]-
+-[3787]-/$b_{n}$
+-[3788]-/
+-[3789]-. By just integrating both sides of the equation as it stands, we can find c. The results of performing these operations are as follows:
+-[3790]-
+-[3791]-$$a _ {n} = \frac {2}{T} \int_ {0} ^ {T} g (t) \sin (2 \pi n f t) d t \quad b _ {n} = \frac {2}{T} \int_ {0} ^ {T} g (t) \cos (2 \pi n f t) d t \quad c = \frac {2}{T} \int_ {0} ^ {T} g (t) d t$$
+-[3792]-
+-[3793]-# Bandwidth-Limited Signals
+-[3794]-
+-[3795]-The relevance of all of this to data communication is that real channels affect different frequency signals differently. Let us consider a specific example: the transmission of the ASCII character “b” encoded in an 8-bit byte. The bit pattern
+-[3796]-
+-[3797]-that is to be transmitted is 01100010. The left-hand part of Fig. 2-12(a) shows the voltage output by the transmitting computer. The Fourier analysis of this signal yields the coefficients:
+-[3798]-
+-[3799]-$$\begin{array}{l} a _ {n} = \frac {1}{\pi n} [ \cos (\pi n / 4) - \cos (3 \pi n / 4) + \cos (6 \pi n / 4) - \cos (7 \pi n / 4) ] \\ b _ {n} = \frac {1}{\pi n} [ \sin (3 \pi n / 4) - \sin (\pi n / 4) + \sin (7 \pi n / 4) - \sin (6 \pi n / 4) ] \\ c = 3 / 4. \\ \end{array}$$
+-[3800]-
+-[3801]-The root-mean-square amplitudes,
+-[3802]-
+-[3803]-/$\sqrt{a_n^2 + b_n^2}$
+-[3804]-/
+-[3805]-, for the first few terms are shown on the right-hand side of Fig. 2-12(a). These values are of interest because their squares are proportional to the energy transmitted at the corresponding frequency.
+-[3806]-
+-[3807]-No transmission facility can transmit signals without losing some power in the process. If all the Fourier components were equally diminished, the resulting signal would be reduced in amplitude but not distorted [i.e., it would have the same nice squared-off shape as Fig. 2-12(a)]. Unfortunately, all transmission facilities diminish different Fourier components by different amounts, thus introducing distortion. Usually, for a wire, the amplitudes are transmitted mostly undiminished from 0 up to some frequency
+-[3808]-
+-[3809]-/$f_{c}$
+-[3810]-/
+-[3811]-(measured in Hz) with all frequencies above this cutoff frequency attenuated. The width of the frequency range transmitted without being strongly attenuated is called the bandwidth. In practice, the cutoff is not really sharp, so often the quoted bandwidth is from 0 to the frequency at which the received power has fallen by half.
+-[3812]-
+-[3813]-The bandwidth is a physical property of the transmission medium that depends on, for example, the construction, thickness, length, and material of a wire or fiber. Filters are often used to further limit the bandwidth of a signal. 802.11 wireless channels generally use roughly 20 MHz, for example, so 802.11 radios filter the signal bandwidth to this size (although in some cases an 80-MHz band is used).
+-[3814]-
+-[3815]-As another example, traditional (analog) television channels occupy 6 MHz each, on a wire or over the air. This filtering lets more signals share a given region of spectrum, which improves the overall efficiency of the system. It means that the frequency range for some signals will not start at zero, but at some higher number. However, this does not matter. The bandwidth is still the width of the band of frequencies that are passed, and the information that can be carried depends only on this width and not on the starting and ending frequencies. Signals that run from 0 up to a maximum frequency are called baseband signals. Signals that are shifted to occupy a higher range of frequencies, as is the case for all wireless transmissions, are called passband signals.
+-[3816]-
+-[3817]-Now let us consider how the signal of Fig. 2-12(a) would look if the bandwidth were so low that only the lowest frequencies were transmitted [i.e., if the function were being approximated by the first few terms of Eq. (2-2)]. Figure 2-12(b) shows the signal that results from a channel that allows only the first harmonic (the
+-[3818]-
+-[3819]-![](images/aa8f61c78568a63dec334172788ca32c3d3e64bcecfbd25692628a17ed19b8a9.jpg)  
+-[3820]-Figure 2-12. (a) A binary signal and its root-mean-square Fourier amplitudes. (b)-(e) Successive approximations to the original signal.
+-[3821]-
+-[3822]-fundamental, f) to pass through. Similarly, Fig. 2-12(c)-(e) show the spectra and reconstructed functions for higher-bandwidth channels. For digital transmission, the goal is to receive a signal with just enough fidelity to reconstruct the sequence of bits that was sent. We can already do this easily in Fig. 2-12(e), so it is wasteful to use more harmonics to receive a more accurate replica.
+-[3823]-
+-[3824]-Given a bit rate of b bits/sec, the time required to send the 8 bits in our example 1 bit at a time is 8/b sec, so the frequency of the first harmonic of this signal is b/8 Hz. An ordinary telephone line, often called a voice-grade line, has an artificially introduced cutoff frequency just above 3000 Hz. The presence of this restriction means that the number of the highest harmonic passed through is roughly
+-[3825]-
+-[3826]-/$3000/(b/8)$
+-[3827]-/
+-[3828]-, or 24,000/b (the cutoff is not sharp).
+-[3829]-
+-[3830]-For some data rates, the numbers work out as shown in Fig. 2-13. From these numbers, it is clear that trying to send at 9600 bps over a voice-grade telephone line will transform Fig. 2-12(a) into something looking like Fig. 2-12(c), making accurate reception of the original binary bit stream tricky. It should be obvious that at data rates much higher than 38.4 kbps, there is no hope at all for binary signals, even if the transmission facility is completely noiseless. In other words, limiting the bandwidth limits the data rate, even for perfect channels. However, coding schemes that make use of several voltage levels do exist and can achieve higher data rates. We will discuss these later in this chapter.
+-[3831]-
+-[3832]-<table><tr><td>Bps</td><td>T (msec)</td><td>First harmonic (Hz)</td><td># Harmonics sent</td></tr><tr><td>300</td><td>26.67</td><td>37.5</td><td>80</td></tr><tr><td>600</td><td>13.33</td><td>75</td><td>40</td></tr><tr><td>1200</td><td>6.67</td><td>150</td><td>20</td></tr><tr><td>2400</td><td>3.33</td><td>300</td><td>10</td></tr><tr><td>4800</td><td>1.67</td><td>600</td><td>5</td></tr><tr><td>9600</td><td>0.83</td><td>1200</td><td>2</td></tr><tr><td>19200</td><td>0.42</td><td>2400</td><td>1</td></tr><tr><td>38400</td><td>0.21</td><td>4800</td><td>0</td></tr></table>
+-[3833]-
+-[3834]-Figure 2-13. Relation between data rate and harmonics for our very simple example.
+-[3835]-
+-[3836]-There is much confusion about bandwidth because it means different things to electrical engineers and to computer scientists. To electrical engineers, (analog) bandwidth is (as we have described above) a quantity measured in Hz. To computer scientists, (digital) bandwidth is the maximum data rate of a channel, a quantity measured in bits/sec. That data rate is the end result of using the analog bandwidth of a physical channel for digital transmission, and the two are related, as we discuss next. In this book, it will be clear from the context whether we mean analog bandwidth (Hz) or digital bandwidth (bits/sec).
+-[3837]-
+-[3838]-# 2.4.2 The Maximum Data Rate of a Channel
+-[3839]-
+-[3840]-As early as 1924, an AT&T engineer, Harry Nyquist, realized that even a perfect channel has a finite transmission capacity. He derived an equation expressing the maximum data rate for a finite-bandwidth noiseless channel. In 1948, Claude Shannon carried Nyquist's work further and extended it to the case of a channel subject to random (i.e., thermodynamic) noise (Shannon, 1948). This paper is the most important paper in all of information theory. We will just briefly summarize their now classical results here.
+-[3841]-
+-[3842]-Nyquist proved that if an arbitrary signal has been run through a low-pass filter of bandwidth
+-[3843]-
+-[3844]-/$B$
+-[3845]-/
+-[3846]-, the filtered signal can be completely reconstructed by making only
+-[3847]-
+-[3848]-/$2B$
+-[3849]-/
+-[3850]-(exact) samples per second. Sampling the line faster than
+-[3851]-
+-[3852]-/$2B$
+-[3853]-/
+-[3854]-times per second is pointless because the higher-frequency components that such sampling could recover have already been filtered out. If the signal consists of
+-[3855]-
+-[3856]-/$V$
+-[3857]-/
+-[3858]-discrete levels, Nyquist's theorem states:
+-[3859]-
+-[3860]-$$\text { Maximum   data   rate } = 2 B \log_ {2} V \text {   bits / sec } \tag {2-3}$$
+-[3861]-
+-[3862]-For example, a noiseless 3-kHz channel cannot transmit binary (i.e., two-level) signals at a rate exceeding 6000 bps.
+-[3863]-
+-[3864]-So far we have considered only noiseless channels. If random noise is present, the situation deteriorates rapidly. And there is always random (thermal) noise present due to the motion of the molecules in the system. The amount of thermal noise present is measured by the ratio of the signal power to the noise power, called the SNR (Signal-to-Noise Ratio). If we denote the signal power by S and the noise power by N, the signal-to-noise ratio is S/N. Usually, the ratio is expressed on a log scale as the quantity
+-[3865]-
+-[3866]-/$10 \log_{10} S/N$
+-[3867]-/
+-[3868]-because it can vary over a tremendous range. The units of this log scale are called decibels (dB), with “deci” meaning 10 and “bel” chosen to honor Alexander Graham Bell, who first patented the telephone. An S/N ratio of 10 is 10 dB, a ratio of 100 is 20 dB, a ratio of 1000 is 30 dB, and so on. The manufacturers of stereo amplifiers often characterize the bandwidth (frequency range) over which their products are linear by giving the 3-dB frequency on each end. These are the points at which the amplification factor has been approximately halved (because
+-[3869]-
+-[3870]-/$10 \log_{10} 0.5 \approx -3$
+-[3871]-/
+-[3872]-).
+-[3873]-
+-[3874]-Shannon's major result is that the maximum data rate or capacity of a noisy channel whose bandwidth is
+-[3875]-
+-[3876]-/$B$
+-[3877]-/
+-[3878]-Hz and whose signal-to-noise ratio is
+-[3879]-
+-[3880]-/$S / N$
+-[3881]-/
+-[3882]-, is given by:
+-[3883]-
+-[3884]-$$\text { Maximum   data   rate } = B \log_ {2} (1 + S / N) \text { bits / sec } \tag {2-4}$$
+-[3885]-
+-[3886]-This equation tells us the best capacities that real channels can have. For example, ADSL (Asymmetric Digital Subscriber Line), which provides Internet access over normal telephone lines, uses a bandwidth of around 1 MHz. The SNR depends strongly on the distance of the home from the telephone exchange, and an SNR of around 40 dB for short lines of 1 to 2 km is very good. With these characteristics,
+-[3887]-
+-[3888]-the channel can never transmit much more than 13 Mbps, no matter how many or how few signal levels are used and no matter how often or how infrequently samples are taken. The original ADSL was specified up to 12 Mbps, though users sometimes saw lower rates. This data rate was actually very good for its time, with over 60 years of communications techniques having greatly reduced the gap between the Shannon capacity and the capacity of real systems.
+-[3889]-
+-[3890]-Shannon's result was derived from information-theory arguments and applies to any channel subject to thermal noise. Counterexamples should be treated in the same category as perpetual motion machines. For ADSL to exceed 12 Mbps, it must either improve the SNR (for example by inserting digital repeaters in the lines closer to the customers) or use more bandwidth, as is done with the evolution to ASDL2+.
+-[3891]-
+-[3892]-# 2.4.3 Digital Modulation
+-[3893]-
+-[3894]-Now that we have studied the properties of wired and wireless channels, we turn our attention to the problem of sending digital information. Wires and wireless channels carry analog signals such as continuously varying voltage, light intensity, or sound intensity. To send digital information, we must devise analog signals to represent bits. The process of converting between bits and signals that represent them is called digital modulation.
+-[3895]-
+-[3896]-We will start with schemes that directly convert bits into a signal. These schemes result in baseband transmission, in which the signal occupies frequencies from zero up to a maximum that depends on the signaling rate. It is common for wires. Then we will consider schemes that regulate the amplitude, phase, or frequency of a carrier signal to convey bits. These schemes result in passband transmission, in which the signal occupies a band of frequencies around the frequency of the carrier signal. It is common for wireless and optical channels for which the signals must reside in a given frequency band.
+-[3897]-
+-[3898]-Channels are often shared by multiple signals. After all, it is much more convenient to use a single wire to carry several signals than to install a wire for every signal. This kind of sharing is called multiplexing. It can be accomplished in several different ways. We will present methods for time, frequency, and code division multiplexing.
+-[3899]-
+-[3900]-The modulation and multiplexing techniques we describe in this section are all widely used for wires, fiber, terrestrial wireless, and satellite channels.
+-[3901]-
+-[3902]-# Baseband Transmission
+-[3903]-
+-[3904]-The most straightforward form of digital modulation is to use a positive voltage to represent a 1 bit and a negative voltage to represent a 0 bit, as can be seen in
+-[3905]-
+-[3906]-Fig. 2-14(a). For an optical fiber, the presence of light might represent a 1 and the absence of light might represent a 0. This scheme is called NRZ (Non-Return-to-Zero). The odd name is for historical reasons, and simply means that the signal follows the data. An example is shown in Fig. 2-14(b).
+-[3907]-
+-[3908]-![](images/3146afc3cdbeaf6cf512c98da64748474bddb9f15c2bb0992ee3228c4fd24aee.jpg)  
+-[3909]-(a) Bit stream   
+-[3910]-(b) Non-Return to Zero (NRZ)   
+-[3911]-(c) NRZ Invert (NRZI)   
+-[3912]-(d) Manchester   
+-[3913]-(Clock that is XORed with bits)   
+-[3914]-(e) Bipolar encoding (also Alternate Mark Inversion, AMI)
+-[3915]-
+-[3916]-Figure 2-14. Line codes: (a) Bits, (b) NRZ, (c) NRZI, (d) Manchester, (e) Bipolar or AMI.
+-[3917]-
+-[3918]-Once sent, the NRZ signal propagates down the wire. At the other end, the receiver converts it into bits by sampling the signal at regular intervals of time. This signal will not look exactly like the signal that was sent. It will be attenuated and distorted by the channel and noise at the receiver. To decode the bits, the receiver maps the signal samples to the closest symbols. For NRZ, a positive voltage will be taken to indicate that a 1 was sent and a negative voltage will be taken to indicate that a 0 was sent.
+-[3919]-
+-[3920]-NRZ is a good starting point for our studies because it is simple, but it is seldom used by itself in practice. More complex schemes can convert bits to signals that better meet engineering considerations. These schemes are called line codes. Below, we describe line codes that help with bandwidth efficiency, clock recovery, and DC balance.
+-[3921]-
+-[3922]-# Bandwidth Efficiency
+-[3923]-
+-[3924]-With NRZ, the signal may cycle between the positive and negative levels up to every 2 bits (in the case of alternating 1s and 0s). This means that we need a bandwidth of at least B/2 Hz when the bit rate is B bits/sec. This relation comes from the Nyquist rate [Eq. (2-3)]. It is a fundamental limit, so we cannot run NRZ faster without using additional bandwidth. Bandwidth is often a limited resource, even
+-[3925]-
+-[3926]-for wired channels. Higher-frequency signals are increasingly attenuated, making them less useful, and higher-frequency signals also require faster electronics.
+-[3927]-
+-[3928]-One strategy for using limited bandwidth more efficiently is to use more than two signaling levels. By using four voltages, for instance, we can send 2 bits at once as a single symbol. This design will work as long as the signal at the receiver is sufficiently strong to distinguish the four levels. The rate at which the signal changes is then half the bit rate, so the needed bandwidth has been reduced.
+-[3929]-
+-[3930]-We call the rate at which the signal changes the symbol rate to distinguish it from the bit rate. The bit rate is the symbol rate multiplied by the number of bits per symbol. An older name for the symbol rate, particularly in the context of devices called telephone modems that convey digital data over telephone lines, is the baud rate. In the literature, the terms “bit rate” and “baud rate” are often used incorrectly.
+-[3931]-
+-[3932]-Note that the number of signal levels does not need to be a power of two. Often it is not, with some of the levels used for protecting against errors and simplifying the design of the receiver.
+-[3933]-
+-[3934]-# Clock Recovery
+-[3935]-
+-[3936]-For all schemes that encode bits into symbols, the receiver must know when one symbol ends and the next symbol begins to correctly decode the bits. With NRZ, in which the symbols are simply voltage levels, a long run of 0s or 1s leaves the signal unchanged. After a while, it is hard to tell the bits apart, as 15 zeros look much like 16 zeros unless you have a very accurate clock.
+-[3937]-
+-[3938]-Accurate clocks would help with this problem, but they are an expensive solution for commodity equipment. Remember, we are timing bits on links that run at many megabits/sec, so the clock would have to drift less than a fraction of a microsecond over the longest permitted run. This might be reasonable for slow links or short messages, but it is not a general solution.
+-[3939]-
+-[3940]-One strategy is to send a separate clock signal to the receiver. Another clock line is no big deal for computer buses or short cables in which there are many lines in parallel, but it is wasteful for most network links since if we had another line to send a signal we could use it to send data. A clever trick here is to mix the clock signal with the data signal by XORing them together so that no extra line is needed. The results are shown in Fig. 2-14(d). The clock makes a clock transition in every bit time, so it runs at twice the bit rate. When it is XORed with the 0 level, it makes a low-to-high transition that is simply the clock. This transition is a logical 0. When it is XORed with the 1 level it is inverted and makes a high-to-low transition. This transition is a logical 1. This scheme is called Manchester encoding and was used for classic Ethernet.
+-[3941]-
+-[3942]-The downside of Manchester encoding is that it requires twice as much bandwidth as NRZ due to the clock, and we have learned that bandwidth often matters. A different strategy is based on the idea that we should code the data to ensure that
+-[3943]-
+-[3944]-there are enough transitions in the signal. Consider that NRZ will have clock recovery problems only for long runs of 0s and 1s. If there are frequent transitions, it will be easy for the receiver to stay synchronized with the incoming stream of symbols.
+-[3945]-
+-[3946]-As a step in the right direction, we can simplify the situation by coding a 1 as a transition and a 0 as no transition, or vice versa. This coding is called NRZI (Non-Return-to-Zero Inverted), a twist on NRZ. An example is shown in Fig. 2-14(c). The popular USB (Universal Serial Bus) standard for connecting computer peripherals uses NRZI. With it, long runs of 1s do not cause a problem.
+-[3947]-
+-[3948]-Of course, long runs of 0s still cause a problem that we must fix. If we were the telephone company, we might simply require that the sender not transmit too many 0s. Older digital telephone lines in the United States, called T1 lines (discussed later) did, in fact, require that no more than 15 consecutive 0s be sent for them to work correctly. To really fix the problem, we can break up runs of 0s by mapping small groups of bits to be transmitted so that groups with successive 0s are mapped to slightly longer patterns that do not have too many consecutive 0s.
+-[3949]-
+-[3950]-A well-known code to do this is called 4B/5B. Every 4 bits is mapped into a 5-bit pattern with a fixed translation table. The five bit patterns are chosen so that there will never be a run of more than three consecutive 0s. The mapping is shown in Fig. 2-15. This scheme adds 25% overhead, which is better than the 100% overhead of Manchester encoding. Since there are 16 input combinations and 32 output combinations, some of the output combinations are not used. Putting aside the combinations with too many successive 0s, there are still some codes left. As a bonus, we can use these nondata codes to represent physical layer control signals. For example, in some uses, “11111” represents an idle line and “11000” represents the start of a frame.
+-[3951]-
+-[3952]-<table><tr><td>Data (4B)</td><td>Codeword (5B)</td><td>Data (4B)</td><td>Codeword (5B)</td></tr><tr><td>0000</td><td>11110</td><td>1000</td><td>10010</td></tr><tr><td>0001</td><td>01001</td><td>1001</td><td>10011</td></tr><tr><td>0010</td><td>10100</td><td>1010</td><td>10110</td></tr><tr><td>0011</td><td>10101</td><td>1011</td><td>10111</td></tr><tr><td>0100</td><td>01010</td><td>1100</td><td>11010</td></tr><tr><td>0101</td><td>01011</td><td>1101</td><td>11011</td></tr><tr><td>0110</td><td>01110</td><td>1110</td><td>11100</td></tr><tr><td>0111</td><td>01111</td><td>1111</td><td>11101</td></tr></table>
+-[3953]-
+-[3954]-Figure 2-15. 4B/5B mapping.
+-[3955]-
+-[3956]-An alternative approach is to make the data look random, known as scrambling. In this case, it is very likely that there will be frequent transitions. A scrambler works by XORing the data with a pseudorandom sequence before it is transmitted. This kind of mixing will make the data themselves as random as the
+-[3957]-
+-[3958]-pseudorandom sequence (assuming it is independent of the pseudorandom sequence). The receiver then XORs the incoming bits with the same pseudorandom sequence to recover the real data. For this to be practical, the pseudorandom sequence must be easy to create. It is commonly given as the seed to a simple random number generator.
+-[3959]-
+-[3960]-Scrambling is attractive because it adds no bandwidth or time overhead. In fact, it often helps to condition the signal so that it does not have its energy in dominant frequency components (caused by repetitive data patterns) that might radiate electromagnetic interference. Scrambling helps because random signals tend to be “white,” or have energy spread across the frequency components.
+-[3961]-
+-[3962]-However, scrambling does not guarantee that there will be no long runs. It is possible to get unlucky occasionally. If the data are the same as the pseudorandom sequence, they will XOR to all 0s. This outcome does not generally occur with a long pseudorandom sequence that is difficult to predict. However, with a short or predictable sequence, it might be possible for malicious users to send bit patterns that cause long runs of 0s after scrambling and cause links to fail. Early versions of the standards for sending IP packets over SONET links in the telephone system had this defect (Malis and Simpson, 1999). It was possible for users to send certain “killer packets” that were guaranteed to cause problems.
+-[3963]-
+-[3964]-# Balanced Signals
+-[3965]-
+-[3966]-Signals that have as much positive voltage as negative voltage even over short periods of time are called balanced signals. They average to zero, which means that they have no DC electrical component. The lack of a DC component is an advantage because some channels, such as coaxial cable or lines with transformers, strongly attenuate a DC component due to their physical properties. Also, one method of connecting the receiver to the channel called capacitive coupling passes only the AC portion of a signal. In either case, if we send a signal whose average is not zero, we waste energy as the DC component will be filtered out.
+-[3967]-
+-[3968]-Balancing helps to provide transitions for clock recovery since there is a mix of positive and negative voltages. It also provides a simple way to calibrate receivers because the average of the signal can be measured and used as a decision threshold to decode symbols. With unbalanced signals, the average may drift away from the true decision level due to a density of 1s, for example, which would cause more symbols to be decoded with errors.
+-[3969]-
+-[3970]-A straightforward way to construct a balanced code is to use two voltage levels to represent a logical 1 and a logical zero. For example, +1 V for a 1 bit and -1 V for a 0 bit. To send a 1, the transmitter alternates between the +1 V and -1 V levels so that they always average out. This scheme is called bipolar encoding. In telephone networks, it is called AMI (Alternate Mark Inversion), building on old terminology in which a 1 is called a “mark” and a 0 is called a “space.” An example is given in Fig. 2-14(e).
+-[3971]-
+-[3972]-Bipolar encoding adds a voltage level to achieve balance. Alternatively, we can use a mapping like 4B/5B to achieve balance (as well as transitions for clock recovery). An example of this kind of balanced code is the 8B/10B line code. It maps 8 bits of input to 10 bits of output, so it is 80% efficient, just like the 4B/5B line code. The 8 bits are split into a group of 5 bits, which is mapped to 6 bits, and a group of 3 bits, which is mapped to 4 bits. The 6-bit and 4-bit symbols are then concatenated. In each group, some input patterns can be mapped to balanced output patterns that have the same number of 0s and 1s. For example, “001” is mapped to “1001,” which is balanced. But there are not enough combinations for all output patterns to be balanced. For these cases, each input pattern is mapped to two output patterns. One will have an extra 1 and the alternate will have an extra 0. For example, “000” is mapped to both “1011” and its complement “0100.” As input bits are mapped to output bits, the encoder remembers the disparity from the previous symbol. The disparity is the total number of 0s or 1s by which the signal is out of balance. The encoder then selects either an output pattern or its alternate to reduce the disparity. With 8B/10B, the disparity will be at most 2 bits. Thus, the signal will never be far from balanced. There will also never be more than five consecutive 1s or 0s, to help with clock recovery.
+-[3973]-
+-[3974]-# Passband Transmission
+-[3975]-
+-[3976]-Communication over baseband frequencies is most appropriate for wired transmissions, such as twisted pair, coax, or fiber. In other circumstances, particularly those involving wireless networks and radio transmissions, we need to use a range of frequencies that does not start at zero to send information across a channel. Specifically, for wireless channels, it is not practical to send very low frequency signals because the size of the antenna needs to be a fraction of the signal wavelength, which becomes large at high transmission frequencies. In any case, regulatory constraints and the need to avoid interference usually dictate the choice of frequencies. Even for wires, placing a signal in a given frequency band is useful to let different kinds of signals coexist on the channel. This kind of transmission is called passband transmission because an arbitrary band of frequencies is used to pass the signal.
+-[3977]-
+-[3978]-Fortunately, our fundamental results from earlier in the chapter are all in terms of bandwidth, or the width of the frequency band. The absolute frequency values do not matter for capacity. This means that we can take a baseband signal that occupies 0 to B Hz and shift it up to occupy a passband of S to
+-[3979]-
+-[3980]-/$S + B$
+-[3981]-/
+-[3982]-Hz without changing the amount of information that it can carry, even though the signal will look different. To process a signal at the receiver, we can shift it back down to baseband, where it is more convenient to detect symbols.
+-[3983]-
+-[3984]-Digital modulation is accomplished with passband transmission by modulating a carrier signal that sits in the passband. We can modulate the amplitude, frequency, or phase of the carrier signal. Each of these methods has a corresponding name.
+-[3985]-
+-[3986]-In ASK (Amplitude Shift Keying), two different amplitudes are used to represent 0 and 1. An example with a nonzero and a zero level is shown in Fig. 2-16(b). More than two levels can be used to encode multiple bits per symbol.
+-[3987]-
+-[3988]-![](images/445dd863fc0a74a3673c660a548e60f563ea9b0b7f9e0e069f3c60a3469b070a.jpg)  
+-[3989]-Figure 2-16. (a) A binary signal. (b) Amplitude shift keying. (c) Frequency shift keying. (d) Phase shift keying.
+-[3990]-
+-[3991]-Similarly, with FSK (Frequency Shift Keying), two or more different tones are used. The example in Fig. 2-16(c) uses just two frequencies. In the simplest form of PSK (Phase Shift Keying), the carrier wave is systematically shifted 0 or 180 degrees at each symbol period. Because there are two phases, it is called BPSK (Binary Phase Shift Keying). “Binary” here refers to the two symbols, not that the symbols represent 2 bits. An example is shown in Fig. 2-16(d). A better scheme that uses the channel bandwidth more efficiently is to use four shifts, e.g., 45, 135, 225, or 315 degrees, to transmit 2 bits of information per symbol. This version is called QPSK (Quadrature Phase Shift Keying).
+-[3992]-
+-[3993]-We can combine these schemes and use more levels to transmit more bits per symbol. Only one of frequency and phase can be modulated at a time because they
+-[3994]-
+-[3995]-are related, with frequency being the rate of change of phase over time. Usually, amplitude and phase are modulated in combination. Three examples are shown in Fig. 2-17. In each example, the points give the legal amplitude and phase combinations of each symbol. In Fig. 2-17(a), we see equidistant dots at 45, 135, 225, and 315 degrees. The phase of a dot is indicated by the angle a line from it to the origin makes with the positive x-axis. The amplitude of a dot is the distance from the origin. This figure is a graphical representation of QPSK.
+-[3996]-
+-[3997]-![](images/522ed4384b5725c78ee027944469e64f4defaa541fd0c9c75df8e3436b79aa3a.jpg)
+-[3998]-
+-[3999]-<details>
+-[4000]-<summary>scatter</summary>
+-[4001]-
+-[4002]-| X | Y |
+-[4003]-|---|---|
+-[4004]-| 0 | 90 |
+-[4005]-| 180 | 0 |
+-[4006]-| 270 | 0 |
+-[4007]-| 0 | 180 |
+-[4008]-| 90 | 0 |
+-[4009]-| 180 | 270 |
+-[4010]-| 270 | 0 |
+-[4011]-</details>
+-[4012]-
+-[4013]-(a)
+-[4014]-
+-[4015]-![](images/1b9afe36fef9165c50f739f572548ab9860c97b926ad25e510aef03e0bad34ae.jpg)
+-[4016]-
+-[4017]-<details>
+-[4018]-<summary>scatter</summary>
+-[4019]-
+-[4020]-| X  | Y  |
+-[4021]-|----|----|
+-[4022]-| 0  | 270 |
+-[4023]-| 0  | 90 |
+-[4024]-| 0  | 0  |
+-[4025]-| 0  | -90 |
+-[4026]-| 1  | 270 |
+-[4027]-| 1  | 90 |
+-[4028]-| 1  | 0  |
+-[4029]-| 1  | -90 |
+-[4030]-| 2  | 270 |
+-[4031]-| 2  | 90 |
+-[4032]-| 2  | 0  |
+-[4033]-| 2  | -90 |
+-[4034]-| 3  | 270 |
+-[4035]-| 3  | 90 |
+-[4036]-| 3  | 0  |
+-[4037]-| 3  | -90 |
+-[4038]-| 4  | 270 |
+-[4039]-| 4  | 90 |
+-[4040]-| 4  | 0  |
+-[4041]-| 4  | -90 |
+-[4042]-| ...| ...|
+-[4043]-| ...| ...|
+-[4044]-| ...| ...|
+-[4045]-| ...| ...|
+-[4046]-| ...| ...|
+-[4047]-| ...| ...|
+-[4048]-| ...| ...|
+-[4049]-| ...| ...|
+-[4050]-| ...| ...|
+-[4051]-| ...| ...|
+-[4052]-| ...| ...|
+-[4053]-| ...| ...|
+-[4054]-| ...| ...|
+-[4055]-| ...| ...|
+-[4056]-| ...| ...|
+-[4057]-| ...| ...|
+-[4058]-| ...| ...|
+-[4059]-| ...| ...|
+-[4060]-| ...| ...|
+-[4061]-| ...| ...|
+-[4062]-| ...| ...|
+-[4063]-</details>
+-[4064]-
+-[4065]-(b)
+-[4066]-
+-[4067]-![](images/1c6c8fe6e20f9db670f1a6a183c4cfa429fc57aec79de44d7c3468f421e87b2f.jpg)
+-[4068]-
+-[4069]-<details>
+-[4070]-<summary>scatter</summary>
+-[4071]-
+-[4072]-| X  | Y  |
+-[4073]-|----|----|
+-[4074]-| 180| 90 |
+-[4075]-| 270| 90 |
+-[4076]-| 270| 270 |
+-[4077]-| 180| 0  |
+-[4078]-</details>
+-[4079]-
+-[4080]-(c)   
+-[4081]-Figure 2-17. (a) QPSK. (b) QAM-16. (c) QAM-64.
+-[4082]-
+-[4083]-This kind of diagram is called a constellation diagram. In Fig. 2-17(b) we see a modulation scheme with a denser constellation. Sixteen combinations of amplitudes and phase are used here, so the modulation scheme can be used to transmit 4 bits per symbol. It is called QAM-16, where QAM stands for Quadrature Amplitude Modulation. Figure 2-17(c) is a still denser modulation scheme with 64 different combinations, so 6 bits can be transmitted per symbol. It is called QAM-64. Even higher-order QAMs are used too. As you might suspect from these constellations, it is easier to build electronics to produce symbols as a combination of values on each axis than as a combination of amplitude and phase values. That is why the patterns look like squares rather than concentric circles.
+-[4084]-
+-[4085]-The constellations we have seen so far do not show how bits are assigned to symbols. When making the assignment, an important consideration is that a small burst of noise at the receiver not lead to many bit errors. This might happen if we assigned consecutive bit values to adjacent symbols. With QAM-16, for example, if one symbol stood for 0111 and the neighboring symbol stood for 1000, if the receiver mistakenly picks the adjacent symbol, it will cause all of the bits to be wrong. A better solution is to map bits to symbols so that adjacent symbols differ in only 1 bit position. This mapping is called a Gray code. Figure 2-18 shows a QAM-16 constellation that has been Gray coded. Now if the receiver decodes the symbol in error, it will make only a single bit error in the expected case that the decoded symbol is close to the transmitted symbol.
+-[4086]-
+-[4087]-![](images/61b8756cf8628e8c094ca047480e0e9fd6e93fadf7121ecea97faeb22c08415a.jpg)
+-[4088]-
+-[4089]-When 1101 is sent: 
+-[4090]-
+-[4091]-<table><tr><td>Point</td><td>Decodes as</td><td>Bit errors</td></tr><tr><td>A</td><td>1101</td><td>0</td></tr><tr><td>B</td><td>1100</td><td>1</td></tr><tr><td>C</td><td>1001</td><td>1</td></tr><tr><td>D</td><td>1111</td><td>1</td></tr><tr><td>E</td><td>0101</td><td>1</td></tr></table>
+-[4092]-
+-[4093]-Figure 2-18. Gray-coded QAM-16.
+-[4094]-
+-[4095]-# 2.4.4 Multiplexing
+-[4096]-
+-[4097]-The modulation schemes we have seen let us send one signal to convey bits along a wired or wireless link, but they only describe how to transmit one bitstream at a time. In practice, economies of scale play an important role in how we use networks: It costs essentially the same amount of money to install and maintain a high-bandwidth transmission line as a low-bandwidth line between two different offices (i.e., the costs come from having to dig the trench and not from what kind of cable or fiber goes into it). Consequently, multiplexing schemes have been developed to share lines among many signals. The three main ways to multiplex a single physical line are time, frequency, and code; there is also a technique called wavelength division multiplexing, which is essentially an optical form of frequency division multiplexing. We discuss each of these techniques below.
+-[4098]-
+-[4099]-# Frequency Division Multiplexing
+-[4100]-
+-[4101]-FDM (Frequency Division Multiplexing) takes advantage of passband transmission to share a channel. It divides the spectrum into frequency bands, with each user having exclusive possession of some band in which to send a signal. AM radio broadcasting illustrates FDM. The allocated spectrum is about 1 MHz, roughly 500 to 1500 kHz. Different frequencies are allocated to different logical channels (stations), each operating in a portion of the spectrum, with the interchannel separation great enough to prevent interference.
+-[4102]-
+-[4103]-For a more detailed example, in Fig. 2-19 we see three voice-grade telephone channels multiplexed using FDM. Filters limit the usable bandwidth to roughly 3100 Hz per voice-grade channel. When many channels are multiplexed together, 4000 Hz is allocated per channel. The excess bandwidth is called a guard band.
+-[4104]-
+-[4105]-It keeps the channels well separated. First, the voice channels are raised in frequency, each by a different amount. Then they can be combined because no two channels now occupy the same portion of the spectrum. Notice that even though there are gaps between the channels thanks to the guard bands, there is some overlap between adjacent channels. The overlap is there because real filters do not have ideal sharp edges. This means that a strong spike at the edge of one channel will be felt in the adjacent one as nonthermal noise.
+-[4106]-
+-[4107]-![](images/e1f3a8a7136fdb188e0d9c1f056cb854757a9eebc6c5ba7e9e381cd206e46422.jpg)
+-[4108]-
+-[4109]-<details>
+-[4110]-<summary>line</summary>
+-[4111]-
+-[4112]-| Frequency (kHz) | Channel 1 Attenuation factor | Channel 2 Attenuation factor | Channel 3 Attenuation factor |
+-[4113]-| --------------- | ---------------------------- | ---------------------------- | ---------------------------- |
+-[4114]-| 300             | 1                            | 1                            | 1                            |
+-[4115]-| 3100            | 1                            | 1                            | 1                            |
+-[4116]-| 60              | 0                            | 0                            | 0                            |
+-[4117]-| 64              | 0                            | 0                            | 0                            |
+-[4118]-| 68              | 0                            | 0                            | 1                            |
+-[4119]-| 72              | 0                            | 0                            | 1                            |
+-[4120]-</details>
+-[4121]-
+-[4122]-Figure 2-19. Frequency division multiplexing. (a) The original bandwidths. (b) The bandwidths raised in frequency. (c) The multiplexed channel.
+-[4123]-
+-[4124]-This scheme has been used to multiplex calls in the telephone system for many years, but multiplexing in time is now preferred instead. However, FDM continues to be used in telephone networks, as well as cellular, terrestrial wireless, and satellite networks at a higher level of granularity.
+-[4125]-
+-[4126]-When sending digital data, it is possible to divide the spectrum efficiently without using guard bands. In OFDM (Orthogonal Frequency Division Multiplexing), the channel bandwidth is divided into many subcarriers that independently send data (e.g., with QAM). The subcarriers are packed tightly together in the frequency domain. Thus, signals from each subcarrier extend into adjacent ones. However, as seen in Fig. 2-20, the frequency response of each subcarrier is designed so that it is zero at the center of the adjacent subcarriers. The subcarriers can therefore be sampled at their center frequencies without interference from their neighbors. To make this work, a guard time is needed to repeat a portion of the symbol signals in time so that they have the desired frequency response. However, this overhead is much less than is needed for many guard bands.
+-[4127]-
+-[4128]-![](images/e9b9e70b1f03a3d9e5c2e108120423f6ceb2312cfcb9555591a733cefa300b9e.jpg)
+-[4129]-
+-[4130]-<details>
+-[4131]-<summary>line</summary>
+-[4132]-
+-[4133]-| Frequency | Power |
+-[4134]-| --------- | ----- |
+-[4135]-| f₁        | 0     |
+-[4136]-| f₂        | 0     |
+-[4137]-| f₃        | 0     |
+-[4138]-| f₄        | 0     |
+-[4139]-| f₅        | 0     |
+-[4140]-</details>
+-[4141]-
+-[4142]-Figure 2-20. Orthogonal frequency division multiplexing (OFDM).
+-[4143]-
+-[4144]-OFDM has been around for a long time, but it only began to be adopted in the early 2000s, following the realization that it is possible to implement OFDM efficiently in terms of a Fourier transform of digital data over all subcarriers (instead of separately modulating each subcarrier). OFDM is used in 802.11, cable networks, power-line networking, and fourth-generation (4G) cellular systems. Most often, one high-rate stream of digital information is split into a number of low-rate streams that are transmitted on the subcarriers in parallel. This division is valuable because degradations of the channel are easier to cope with at the subcarrier level; some subcarriers may be very degraded and excluded in favor of subcarriers that are received well.
+-[4145]-
+-[4146]-# Time Division Multiplexing
+-[4147]-
+-[4148]-An alternative to FDM is TDM (Time Division Multiplexing). Here, the users take turns (in a round-robin fashion), each one periodically getting the entire bandwidth for a certain time interval. An example of three streams being multiplexed with TDM is shown in Fig. 2-21. Bits from each input stream are taken in a fixed time slot and output to the aggregate stream. This stream runs at the sum rate of the individual streams. For this to work, the streams must be synchronized in time. Small intervals of guard time (analogous to a frequency guard band) may be added to accommodate small timing variations.
+-[4149]-
+-[4150]-TDM is used widely as key technique in the telephone and cellular networks. To avoid one point of confusion, let us be clear that it is quite different from the alternative STDM (Statistical Time Division Multiplexing). The prefix “statistical” is added to indicate that the individual streams contribute to the multiplexed stream not on a fixed schedule, but according to the statistics of their demand. STDM is fundamentally like packet switching under another name.
+-[4151]-
+-[4152]-![](images/af315e8bb7016cdc54b42ff779286eb70382d1ae75d225c6c584be8b87525323.jpg)
+-[4153]-
+-[4154]-<details>
+-[4155]-<summary>flowchart</summary>
+-[4156]-
+-[4157]-```mermaid
+-[4158]-graph LR
+-[4159]-    A["1"] --> B["Round-robin TDM multiplexer"]
+-[4160]-    C["2"] --> B
+-[4161]-    D["3"] --> B
+-[4162]-    B --> E["2"]
+-[4163]-    E --> F["1"]
+-[4164]-    F --> G["3"]
+-[4165]-    G --> H["2"]
+-[4166]-    H --> I["1"]
+-[4167]-    I --> J["3"]
+-[4168]-    J --> K["2"]
+-[4169]-    K --> L["Output"]
+-[4170]-    style B fill:#f9f,stroke:#333
+-[4171]-    note right of B Guard time
+-[4172]-```
+-[4173]-</details>
+-[4174]-
+-[4175]-Figure 2-21. Time Division Multiplexing (TDM).
+-[4176]-
+-[4177]-# Code Division Multiplexing
+-[4178]-
+-[4179]-There is a third kind of multiplexing that works in a completely different way than FDM and TDM. CDM (Code Division Multiplexing) is a form of spread spectrum communication in which a narrowband signal is spread out over a wider frequency band. This can make it more tolerant of interference, as well as allowing multiple signals from different users to share the same frequency band. Because code division multiplexing is mostly used for the latter purpose it is commonly called CDMA (Code Division Multiple Access).
+-[4180]-
+-[4181]-CDMA allows each station to transmit over the entire frequency spectrum all the time. Multiple simultaneous transmissions are separated using coding theory. Before getting into the algorithm, let us consider an analogy: an airport lounge with many pairs of people conversing. TDM is comparable to pairs of people in the room taking turns speaking. FDM is comparable to the pairs of people speaking at different pitches, some high-pitched and some low-pitched such that each pair can hold its own conversation at the same time as but independently of the others. CDMA is somewhat comparable to each pair of people talking at once, but in a different language. The French-speaking couple just hones in on the French, rejecting everything that is not French as noise. Thus, the key to CDMA is to be able to extract the desired signal while rejecting everything else as random noise. A somewhat simplified description of CDMA follows.
+-[4182]-
+-[4183]-In CDMA, each bit time is subdivided into m short intervals called chips, which are multiplied against the original data sequence (the chips are a bit sequence, but are called chips so that the are not confused with the bits of the actual message). Typically, there are 64 or 128 chips per bit, but in the example given here we will use 8 chips/bit for simplicity. Each station is assigned a unique m-bit code called a chip sequence. For pedagogical purposes, it is convenient to write these codes as sequences of -1 and +1. We will show chip sequences in parentheses.
+-[4184]-
+-[4185]-To transmit a 1 bit, a station sends its chip sequence. To transmit a 0 bit, it sends the negation of its chip sequence. No other patterns are permitted. Thus, for m = 8, if station A is assigned the chip sequence
+-[4186]-
+-[4187]-/$(-1 - 1 - 1 + 1 + 1 - 1 + 1 + 1)$
+-[4188]-/
+-[4189]-, it can send a 1 bit by transmitting the chip sequence and a 0 by transmitting its complement:
+-[4190]-
+-[4191]-/$(+1 + 1 + 1 - 1 - 1 + 1 - 1 - 1)$
+-[4192]-/
+-[4193]-. It is really voltage levels that are sent, but it is sufficient for us to think in terms of the sequences.

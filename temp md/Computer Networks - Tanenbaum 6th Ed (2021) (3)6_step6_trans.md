@@ -1,0 +1,1475 @@
+-[11]-firstname.lastname@lawfirm.com,
+-[34]-(c) Vẽ đồ thị đa thức từ các hệ số do người dùng cung cấp.
+-[51]-/
+-[56]-42. Tốc độ bit để truyền không nén là bao nhiêu
+-[59]-/
+-[60]-pixel khung màu với 16 bit/pixel ở tốc độ 50 khung hình/giây?   
+-[77]-# 8
+-[79]-# AN NINH MẠNG
+-[103]-# 8.1 CƠ BẢN VỀ AN NINH MẠNG
+-[119]-# 8.1.1 Nguyên tắc bảo mật cơ bản
+-[138]-# 8.1.2 Nguyên tắc tấn công cơ bản
+-[156]-# 8.1.3 Từ mối đe dọa đến giải pháp
+-[172]-# 8.2 CÁC THÀNH PHẦN CỐT LÕI CỦA MỘT CUỘC TẤN CÔNG
+-[176]-# 8.2.1 Trinh sát
+-[184]-# Quét cổng
+-[196]-<chi tiết>
+-[197]-<summary>sơ đồ</summary>
+-[199]-```nàng tiên cá
+-[200]-đồ thị TD
+-[201]- A["SYN"] --> B["Cổng 80"]
+-[202]- C["SYN/ACK"] --> B
+-[203]- D["ACK"] --> E["Server"]
+-[204]-```
+-[205]-</details>
+-[207]-(a) Quét kết nối: kết nối được thiết lập có nghĩa là cổng đang mở
+-[211]-<chi tiết>
+-[212]-<summary>sơ đồ</summary>
+-[214]-```nàng tiên cá
+-[215]-đồ thị TD
+-[216]- A["SYN"] --> C["Server"]
+-[217]- B["SYN/ACK"] --> C["Server"]
+-[218]- A -->|Cổng 80| C
+-[219]-```
+-[220]-</details>
+-[222]-(b) Quét nửa mở: Phản hồi SYN/ACK ngụ ý cổng mở
+-[226]-<chi tiết>
+-[227]-<summary>sơ đồ</summary>
+-[229]-```nàng tiên cá
+-[230]-đồ thị TD
+-[231]- A["FIN"] --> B["Cổng 80"]
+-[232]- C["RST"] --> B
+-[233]- B --> D["Server"]
+-[234]-```
+-[235]-</details>
+-[237]-(c) Quét FIN: Trả lời RST cho biết cổng đã đóng   
+-[248]-# Theo dõi lộ trình
+-[256]-# Đánh hơi trong mạng chuyển mạch
+-[274]-# 8.2.3 Giả mạo (ngoài ARP)
+-[282]-# Giả mạo DNS
+-[290]-# Cuộc tấn công sinh nhật
+-[303]-/
+-[304]-đầu vào (người, số nhận dạng, v.v.) và
+-[307]-/
+-[308]-các đầu ra có thể có (ngày sinh, số nhận dạng, v.v.), có
+-[311]-/
+-[312]- cặp đầu vào. Nếu
+-[315]-/
+-[319]-/
+-[326]-# Cuộc tấn công Kaminsky
+-[334]-<chi tiết>
+-[335]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[337]-Cổng nguồn UDP = x
+-[338]-UDP cổng đích = 53
+-[339]-ID giao dịch = 1337
+-[340]-Cờ
+-[341]-Số câu hỏi = 1
+-[342]-Bản ghi A của www.cs.vu.nl là gì?
+-[343]-Các cờ biểu thị những thứ như:
+-[344]-đây là truy vấn tiêu chuẩn và
+-[345]-đệ quy được mong muốn (RD = 1)
+-[346]-</details>
+-[348]-Hình 8-3. Yêu cầu DNS cho www.cs.vu.nl.
+-[356]-<chi tiết>
+-[357]-<tóm tắt>sơ đồ</tóm tắt>
+-[359]-```nàng tiên cá
+-[360]-đồ thị TD
+-[362]- B --> C["ID giao dịch = 1337"]
+-[363]- C --> D["Cờ"]
+-[364]- D --> E["Số câu hỏi = 1"]
+-[365]- E --> F["Số câu trả lời = 0"]
+-[367]- G --> H["Bản ghi A của www.cs.vu.nl là gì?"]
+-[368]- H --> I["Máy chủ có thẩm quyền: ns1.vu.nl"]
+-[369]- I --> J["Máy chủ có thẩm quyền: ns2.vu.nl"]
+-[370]- J --> K["Bản ghi bổ sung/keo: ns1.vu.nl --> 130.37.129.4"]
+-[371]- K --> L["Bản ghi bổ sung/keo: ns2.vu.nl --> 130.37.129.5"]
+-[373]-```
+-[374]-</details>
+-[388]-# Giả mạo TCP
+-[414]-<chi tiết>
+-[415]-<tóm tắt>sơ đồ</tóm tắt>
+-[417]-```nàng tiên cá
+-[418]-đồ thị TD
+-[419]- A["X-terminal"] --> B["Máy chủ đáng tin cậy"]
+-[420]- B --> C["Mitnick"]
+-[421]- C -->|1. Đoán LÀ| A
+-[422]-```
+-[423]-</details>
+-[425]-(a)
+-[429]-<chi tiết>
+-[430]-<summary>sơ đồ</summary>
+-[432]-```nàng tiên cá
+-[433]-đồ thị TD
+-[434]- A["X-terminal"] --|4. ĐỒNG/ACK| B["Máy chủ đáng tin cậy"]
+-[435]- B -->|2. GIẾT! GIẾT! GIẾT!| C["Mitnick"]
+-[436]- C -->|3. SYN giả mạo| A
+-[437]- kiểu A điền:#f9f,đột quỵ:#333
+-[438]- kiểu B điền:#ccf,đột quỵ:#333
+-[439]- kiểu C điền:#cfc,đột quỵ:#333
+-[440]-```
+-[441]-</details>
+-[443]-(b)
+-[447]-<chi tiết>
+-[448]-<tóm tắt>sơ đồ</tóm tắt>
+-[450]-```nàng tiên cá
+-[451]-đồ thị TD
+-[453]- C["Mitnick"] --> B
+-[454]- D["Máy chủ đáng tin cậy"] --> B
+-[455]- B --> E["..."]
+-[456]-```
+-[457]-</details>
+-[459]-(c)   
+-[460]-Hình 8-6. cuộc tấn công của Mitnick
+-[464]-# Cướp kết nối TCP
+-[474]-# Khai thác TCP ngoài đường dẫn
+-[480]-3. Cuối cùng, họ cần số thứ tự.
+-[495]-/
+-[499]-/
+-[522]-Q: NSA có nghĩa là gì?
+-[524]-A: Không có cơ quan như vậy
+-[526]-# 8.2.4 Gián đoạn
+-[536]-# SYN Lũ lụt
+-[542]-1. 5 bit trên cùng là giá trị của
+-[545]-/
+-[546]-modulo 32, trong đó
+-[549]-/
+-[559]-# Phản ánh và Khuếch đại trong các cuộc tấn công DDoS
+-[572]-Hình 8-7. Hệ số khuếch đại cho các giao thức phổ biến
+-[574]-# Bảo vệ chống lại các cuộc tấn công DDoS
+-[588]-# 8.3 HỆ THỐNG PHÁT HIỆN TƯỜNG CHÁY VÀ XÂM NHẬP
+-[598]-# 8.3.1 Tường lửa
+-[604]-<chi tiết>
+-[605]-<tóm tắt>sơ đồ</tóm tắt>
+-[607]-```nàng tiên cá
+-[608]-đồ thị LR
+-[609]- A["Mạng nội bộ"] --> B["Tường lửa"]
+-[610]- B --> C["Khu phi quân sự"]
+-[611]- C --> D["Bên ngoài"]
+-[612]- sơ đồ con Vành đai bảo mật
+-[613]- E["Máy tính"] --> F["Máy chủ"]
+-[614]- G["Máy tính"] --> H["Máy chủ"]
+-[615]- kết thúc
+-[616]- đồ thị con Bên ngoài
+-[617]- Tôi["Internet"]
+-[618]- kết thúc
+-[619]- kiểu A điền:#f9f,đột quỵ:#333
+-[620]- kiểu B điền:#ccf,đột quỵ:#333
+-[621]- kiểu C điền:#cfc,đột quỵ:#333
+-[622]- kiểu D điền:#fcc,đột quỵ:#333
+-[623]- kiểu E điền:#ffc,đột quỵ:#333
+-[624]- kiểu F điền:#cfc,đột quỵ:#333
+-[625]- kiểu G điền:#ffc,đột quỵ:#333
+-[626]- kiểu H điền:#cfc,đột quỵ:#333
+-[627]- kiểu tôi điền:#fcc,đột quỵ:#333
+-[628]-```
+-[629]-</details>
+-[631]-Hình 8-8. Tường lửa bảo vệ mạng nội bộ.
+-[653]-# 8.3.2 Phát hiện và ngăn chặn xâm nhập
+-[678]-/
+-[682]-/
+-[686]-/
+-[690]-/
+-[691]-.
+-[700]-/
+-[701]-accuracy: nếu bệnh nhân bị bệnh
+-[704]-/
+-[708]-/
+-[709]-trong số các trường hợp, trong khi đối với bệnh nhân khỏe mạnh
+-[712]-/
+-[713]-, xét nghiệm sẽ âm tính (
+-[716]-/
+-[717]-) trong
+-[720]-/
+-[724]-/
+-[730]-/
+-[731]-. Những gì chúng tôi biết là:
+-[739]-Để tính toán
+-[742]-/
+-[743]-, chúng tôi sử dụng định lý Bayes nổi tiếng:
+-[759]-vậy là
+-[768]-/
+-[774]-/
+-[779]-# 8.4 MÃ HÓA
+-[789]-# 8.4.1 Giới thiệu về Mật mã học
+-[797]-<chi tiết>
+-[798]-<tóm tắt>sơ đồ</tóm tắt>
+-[800]-```nàng tiên cá
+-[801]-đồ thị TD
+-[802]- A["Bản rõ, P"] --> B["Phương thức mã hóa, E"]
+-[803]- B --> C["Bản mã, C = E_K(P)"]
+-[804]- C --> D["Phương pháp giải mã, D"]
+-[805]- D --> E["Bản rõ, P"]
+-[806]- F["Kẻ xâm nhập thụ động chỉ lắng nghe"] --> G["Kẻ xâm nhập"]
+-[807]- H["Kẻ xâm nhập đang hoạt động có thể thay đổi tin nhắn"] --> I["Kẻ xâm nhập"]
+-[808]- J["Khóa mã hóa, K"] --> B
+-[809]- K["Khóa giải mã, K"] --> D
+-[810]-```
+-[811]-</details>
+-[813]-Hình 8-9. Mô hình mã hóa (đối với mật mã khóa đối xứng).
+-[822]-/
+-[826]-/
+-[851]-# 8.4.2 Hai nguyên tắc mật mã cơ bản
+-[855]-# Dự phòng
+-[865]-# Nguyên tắc mật mã 1: Tin nhắn phải chứa một số phần dư thừa
+-[875]-# Độ tươi
+-[883]-# 8.4.3 Mật mã thay thế
+-[888]-/
+-[889]-trở thành
+-[892]-/
+-[893]-,
+-[896]-/
+-[897]-trở thành
+-[900]-/
+-[901]-,
+-[904]-/
+-[905]-trở thành
+-[908]-/
+-[909]-,
+-[912]-/
+-[913]-, và
+-[916]-/
+-[917]-trở thành
+-[920]-/
+-[927]-bản rõ
+-[928]-bản rõ
+-[929]-bản rõ
+-[930]-bản rõ
+-[931]-bản rõ
+-[932]-bản mã:
+-[941]-/
+-[950]-CTBMN BYCTC BTJDS QXBNS GSTJC BTSWX CTQTZ CQVUJ
+-[951]-QJSGS TJQZZ MNQJS VLNSX VSZJU JDSTS JQUUS JUBXJ
+-[952]-DSKSU JSNTK BGAQJ ZBGYQ TLCTZ BNYBN QJSW
+-[956]-# 8.4.4 Mật mã chuyển vị
+-[962]-<chi tiết>
+-[963]-<summary>text_image</summary>
+-[965]-M E G A B U C K
+-[966]-7 4 5 1 2 8 3 6
+-[967]-p l e a s e tr
+-[968]-an s f er o n
+-[969]-e m i l i o n
+-[970]-d o l a r s t
+-[971]-o tôi y s w s
+-[972]-b a n k a c c o
+-[973]-u n t s i x t w
+-[974]-o t o a b c d
+-[975]-Bản rõ
+-[976]-xin vui lòng chuyển một triệu đô la tới
+-[977]-myswissbankaccountsixtwotwo
+-[978]-Bản mã
+-[979]-AFLLSKSOSELAWAIATOOSSCTCLNMOMANT
+-[980]-ESILYNTWRNNTSOWDPAEDOBUOERIRICXB
+-[981]-</details>
+-[983]-Hình 8-10. Một mật mã chuyển vị.
+-[992]-/
+-[998]-/
+-[1002]-/
+-[1003]-, v.v.
+-[1005]-# 8.4.5 Miếng đệm một lần
+-[1021]-# Mật mã lượng tử
+-[1040]-Hình 8-12. Một ví dụ về mật mã lượng tử.
+-[1058]-# 8.5 THUỐC TÍNH KHÓA ĐỐI XỨNG
+-[1068]-<chi tiết>
+-[1069]-<summary>text_image</summary>
+-[1071]-P-hộp
+-[1072]-</details>
+-[1074]-(a)
+-[1078]-<chi tiết>
+-[1079]-<tóm tắt>sơ đồ</tóm tắt>
+-[1081]-```nàng tiên cá
+-[1082]-đồ thị LR
+-[1083]- A["Bộ giải mã: 3 đến 8"] --> B["P-box"]
+-[1084]- C["Bộ mã hóa: 8 đến 3"] --> B
+-[1085]- B --> D["Đầu ra"]
+-[1086]- kiểu A điền:#f9f,đột quỵ:#333
+-[1087]- kiểu C điền:#f9f,đột quỵ:#333
+-[1088]- kiểu B điền:#ccf,đột quỵ:#333
+-[1089]-```
+-[1090]-</details>
+-[1092]-(b)
+-[1096]-<chi tiết>
+-[1097]-<tóm tắt>sơ đồ</tóm tắt>
+-[1099]-```nàng tiên cá
+-[1100]-đồ thị TD
+-[1101]- P1[" P₁ "] --> S1[" S₁ "]
+-[1102]- P1 --> S2[" S₂ "]
+-[1103]- P1 --> S3[" S₃ "]
+-[1104]- P1 --> S4[" S₄ "]
+-[1105]- P2[" P₂ "] --> S5[" S₅ "]
+-[1106]- P2 --> S6[" S₆ "]
+-[1107]- P2 --> S7[" S₇ "]
+-[1108]- P2 --> S8[" S₈ "]
+-[1109]- P3[" P₃ "] --> S9[" S₉ "]
+-[1110]- P3 --> S10[" S₁₀ "]
+-[1111]- P3 --> S11[" S₁₁ "]
+-[1112]- P3 --> S12[" S₁₂ "]
+-[1113]- P4[" P₄ "] --> S9
+-[1114]- P4 --> S10
+-[1115]- P4 --> S11
+-[1116]- P4 --> S12
+-[1117]-```
+-[1118]-</details>
+-[1120]-(c)   
+-[1130]-/
+-[1134]-/
+-[1135]-đến
+-[1138]-/
+-[1142]-/
+-[1147]-# 8.5.1 Tiêu chuẩn mã hóa dữ liệu
+-[1159]-<chi tiết>
+-[1160]-<tóm tắt>sơ đồ</tóm tắt>
+-[1162]-```nàng tiên cá
+-[1163]-đồ thị LR
+-[1164]- P --> E1["E"]
+-[1165]- E1 --> D["D"]
+-[1166]- D --> E2["E"]
+-[1167]- E2 --> C
+-[1168]- K1 --> E1
+-[1169]- K2 --> D
+-[1170]- K1 --> E2
+-[1171]-```
+-[1172]-</details>
+-[1174]-(a)
+-[1178]-<chi tiết>
+-[1179]-<tóm tắt>sơ đồ</tóm tắt>
+-[1181]-```nàng tiên cá
+-[1182]-đồ thị LR
+-[1183]- C --> D1["D"]
+-[1184]- K1 --> D1
+-[1185]- D1 --> E["E"]
+-[1186]- K2 --> E
+-[1187]- E --> D2["D"]
+-[1188]- K1 --> D2
+-[1189]- D2 --> P
+-[1190]-```
+-[1191]-</details>
+-[1193]-(b)   
+-[1194]-Hình 8-14. (a) Mã hóa ba lần bằng DES. (b) Giải mã.
+-[1198]-# 8.5.2 Tiêu chuẩn mã hóa nâng cao
+-[1204]-1. Thuật toán phải là mật mã khối đối xứng.   
+-[1205]-2. Thiết kế đầy đủ phải được công khai.   
+-[1207]-4. Phải thực hiện được cả phần mềm và phần cứng.   
+-[1221]-/
+-[1225]-/
+-[1228]-# Rijndael
+-[1236]-# 8.5.3 Chế độ mật mã
+-[1240]-# Chế độ sổ mã điện tử
+-[1248]-<chi tiết>
+-[1249]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1251]-Tên
+-[1252]-Vị trí
+-[1253]-Tiền thưởng
+-[1259]-8
+-[1260]-</details>
+-[1270]-# Chế độ chuỗi khối mật mã
+-[1275]-Hình 8-16. Chuỗi khối mật mã. (a) Mã hóa. (b) Giải mã.
+-[1280]-/
+-[1281]-. Sau đó chúng tôi tính toán
+-[1284]-/
+-[1288]-/
+-[1292]-/
+-[1296]-/
+-[1301]-# Chế độ phản hồi mật mã
+-[1306]-/
+-[1310]-/
+-[1311]-rơi ra khỏi đầu bên trái, và
+-[1314]-/
+-[1318]-/
+-[1319]-.
+-[1323]-<chi tiết>
+-[1324]-<tóm tắt>sơ đồ</tóm tắt>
+-[1326]-```nàng tiên cá
+-[1327]-đồ thị TD
+-[1329]- B --> C["Hộp mã hóa"]
+-[1330]- C --> D["Chọn byte ngoài cùng bên trái"]
+-[1331]- D --> E["+"]
+-[1332]- E --> F["P10"]
+-[1333]- F --> G["Độc quyền HOẶC"]
+-[1334]- G --> H["C10"]
+-[1335]- I["Key"] --> B
+-[1336]- J["C10"] --> H
+-[1337]-```
+-[1338]-</details>
+-[1340]-(a)
+-[1344]-<chi tiết>
+-[1345]-<tóm tắt>sơ đồ</tóm tắt>
+-[1347]-```nàng tiên cá
+-[1348]-đồ thị TD
+-[1350]- B --> C["Hộp mã hóa"]
+-[1351]- C --> D["Chọn byte ngoài cùng bên trái"]
+-[1352]- D --> E["+"]
+-[1353]- E --> F["P10"]
+-[1354]- G["Key"] --> B
+-[1355]- H["C10"] --> E
+-[1356]- I["thanh ghi dịch chuyển 64-bit"] --> A
+-[1357]-```
+-[1358]-</details>
+-[1360]-(b)   
+-[1361]-Hình 8-17. Chế độ phản hồi mật mã. (a) Mã hóa. (b) Giải mã.
+-[1368]-/
+-[1369]-để có được
+-[1372]-/
+-[1373]-là cái đã được XOR với
+-[1376]-/
+-[1377]-để tạo ra
+-[1380]-/
+-[1387]-# Chế độ mã hóa luồng
+-[1393]-<chi tiết>
+-[1394]-<tóm tắt>sơ đồ</tóm tắt>
+-[1396]-```nàng tiên cá
+-[1397]-đồ thị TD
+-[1398]- A["Bản rõ"] --> B["+"]
+-[1399]- B --> C["Bản mã"]
+-[1400]- D["Key"] --> E["E"]
+-[1401]- E --> F["Hộp mã hóa"]
+-[1402]- F --> E
+-[1403]- E --> G["Keystream"]
+-[1404]- G --> H["IV"]
+-[1405]-```
+-[1406]-</details>
+-[1408]-(a)
+-[1412]-<chi tiết>
+-[1413]-<tóm tắt>sơ đồ</tóm tắt>
+-[1415]-```nàng tiên cá
+-[1416]-đồ thị TD
+-[1417]- A["Bản mã"] --> B["+"]
+-[1418]- C["Key"] --> D["E"]
+-[1419]- D --> E["Hộp mã hóa"]
+-[1420]- E --> D
+-[1421]- D --> F["Keystream"]
+-[1422]- F --> G["Bản rõ"]
+-[1423]- G --> H["IV"]
+-[1424]-```
+-[1425]-</details>
+-[1427]-(b)   
+-[1428]-Hình 8-18. Một mật mã dòng. (a) Mã hóa. (b) Giải mã.
+-[1435]-/
+-[1436]-, được mã hóa bằng dòng khóa để có được
+-[1439]-/
+-[1440]-XOR
+-[1443]-/
+-[1444]-. Sau đó, khối bản rõ thứ hai,
+-[1447]-/
+-[1448]-, được mã hóa bằng cùng một dòng khóa để có được
+-[1451]-/
+-[1452]-XOR
+-[1455]-/
+-[1459]-/
+-[1460]-XOR
+-[1463]-/
+-[1468]-# 8.6 Thuật toán KHÓA CÔNG CỘNG
+-[1475]-/
+-[1476]-, và thuật toán giải mã (có khóa),
+-[1479]-/
+-[1482]-1.
+-[1485]-/
+-[1487]-2. Rất khó để suy luận
+-[1490]-/
+-[1491]-từ
+-[1494]-/
+-[1495]-.   
+-[1496]-3.
+-[1499]-/
+-[1500]-không thể bị phá vỡ bởi một cuộc tấn công bằng văn bản gốc đã chọn.
+-[1502]-Yêu cầu đầu tiên nói rằng nếu chúng ta áp dụng
+-[1505]-/
+-[1506]-đến một tin nhắn được mã hóa,
+-[1509]-/
+-[1510]-, chúng ta nhận được tin nhắn văn bản gốc,
+-[1513]-/
+-[1519]-/
+-[1523]-/
+-[1524]-. Bob cũng làm điều tương tự, quảng cáo
+-[1527]-/
+-[1528]-nhưng giữ
+-[1531]-/
+-[1532]-bí mật.
+-[1537]-/
+-[1538]-, và khóa mã hóa của Bob,
+-[1541]-/
+-[1542]-, được coi là công khai
+-[1547]-/
+-[1551]-/
+-[1552]-[tức là anh ta tính toán
+-[1555]-/
+-[1556]-]. Không ai khác có thể đọc được tin nhắn được mã hóa,
+-[1559]-/
+-[1563]-/
+-[1564]-từ sự được biết đến rộng rãi
+-[1567]-/
+-[1568]-. Để gửi trả lời, R, Bob truyền
+-[1571]-/
+-[1572]-. Alice và Bob bây giờ có thể giao tiếp an toàn.
+-[1576]-# 8.6.1 RSA
+-[1583]-2.
+-[1586]-/
+-[1587]-và
+-[1590]-/
+-[1591]-.   
+-[1593]-4. Tìm
+-[1596]-/
+-[1597]-như thế
+-[1600]-/
+-[1601]-.
+-[1606]-/
+-[1610]-/
+-[1611]-là sự thật.
+-[1613]-Để mã hóa tin nhắn, P, hãy tính
+-[1616]-/
+-[1617]-. Để giải mã C, hãy tính
+-[1620]-/
+-[1624]-/
+-[1625]-và khóa riêng bao gồm
+-[1628]-/
+-[1629]-.
+-[1634]-/
+-[1635]-, sau đó anh ấy có thể tìm thấy
+-[1638]-/
+-[1639]-và
+-[1642]-/
+-[1643]-, và từ đó
+-[1646]-/
+-[1647]-. Được trang bị kiến thức về
+-[1650]-/
+-[1651]-và
+-[1654]-/
+-[1660]-/
+-[1664]-/
+-[1668]-/
+-[1674]-/
+-[1678]-/
+-[1682]-/
+-[1686]-Hình 8-19. Một ví dụ về thuật toán RSA.
+-[1691]-/
+-[1692]-, chúng ta sẽ có
+-[1695]-/
+-[1700]-# 8.6.2 Các thuật toán khóa công khai khác
+-[1707]-/
+-[1716]-# 8.7 CHỮ KÝ SỐ
+-[1732]-# 8.7.1 Chữ ký khóa đối xứng
+-[1736]-biết chìa khóa bí mật của Alice,
+-[1739]-/
+-[1745]-/
+-[1746]-</td><td>Số ngẫu nhiên được chọn bởi Alice</td></tr><tr><td colspan="2">Khóa đối xứng</td></tr><tr><td>
+-[1749]-/
+-[1750]-</td><td>Khóa bí mật của Alice (tương tự với
+-[1753]-/
+-[1754]-,
+-[1757]-/
+-[1758]-, v.v.)</td></tr><tr><td>
+-[1761]-/
+-[1762]-</td><td>Thông điệp M được mã hóa/giải mã bằng khóa bí mật của Alice</td></tr><tr><td colspan="2">Khóa bất đối xứng</td></tr><tr><td>
+-[1765]-/
+-[1766]-</td><td>Khóa riêng của Alice (tương tự với
+-[1769]-/
+-[1770]-, v.v.)</td></tr><tr><td>
+-[1773]-/
+-[1774]-</td><td>Khóa công khai của Alice (tương tự với
+-[1777]-/
+-[1778]-, v.v.)</td></tr><tr><td>
+-[1781]-/
+-[1782]-</td><td>Tin nhắn M được mã hóa/giải mã bằng khóa riêng của Alice</td></tr><tr><td>
+-[1785]-/
+-[1786]-</td><td>Thông điệp M được mã hóa/giải mã bằng khóa công khai của Alice</td></tr><tr><td colspan="2">Thông báo</td></tr><tr><td>
+-[1789]-/
+-[1790]-</td><td>Bản tóm tắt thông điệp của bản rõ P)</td></tr></table>
+-[1797]-/
+-[1798]-, trong đó B là danh tính của Bob,
+-[1801]-/
+-[1805]-/
+-[1806]-là tin nhắn được mã hóa bằng chìa khóa của cô ấy,
+-[1809]-/
+-[1813]-/
+-[1814]-. Bây giờ Bob thực hiện yêu cầu của Alice.
+-[1818]-<chi tiết>
+-[1819]-<tóm tắt>sơ đồ</tóm tắt>
+-[1821]-```nàng tiên cá
+-[1822]-đồ thị LR
+-[1823]- A["Alice"] -->|1| B["A, K_A(B, R_A, t, P)"]
+-[1824]- B --> C["BB"]
+-[1825]- C -->|2| D["K_B(A, R_A, t, P, K_BB(A, t, P))"]
+-[1826]- D --> E["Bob"]
+-[1827]-```
+-[1828]-</details>
+-[1830]-Hình 8-21. Chữ ký số với Big Brother.
+-[1837]-/
+-[1840]-Bob sau đó đột ngột đưa ra Triển lãm A:
+-[1843]-/
+-[1849]-/
+-[1853]-/
+-[1856]-# 8.7.2 Chữ ký khóa công khai
+-[1863]-/
+-[1867]-/
+-[1871]-/
+-[1872]-, tới Bob bằng cách truyền
+-[1875]-/
+-[1879]-/
+-[1880]-, cũng như khóa công khai của Bob,
+-[1883]-/
+-[1889]-/
+-[1893]-/
+-[1894]-để lấy bản rõ gốc.
+-[1899]-/
+-[1903]-/
+-[1904]-và
+-[1907]-/
+-[1911]-/
+-[1912]-bằng cách áp dụng đơn giản
+-[1915]-/
+-[1920]-<chi tiết>
+-[1921]-<tóm tắt>sơ đồ</tóm tắt>
+-[1923]-```nàng tiên cá
+-[1924]-đồ thị LR
+-[1925]- A["Máy tính của Alice"] --> B["Khóa riêng của Alice, D_A"]
+-[1926]- B --> C["Khóa công khai của Bob, E_B"]
+-[1927]- C --> D["Đường truyền"]
+-[1928]- D --> E["E_B (D_A(P))"]
+-[1929]- E --> F["Máy tính của Bob"]
+-[1930]- F --> G["Khóa riêng của Bob, D_B"]
+-[1931]- G --> H["Khóa công khai của Alice, E_A"]
+-[1932]- H --> I["P"]
+-[1933]- J["D_A(P)"] --> B
+-[1934]- K["D_A(P)"] --> F
+-[1935]-```
+-[1936]-</details>
+-[1938]-Hình 8-22. Chữ ký số sử dụng mật mã khóa công khai.
+-[1943]-/
+-[1951]-/
+-[1952]-đến
+-[1955]-/
+-[1965]-4. Quá không an toàn (cố định khóa 512-bit).
+-[1969]-# 8.7.3 Thông báo tóm tắt
+-[1976]-/
+-[1979]-1. Cho
+-[1982]-/
+-[1983]-, rất dễ tính toán
+-[1986]-/
+-[1987]-.   
+-[1988]-2. Cho
+-[1991]-/
+-[1992]-, thực tế là không thể tìm thấy P.   
+-[1993]-3. Cho P thì không ai tìm được
+-[1996]-/
+-[1997]-như thế
+-[2000]-/
+-[2001]-.   
+-[2009]-/
+-[2010]-với
+-[2013]-/
+-[2014]-,
+-[2017]-/
+-[2018]-hiện tính toán thông báo tóm tắt bằng cách áp dụng
+-[2021]-/
+-[2022]-đến
+-[2025]-/
+-[2026]-, nhường nhịn
+-[2029]-/
+-[2030]-.
+-[2033]-/
+-[2034]-sau đó bao bọc
+-[2037]-/
+-[2038]-là mục thứ năm trong danh sách được mã hóa bằng
+-[2041]-/
+-[2042]-được gửi cho Bob, thay vì
+-[2045]-/
+-[2046]-.
+-[2048]-Nếu phát sinh tranh chấp, Bob có thể đưa ra cả hai
+-[2051]-/
+-[2052]-và
+-[2055]-/
+-[2059]-/
+-[2063]-/
+-[2069]-/
+-[2073]-/
+-[2074]-.
+-[2076]-# SHA-1, SHA-2 và SHA-3
+-[2082]-<chi tiết>
+-[2083]-<summary>sơ đồ</summary>
+-[2085]-```nàng tiên cá
+-[2086]-đồ thị LR
+-[2087]- A["Alice"] --> B["P, D_A (MD (P))"]
+-[2088]- B --> C["Bob"]
+-[2089]-```
+-[2090]-</details>
+-[2092]-Hình 8-23. Chữ ký số sử dụng thông báo tóm tắt.
+-[2098]-<chi tiết>
+-[2099]-<summary>sơ đồ</summary>
+-[2101]-```nàng tiên cá
+-[2102]-đồ thị LR
+-[2103]- A["Tin nhắn văn bản gốc của Alice M (độ dài tùy ý)"] --> B["thuật toán SHA-1"]
+-[2104]- B --> C["H"]
+-[2105]- C --> D["Thuật toán RSA"]
+-[2106]- D --> E["D_A(H)"]
+-[2107]- E --> F["Đã gửi cho Bob"]
+-[2108]- G["Khóa riêng của Alice, D_A"] --> D
+-[2109]- kiểu A điền:#f9f,đột quỵ:#333
+-[2110]- kiểu F điền:#ccf,đột quỵ:#333
+-[2111]-```
+-[2112]-</details>
+-[2119]-/
+-[2123]-/
+-[2132]-# 8.7.4 Cuộc tấn công sinh nhật
+-[2137]-/
+-[2138]-các hoạt động để hủy bỏ bản tóm tắt thông báo m-bit. Trên thực tế,
+-[2141]-/
+-[2147]-/
+-[2148]-cặp đầu vào. Nếu
+-[2151]-/
+-[2155]-/
+-[2159]-/
+-[2168]-# Kính gửi Dean Smith,
+-[2178]-# Kính gửi Dean Smith,
+-[2186]-Bây giờ Ellen lập trình cho máy tính của mình tính toán
+-[2189]-/
+-[2192]-Ellen bây giờ gửi thư qua email
+-[2195]-/
+-[2196]-để Marilyn phê duyệt. Thư
+-[2199]-/
+-[2203]-/
+-[2204]-gửi Trưởng khoa (không phải thư
+-[2207]-/
+-[2208]-, như cô ấy lẽ ra phải làm vậy).
+-[2213]-/
+-[2219]-/
+-[2222]-# 8.8 QUẢN LÝ KHÓA CÔNG CỘNG
+-[2229]-/
+-[2234]-<chi tiết>
+-[2235]-<tóm tắt>sơ đồ</tóm tắt>
+-[2237]-```nàng tiên cá
+-[2238]-đồ thị LR
+-[2239]- A["Alice"] -->|1. NHẬN trang chủ của Bob| B["Trudy"]
+-[2240]- B -->|2. Trang chủ giả mạo với E_T| A
+-[2241]- A -->|3. E_T(Tin nhắn)| B
+-[2242]- B -->|4. E_B(Tin nhắn)| C["Bob"]
+-[2243]-```
+-[2244]-</details>
+-[2248]-# Chứng chỉ 8.8.1
+-[2260]-Hình 8-26. Một chứng chỉ có thể có và hàm băm đã ký của nó.
+-[2272]-# 8.8.2 X.509
+-[2286]-Hình 8-27. Các trường cơ bản của chứng chỉ X.509.
+-[2288]-ở đâu
+-[2291]-/
+-[2292]-là dành cho đất nước,
+-[2295]-/
+-[2296]-dành cho tổ chức,
+-[2299]-/
+-[2300]-dành cho đơn vị tổ chức và
+-[2303]-/
+-[2308]-# 8.8.3 Cơ sở hạ tầng khóa công khai
+-[2320]-<chi tiết>
+-[2321]-<tóm tắt>sơ đồ</tóm tắt>
+-[2323]-```nàng tiên cá
+-[2324]-đồ thị TD
+-[2325]- A["Gốc"] --> B["RA 1"]
+-[2326]- A --> C["RA 2"]
+-[2327]- B --> D["CA 1"]
+-[2328]- B --> E["CA 2"]
+-[2329]- B --> F["CA 3"]
+-[2330]- C --> G["CA 4"]
+-[2331]- C --> H["CA 5"]
+-[2332]- C --> I["Chữ ký của RA 2"]
+-[2334]- C --> K["Chữ ký của Root"]
+-[2336]- H --> M["Chữ ký của RA 2"]
+-[2337]- I --> N["Chữ ký của RA 2"]
+-[2338]-```
+-[2339]-</details>
+-[2355]-# Thư mục
+-[2361]-# Thu hồi
+-[2377]-# 8.9 GIAO THỨC XÁC THỰC
+-[2385]-1. Đây có thực sự là quy trình của Mirte (xác thực) không?   
+-[2386]-2. Mirte có được phép xóa cookbook.old (ủy quyền) không?
+-[2396]-# 8.9.1 Xác thực dựa trên Khóa bí mật chung
+-[2401]-/
+-[2409]-/
+-[2410]-là danh tính của Alice và Bob.
+-[2415]-/
+-[2416]-'s là những thử thách, trong đó
+-[2419]-/
+-[2420]-xác định người thách đấu.
+-[2425]-/
+-[2426]-'s là chìa khóa, trong đó
+-[2429]-/
+-[2430]-cho biết chủ sở hữu.
+-[2435]-/
+-[2436]-là khóa phiên.
+-[2441]-/
+-[2445]-/
+-[2449]-/
+-[2450]-và do đó không thể tạo ra nó. Hơn nữa, kể từ khi
+-[2453]-/
+-[2457]-/
+-[2462]-<chi tiết>
+-[2463]-<tóm tắt>sơ đồ</tóm tắt>
+-[2465]-```nàng tiên cá
+-[2466]-đồ thị LR
+-[2467]- Alice -->|1| Bob
+-[2468]- Alice -->|2| Bob
+-[2469]- Alice -->|3| Bob
+-[2470]- Alice -->|4| Bob
+-[2471]- Alice -->|5| Bob
+-[2472]- Bob -->|1| Alice
+-[2473]- Bob -->|2| Alice
+-[2474]- Bob -->|3| Alice
+-[2475]- Bob -->|4| Alice
+-[2476]- Bob --|5| Alice
+-[2477]- Alice -->|1| Bob
+-[2478]- Alice -->|2| Bob
+-[2479]- Alice -->|3| Bob
+-[2480]- Alice -->|4| Bob
+-[2481]- Alice -->|5| Bob
+-[2482]-```
+-[2483]-</details>
+-[2485]-Hình 8-29. Xác thực hai chiều bằng giao thức phản hồi thử thách.
+-[2490]-/
+-[2494]-/
+-[2498]-/
+-[2502]-/
+-[2503]-, và gửi nó cho Bob được mã hóa bằng
+-[2506]-/
+-[2507]-.
+-[2515]-<chi tiết>
+-[2516]-<tóm tắt>sơ đồ</tóm tắt>
+-[2518]-```nàng tiên cá
+-[2519]-đồ thị LR
+-[2520]- Alice -->|1| Bob
+-[2521]- Bob -->|2| Alice1["Alice"]
+-[2522]- Alice1 --|3| Bob1["K_AB(R_B)"]
+-[2523]- Bob1 --|2| Alice2["R_B, K_AB(R_A)"]
+-[2524]- Alice2 -->|1| Bob2["A, R_A"]
+-[2525]- Bob2 --> Bob3["Bob"]
+-[2526]-```
+-[2527]-</details>
+-[2529]-Hình 8-30. Giao thức xác thực hai chiều rút gọn.
+-[2536]-/
+-[2537]-. Bob trả lời, như thường lệ, bằng thử thách của riêng mình,
+-[2540]-/
+-[2544]-/
+-[2545]-.
+-[2549]-<chi tiết>
+-[2550]-<tóm tắt>sơ đồ</tóm tắt>
+-[2552]-```nàng tiên cá
+-[2553]-đồ thị LR
+-[2554]- Trudy --> 1["1: A, R_T"]
+-[2555]- Trudy --> 2["2: R_B, K_AB(R_T)"]
+-[2556]- Trudy --> 3["3: A, R_B"]
+-[2557]- Trudy --> 4["4: R_B2, K_AB(R_B)"]
+-[2558]- Trudy --> 5["5: K_AB(R_B)"]
+-[2559]- Bob --> First_Session1["Phiên đầu tiên"]
+-[2560]- Bob --> Second_Session2["Phiên thứ hai"]
+-[2561]- Bob --> First_Sessionn1["Phiên đầu tiên"]
+-[2562]-```
+-[2563]-</details>
+-[2565]-Hình 8-31. Cuộc tấn công phản ánh.
+-[2570]-/
+-[2574]-/
+-[2579]-Bài học của câu chuyện này là:
+-[2589]-/
+-[2590]-và
+-[2593]-/
+-[2594]-.   
+-[2607]-/
+-[2614]-<chi tiết>
+-[2615]-<summary>sơ đồ</summary>
+-[2617]-```nàng tiên cá
+-[2618]-đồ thị LR
+-[2619]- A["Alice"] -->|1| B["A"]
+-[2620]- A -->|2| C["B"]
+-[2621]- A -->|3| D["R_A"]
+-[2622]- A -->|4| E["R_A"]
+-[2623]- A -->|5| F["K_AB (R_A)"]
+-[2624]- A -->|6| G["K_AB (R_A)"]
+-[2625]- A -->|7| H["R_A2"]
+-[2626]- A -->|8| Tôi["R_A2"]
+-[2627]- A -->|9| J["K_AB (R_A2)"]
+-[2628]- A -->|10| K["K_AB (R_A2)"]
+-[2629]- B --> L["Trudy"]
+-[2630]- C --> L
+-[2631]- D --> L
+-[2632]- E --> L
+-[2633]- F --> L
+-[2634]- G --> L
+-[2635]- H --> L
+-[2636]- Tôi --> L
+-[2637]- J --> L
+-[2638]- K --> L
+-[2639]- L --> M["Phiên đầu tiên"]
+-[2640]- L --> N["Phiên thứ hai"]
+-[2641]- L --> O["Phiên đầu tiên"]
+-[2642]- L --> P["Phiên thứ hai"]
+-[2643]- L --> Q["Phiên đầu tiên"]
+-[2644]-```
+-[2645]-</details>
+-[2652]-/
+-[2653]-as tin nhắn 8. Alice mã hóa một cách thuận tiện
+-[2656]-/
+-[2663]-Alice bắt đầu bằng cách gửi cho Bob một số ngẫu nhiên,
+-[2666]-/
+-[2670]-/
+-[2674]-/
+-[2678]-/
+-[2679]-(mà cô ấy tự chọn),
+-[2682]-/
+-[2686]-/
+-[2690]-/
+-[2695]-<chi tiết>
+-[2696]-<tóm tắt>sơ đồ</tóm tắt>
+-[2698]-```nàng tiên cá
+-[2699]-đồ thị LR
+-[2700]- A["Alice"] --|1| B["Bob"]
+-[2701]- A -->|2| C["R_B, HMAC(R_A, R_B, A, B, K_AB)"]
+-[2702]- A -->|3| D["HMAC(R_A, R_B, K_AB)"]
+-[2703]- C --> B
+-[2704]- D --> B
+-[2705]-```
+-[2706]-</details>
+-[2708]-Hình 8-33. Xác thực bằng HMAC.
+-[2721]-/
+-[2727]-/
+-[2731]-/
+-[2735]-/
+-[2736]-. Bob thực hiện thao tác tương tự để có được
+-[2739]-/
+-[2743]-/
+-[2747]-/
+-[2748]-.
+-[2752]-<chi tiết>
+-[2753]-<tóm tắt>sơ đồ</tóm tắt>
+-[2755]-```nàng tiên cá
+-[2756]-đồ thị LR
+-[2758]- A -->|2 gy mod n| B
+-[2761]-```
+-[2762]-</details>
+-[2764]-Hình 8-34. Trao đổi khóa Diffie-Hellman.
+-[2769]-/
+-[2775]-/
+-[2779]-/
+-[2780]-, bằng 4. Bob tính
+-[2783]-/
+-[2787]-/
+-[2796]-<chi tiết>
+-[2797]-<tóm tắt>sơ đồ</tóm tắt>
+-[2799]-```nàng tiên cá
+-[2800]-đồ thị LR
+-[2801]- A["Alice chọn x"] -->|1| B["Trudy chọn z"]
+-[2802]- A -->|3| C["g^z mod n"]
+-[2803]- B -->|2| D["Bob chọn y"]
+-[2804]- B -->|4| E["g^y mod n"]
+-[2805]- C --> A
+-[2806]- D --> B
+-[2807]- E --> B
+-[2808]- kiểu A điền:#f9f,đột quỵ:#333
+-[2809]- kiểu B điền:#ccf,đột quỵ:#333
+-[2810]- kiểu C điền:#cfc,đột quỵ:#333
+-[2811]- kiểu D điền:#fcc,đột quỵ:#333
+-[2812]- kiểu E điền:#cff,đột quỵ:#333
+-[2813]-```
+-[2814]-</details>
+-[2816]-Hình 8-35. Cuộc tấn công trung gian.
+-[2821]-/
+-[2825]-/
+-[2828]-# 8.9.3 Xác thực bằng Trung tâm phân phối khóa
+-[2836]-<chi tiết>
+-[2837]-<tóm tắt>sơ đồ</tóm tắt>
+-[2839]-```nàng tiên cá
+-[2840]-đồ thị LR
+-[2841]- A["Alice"] -->|1| B["A, K_A (B, K_S)"]
+-[2842]- B --> C["KDC"]
+-[2843]- C -->|2| D["K_B (A, K_S)"]
+-[2844]- D --> E["Bob"]
+-[2845]-```
+-[2846]-</details>
+-[2853]-/
+-[2857]-/
+-[2861]-/
+-[2865]-/
+-[2884]-<chi tiết>
+-[2885]-<tóm tắt>sơ đồ</tóm tắt>
+-[2887]-```nàng tiên cá
+-[2888]-đồ thị LR
+-[2889]- Alice -->|1 R_A, A, B| KDC
+-[2890]- Alice -->|2 K_A (R_A, B, K_S, K_B(A, K_S))| KDC
+-[2891]- Alice -->|3 K_B(A, K_S), K_S (R_A2)| Bob
+-[2892]- Alice -->|4 K_S (R_A2 -1), R_B| Bob
+-[2893]- Alice -->|5 K_S (R_B -1)| Bob
+-[2894]-```
+-[2895]-</details>
+-[2897]-Hình 8-37. Giao thức xác thực Needham-Schroeder.
+-[2902]-/
+-[2906]-/
+-[2910]-/
+-[2911]-thay vì
+-[2914]-/
+-[2915]-. Vé được mã hóa bằng
+-[2918]-/
+-[2924]-/
+-[2925]-, được mã hóa bằng khóa phiên,
+-[2928]-/
+-[2929]-. Trong tin nhắn 4, Bob gửi lại
+-[2932]-/
+-[2936]-/
+-[2942]-/
+-[2951]-<chi tiết>
+-[2952]-<tóm tắt>sơ đồ</tóm tắt>
+-[2954]-```nàng tiên cá
+-[2955]-đồ thị LR
+-[2956]- A["Alice"] -->|1| B["Bob"]
+-[2957]- A -->|4| C["K_A(R_A, K_S)"]
+-[2958]- C --> D["KDC"]
+-[2960]- D -->|3| F["K_B(R_B, K_S)"]
+-[2961]- B --> G["->"]
+-[2962]- F --> H["->"]
+-[2963]-```
+-[2964]-</details>
+-[2966]-Hình 8-38. Giao thức xác thực Otway-Rees (được đơn giản hóa một chút).
+-[2971]-/
+-[2975]-/
+-[2979]-/
+-[2980]-và
+-[2983]-/
+-[2989]-/
+-[2990]-, vậy là quá trình xác thực đã hoàn tất.
+-[2992]-# 8.9.4 Xác thực bằng Kerberos
+-[3000]-1. Máy chủ xác thực (AS): xác minh người dùng trong quá trình đăng nhập.   
+-[3001]-2. Máy chủ cấp vé (TGS): đưa ra “bằng chứng về vé nhận dạng”.   
+-[3009]-/
+-[3013]-/
+-[3021]-/
+-[3025]-/
+-[3029]-/
+-[3033]-/
+-[3034]-, để Bob có thể đọc được.
+-[3039]-/
+-[3040]-, khóa phiên mà Alice sử dụng
+-[3044]-<chi tiết>
+-[3045]-<tóm tắt>sơ đồ</tóm tắt>
+-[3047]-```nàng tiên cá
+-[3048]-đồ thị TD
+-[3049]- A["Alice"] -->|1| B["A,TGS"]
+-[3050]- A -->|2| C["K_A(TGS, K_S, t), K_TGS(A, K_S, t)"]
+-[3051]- A -->|3| D["B, K_S(A, t), K_TGS(A, K_S, t)"]
+-[3052]- A -->|4| E["K_S(B, K_AB, t), K_B(A, B, K_AB, t)"]
+-[3053]- A -->|5| F["K_AB(A, t), K_B(A, B, K_AB, t)"]
+-[3054]- A -->|6| G["K_AB(t)"]
+-[3055]- B --> H["AS"]
+-[3056]- C --> H
+-[3057]- D --> I["TGS"]
+-[3058]- E --> Tôi
+-[3059]- F --> J["Bob"]
+-[3060]- G --> J
+-[3061]-```
+-[3062]-</details>
+-[3064]-Hình 8-39. Hoạt động của Kerberos V5.
+-[3068]-Bây giờ Alice có thể gửi
+-[3071]-/
+-[3077]-/
+-[3081]-/
+-[3088]-# 8.9.5 Xác thực bằng mật mã khóa công khai
+-[3094]-<chi tiết>
+-[3095]-<tóm tắt>sơ đồ</tóm tắt>
+-[3097]-```nàng tiên cá
+-[3098]-đồ thị TD
+-[3099]- A["Alice"] -->|1. Đưa tôi E_B| B["Thư mục"]
+-[3100]- B -->|2. Đây là E_B| A
+-[3101]- B -->|3. E_B (A, R_A)| C["Bob"]
+-[3102]- C -->|4. Đưa tôi E_A| B
+-[3103]- C -->|6. E_A (R_A, R_B, K_S)| A
+-[3104]- A -->|7. K_S (R_B)| C
+-[3105]-```
+-[3106]-</details>
+-[3108]-Hình 8-40. Xác thực lẫn nhau bằng cách sử dụng mật mã khóa công khai.
+-[3113]-/
+-[3114]-, nonce của chính anh ấy,
+-[3117]-/
+-[3118]-, và khóa phiên được đề xuất,
+-[3121]-/
+-[3122]-.
+-[3127]-/
+-[3131]-/
+-[3135]-/
+-[3139]-/
+-[3143]-/
+-[3144]-. Bob bây giờ đang hạnh phúc.
+-[3149]-/
+-[3153]-/
+-[3154]-hoặc
+-[3157]-/
+-[3160]-# 8.10 AN NINH TRUYỀN THÔNG
+-[3166]-# 8.10.1 IPsec
+-[3196]-<chi tiết>
+-[3197]-<tóm tắt>sơ đồ</tóm tắt>
+-[3199]-```nàng tiên cá
+-[3200]-đồ thị TD
+-[3201]- A["Tiêu đề IP"] --> B["AH"]
+-[3202]- B --> C["tiêu đề TCP"]
+-[3203]- C --> D["Tải trọng + phần đệm"]
+-[3204]- E["Tiêu đề tiếp theo"] --> F["Tải trọng len (Dành riêng)"]
+-[3205]- F --> G["Chỉ mục tham số bảo mật"]
+-[3206]- G --> H["Số thứ tự"]
+-[3207]- H --> I["Dữ liệu xác thực (HMAC)"]
+-[3208]- kiểu A điền:#f9f,đột quỵ:#333
+-[3209]- kiểu B điền:#ccf,đột quỵ:#333
+-[3210]- kiểu C điền:#cfc,đột quỵ:#333
+-[3211]- kiểu D điền:#fcc,đột quỵ:#333
+-[3212]- kiểu E điền:#cff,đột quỵ:#333
+-[3213]- kiểu F điền:#ffc,đột quỵ:#333
+-[3214]- kiểu G điền:#cfc,đột quỵ:#333
+-[3215]- kiểu H điền:#cfc,đột quỵ:#333
+-[3216]- kiểu tôi điền:#fcc,đột quỵ:#333
+-[3217]-```
+-[3218]-</details>
+-[3229]-/
+-[3242]-<chi tiết>
+-[3243]-<tóm tắt>sơ đồ</tóm tắt>
+-[3245]-```nàng tiên cá
+-[3246]-đồ thị LR
+-[3247]- đồ thị con (a)
+-[3248]- A["Tiêu đề IP"] --> B["Tiêu đề ESP"]
+-[3249]- B --> C["tiêu đề TCP"]
+-[3250]- C --> D["Tải trọng + phần đệm"]
+-[3251]- D --> E["Xác thực (HMAC)"]
+-[3252]- kết thúc
+-[3254]- đồ thị con (b)
+-[3255]- F["Tiêu đề IP mới"] --> G["Tiêu đề ESP"]
+-[3256]- G --> H["Tiêu đề IP cũ"]
+-[3257]- H --> I["tiêu đề TCP"]
+-[3258]- I --> J["Tải trọng + phần đệm"]
+-[3259]- J --> K["Xác thực (HMAC)"]
+-[3260]- kết thúc
+-[3262]- A <-->|Đã mã hóa| F
+-[3263]- B <-->|Đã mã hóa| F
+-[3264]- C <-->|Đã mã hóa| F
+-[3265]- D <-->|Đã mã hóa| F
+-[3266]- E <-->|Đã mã hóa| F
+-[3267]- F <-->|Đã mã hóa| G
+-[3268]- G <-->|Đã mã hóa| H
+-[3269]- H <-->|Đã mã hóa| tôi
+-[3270]- Tôi <-->|Đã mã hóa| J
+-[3271]- J <-->|Đã mã hóa| K
+-[3272]-```
+-[3273]-</details>
+-[3285]-# 8.10.2 Mạng riêng ảo
+-[3297]-<chi tiết>
+-[3298]-<summary>text_image</summary>
+-[3300]-Văn phòng Luân Đôn
+-[3301]-Internet
+-[3302]-Văn phòng Paris
+-[3303]-Trang chủ
+-[3304]-Du lịch
+-[3305]-</details>
+-[3307]-(a)
+-[3311]-<chi tiết>
+-[3312]-<tóm tắt>sơ đồ</tóm tắt>
+-[3314]-```nàng tiên cá
+-[3315]-đồ thị TD
+-[3316]- A["London"] --> B["Router"]
+-[3317]- C["Paris"] --> D["Thiết bị gia đình"]
+-[3318]- E["Du lịch"] --> F["Thiết bị cục bộ"]
+-[3319]-```
+-[3320]-</details>
+-[3322]-(b)   
+-[3333]-# 8.10.3 Bảo mật không dây
+-[3356]-/
+-[3363]-<chi tiết>
+-[3364]-<tóm tắt>sơ đồ</tóm tắt>
+-[3366]-```nàng tiên cá
+-[3367]-đồ thị LR
+-[3369]- B --> C["1: NonceAP"]
+-[3370]- B --> D["2: NonceC, MIC"]
+-[3371]- B --> E["3: KS (KG), MIC"]
+-[3372]- B --> F["4: KS (ACK), MIC"]
+-[3373]- C --> G["Điểm truy cập (AP)"]
+-[3374]- D --> G
+-[3375]- E --> G
+-[3376]- F --> G
+-[3378]- H --> I["Xác minh AP có KS"]
+-[3379]- I --> J["Phân phối khóa nhóm, KG"]
+-[3380]- J --> K["Xác nhận"]
+-[3381]- K --> L["Xác minh khách hàng có KS"]
+-[3382]-```
+-[3383]-</details>
+-[3385]-Hình 8-44. Bắt tay thiết lập khóa 802.11i.
+-[3390]-/
+-[3399]-# 8.11 BẢO MẬT EMAIL
+-[3403]-# 8.11.1 Quyền riêng tư khá tốt
+-[3414]-/
+-[3430]-/
+-[3434]-/
+-[3435]-và công khai
+-[3438]-/
+-[3443]-<chi tiết>
+-[3444]-<tóm tắt>sơ đồ</tóm tắt>
+-[3446]-```nàng tiên cá
+-[3447]-đồ thị LR
+-[3448]- A["Tin nhắn văn bản gốc từ Alice"] --> B["SHA-2"]
+-[3449]- B --> C["RSA"]
+-[3451]- D --> E["P1"]
+-[3452]- E --> F["Zip"]
+-[3453]- F --> G["P1.Z"]
+-[3454]- G --> H["AES"]
+-[3456]- Tôi --> J["Căn cứ 64"]
+-[3457]- J --> K["ASCII gửi văn bản tới mạng"]
+-[3458]- L["Khóa RSA riêng của Alice, D_A"] --> C
+-[3459]- M["K_M : Khóa tin nhắn một lần cho AES"] --> C
+-[3460]- N["Khóa RSA công khai của Bob, E_B"] --> O["RSA"]
+-[3461]- O --> H
+-[3462]- P["P"] --> B
+-[3463]- Q["X"] --> C
+-[3464]-```
+-[3465]-</details>
+-[3467]-Hình 8-45. PGP đang hoạt động để gửi tin nhắn.
+-[3472]-/
+-[3476]-/
+-[3484]-/
+-[3488]-/
+-[3489]-hiện được sử dụng để mã hóa
+-[3492]-/
+-[3493]-với AES. Ngoài ra,
+-[3496]-/
+-[3497]-được mã hóa bằng khóa chung của Bob,
+-[3500]-/
+-[3508]-/
+-[3519]-<chi tiết>
+-[3520]-<tóm tắt>sơ đồ</tóm tắt>
+-[3522]-```nàng tiên cá
+-[3523]-đồ thị LR
+-[3524]- A["Phần khóa tin nhắn"] --> B["Phần chữ ký"]
+-[3525]- B --> C["Nén, mã hóa bởi AES"]
+-[3526]- C --> D["Phần tin nhắn"]
+-[3527]- D --> E["ID của E_B"]
+-[3528]- E --> F["K_M"]
+-[3529]- F --> G["Sig. hdr"]
+-[3530]- G --> H["Thời gian"]
+-[3531]- H --> I["ID của E_A"]
+-[3532]- Tôi --> J["Các loại"]
+-[3533]- J --> K["Băm RSA"]
+-[3534]- K --> L["Msg hdr"]
+-[3535]- L --> M["Tên tệp"]
+-[3536]- M --> N["Thời gian"]
+-[3537]- N --> O["Tin nhắn"]
+-[3538]- kiểu A điền:#f9f,đột quỵ:#333
+-[3539]- kiểu D điền:#ccf,đột quỵ:#333
+-[3540]- kiểu O điền:#cfc,đột quỵ:#333
+-[3541]-```
+-[3542]-</details>
+-[3544]-Hình 8-46. Một tin nhắn PGP.
+-[3560]-# 8.11.2 S/MIME
+-[3568]-# 8.12 BẢO MẬT WEB
+-[3574]-# 8.12.1 Các mối đe dọa
+-[3589]-/
+-[3594]-# 8.12.2 Đặt tên an toàn và DNSSEC
+-[3608]-DNSSEC cung cấp ba dịch vụ cơ bản:
+-[3610]-1. Bằng chứng về nguồn gốc của dữ liệu.   
+-[3611]-2. Phân phối khóa công khai.   
+-[3612]-3. Giao dịch và yêu cầu xác thực.
+-[3627]-/
+-[3648]-# 8.12.3 Bảo mật lớp vận chuyển
+-[3654]-SSL xây dựng kết nối an toàn giữa hai ổ cắm, bao gồm
+-[3656]-1. Đàm phán tham số giữa máy khách và máy chủ.   
+-[3657]-2. Xác thực máy chủ bởi khách hàng.   
+-[3658]-3. Liên lạc bí mật.   
+-[3659]-4. Bảo vệ tính toàn vẹn dữ liệu.
+-[3676]-/
+-[3677]-, sẽ được sử dụng sau này.
+-[3682]-/
+-[3689]-<chi tiết>
+-[3690]-<tóm tắt>sơ đồ</tóm tắt>
+-[3692]-```nàng tiên cá
+-[3693]-đồ thị LR
+-[3694]- A["Alice"] --|1 Phiên bản SSL, tùy chọn, R_A| B["Bob"]
+-[3695]- A -->|2 Phiên bản SSL, các lựa chọn, R_B| B
+-[3696]- A -->|3 Chuỗi chứng chỉ X.509| B
+-[3697]- A --|4 Máy chủ đã hoàn thành| B
+-[3698]- A -->|5 E_B (khóa chính)| B
+-[3699]- A -->|6 Thay đổi mật mã| B
+-[3700]- A -->|7 Xong| B
+-[3701]- A -->|8 Thay đổi mật mã| B
+-[3702]- A -->|9 Xong| B
+-[3703]-```
+-[3704]-</details>
+-[3720]-<chi tiết>
+-[3721]-<tóm tắt>sơ đồ</tóm tắt>
+-[3723]-```nàng tiên cá
+-[3724]-đồ thị TD
+-[3725]- A["Tin nhắn từ trình duyệt"] --> B["Phân mảnh"]
+-[3726]- A --> C["Phần 1"]
+-[3727]- A --> D["Phần 2"]
+-[3728]- B --> E["Nén"]
+-[3729]- E --> F["MAC đã thêm"]
+-[3730]- F --> G["Mã Hóa"]
+-[3731]- G --> H["Đã thêm tiêu đề"]
+-[3732]- D --> I["Mã xác thực tin nhắn"]
+-[3733]-```
+-[3734]-</details>
+-[3736]-Hình 8-50. Truyền dữ liệu bằng SSL.
+-[3748]-# 8.12.4 Chạy mã không đáng tin cậy
+-[3752]-# Mã script trong trình duyệt
+-[3766]-# Tiện ích mở rộng trình duyệt
+-[3774]-# Trojan và phần mềm độc hại khác
+-[3778]-# 8.13 CÁC VẤN ĐỀ XÃ HỘI
+-[3782]-# 8.13.1 Giao tiếp bí mật và ẩn danh
+-[3796]-# Người gửi thư ẩn danh
+-[3813]-/
+-[3817]-/
+-[3823]-/
+-[3827]-/
+-[3832]-<chi tiết>
+-[3833]-<tóm tắt>sơ đồ</tóm tắt>
+-[3835]-```nàng tiên cá
+-[3836]-đồ thị LR
+-[3837]- A["Alice"] --> B["1"]
+-[3838]- B --> C["2"]
+-[3839]- C --> D["3"]
+-[3840]- D --> E["Bob"]
+-[3841]- B --> F["Người gửi thư ẩn danh"]
+-[3842]- F --> B
+-[3843]- B --> G["Được mã hóa bằng E1"]
+-[3844]- B --> H["Được mã hóa bằng E2"]
+-[3845]- B --> I["Được mã hóa bằng E3"]
+-[3847]- H --> K["To 2 To 3 To Bob M"]
+-[3848]- I --> L["To 3 To Bob M"]
+-[3849]-```
+-[3850]-</details>
+-[3860]-# 8.13.2 Tự do ngôn luận
+-[3866]-1. Tài liệu không phù hợp với trẻ em hoặc thanh thiếu niên.   
+-[3868]-3. Thông tin về dân chủ và các giá trị dân chủ.   
+-[3869]-4. Các tài khoản về các sự kiện lịch sử mâu thuẫn với phiên bản của chính phủ.   
+-[3872]-Phản ứng thông thường là cấm các trang web “xấu”.
+-[3892]-# Steganography
+-[3902]-(a)
+-[3904]-(b)
+-[3911]-/
+-[3915]-/
+-[3932]-# 8.13.3 Bản quyền
+-[3962]-# 8.14 TÓM TẮT
+-[3988]-# VẤN ĐỀ
+-[4000]-4. Một cuộc tấn công DoS phức tạp về mặt thuật toán là gì?
+-[4017]-/
+-[4033]-/
+-[4034]-.   
+-[4039]-/
+-[4043]-/
+-[4050]-/
+-[4054]-/
+-[4060]-/
+-[4066]-/
+-[4067]-, từ
+-[4070]-/
+-[4071]-, và cần phải thực hiện những bước nào?   
+-[4075]-/
+-[4076]-và
+-[4079]-/
+-[4080]-tương ứng. Các giá trị có thể có của
+-[4083]-/
+-[4084]-và
+-[4087]-/
+-[4088]-phụ thuộc vào một giá trị
+-[4091]-/
+-[4092]-,
+-[4097]-/
+-[4100]-26. Các khóa RSA của Trudy như sau:
+-[4103]-/
+-[4104]-,
+-[4107]-/
+-[4108]-,
+-[4111]-/
+-[4112]-. Trudy phát hiện ra rằng khóa công khai của Bob là
+-[4115]-/
+-[4116]-,
+-[4119]-/
+-[4120]-.
+-[4126]-/
+-[4127]-và
+-[4130]-/
+-[4131]-.
+-[4136]-/
+-[4140]-/
+-[4141]-và
+-[4144]-/
+-[4150]-/
+-[4154]-/
+-[4155]-và chữ ký?
+-[4177]-/
+-[4178]-, là 12, và con số bí mật của Bob,
+-[4181]-/
+-[4184]-43. Trong giao thức của Hình 8-36, tại sao
+-[4187]-/
+-[4188]-được gửi ở dạng bản rõ cùng với khóa phiên được mã hóa?   
+-[4194]-48. Trong giao thức Needham-Schroeder, Alice tạo ra hai thử thách,
+-[4197]-/
+-[4198]-và
+-[4201]-/
+-[4207]-/
+-[4208]-. Bây giờ Trudy đã biết giá trị của
+-[4211]-/
+-[4216]-/
+-[4217]-được mã hóa bằng
+-[4220]-/
+-[4224]-54. Đưa ra hai lý do tại sao PGP nén tin nhắn.   
+-[4228]-58. Hãy xem xét một hình ảnh của
+-[4231]-/
+-[4237]-/
+-[4238]-pixel.
+-[4248]-1. Một con trỏ tới vectơ khởi tạo; và   
+-[4249]-2. Một con số,
+-[4252]-/
+-[4256]-/
+-[4257]-ký tự đứng trước nó trong bảng chữ cái.
+-[4261]-# 9
+-[4263]-# DANH SÁCH ĐỌC VÀ THƯ VIỆN
+-[4267]-# 9.1 GỢI Ý ĐỌC THÊM
+-[4281]-# 9.1.1 Giới thiệu và Tác phẩm chung
+-[4283]-Comer, Sách Internet, tái bản lần thứ 4.
+-[4287]-Đánh giá giao tiếp máy tính, Số phát hành kỷ niệm 50 năm, tháng 10 năm 2019
+-[4295]-Crovella và Krishnamurthy, Đo lường Internet
+-[4299]-IEEE Internet Computing, tháng 1-tháng 2. 2000
+-[4305]-Kurose và Ross, Mạng máy tính: Cách tiếp cận từ trên xuống
+-[4313]-Naughton, Lược Sử Tương Lai
+-[4317]-Severance, Giới thiệu về Mạng: Internet hoạt động như thế nào
+-[4321]-# 9.1.2 Lớp vật lý
+-[4323]-Boccardi và cộng sự, “Năm hướng công nghệ đột phá cho 5G”
+-[4327]-Hu và Li, “Internet dựa trên vệ tinh: Hướng dẫn”
+-[4331]-Hui, Giới thiệu về Truyền thông Cáp quang
+-[4335]-Lamparter và cộng sự, “Đa Gigabit qua Mạng truy cập đồng”
+-[4339]-Pearson, Truyền thông sợi quang cho người mới bắt đầu: Những điều cơ bản
+-[4347]-# 9.1.3 Lớp liên kết dữ liệu
+-[4349]-Lin và Costello, Mã hóa kiểm soát lỗi, tái bản lần thứ 2.
+-[4353]-Kurose và Ross, Mạng máy tính
+-[4357]-Stallings, Dữ liệu và Truyền thông Máy tính, tái bản lần thứ 10.
+-[4361]-# 9.1.4 Lớp con kiểm soát truy cập trung bình
+-[4363]-Alloulah và Huang, “Hệ thống trong nhà có sóng milimet trong tương lai”
+-[4367]-Bing, Công nghệ và ứng dụng Wi-Fi
+-[4371]-Colbach, Hướng dẫn Bluetooth: Thiết kế, Giao thức và Thông số kỹ thuật cho BLE
+-[4375]-Kasim, Cung cấp Ethernet của nhà cung cấp dịch vụ
+-[4379]-Perlman, Kết nối, tái bản lần thứ 2.
+-[4383]-Spurgeon và Zimmerman, Ethernet: Hướng dẫn dứt khoát, tái bản lần thứ 2.
+-[4387]-# 9.1.5 Lớp Mạng
+-[4389]-Comer, Kết nối mạng với TCP/IP, Tập. 1, tái bản lần thứ 5.
+-[4393]-Hallberg, Chất lượng dịch vụ trong mạng gói hiện đại
+-[4397]-Grayson và cộng sự, Thiết kế IP cho Mạng di động
+-[4405]-Perlman, Kết nối, tái bản lần thứ 2.
+-[4409]-Stevens, Minh họa TCP/IP, Tập. 1
+-[4413]-Feamster và cộng sự. “Con đường đến SDN”
+-[4417]-Swami và cộng sự, “Cơ chế phòng chống DDoS dựa trên mạng được xác định bằng phần mềm”
+-[4421]-# Varghese, Thuật toán mạng
+-[4425]-# 9.1.6 Lớp vận chuyển
+-[4427]-Comer, Kết nối mạng với TCP/IP, Tập. 1, tái bản lần thứ 5.
+-[4431]-Pyles và cộng sự, Hướng dẫn về TCP/IP: IPv6 và IPv4
+-[4435]-Stevens, Minh họa TCP/IP, Tập. 1
+-[4443]-# 9.1.7 Lớp ứng dụng
+-[4445]-Ahsan và a., “Tiến tới Hollywood”
+-[4449]-Berners-Lee và cộng sự, “The World Wide Web”
+-[4453]-Chakraborty và cộng sự, Công nghệ VoIP: Ứng dụng và thách thức
+-[4473]-Simpson, Video qua IP, tái bản lần thứ 2.
+-[4477]-Wittenburg, Tìm hiểu công nghệ thoại qua IP
+-[4481]-# 9.1.8 An ninh mạng
+-[4483]-Anderson, “Tạo sự bền vững về an ninh”
+-[4487]-Anderson, Kỹ thuật bảo mật, hạng 2. biên tập.
+-[4495]-Ferguson và cộng sự, Kỹ thuật mật mã
+-[4499]-Fridrich, Steganography trong truyền thông kỹ thuật số
+-[4505]-Kaufman và cộng sự, An ninh mạng, tái bản lần thứ 2.
+-[4509]-Schneier, Bí mật và lời nói dối
+-[4513]-Skoudis và Liston, Counter Hack được tải lại, tái bản lần thứ 2.
+-[4521]-# 9.2 THƯ VIỆN CHỮ CÁI
+-[4558]-BING, B.: Công nghệ và ứng dụng Wi-Fi, Seattle: Amazon, 2017.   
+-[4592]-CLARKE, A.C.: “Rơle ngoài Trái đất,” Thế giới không dây, 1945.
+-[4594]-CODING, M: JavaScript cho người mới bắt đầu, Seattle: Amazon, 2019.

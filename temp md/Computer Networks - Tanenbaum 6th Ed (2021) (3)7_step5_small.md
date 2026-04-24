@@ -1,0 +1,2562 @@
+-[73]-HAWKINS, J.: Carrier Ethernet, Hanover, MD: Ciena, 2016.   
+-[86]-HUSTON, G.: “The Death of Transit and Beyond,” 2018.   
+-[119]-LEVY, S.: “Crypto Rebels,” Wired, pp. 54–61, May/June 1993.   
+-[175]-PERKINS, C.E. (ed.): Ad Hoc Networking, Boston: Addison-Wesley, 2001.   
+-[179]-PERLMAN, R.: Interconnections, 2nd ed., Boston: Addison-Wesley, 2000.   
+-[249]-VARGHESE, G.: Network Algorithmics, San Francisco: Morgan Kaufmann, 2004.   
+-[251]-VERIZON BUSINESS: 2009 Data Breach Investigations Report, Verizon, 2009.   
+-[275]-# INDEX
+-[277]-# Numbers
+-[279]-0x20 encoding, 622
+-[281]-1-persistent CSMA, 276–277
+-[283]-1G network, 156–158
+-[285]-2G network, 158–162
+-[287]-2.5G network, 163
+-[289]-3G network, 162–166
+-[291]-3GPP (see Third Generation Partnership Project)
+-[293]-4B/5B encoding, 118
+-[295]-4G network, 166–168
+-[297]-4K video, 684
+-[299]-5G network, 168–169
+-[301]-4Bautoneg/5B coding, 302
+-[303]-8B/10B encoding, 120, 305
+-[305]-8K video, 684
+-[307]-64B/66B encoding, 306
+-[309]-95th percentile billing, 153
+-[311]-100base-FX cable, 302
+-[313]-100base-T4 cable, 301
+-[315]-100base-TX, cable, 302
+-[317]-100-gigabit Ethernet, 307–308
+-[319]-720p video, 684
+-[321]-802.11 (see IEEE 802.11)
+-[323]-802.11i, 826
+-[325]-802.1X, 46, 323–324, 827
+-[327]-1080p video, 684
+-[329]-# A
+-[331]-A-law, 144
+-[333]-AAC (see Advanced Audio Coding)
+-[335]-AAL (see ATM Adaptation Layer)
+-[337]-AAL5, 257
+-[339]-Abstract syntax notation 1,802
+-[341]-Access channel, 156
+-[343]-Access grant channel, 162
+-[345]-Access point, 16, 44, 310
+-[347]-Accuracy of IDS, 764
+-[349]-ACK clock, 579
+-[351]-ACK storm, 752
+-[353]-Acknowledged datagram, 55
+-[355]-Acknowledgement, 34. 55, 175, 204, 209, 230–241 cumulative, 562
+-[357]-Acknowledgement frame, 230–236, 241, 251, 271
+-[358]-209
+-[360]-ACL (see Asynchronous Connectionless Link)
+-[362]-Active queue management, 402–403
+-[364]-Ad hoc network, 44, 310, 326
+-[366]-Adaptation, rate, 312
+-[368]-Adaptive frequency hopping, Bluetooth, 329
+-[370]-Adaptive routing algorithm, 368
+-[372]-Adaptive tree-walk protocol, 285–287
+-[374]-ADC (see Analog-to-Digital Converter)
+-[376]-Add-on, browser, 843
+-[378]-Adding flow control: stop-and-wait, 229
+-[380]-Additive increase multiplicative decrease, 542
+-[382]-Address resolution protocol, 470–475
+-[384]-Addressing, 49, 365, 425
+-[386]-classful, 454–456
+-[388]-hierarchical, 617
+-[390]-transport, 514–517
+-[392]-Adjacent router, 483
+-[394]-Admission control, 394, 396
+-[396]-ADSL (see Asymmetric DSL)
+-[398]-Advanced audio coding, 683–684
+-[400]-Advanced encryption standard, 324, 781–782
+-[402]-Advanced mobile phone system, 41, 157
+-[404]-Advanced networks and services, 32
+-[406]-Advanced Research Projects Agency, 28–31, 721
+-[408]-AES (see Advanced Encryption Standard)
+-[410]-Aggregate data rate, 168
+-[412]-Aggregation, route, 452
+-[414]-AH (see Authentication Header)
+-[416]-AIFS (see Arbitration InterFrame Space)
+-[418]-AIMD (see Additive Increase Multiplicative Decrease)
+-[420]-Air interface, 159
+-[422]-Akamai, 12, 36, 705, 711, 723
+-[424]-Algorithm
+-[426]-adaptive routing, 368
+-[428]-AES, 781–782
+-[430]-anycast routing, 389–390
+-[432]-audio compression, 682–684
+-[434]-backward learning, 337
+-[436]-Bellman-Ford, 374–377, 479
+-[438]-binary exponential backoff, 295–296
+-[440]-broadcast routing, 384–386
+-[442]-choking, 720
+-[444]-CRC, 221
+-[446]-DES, 780–781
+-[448]-Dijkstra's, 371
+-[450]-Dorfman's, 285
+-[452]-flooding, 372–374
+-[454]-forwarding, 22
+-[456]-hierarchical routing, 382–384
+-[458]-Internet checksum, 219
+-[460]-internetwork routing, 430–431
+-[462]-Algorithm (continued)
+-[464]-IS-IS routing, 381
+-[466]-Karn's, 576
+-[468]-leaky bucket, 400–402
+-[470]-multicast routing, 386–389
+-[472]-multidestination routing, 384
+-[474]-Nagle's, 571–572
+-[476]-nonadaptive routing, 368
+-[478]-packet scheduling, 410–417
+-[480]-Perlman's, 341
+-[482]-public-key encryption, 787–791
+-[484]-reverse path forwarding, 385–386
+-[486]-Rijndael, 782
+-[488]-routing, 22, 363, 366–390
+-[490]-RSA, 788–790
+-[492]-spectrum allocation, 188
+-[494]-shortest path routing, 370–372
+-[496]-symmetric key encryption, 779–787
+-[498]-token bucket, 400–402
+-[500]-traffic-aware routing, 393–395
+-[502]-video compression, 685–687
+-[504]-Alias, DNS, 624–625
+-[506]-Allocation, channel, 268–271
+-[508]-ALOHA, 45, 272–276
+-[510]-pure, 272–275
+-[512]-slotted, 275–276
+-[514]-Alternate mark inversion, 119
+-[516]-AMI (see Alternate Mark Inversion)
+-[518]-Amplification-based DDoS attack, 757–758
+-[520]-Amplitude shift keying, 121
+-[522]-AMPS (see Advanced Mobile Phone System)
+-[524]-Analog-to-digital converter, 682
+-[526]-Andreessen, Marc, 650
+-[528]-Anomaly, rate, 320
+-[530]-Anomaly-based IDS, 764
+-[532]-Anonymous remailer, 845–847
+-[534]-ANS (see Advanced Networks and Services)
+-[536]-ANSNET, 32
+-[538]-Antenna, sectored, 166
+-[540]-Antheil, George, 103
+-[542]-Anycast routing algorithm, 389–390
+-[544]-AP (see Access Point)
+-[546]-API (see Application Programming Interface)
+-[548]-Apocalypse of the two elephants, 64
+-[550]-Application layer, 63–64
+-[552]-Application-level gateway, 761
+-[554]-Application programming interface, 69
+-[556]-APSD (see Automatic Power Save Delivery)
+-[558]-Arbitrationinterframe space,320
+-[560]-Architectural overview, Web, 651–659
+-[562]-Area
+-[564]-backbone, 481
+-[566]-routing, 382
+-[568]-Area border router, 482
+-[570]-Area capacity, 168
+-[572]-ARP (see Address Resolution Protocol)
+-[574]-ARP poisoning, 743
+-[576]-ARP spoofing, 743
+-[578]-ARP table, 472–474, 743
+-[580]-ARPA (see Advanced Research Projects Agency)
+-[582]-ARPANET, 27–31
+-[584]-ARQ (see Automatic Repeat reQuest)
+-[586]-ARQ protocol, 230–234
+-[588]-AS (see Autonomous System)
+-[590]-AS path prepending, 490
+-[592]-ASK (see Amplitude Shift Keying)
+-[594]-ASN.1 (see Abstract Syntax Notation 1)
+-[596]-Association, 802.11, 322
+-[598]-Assured forwarding, 422–423
+-[600]-Asymmetric DSL, 137–141, 256–259
+-[602]-Asynchronous connectionless link, 330
+-[604]-Asynchronous transfer mode, 257–259
+-[606]-AT&T, 28, 33, 69, 76, 133, 190, 192, 731
+-[608]-ATM (see Asynchronous Transfer Mode)
+-[610]-ATM adaptation layer, 258
+-[612]-Attack
+-[614]-birthday, 745–746, 797–799
+-[616]-bucket brigade, 813
+-[618]-chosen plaintext, 769
+-[620]-ciphertext-only, 769
+-[622]-denial of service, 738, 745
+-[624]-denial-of-service, 755
+-[626]-distributed denial of service, 756
+-[628]-distributed DoS, 756
+-[630]-Kaminsky, 746–749
+-[632]-keystream reuse, 786
+-[634]-known plaintext, 769
+-[636]-man-in-the-middle, 744, 813
+-[638]-reflection, 757, 808
+-[640]-replay, 814
+-[642]-side-channel, 755
+-[644]-ssh password, 762
+-[646]-Attack ingredients, 739–759
+-[648]-Attack principles, 736–738
+-[650]-disruption, 738
+-[652]-reconnaissance, 737
+-[654]-sniffing and snooping, 737
+-[656]-spoofing, 737–738
+-[658]-Attack surface, 735
+-[660]-Attenuation, 97–98, 105
+-[662]-Attribute, certificate, 801
+-[664]-Auction, spectrum, 188
+-[666]-Audio, 408, 552–554, 680–684
+-[668]-Audio compression, 682–684
+-[670]-Authentication, 49, 733, 738, 805
+-[672]-IEEE 802.11, 323
+-[674]-Kerberos, 816–818
+-[676]-key distribution center, 813–816
+-[678]-Needham-Schroeder, 815–816
+-[680]-Otway-Rees, 815–816
+-[682]-public-key cryptography, 819
+-[684]-shared secret key, 806–811
+-[686]-Authentication header, 822
+-[688]-Authentication protocol, 805–819
+-[690]-Authoritative name server, 615
+-[692]-Authoritative record, DNS, 627
+-[694]-Auto-correlation, 165
+-[696]-Auto-negotiation, 302
+-[698]-Automatic power save delivery, 319
+-[700]-Automatic repeat request, 233, 528
+-[702]-Automatic repeat request protocol, 230–234
+-[704]-Autonegotiation, 303
+-[706]-Autonomous system, 430, 443, 479
+-[708]-Availability, 733
+-[710]-Avoiding congestion, 597
+-[712]-Avoiding timeouts, 597–598
+-[714]-# B
+-[716]-B-frame, 687
+-[718]-Backbone, Internet, 153, 307, 724
+-[720]-Backbone area, 481
+-[722]-Backbone network, 13, 35
+-[724]-Backbone router, 481
+-[726]-Backpressure, 405–406
+-[728]-Backward learning algorithm, 337
+-[730]-Balanced signal, 119–120
+-[732]-Bandwidth, 90, 111
+-[734]-Bandwidth allocation, 536–540
+-[736]-Bandwidth-delay product, 241, 277, 529, 604
+-[738]-Bandwidth efficiency, 116–117, 536
+-[740]-Bandwidth-limited signal, 110–113
+-[742]-Baran, Paul, 27–28
+-[744]-Barker sequence, 312
+-[746]-Base rate fallacy, 766
+-[748]-Base station, 16, 44
+-[750]-Base station controller, 159
+-[752]-Base64 encoding, 641
+-[754]-Baseband, 111, 120
+-[756]-Baseband signal, 111, 120
+-[758]-Baseband transmission, 115–116
+-[760]-Basic bit-map, 280–281
+-[762]-Basic transmission, protocol, 224–228
+-[764]-Baud rate, 117
+-[766]-BB84 cipher, 775
+-[768]-BBR, 588–590
+-[770]-Beacon frame, 319
+-[772]-Beauty contest for allocating spectrum, 188
+-[774]-Bell, Alexander Graham, 131
+-[776]-Bell operating company, 192
+-[778]-Bellman-Ford routing algorithm, 374–377
+-[780]-Bent-pipe transponder, 177
+-[782]-Berkeley socket, 56, 506–509
+-[784]-Best effort quality of service, 406
+-[786]-BGP (see Border Gateway Protocol)
+-[788]-BGP blackholing, 759
+-[790]-Bidirectional transmission, 234–238
+-[792]-Big-endian computer, 351, 444, 509
+-[794]-Binary countdown protocol, 282–283–287
+-[796]-Binary exponential backoff algorithm, 295-296
+-[798]-Binary phase shift keying, 121
+-[800]-Bipolar encoding, 119
+-[802]-Birthday attack, 745–746, 797–799
+-[804]-Birthday paradox, 745–746
+-[806]-Bit-map protocol, 280–281
+-[808]-Bit rate, 117
+-[810]-Bit stuffing, 207–208
+-[812]-BitTorrent, 718–721
+-[814]-Blaatand, Harald, 325
+-[816]-Block cipher, 779
+-[818]-Block code, 212
+-[820]-Bluetooth 5, 15, 334–332
+-[822]-Bluetooth application, 326–327
+-[824]-Bluetooth architecture, 325
+-[826]-Bluetooth frame structure, 330–331
+-[828]-Bluetooth link layer, 329–330
+-[830]-Bluetooth protocol stack, 327–328
+-[832]-Bluetooth radio layer, 328–329
+-[834]-Bluetooth SIG, 326
+-[836]-BOC (see Bell Operating Company)
+-[838]-Body, email, 634
+-[840]-Bonding, 141
+-[842]-DOCSIS, 173, 185, 260
+-[844]-Booter, 756
+-[846]-Border gateway protocol, 430, 484–491
+-[848]-Botnet, 77, 637
+-[850]-Boundary router, 482
+-[852]-BPSK (see Binary Phase Shift Keying)
+-[854]-Bridge, 334–345
+-[856]-learning, 336–339
+-[858]-spanning-tree, 339–342
+-[860]-Bright-line rule, 493
+-[862]-Broadband, 137
+-[864]-Broadband access networks, 8, 169–176, 184–187
+-[866]-measuring performance of, 593–594
+-[868]-Broadband Internet over cable, 170–171
+-[870]-Broadcast control channel, 162
+-[872]-Broadcast network, 267, 481
+-[874]-Broadcast routing algorithm, 384–386
+-[876]-Broadcast storm, 346, 591
+-[878]-Broadcasting, 292
+-[880]-Browser, 651
+-[882]-Browser add-on, 843
+-[884]-Browser extension, 843
+-[886]-Browser fingerprinting, 78, 679–680
+-[888]-Browser plug-in, 843
+-[890]-BSC (see Base Station Controller)
+-[892]-Bucket, leaky, 396–399, 420
+-[894]-Bucket brigade attack, 813
+-[896]-Buffer, multimedia, 556
+-[898]-Bufferbloat, 392, 588
+-[900]-Bursty traffic, 398
+-[902]-Bush, Vannevar, 651
+-[904]-Byte stuffing, 206–207
+-[906]-# C
+-[908]-CA (see Certification Authority)
+-[910]-Cable head-end, 20
+-[912]-Cable headend, 34, 173, 175, 259–260, 333–334
+-[914]-Cable Internet (see Data over cable service)
+-[916]-Cable modem, 34, 173–175, 259–260, 333–334
+-[918]-Cable modem termination system, 34, 173, 175, 259–260, 3
+-[920]-Cable television, 20–21, 34, 93, 169–176
+-[922]-Cached record, DNS, 627
+-[924]-Caching, Web, 669–671, 670
+-[926]-Caesar cipher, 771
+-[928]-Call management, 157–158
+-[930]-Canvas fingerprinting, 680
+-[932]-Capacitive coupling, 119
+-[934]-Capacity, channel, 114
+-[936]-Captain Crunch, 731
+-[938]-Carrier extension, 304
+-[940]-Carrier-grade Ethernet, 309
+-[942]-Carrier sense multiple access protocol, 45. 276–279
+-[944]-Cascading style sheet, 660
+-[946]-Category 3 wire, 92, 139
+-[948]-Category 5e wire, 91–92
+-[950]-Category 6 wire, 92
+-[952]-Category 7 wire, 92
+-[954]-Category 8 wire, 92
+-[956]-CATV (see Community Antenna TeleVision)
+-[958]-CCITT, 70
+-[960]-CCK (see Complementary Code Keying)
+-[962]-CCMP, 828
+-[964]-CcTLD (see Country code Top Level Domain)
+-[966]-CD (see Committee Draft)
+-[968]-CDM (see Code Division Multiplexing)
+-[970]-CDMA (see Code Division Multiple Access)
+-[972]-CDMA2000, 164
+-[974]-CDN (see Content Delivery Network)
+-[976]-Cell
+-[978]-ATM, 257
+-[980]-mobile phone, 155
+-[982]-Cell phone, 154
+-[984]-Cellular base station, 37
+-[986]-Cellular network, 42, 154–169, 190–192
+-[988]-Certificate, public-key, 799–802
+-[989]-X509, 799–802
+-[991]-Certificate revocation, 804–805
+-[993]-Certification authority, 800
+-[995]-Certification path, 804
+-[997]-CGI (see Common Gateway Interface)
+-[999]-Chain of trust, 804
+-[1001]-Challenge ACK, 753
+-[1003]-Challenge-response protocol, 807
+-[1005]-Channel, 156
+-[1007]-access, 156
+-[1009]-access grant, 162
+-[1011]-broadcast control, 162
+-[1013]-capacity, 114
+-[1015]-common control, 162
+-[1017]-control, 156
+-[1019]-data, 156
+-[1021]-dedicated control, 162
+-[1023]-paging, 156, 162
+-[1025]-random access, 152
+-[1027]-Channel allocation, 268–271
+-[1029]-dynamic, 270–271
+-[1031]-static, 268–269
+-[1033]-Channel-associated signaling, 145
+-[1035]-Channel bandwidth allocation, DOCSIS, 333–334
+-[1037]-Channel bonding, 260
+-[1039]-Checksum, 219
+-[1041]-Fletcher's, 220
+-[1043]-Chip, 126
+-[1045]-Chip sequence, 126
+-[1047]-Choke packet, 404
+-[1049]-Choked node, BitTorrent, 720
+-[1051]-Chosen plaintext attack, 769
+-[1053]-Christmas scan, 741
+-[1055]-Chromatic dispersion, 97
+-[1057]-Chrominance, 685
+-[1059]-Chunk, BitTorrent, 719
+-[1061]-CIA (see Confidentiality, Integrity, Availability)
+-[1063]-CIDR (see Classless InterDomain Routing)
+-[1065]-Cipher, 766, BB84
+-[1067]-BB84, 775
+-[1069]-Caesar, 771
+-[1071]-monoalphabetic substitution, 772
+-[1073]-substitution, 771–772
+-[1075]-transposition, 773–774
+-[1077]-Cipher block chaining mode, 784
+-[1079]-Cipher feedback mode, 785–786
+-[1081]-Cipher mode, 783–787
+-[1083]-Ciphertext, 767
+-[1085]-Ciphertext-only attack, 769
+-[1087]-Circuit, 54
+-[1089]-Circuit switching, 41, 150–151
+-[1091]-Clark, David, 64, 73
+-[1093]-Clarke, Arthur C., 177
+-[1095]-Class A network, 455
+-[1097]-Class B network, 455
+-[1099]-Class C network, 455
+-[1101]-Class-based service, 420
+-[1103]-Classful addressing, 454
+-[1105]-Classic Ethernet, 18, 290–297
+-[1107]-Classless interdomain routing, 451–454
+-[1109]-Clear to send, 289
+-[1111]-Client, 14
+-[1113]-Client mapping, 708, 714
+-[1115]-Client side, World Wide Web, 653–657
+-[1117]-Client-server model, 3–4
+-[1119]-Client stub, 549
+-[1121]-Clipper chip, 845
+-[1123]-Clock recovery, 117–119
+-[1125]-Cloud-based DDoS protection, 758
+-[1127]-Cloud computing, 12, 661
+-[1129]-CMTS (see Cable Modem Termination System)
+-[1131]-Coaxial cable, 93
+-[1133]-Code, cryptographic, 766
+-[1135]-Code division multiple access, 37, 126–129, 158
+-[1137]-Code division multiplexing, 126–129
+-[1139]-Code rate, 212
+-[1141]-Code signing, 855
+-[1143]-Codec, 143, 694, 700
+-[1145]-Codeword, 212
+-[1147]-Collision, 270
+-[1149]-Collision detection, CSMA, 278–279
+-[1151]-Collision domain, 299
+-[1153]-Collision-free protocol, 279–283
+-[1155]-Colocation, 36
+-[1157]-Coloring, spectrum, 314
+-[1159]-Committee draft, 72
+-[1161]-Common-channel signaling, 145
+-[1163]-Common control channel, 162
+-[1165]-Common gateway interface, 662
+-[1167]-Communication satellite, 176–184
+-[1169]-Communication security, 819–829
+-[1171]-Communication subnet, 21
+-[1173]-Communications Decency Act, 75
+-[1175]-Community antenna television, 170
+-[1177]-Companding, 144
+-[1179]-Comparison of fiber optics and copper wire, 100
+-[1181]-Comparison of virtual-circuit and datagram network, 365–366
+-[1183]-Complementary code keying, 312
+-[1185]-Compression, audio, 682–684
+-[1186]-video, 685–687
+-[1188]-Computer network (see Network)
+-[1190]-Computer Science Network, 31
+-[1192]-Conditional GET, 671
+-[1194]-Confidentiality, 49, 733
+-[1195]-Security, Availability, 733
+-[1197]-Congestion, 48
+-[1198]-network layer, 390–393
+-[1200]-Congestion avoidance, 402
+-[1202]-Congestion collapse, 391, 577
+-[1204]-Congestion control, 392, 536–546
+-[1205]-TCP, 576–586
+-[1207]-TCP-friendly, 544
+-[1208]-transport layer, 587–590
+-[1209]-wireless, 544–546
+-[1211]-Congestion management, 391
+-[1213]-Congestion window, TCP, 577
+-[1215]-Connect scan, 740
+-[1217]-Connecting endpoints, 428–430
+-[1219]-Connecting heterogeneous network, 425–430
+-[1221]-Connection establishment, 517–523
+-[1222]-TCP, 565–567
+-[1224]-Connection hijacking, 751
+-[1226]-Connection management, TCP, 567–570
+-[1228]-Connection-oriented service, 54
+-[1230]-Connection release, 523–527
+-[1231]-TCP, 567–570
+-[1233]-Connection reuse, HTTP, 671
+-[1235]-Connection spoofing, 749 implementation, 363–365
+-[1237]-Connectionless service, 54 implementation, 362–363
+-[1239]-Constellation diagram, 122
+-[1241]-Constraint length, 215
+-[1243]-Content and internet traffic, 705–707
+-[1245]-Content delivery, 12, 703–725
+-[1247]-Content delivery network, 12–13, 38, 705, 711–715
+-[1249]-Content provider network, 11–12
+-[1251]-Contention over DNS names, 631–632
+-[1253]-Contention system, 272
+-[1255]-Continuous media, 681
+-[1257]-Control channel, 156
+-[1259]-Control law, 542
+-[1261]-Control plane, 435
+-[1263]-Convergence congestion, 539 routing algorithm, 376
+-[1265]-Convergence layer, 260
+-[1267]-Convolutional code, 215
+-[1269]-Cookie, 78, 669, 676–677
+-[1271]-Cookie syncing, 679, 680
+-[1273]-Copyright, 851–854
+-[1275]-Core-based tree, 388
+-[1277]-Core network, 38
+-[1279]-Count-to-infinity problem, 376–377
+-[1281]-Country code top level domain, 617
+-[1283]-Cracker, 834
+-[1285]-Crash recovery, 533–536
+-[1287]-CRC (see Cyclic Redundancy Check)
+-[1289]-Critique of OSI and TCP, 64–66
+-[1291]-CRL (see Certificate Revocation List)
+-[1293]-Cross-correlation, 165
+-[1295]-Cross-site request forgery, 843
+-[1297]-Cross-site scripting, 843
+-[1299]-Cryptanalysis, 768
+-[1301]-Cryptographic certificate, 799–802
+-[1303]-Cryptographic principle, 769–771
+-[1304]-freshness, 771
+-[1305]-redundancy, 770–771
+-[1307]-Cryptography, 738, 766–787
+-[1309]-introduction, 767–769
+-[1311]-one-time pad, 774–775
+-[1313]-public-key, 787–791
+-[1315]-quantum, 775–778
+-[1317]-secret-key, 779–787
+-[1319]-substitution cipher, 771–772
+-[1321]-symmetric-key, 779–787
+-[1323]-transposition cipher, 773–774
+-[1325]-Cryptology, 768
+-[1327]-CSMA (see Carrier Sense Multiple Access)
+-[1329]-CSMA/CA (see CSMA with Collision Avoidance)
+-[1331]-CSMA/CD (see CMSA with Collision Detection)
+-[1333]-CSMA/CD with binary exponential backoff, 295–296
+-[1335]-CSMA with collision avoidance, 314–315
+-[1337]-CSMA with collision detection, 278–279
+-[1339]-CSNET (see Computer Science Network)
+-[1341]-CSRF (see Cross-Site Request Forgery)
+-[1343]-CSS (see Cascading Style Sheet)
+-[1345]-CSS (see Cross-Site Scripting)
+-[1347]-CTS (see Clear to Send)
+-[1349]-Cubesat, 184
+-[1351]-CUBIC, 586–587
+-[1353]-Cumulative acknowledgement, 246, 562, 573
+-[1355]-Cut-through switching, 54, 338
+-[1357]-Cybersquatting, 632
+-[1359]-Cyclic redundancy check, 220
+-[1361]-Cypherpunk remailer, 846
+-[1363]-# D
+-[1365]-D-AMPS (see Digital AMPS)
+-[1367]-DAC (see Digital-to-Analog Converter)
+-[1369]-Daemen, Joan, 782
+-[1371]-Daemon, Internet, 559
+-[1373]-DAG (see Directed Acyclic Graph)
+-[1375]-DASH (see Dynamic Adaptive Streaming over HTTP)
+-[1377]-Data center, 36
+-[1379]-Data center network, 11
+-[1381]-Data channel, 156
+-[1383]-Data delivery service, 802.11, 323
+-[1385]-Data encryption standard, 780–781
+-[1387]-Data link layer, 89–195
+-[1389]-framing, 205–208
+-[1391]-Data link layer design issues, 202–210
+-[1393]-Data link layer switching, 334–351
+-[1395]-Data link protocol, 223–261
+-[1397]-elementary, 223–252
+-[1399]-Data link protocols in practice, 252–261
+-[1401]-Data over cable service interface (DOCSIS)
+-[1403]-bandwidth allocation, 333–334
+-[1405]-data link layer, 259–260
+-[1407]-MAC sublayer, 332–334
+-[1409]-physical layer, 173–176
+-[1411]-last mile, 34–35
+-[1413]-ranging, 333
+-[1415]-service flow, 333
+-[1417]-Data plane, 438–440
+-[1419]-Datagram, 54, 362
+-[1421]-Datagram congestion control protocol, 508
+-[1423]-Datagram network, 362
+-[1425]-Datakit, 283
+-[1427]-Davies, Donald, 28
+-[1429]-dB (see Decibel)
+-[1431]-DCCP (see Datagram Congestion
+-[1433]-Controlled Protocol)
+-[1435]-DCF (see Distributed Coordination Function)
+-[1437]-DCF interframe spacing, 319
+-[1439]-DDoS (see Distributed Denial of
+-[1441]-Service attack)
+-[1443]-De facto standard, 69
+-[1445]-De jure standard, 69
+-[1447]-Decibel, 114, 682
+-[1449]-Decoding, audio, 683
+-[1451]-Dedicated control channel, 162
+-[1453]-Default-free zone, 451
+-[1455]-Default gateway, 474
+-[1457]-Defense in depth, 762
+-[1459]-Deficit round robin packet scheduling, 413
+-[1461]-Delayed acknowledgement, 571
+-[1463]-Delayed packets, 517–521
+-[1465]-Demilitarized zone, 761
+-[1469]-Dense wavelength division multiplexing, 130
+-[1471]-DES (see Data Encryption Standard)
+-[1473]-Design issues
+-[1475]-data link layer, 202–210
+-[1477]-network layer, 360–366, 441–443
+-[1479]-transport layer, 513–536
+-[1481]-Designated router, 378, 483
+-[1483]-Destination port, 459
+-[1485]-Device driver, 223
+-[1487]-Device fingerprinting, 679–680
+-[1489]-DHCP (see Dynamic Host Configuration Protocol)
+-[1491]-DHT (see Distributed Hash Table)
+-[1493]-Diagonal basis, quantum, 776
+-[1495]-Differentiated service, 420–423
+-[1497]-Diffie-Hellman key exchange, 812–813
+-[1499]-DIFS (see DCF InterFrame Spacing)
+-[1501]-Digital AMPS, 158
+-[1503]-Digital audio, 682–684
+-[1505]-Digital Millennium Copyright Act, 76, 852
+-[1507]-Digital modulation, 115–123
+-[1509]-Digital signature, 791–799
+-[1511]-public-key, 793–794
+-[1513]-symmetric-key, 791–793
+-[1515]-Digital signature standard, 794
+-[1517]-Digital subscriber line, 137–141
+-[1519]-Digital subscriber line access multiplexer, 140
+-[1521]-Digital-to-analog converter, 682
+-[1523]-Digital video, 684–687
+-[1525]-Digitizing voice signals, 143–144
+-[1527]-Digram, 772
+-[1529]-Dijkstra's algorithm, 371
+-[1531]-Direct sequence spread spectrum, 103–104
+-[1533]-Directed acyclic graph, 369
+-[1535]-Directional waves, 106
+-[1537]-DIS (see Draft International Standard)
+-[1539]-Disassociation, 323
+-[1541]-Discrete multitone, 138
+-[1543]-Disinformation, 79–80, 849
+-[1545]-Disparity, symbol, 120
+-[1547]-Dispersion, chromatic, 97
+-[1549]-Disruption, 738, 755–759
+-[1551]-Distance vector multicast routing protocol, 388
+-[1553]-Distance vector routing, 374–377
+-[1555]-Distributed coordination function, 315
+-[1557]-Distributed denial of service attack, 77, 756
+-[1558]-cloud-based protection, 758
+-[1559]-defense, 758–759
+-[1561]-Distributed hash table, 717
+-[1563]-Distribution service, 802.11, 323
+-[1565]-Distribution system, 310
+-[1567]-DIX Ethernet standard, 291
+-[1569]-DMCA (see Digital Millennium Copyright Act)
+-[1571]-DMCA takedown notice, 76, 853
+-[1573]-DMT (see Discrete MultiTone)
+-[1575]-DMZ (see DeMilitarized Zone)
+-[1577]-DNS (see Domain name system)
+-[1579]-DNS-based blacklist, 621
+-[1581]-DNS glue records, 747
+-[1583]-DNS over HTTPS, 616, 630
+-[1585]-DNS over TLS, 616, 630
+-[1587]-DNS rerouting, 759
+-[1589]-DNS security, 624–625, 749, 758, 836, 836–838
+-[1591]-DNS spoofing, 745–749, 835
+-[1593]-DNSBL (see DNS-based blacklist)
+-[1595]-DNSSEC (see DNS Security)
+-[1597]-DNSSEC record, 624
+-[1599]-DOCSIS (see Data Over Cable Service Interface Specification)
+-[1601]-DoH (see DNS over HTTP)
+-[1603]-Domain name server, root, 628
+-[1605]-Domain name system, 613–632
+-[1606]-authoritative record, 627
+-[1607]-cached record, 627
+-[1608]-contention over names, 631–6
+-[1610]-Domain name system (continued)
+-[1612]-cybersquatting, 632
+-[1614]-extensions, 621–622
+-[1616]-hands on, 629
+-[1618]-history, 614
+-[1620]-lookup process, 614–616
+-[1622]-name resolution, 627–629
+-[1624]-name space, 617–620
+-[1626]-privacy, 629–631
+-[1628]-queries and response, 620–627
+-[1630]-record types, 623–624
+-[1632]-redirection, 713–715
+-[1634]-registrar, 618
+-[1636]-registry, 618
+-[1638]-resource record, 622–625
+-[1640]-top level domain, 617–618
+-[1642]-zone, 625–627
+-[1644]-DoS attack (see Denial of Service attack)
+-[1646]-DoT (see DNS over TLS)
+-[1648]-Dot com era, 651
+-[1650]-Dotted decimal notation, 448
+-[1652]-Downstream proxy, 711
+-[1654]-Draft International Standard, 72
+-[1656]-Draft standard, 74
+-[1658]-Draper, John, 731
+-[1660]-Drive-by download, 843
+-[1662]-DSL (see Digital Subscriber Line)
+-[1664]-DSLAM (see Digital Subscriber Line Access Multiplexer)
+-[1666]-Duplicate acknowledgement, 582
+-[1668]-Duplicate packets, 517–521
+-[1670]-DVMRP (see Distance Vector Multicast Routing Protocol)
+-[1672]-DWDM (see Dense Wavelength Division Multiplexing)
+-[1674]-Dwell time, Bluetooth, 328
+-[1676]-Dynamic adaptive streaming over HTTP, 691–694
+-[1678]-Dynamic channel allocation, 270–271
+-[1680]-Dynamic frequency selection, 324
+-[1682]-Dynamic host configuration protocol, 475–476
+-[1684]-Dynamic page, 653
+-[1686]-Dynamic routing, 368
+-[1688]-Dynamic Web page, 660–662
+-[1690]-Dynamic Web page generation, 662–664
+-[1692]-client side, 663–664
+-[1694]-server side, 662–663
+-[1696]-# E
+-[1698]-E-UTRAN (see Evolved UMTS Terrestrial Radio Access Network)
+-[1700]-E1 line, 145
+-[1702]-EAP (see Extensible Authentication Protocol)
+-[1704]-Early exit, 489
+-[1706]-EBGP (see External BGP)
+-[1708]-Ecb mode, 783
+-[1710]-ECB mode (see Electronic Code Book mode)
+-[1712]-ECMP (see Equal Cost MultiPath)
+-[1714]-ECN (see Explicit Congestion Notification)
+-[1716]-EDGE (see Enhanced Data rates for GSM Evolution)
+-[1718]-EDNS client subnet, 621
+-[1720]-EDNS0 CS (see Extensions to Domain Name System)
+-[1722]-Efficiency, bandwidth, 536
+-[1724]-Egress filtering, 758
+-[1726]-EIFS (see Extended InterFrame Spacing)
+-[1728]-Eisenhower, Dwight, 28
+-[1730]-Electromagnetic spectrum, 101
+-[1732]-Electronic code book mode, 783, 783–784
+-[1734]-Electronic commerce, 6
+-[1736]-Electronic mail (see email)
+-[1738]-Electronic subpoena, 634
+-[1740]-Elementary data link protocol, 223–252
+-[1742]-Email, 14, 632
+-[1744]-architecture, 633–635
+-[1746]-body, 634
+-[1748]-delivery, 646
+-[1750]-envelope, 634
+-[1752]-final delivery, 647
+-[1754]-mail server, 633
+-[1756]-mailbox, 634
+-[1758]-mailing list. 634
+-[1760]-message disposition, 637
+-[1762]-message format, 637, 638–640
+-[1764]-message transfer, 642–647
+-[1766]-message transfer agent, 633
+-[1768]-MIME, 640–642
+-[1770]-protocol, 634
+-[1772]-services, 633–635
+-[1774]-submission, 633, 642, 646
+-[1776]-user agent, 633, 635–637
+-[1778]-Email header, 634
+-[1780]-Email reader, 635
+-[1782]-Email security, 829–834
+-[1784]-Emoji, 632
+-[1786]-Emoticon, 632
+-[1788]-Encapsulating security payload, 823
+-[1790]-Encoding, 4B/5B, 118
+-[1792]-8B/10B, 120
+-[1794]-audio, 683
+-[1796]-bipolar, 119
+-[1798]-End office, 132
+-[1800]-End-to-end argument, 361, 528
+-[1802]-Enhanced authentication protocol, 323
+-[1804]-EAP-SIM, 324
+-[1806]-EAP-TLS, 323
+-[1808]-EAP-TTL, 323
+-[1810]-Enhanced data rates for GSM evolution, 163
+-[1812]-eNodeB, 37, 167–168
+-[1814]-Enterprise network, 13–15, 323, 438
+-[1816]-Envelope, email, 634
+-[1818]-EPC (see Evolved Packet Core)
+-[1820]-EPON (see Ethernet PON)
+-[1822]-EPS bearer, 167
+-[1824]-Equal cost multipath, 481
+-[1826]-Erasure channel, 211
+-[1828]-Error control, 208–209, 528–532
+-[1830]-Error correcting code, 47, 212–217
+-[1832]-Error detecting code, 47, 217–223
+-[1834]-Error syndrome, 215
+-[1836]-ESMTP (see Extended SMTP)
+-[1838]-ESP (see Encapsulating Security Payload)
+-[1840]-Establishing a connection, 517–523
+-[1842]-Establishing a shared key, 811–813
+-[1844]-Eternity service, 848
+-[1846]-Ethernet, 17, 290–309
+-[1848]-10-Gigabit, 306–307
+-[1850]-40-Gigabit, 307–308
+-[1852]-100-gigabit, 307–308
+-[1854]-binary exponential backoff, 295–296
+-[1856]-carrier-grade, 309
+-[1858]-classic, 18, 290–297
+-[1860]-fast, 300–302
+-[1862]-gigabit, 203–306
+-[1864]-Jumbo frame, 305
+-[1866]-promiscuous mode, 299
+-[1868]-retrospective, 308–309
+-[1870]-switched, 17
+-[1872]-Ethernet MAC sublayer protocol, 292–295
+-[1874]-Ethernet performance, 296–297
+-[1876]-Ethernet PON, 142
+-[1878]-Ethernet switch, 298
+-[1880]-Evolution, Internet, 721–724
+-[1882]-Evolvability, network, 48–49
+-[1884]-Evolved packet core, 38, 167
+-[1886]-Evolved UMTS terrestrial radio access network, 37
+-[1888]-EWMA (see Exponentially Weighted
+-[1890]-Moving Average)
+-[1892]-Expedited forwarding, 421–422
+-[1894]-Explicit congestion notification, 405, 563
+-[1896]-Exponentially weighted moving average, 403, 575
+-[1898]-Exposed terminal problem, 288
+-[1900]-Extended DNS client subnet, 621
+-[1902]-Extended interframe spacing, 320
+-[1904]-Extended SMTP, 645
+-[1906]-Extended superframe, 144
+-[1908]-Extensible authentication protocol, 827
+-[1910]-Extension header, IPv6, 466
+-[1912]-Extensions to DNS, 621–622
+-[1914]-Exterior gateway protocol, 430, 479
+-[1916]-Exterior gateway routing protocol, 484–491
+-[1918]-External BGP, 488
+-[1920]-# F
+-[1922]-Fading, multipath, 107
+-[1924]-Fair queueing packet scheduling, 411–413
+-[1926]-Fair use doctrine, 853
+-[1928]-Fairness, max-min, 538–539
+-[1930]-False negative, 764
+-[1932]-False positive, 764
+-[1934]-Fast Ethernet, 300–302
+-[1936]-Fast networking, host design, 595–598
+-[1938]-Fast recovery, 583
+-[1940]-Fast retransmission, 582
+-[1942]-Fast segment processing, 598–601
+-[1944]-FCC (see Federal Communications Commission)
+-[1946]-FCFS (see First-Come First-Serve)
+-[1948]-FD-MIMO (see Full Dimension MIMO)
+-[1950]-FDD (see Frequency Division Duplex)
+-[1952]-FDDI (see Fiber Distributed Data Interface)
+-[1954]-FDM (see Frequency Division Multiplexing)
+-[1956]-FEC (see Forward Error Correction)
+-[1958]-FEC (see Forwarding Equivalence Class)
+-[1960]-Federal Communications Commission, 108
+-[1962]-Feedback-based flow control, 210
+-[1964]-Femtocell, 168
+-[1966]-Fiber cable, 98–100
+-[1968]-Fiber distributed data interface, 282
+-[1970]-Fiber node, 171
+-[1972]-Fiber optics, 95–100
+-[1974]-Fiber to the curb, 141
+-[1976]-Fiber to the distribution point, 141
+-[1978]-Fiber to the home, 35, 141
+-[1980]-Fiber to the node, 141
+-[1982]-Fiber to the X, 34, 141–143, 171
+-[1984]-Fibre channel, 305
+-[1986]-Field, television, 685
+-[1988]-FIFO (see First-In First-Out)
+-[1990]-Fifth-generation cellular network, 168–169
+-[1992]-File server example, 510–511
+-[1994]-File transfer protocol, 460, 655
+-[1996]-FIN scan, 741
+-[1998]-Final delivery, 647
+-[2000]-Fingerprinting, 741
+-[2002]-Web, 679–680
+-[2004]-Firewall, 759–762, 764
+-[2006]-First-come first-served packet scheduling, 411
+-[2008]-First-generation cellular network, 156–158
+-[2010]-First-in first-out packet scheduling, 411
+-[2012]-Five tuple, 562
+-[2014]-Fixed wireless, 9
+-[2016]-Flag byte, 206
+-[2018]-Flooding routing algorithm, 372–374
+-[2020]-Flow, packet, 406
+-[2022]-Flow control, 48, 209–210, 392, 528–532
+-[2024]-Flow specification, 415
+-[2026]-F-measure, 764
+-[2028]-Footprint, satellite, 179
+-[2030]-Forward error correction, 211, 689
+-[2032]-Forwarding, 22, 367
+-[2034]-Forwarding algorithm, 22, 367
+-[2036]-Forwarding equivalence class, 478
+-[2038]-Fourier analysis, 110
+-[2040]-Fourier series, 110
+-[2042]-Fourth-generation cellular network, 166–168
+-[2044]-FQDN (see Fully Qualified Domain Name)
+-[2046]-Fragment
+-[2048]-IEEE 802.11, 318
+-[2050]-packet, 432
+-[2052]-Fragmentation, packet, 431–435
+-[2054]-Frame, 202
+-[2056]-Frame bursting, 304
+-[2058]-Frame header, 225
+-[2060]-Frame structure, Bluetooth, 330–331
+-[2062]-Ethernet, 292
+-[2064]-IEEE 802.11, 321–322
+-[2066]-Framing, 205–208
+-[2068]-Free-rider, BitTorrent, 720
+-[2070]-Free-riding, 717
+-[2072]-Free-space optics, 108
+-[2074]-Freedom of speech, 847–849
+-[2076]-Frequency, 101
+-[2078]-Frequency division duplex, 157
+-[2080]-Frequency division multiplexing, 123–125
+-[2082]-Frequency hopping spread spectrum, 103
+-[2084]-Frequency masking, 684
+-[2086]-Frequency reuse, 42
+-[2088]-Frequency shift keying, 121
+-[2090]-Freshness of messages, 771
+-[2092]-Front end, 709
+-[2094]-FSK (see Frequency Shift Keying)
+-[2096]-FTP (see File Transfer Protocol)
+-[2098]-FTTC (see Fiber To The Curb)
+-[2100]-FTTDP (seeFiber To The Distribution Point)
+-[2102]-FTTH (see Fiber To The Home)
+-[2104]-FTTN (see Fiber To The Node)
+-[2106]-FTTX (see Fiber to the X)
+-[2108]-Full-dimension MIMO, 169
+-[2110]-Full-duplex link, 92
+-[2112]-Full-duplex protocol, 234–252
+-[2114]-Fully qualified domain name, 619
+-[2116]-Fundamental security principle, 734–736
+-[2118]-Fundamentals of attack, 736–738
+-[2120]-Fundamentals of network security, 733–739
+-[2122]-Fuzzball, 31
+-[2124]-# G
+-[2126]-G.711,698
+-[2128]-G.dmt, 139
+-[2130]-G.fast, 141
+-[2132]-Gatekeeper, H.323, 698
+-[2134]-Gateway, 26, 426, 698
+-[2136]-Gateway mobile switching center, 41
+-[2138]-General packet radio service, 38
+-[2140]-Generator polynomial, 221
+-[2142]-Generic top level domain, 617–618
+-[2144]-Geo-tagging, 10
+-[2146]-Geostationary earth orbit, 177
+-[2148]-Geostationary satellite, 177–181
+-[2150]-GET, conditional, 671
+-[2152]-Gigabit-capable PON, 142
+-[2154]-Gigabit Ethernet, 302, 302–306
+-[2156]-Global Positioning System, 10, 181
+-[2158]-Global system for mobile communications, 41, 158–162
+-[2160]-Globalstar, 182
+-[2162]-Gmail, 79, 635, 647, 649, 755
+-[2164]-GMSC (see Gateway Mobile Switching Center)
+-[2166]-Gnutella, 717–718
+-[2168]-Go-back-n protocol, 240–243
+-[2170]-Goodput, 391, 537
+-[2172]-Gossip, 717
+-[2174]-GPON (see Gigabit-capable PON)
+-[2176]-GPRS (see General Packet Radio Service)
+-[2178]-GPS (see Global Positioning System)
+-[2180]-Gratuitous ARP, 474
+-[2182]-Gray, Elisha, 131
+-[2184]-Gray code, 122
+-[2186]-Group, 143
+-[2188]-GSM (see Global System for Mobile communications)
+-[2190]-gTLD (see generic Top Level Domain)
+-[2192]-Guard band, 123–124
+-[2194]-Guard time, 124
+-[2196]-Guided transmission media, 90–100
+-[2198]-# H
+-[2200]-H.225, 699
+-[2202]-H.245, 698
+-[2204]-H.323, 698–701
+-[2206]-H.323 vs. SIP, 703–704
+-[2208]-H3 (see HyperText Transfer Protocol, HTTP/3)
+-[2210]-Half-duplex link, 92
+-[2212]-Half-open scan, 740
+-[2214]-Hamming, Richard, 213
+-[2216]-Hamming code, 214–215
+-[2218]-Hamming distance, 213
+-[2220]-Handoff, 39–40, 156
+-[2222]-Handover, 39–40
+-[2224]-Hard-decision decoding, 216
+-[2226]-Hard handoff, 166
+-[2228]-Hard handover, 40
+-[2230]-Harmonic, 110
+-[2232]-Hash collision, 797
+-[2234]-Hashed message authentication code, 810, 823
+-[2236]-HD video, 684
+-[2238]-HDLC (see High-level Data Link Control)
+-[2240]-Headend, cable, 170
+-[2242]-Header
+-[2244]-email, 634
+-[2246]-packet, 51
+-[2248]-Header compression, 601–603
+-[2250]-Header file, 226–228
+-[2252]-Header prediction, 600
+-[2254]-Hertz, Heinrich, 90
+-[2256]-Heterogeneous networks, 425–430
+-[2258]-HFC network (see Hybrid Fiber Coax network)
+-[2260]-Hidden terminal problem, 288
+-[2262]-HIDS (see Host-based IDS)
+-[2264]-Hierarchical routing algorithm, 382–384
+-[2266]-High-efficiency wireless, 314
+-[2268]-High-level data link control, 207, 254
+-[2270]-History, Internet, 26–33
+-[2272]-HLR (see Home Location Register)
+-[2274]-HLS (see HTTP Live Streaming)
+-[2276]-HMAC (see Hashed Message Authentication Code)
+-[2278]-Home location register, 160
+-[2280]-Home network, 18–20, 169–176, 184–187, 444, 593
+-[2282]-Home subscriber server, 40, 167
+-[2284]-Hop-by-hop backpressure, 405–406
+-[2286]-Host, 21
+-[2288]-Host-based IDS, 762
+-[2290]-Host design for fast networking, 595–598
+-[2292]-Host speed, importance, 595
+-[2294]-Hosting, 36
+-[2296]-Hot-potato routing, 489
+-[2298]-How networks differ, 424–425
+-[2300]-HSS (see Home Subscriber Server)
+-[2302]-HSTS (see HTTP Strict Transport Security)
+-[2304]-HTML5, 663
+-[2306]-HTTP (see HyperText Transfer Protocol)
+-[2308]-HTTP live streaming, 693–694
+-[2310]-HTTP strict transport security, 677
+-[2312]-HTTP/2 (see HyperText Transfer Protocol, HTTP/2)
+-[2314]-HTTP/3 (see HyperText Transfer Protocol, HTTP/3)
+-[2316]-HTTPS (see Secure HTTP)
+-[2318]-HTTPS (see Secure HyperText Transfer Protocol)
+-[2320]-Hub, 297
+-[2322]-satellite, 180
+-[2324]-Hybrid fiber coax, 171
+-[2326]-Hybrid fiber coax network, 34, 171
+-[2328]-Hyperlink, 652
+-[2330]-Hypertext, 651
+-[2332]-Hypertext transfer protocol, 653, 655, 664–676
+-[2334]-caching, 669–671
+-[2336]-HTTP/1, 671–673
+-[2338]-HTTP/2, 673–675
+-[2340]-HTTP/3, 675–676
+-[2342]-message headers, 667–669
+-[2344]-methods, 665–667
+-[2346]-overview, 665
+-[2348]-Hz, 90
+-[2350]-# I
+-[2352]-IAB (see Internet Activities Board)
+-[2354]-IBGP (see Internal BGP)
+-[2356]-ICANN (see Internet Corporation for
+-[2358]-Assigned Names and Numbers)
+-[2360]-ICMP (see Internet Control Message Protocol)
+-[2362]-IDEA (see International Data Encryption Algorithm)
+-[2364]-IDS (see Intrusion Detection System)
+-[2366]-IDS evasion, 763
+-[2368]-IEEE (see Institute of Electrical and Electronics Engineers)
+-[2370]-IEEE 802.11, 16, 16–18
+-[2372]-IEEE 802.11, architecture, 310–311
+-[2374]-IEEE 802.11, association, 322
+-[2376]-IEEE 802.11, authentication, 323
+-[2378]-IEEE 802.11, data delivery service, 323
+-[2380]-IEEE 802.11, distribution service, 323
+-[2382]-IEEE 802.11, frame structure, 321–322
+-[2384]-IEEE 802.11, integration service, 323
+-[2386]-IEEE 802.11, MAC sublayer, 314–321
+-[2388]-IEEE 802.11, physical layer, 311–313
+-[2390]-IEEE 802.11, prioritization and power control, 324
+-[2392]-IEEE 802.11, protocol stack, 310–311
+-[2394]-IEEE 802.11, security and privacy, 323–324
+-[2396]-IEEE 802.11, services, 322–323, 322–324
+-[2398]-IEEE 802.11a, 312
+-[2400]-IEEE 802.11ad, 313
+-[2402]-IEEE 802.11ax, 314
+-[2404]-IEEE 802.11ay, 314
+-[2406]-IEEE 802.11b, 312
+-[2408]-IEEE 802.11g, 313
+-[2410]-IEEE 802.11n, 313
+-[2412]-IEEE 802.1Q, 348
+-[2414]-IEEE 802.1X, 46, 323
+-[2416]-IETF (see Internet Engineering Task Force)
+-[2418]-IGMP (see Internet Group Management Protocol)
+-[2420]-IKE (see Internet Key Exchange)
+-[2422]-IMAP (see Internet Message Access Protocol)
+-[2424]-IMP (see Interface Message Processor)
+-[2426]-Improved mobile telephone system, 156
+-[2428]-Improving efficiency, 234
+-[2430]-IMT-2000 (see International Mobile Telecommunications)
+-[2432]-IMT advanced network, 166
+-[2434]-IMTS (see Improved Mobile Telephone System)
+-[2436]-In-band network telemetry, 440
+-[2438]-In-band signaling, 145
+-[2440]-Inbound traffic engineering, 490
+-[2442]-Include file for protocols, 226–228
+-[2444]-Index page, 651
+-[2446]-Industrial, scientific, and medical band, 43–44, 188
+-[2448]-Inetd, 559
+-[2450]-Infrared Data Association, 108
+-[2452]-Infrared transmission, 107–108
+-[2454]-Ingress filtering, 758
+-[2456]-Initial assumptions, protocol, 223–224
+-[2458]-Initial connection protocol, 516
+-[2460]-Initialization vector, 784
+-[2462]-Instant messaging, 5
+-[2464]-Institute of Electrical and Electronics Engineers, 72
+-[2466]-INT (see In-band Network Telemetry)
+-[2468]-Integrated service, 417
+-[2470]-Integrated services, 417–420
+-[2472]-Integration service, 802.11, 323
+-[2474]-Integrity, 49, 733
+-[2476]-Intellectual property, 851
+-[2478]-Interdomain routing, 430, 479
+-[2480]-Interdomain traffic engineering, 490–491
+-[2482]-Interexchange carrier, 192
+-[2484]-Interface, 50, 304, 309, 313, 346, 448
+-[2486]-Interface message processor, 28–29
+-[2488]-Interframe spacing, 319–320
+-[2490]-Interior gateway protocol, 430, 479
+-[2492]-Interior gateway routing protocol, 479–484
+-[2494]-Interlacing, 685
+-[2496]-Interleaving, 218
+-[2498]-Intermediate system-intermediate system, 381, 479
+-[2500]-Internal BGP, 488
+-[2502]-Internal router, 481
+-[2504]-International data encryption algorithm, 829
+-[2506]-International mobile telecommunication-2000, 163
+-[2508]-International standard, 72
+-[2510]-International standard IS-95, 158
+-[2512]-International Standards Organization, 71–74
+-[2514]-International Telecommunication Union, 70
+-[2516]-Internet, 2–15
+-[2518]-Internet Activities Board, 73–74
+-[2520]-Internet architecture, 33–36, 721,-725
+-[2522]-Internet Architecture Board, 73–74
+-[2524]-Internet backbone, 153, 307, 724
+-[2526]-Internet control message protocol, 62, 471–472
+-[2528]-Internet Corporation for Assigned Names and Numbers, 449, 617
+-[2530]-Internet daemon, 559
+-[2532]-Internet Engineering Task Force, 74
+-[2534]-Internet evolution, 721–724
+-[2536]-Internet exchange point, 35, 485, 725
+-[2538]-Internet group management protocol, 491
+-[2540]-Internet history, 26–33
+-[2542]-Internet key exchange, 821
+-[2544]-Internet layer, 62–63, 441–492
+-[2546]-Internet message access protocol, 648–649
+-[2548]-Internet message format, 638–640
+-[2550]-Internet multicasting, 491–492
+-[2552]-Internet network layer, 441–492
+-[2554]-Internet of Things, 7, 18, 190
+-[2556]-Internet over cable, 169–173, 259–261
+-[2558]-Internet protocol (IP), 62, 443–470
+-[2560]-Internet protocol version 4, 444–461
+-[2562]-addresses, 448–461
+-[2564]-CIDR, 451–454
+-[2566]-classless, 454–456
+-[2568]-network address translation, 456–461
+-[2570]-subnets, 449–451
+-[2572]-Internet protocol version 6, 461–470
+-[2574]-controversies, 468–470
+-[2576]-extension header, 463–466
+-[2578]-main header, 463–466
+-[2580]-Internet radio, 695
+-[2582]-Internet reference model, 61–64
+-[2584]-Internet Research Task Force, 74
+-[2586]-Internet security association and key management protocol, 821
+-[2588]-Internet service provider, 12
+-[2590]-Internet Society, 74
+-[2592]-Internet Standard, 74
+-[2594]-Internet telephony, 681, 695
+-[2596]-Internet transport layer, 546–590
+-[2598]-Internet transport protocols, 546–587
+-[2600]-TCP, 557–587
+-[2602]-UDP, 546–557
+-[2604]-Internetwork, 23, 25–26, 423
+-[2606]-Internetwork routing, 430–431
+-[2608]-Internetworking, 49, 423–435
+-[2610]-Interoffice trunk, 133
+-[2612]-Intertoll trunk, 133
+-[2614]-Intradomain routing, 430, 479
+-[2616]-Intruder, security, 767
+-[2618]-Intrusion detection system, 762–766
+-[2620]-anomaly-based, 764
+-[2622]-host-based, 762
+-[2624]-network-based, 762
+-[2626]-signature-based, 763
+-[2628]-Intrusion prevention, 764–766
+-[2630]-Intrusion prevention system, 764
+-[2632]-false negative, 764
+-[2634]-false positive, 764
+-[2636]-Inverse multiplexing, 533
+-[2638]-IoT (see Internet of Things)
+-[2640]-IP (see Internet Protocol)
+-[2642]-IP address, 448–461
+-[2644]-IP anycast, 389–390, 628, 708–709
+-[2646]-IP protocol version 4, 444–461
+-[2648]-addresses, 448–461
+-[2650]-CIDR, 451–454
+-[2652]-classless, 454–456
+-[2654]-network address translation, 456–461
+-[2656]-subnets, 449–451
+-[2658]-IP protocol version 6, 461–470
+-[2659]-controversies, 468–470
+-[2660]-extension header, 463–466, 468–470
+-[2661]-main header, 463–466
+-[2663]-IP security, 820–824
+-[2665]-IP telephony, 14
+-[2667]-IP television, 6, 695
+-[2669]-IPS (see Intrusion prevention system)
+-[2671]-IPsec, 820–824
+-[2673]-IPTV (see IP TeleVision)
+-[2675]-IPv4 (see Internet Protocol version 4)
+-[2677]-IPv5, 444
+-[2679]-IPv6 (see Internet Protocol version 6)
+-[2681]-IrDA (see Infrared Data Association)
+-[2682]-Iridium, 182
+-[2684]-IRTF (see Internet Research Task Force)
+-[2686]-IS (see International Standard)
+-[2688]-IS-95, 158
+-[2690]-IS-IS routing algorithm, 381
+-[2692]-ISAKMP (see Internet Security Association and Key Management Protocol)
+-[2694]-ISM band (see Industrial, Scientific, Medical band)
+-[2696]-ISO (see International Standards Organization)
+-[2698]-Isolation, 736
+-[2700]-ISP (see Internet Service Provider)
+-[2702]-ITU (see International Telecommunication Union)
+-[2704]-ITU-R, 70
+-[2706]-ITU-T, 70
+-[2708]-IV (see Initialization Vector)
+-[2710]-IXC (see IntereXchange Carrier)
+-[2712]-IXP (see Internet Exchange Point)
+-[2714]-# J
+-[2716]-Javascript, 663, 842
+-[2718]-Jitter, 408, 554, 681
+-[2720]-Jobs, Steve, 732
+-[2722]-Joint photographic expert group, 685
+-[2724]-JPEG (see Joint Photographic Experts Group)
+-[2726]-Jumbo frame, Ethernet, 305
+-[2728]-Jumbogram, 467
+-[2730]-# K
+-[2732]-Kaminsky attack, 746–749
+-[2734]-Karn's algorithm, 576
+-[2736]-KDC (see Key Distribution Center)
+-[2738]-Keepalive timer, 576
+-[2740]-Kepler's law, 177
+-[2742]-Kerberos, 816–818
+-[2744]-Kerckhoffs' principle, 768
+-[2746]-Key, cryptographic, 767
+-[2748]-Key distribution center, 799–800
+-[2750]-Key escrow, 845
+-[2752]-Keying, amplitude shift, 121
+-[2754]-frequency shift, 121
+-[2756]-Keystream, 786
+-[2758]-Keystream reuse attack, 786
+-[2760]-Known plaintext attack, 769
+-[2762]-# L
+-[2764]-L2CAP (see Logical Link Control Adaptation Protocol)
+-[2766]-Label edge router, 477
+-[2768]-Label switched router, 477
+-[2770]-Label switching, 476–479
+-[2772]-Lamarr, Hedy, 103
+-[2774]-LAN (see Local Area Network)
+-[2776]-LATA (see Local Access and Transport Area)
+-[2778]-Layer, 49
+-[2780]-application, 63–64
+-[2782]-ATM adaptation, 258
+-[2784]-Bluetooth link, 329–330
+-[2786]-Bluetooth radio, 328–329
+-[2788]-convergence, 260
+-[2790]-data link, 89–195
+-[2792]-IEEE 802.11 physical, 311–314
+-[2794]-Internet, 62–63
+-[2796]-link, 62
+-[2798]-network, 359–495
+-[2800]-physical, 89–195
+-[2802]-transport, 63, 501–608
+-[2804]-Layering, protocol, 48–53
+-[2806]-LCP (see Link Control Protocol
+-[2808]-LDPC (see Low-Density Parity Check)
+-[2810]-Leaky bucket algorithm, 400–402
+-[2812]-Learning bridge, 336–339
+-[2814]-Leasing, 475
+-[2816]-LEC (see Local Exchange Carrier)
+-[2818]-Leecher, BitTorrent, 720
+-[2820]-LEO (see Low-earth Orbit)
+-[2822]-LER (see Label Edge Router)
+-[2824]-Light transmission, 108–109
+-[2826]-Limited-contention protocol, 283–284
+-[2828]-Line code, 116
+-[2830]-Linear code, 212
+-[2832]-Link
+-[2834]-Bluetooth, 329–330
+-[2836]-fiber-optic, 95
+-[2838]-full-duplex, 92
+-[2840]-half-duplex, 92
+-[2842]-microwave, 181
+-[2844]-point-to-point, 17
+-[2846]-virtual, 23
+-[2848]-Web, 651
+-[2850]-Link aggregation, 260
+-[2852]-Link control protocol, 254
+-[2854]-Link encryption, 734
+-[2856]-Link layer, 62, 201–262
+-[2858]-Link state routing, 377–384
+-[2860]-Little-endian computer, 350
+-[2862]-LLC (see Logical Link Control)
+-[2864]-LLD (see Low-Latency DOCSIS)
+-[2866]-Load balancing, 709–711
+-[2868]-Load shedding, 397–398
+-[2870]-Local access and transport area, 192
+-[2872]-Local area network (see also Ethernet)
+-[2874]-Local area network, 16–18, 290–332
+-[2876]-Local central office, 132
+-[2878]-Local exchange carrier, 192
+-[2880]-Local loop, 133, 134–135
+-[2882]-Local number portability, 194
+-[2884]-Local preference, 490
+-[2886]-Local recursive resolver, 614
+-[2888]-Local resolver, 615
+-[2890]-Logical link control, 322
+-[2892]-Logical link control adaptation protocol, 328
+-[2894]-Long fat network, 603–607
+-[2896]-Long term evolution, 21, 166
+-[2898]-Longest matching prefix, 453
+-[2900]-Lossless encoding, 683
+-[2902]-Lossy encoding, 683
+-[2904]-Lottery, 188
+-[2906]-Low-density parity check, 217
+-[2908]-Low-earth orbit, 181
+-[2910]-Low-earth orbit satellite, 181–184
+-[2912]-Low-latency DOCSIS, 333–334, 334
+-[2914]-Low-water mark, 690
+-[2916]-LSR (see Label Switched Router)
+-[2918]-LTE (see Long Term Evolution)
+-[2920]-LTE-U (see LTE-Unlicensed)
+-[2922]-LTE-Unlicensed, 47
+-[2924]-Luminance, 685
+-[2926]-# M
+-[2928]-MAC (see Medium Access Control)
+-[2930]-MAC cloning, 743
+-[2932]-MAC flooding, 743
+-[2934]-MAC sublayer, 802, 314–321
+-[2936]-MACA (see Multiple Access with Collision Avoidance)
+-[2938]-MAHO (see Mobile Assisted HandOff
+-[2940]-Mail relay, open, 646
+-[2942]-Mail server, 633
+-[2944]-Mail submission, 633, 642, 646
+-[2946]-Mailbox, 634
+-[2948]-Mailing list, 634
+-[2950]-Malware, 844
+-[2952]-MAN (see Metropolitan Area Network)
+-[2954]-Man-in-the-middle attack, 744, 813
+-[2956]-Management of public keys, 799–805
+-[2958]-Manchester encoding, 117
+-[2960]-Marshaling, parameter, 549
+-[2962]-Massive MIMO, 169
+-[2964]-Match-action table, 437
+-[2966]-Max-min fairness, 538–539
+-[2968]-Maximum data rate of a channel, 114–115
+-[2970]-Maximum segment size, 564, 581, 756–757
+-[2972]-Maximum transfer unit, 561
+-[2974]-Maximum transmission unit, 432
+-[2976]-Maxwell, James Clerk, 101, 291
+-[2978]-MCI (see Microwave Communication Inc.)
+-[2980]-M-commerce, 10
+-[2982]-Measuring access network throughput, 593
+-[2984]-Measuring network performance, 592–594
+-[2986]-Measuring quality of experience, 594
+-[2988]-Media gateway, 41
+-[2990]-Media player, 688
+-[2992]-Media presentation description, 692
+-[2994]-Medium access control, 167, 267
+-[2996]-Medium-earth orbit satellite, 181
+-[2998]-MEO (see Medium Earth Orbit)
+-[3000]-Merkle, Ralph, 790
+-[3002]-Mesh network, 16, 546
+-[3004]-Message digest, 795–797
+-[3006]-Message disposition, email, 637
+-[3008]-Message format, email, 637
+-[3010]-Message header, HTTP, 667
+-[3012]-Message integrity check, 827
+-[3014]-Message transfer, 642–647
+-[3016]-Message transfer agent, 633
+-[3018]-Metcalfe, Robert, 8, 424
+-[3020]-Method, HTTP, 665
+-[3022]-Metric units, 80–81
+-[3024]-Metropolitan area network, 20–21
+-[3026]-MFJ (see Modification of Final Judgment)
+-[3028]-MGW (see Media Gateway)
+-[3030]-MIC (see Message Integrity Check)
+-[3032]-Michelson-Morley experiment, 291
+-[3034]-Mickens, James, 732
+-[3036]-Microcell, 155
+-[3038]-Microwave Commication Inc., 107
+-[3040]-Microwave transmission, 106–107
+-[3042]-Milk, shedding algorithm, 397
+-[3044]-MIME (see Multipurpose Internet Mail Extensions)
+-[3046]-MIMO (see Multiple Input Multiple Output)
+-[3048]-MIMO (see Multiple-Input Multiple-Output)
+-[3050]-Min-Max fairness, 538–539
+-[3052]-Minimizing context switches, 596–597
+-[3054]-Minimizing data touching, 596
+-[3056]-Minislot, 175, 333
+-[3058]-MITM (see Man In The Middle attack)
+-[3060]-Mitnick, Kevin, 749–751
+-[3062]-MME (see Mobility Management Entity)
+-[3064]-Mobile assisted handoff, 162
+-[3066]-Mobile code, 842
+-[3068]-Mobile-commerce, 10
+-[3070]-Mobile network, 8–11, 36–43, 154–169, 190–192, 309–332
+-[3072]-4G, 42–43, 166–168
+-[3074]-5G, 42–43, 168–169
+-[3076]-history, 41–42
+-[3078]-Mobile phone, 154
+-[3080]-Mobile switching center, 41, 156
+-[3082]-Mobile telephone network, 154–169
+-[3084]-Mobile telephone switching office, 156
+-[3086]-Mobile virtual network operator, 191–192
+-[3088]-Mobility management entity, 167
+-[3090]-Mockapetris, Paul, 65
+-[3092]-Modem, 34, 135–137
+-[3094]-V.90, 137
+-[3096]-V.92, 137
+-[3098]-Modification of final judgment, 192
+-[3100]-Modulation, pulse code, 143
+-[3102]-quadrature amplitude, 122
+-[3104]-Modulation profile, 260
+-[3106]-Monoalphabetic substitution cipher, 772
+-[3108]-MOSPF (see Multicast OSPF)
+-[3110]-Mossad, 732
+-[3112]-Motion picture experts group, 685
+-[3114]-MP3 (see MPEG audio layer 3)
+-[3116]-MP4 (see MPEG layer 4)
+-[3118]-MPD (see Media Presentation Description)
+-[3120]-MPEG (see Motion Picture Experts Group)
+-[3122]-MPEG audio layer 3, 683
+-[3124]-MPEG layer 4, 683
+-[3126]-MPLS (see MultiProtocol Label Switching)
+-[3128]-MSC (see Mobile Switching Center)
+-[3130]-MSS (see Maximum Segment Size)
+-[3132]-MTSO (see Mobile Telephone Switching Office)
+-[3134]-MTU (see Maximum Transfer Unit)
+-[3136]-MTU (see Maximum Transmission Unit)
+-[3138]-MTU discovery, 433
+-[3140]-Mu law, 144
+-[3142]-MU-MIMO (see Multi User MIMO)
+-[3144]-MU-MIMO (see Multiuser MIMO)
+-[3146]-Multi-user MIMO, 169
+-[3148]-Multiaccess channel, 267
+-[3150]-Multiaccess network, 480
+-[3152]-Multicast OSPF, 388
+-[3154]-Multicast routing algorithm, 386–389
+-[3156]-Multicasting, 292, 386
+-[3158]-Multidestination routing algorithm, 384
+-[3160]-Multihoming, 487
+-[3162]-Multimedia, 681
+-[3164]-Multimode fiber, 96–98, 302, 304–307
+-[3166]-Multipath fading, 44–45, 103, 107
+-[3168]-Multiple access protocol, 271–290
+-[3170]-Multiple access with collision avoidance, 289–290
+-[3172]-Multiple input multiple output, 169, 313
+-[3174]-Multiplexing, 115, 123–130, 533
+-[3176]-code division, 126–129
+-[3178]-frequency division, 123–125
+-[3180]-orthogonal frequency division, 124
+-[3182]-statistical time division, 125
+-[3184]-time division, 125–126
+-[3186]-wavelength division, 129–130
+-[3188]-Multiplexing optical networks: SONET/SDH, 146
+-[3190]-Multiprotocol label switching, 476–479
+-[3192]-Multiprotocol router, 428
+-[3194]-Multipurpose internet mail extensions, 640–642
+-[3196]-Multithreaded server, 658
+-[3198]-Multitone, discrete, 138
+-[3200]-Multiuser MIMO, 313
+-[3202]-MVNO (see Mobile Virtual Network Operator)
+-[3204]-# N
+-[3206]-Nagle's algorithm, 571
+-[3208]-Name resolution, DNS, 627–629
+-[3210]-Name server, root, 628
+-[3212]-Naming, 49
+-[3214]-secure, 835–838
+-[3216]-NAP (see Network Access Point)
+-[3218]-Napster, 716–717
+-[3220]-NAT (see Network Address Translation)
+-[3222]-NAT box, 458
+-[3224]-NAT traversal, 460
+-[3226]-National Institute of Standards and Technology, 72, 781
+-[3228]-National Science Foundation Network, 31–33
+-[3230]-National Security Agency, 756
+-[3232]-NAV (see Network Allocation Vector)
+-[3234]-NCP (see Network Control Protocol)
+-[3236]-Near field communication, 10
+-[3238]-Needham-Schroeder authentication protocol, 815–816
+-[3240]-Negotiation, 54
+-[3242]-Net neutrality, 76–77, 492, 493
+-[3244]-Netmap, 742
+-[3246]-Network
+-[3248]-3G, 162–166
+-[3250]-4G, 42–43
+-[3252]-5G, 42–43
+-[3254]-ad hoc, 44
+-[3256]-ALOHA, 45
+-[3258]-ARPANET, 27–31
+-[3260]-backbone, 13
+-[3262]-cable television, 94, 170–176
+-[3264]-cellular, 42, 154–169
+-[3266]-comparison, 184–187
+-[3268]-content delivery, 12
+-[3270]-content provider, 11–12
+-[3272]-data center, 11
+-[3274]-enterprise, 13–15
+-[3276]-HFC, 34
+-[3278]-home, 18–20
+-[3280]-local area, 16–18
+-[3282]-mesh, 16
+-[3284]-metropolitan area, 20–21
+-[3286]-mobile, 8–11, 36–43
+-[3288]-power-line, 20
+-[3290]-satellite, 176–184
+-[3292]-software defined, 25
+-[3294]-telephone, 192–194
+-[3296]-transit, 12–13, 35
+-[3298]-types, 7–15
+-[3300]-uses, 1–7
+-[3302]-virtual private, 13–14, 23–25
+-[3304]-wide-area, 21–25
+-[3306]-wireless, 8–11, 43–47
+-[3308]-Network accelerator, 223
+-[3310]-Network access point, 32
+-[3312]-Network address translation, 456–461
+-[3314]-Network allocation vector, 316–317
+-[3316]-Network architecture, 51
+-[3318]-Network-based IDS, 762
+-[3320]-Network control protocol, 254
+-[3322]-Network design goals, 47–49
+-[3324]-Network functions virtualization, 169
+-[3326]-Network interface card, 210, 223
+-[3328]-Network interface device, 140
+-[3330]-Network layer, 359–495
+-[3332]-congestion, 390–393
+-[3334]-design issues, 360–366
+-[3336]-design principles, 441–443
+-[3338]-Internet, 441–492
+-[3340]-routing algorithms, 366–390
+-[3342]-traffic management, 390–406
+-[3344]-Network layer policy, 492–494
+-[3346]-Network neutrality, 76–77, 493–495
+-[3348]-Network order, 260
+-[3350]-Network protocol, 47–59
+-[3352]-Network reliability, 47–48
+-[3354]-Network security, 77–78, 731–855
+-[3356]-Network service access point, 514
+-[3358]-Network slicing, 169
+-[3360]-NFC (see Near Field Communication)
+-[3362]-NFV (see Network Functions Virtualization)
+-[3364]-Network interface card, 210
+-[3366]-NIC (see Network Interface Card)
+-[3368]-NID (see Network Interface Device)
+-[3370]-NIDS (see Network-based IDS)
+-[3372]-NIST (see National Institute of
+-[3374]-Standards and Technology)
+-[3376]-Node, DOCSIS, 174–176
+-[3378]-Node split, 185
+-[3380]-Non-return-to-zero code, 116
+-[3382]-Non-return-to-zero inverted code, 118
+-[3384]-Nonadaptive routing algorithm, 368
+-[3386]-Nonce, 811
+-[3388]-Nonpersistent CSMA, 277
+-[3390]-Nonrepudiation, 733, 791
+-[3392]-NRZ (see Non-Return-to-Zero)
+-[3394]-NRZI (see Non-Return-to-Zero Inverted)
+-[3396]-NSA (see National Security Agency)
+-[3398]-NSAP (see Network Service Access Point)
+-[3400]-NSFNET (see National Science Foundation Network)
+-[3402]-Nyquist, Henry, 114
+-[3404]-Nyquist theorem, 114
+-[3406]-# 0
+-[3408]-Oblivious DNS, 631
+-[3410]-Oblivious DoH, 631
+-[3412]-OFDM (see Orthogonal Frequency Division Multiplexing)
+-[3414]-Off-path TCP exploit, 752–755
+-[3416]-One-bit sliding window, 236–240
+-[3418]-One-time pad, 774–775
+-[3420]-ONF (see Open Networking Foundation)
+-[3422]-Onion routing, 847
+-[3424]-Online speech, 75–76
+-[3426]-Open mail relay, 646
+-[3428]-Open Networking Foundation, 68
+-[3430]-Open scan, 740
+-[3432]-Open shortest path first, 479–484
+-[3434]-Open systems interconnection, 60
+-[3436]-OpenFlow, 436–438
+-[3438]-Operation Aurora, 843
+-[3440]-Optimality principle, 368–369
+-[3442]-Organizationally unique identifier, 293
+-[3444]-Orthogonal chip sequence, 127
+-[3446]-Orthogonal frequency division multiplexing, 45, 124, 312–313
+-[3448]-OSI (see Open Systems Interconnection)
+-[3450]-OSI reference model, 59–61
+-[3451]-critique, 64–66
+-[3453]-OSPF (see Open Shortest Path First)
+-[3455]-Otway-Rees authentication protocol, 816
+-[3457]-OUI (see Organizationally Unique Identifier)
+-[3459]-Out-of-band signaling, 145
+-[3461]-Outbound traffic engineering, 490
+-[3463]-Overlay, 429, 824
+-[3465]-Overprovisioning, 409–410
+-[3467]-# P
+-[3469]-P-box, 779
+-[3471]-P-GW (see Packet Data Network Gateway)
+-[3473]-P-persistent CSMA, 277
+-[3475]-P2P (see Peer-to-Peer)
+-[3477]-Pacing rate, 589
+-[3479]-Packet, 54
+-[3481]-Packet data control protocol, 167
+-[3483]-Packet data network gateway, 38, 167
+-[3485]-Packet filter, 760
+-[3487]-Packet fragmentation, 431–435
+-[3489]-Packet over SONET, 253–256
+-[3491]-Packet scheduling algorithm, 410–417
+-[3493]-Packet switching, 40, 151–154, 360
+-[3495]-Paging channel, 156, 162
+-[3497]-Paid peering, 486
+-[3499]-Paid prioritization, 493
+-[3501]-Pairing, 325
+-[3503]-PAN (see Personal Area Network)
+-[3505]-Par, 233
+-[3507]-PAR protocol, 230–234
+-[3509]-Parallel connection, 673
+-[3511]-Parity bit, 218
+-[3513]-Parity check, low-density, 217
+-[3515]-Partial transit, 486
+-[3517]-Passband, 111
+-[3519]-Passband transmission, 115, 120
+-[3521]-Passive optical network, 142
+-[3523]-Path diversity, 44, 169
+-[3525]-Path loss, 105
+-[3527]-Path MTU, 432
+-[3529]-Path MTU discovery, 433, 561
+-[3531]-Path prepending, 490
+-[3533]-Path vector protocol, 487
+-[3535]-PAWS (see Protection Against Wrapped Sequence numbers)
+-[3537]-PCF (see Point Coordination Function)
+-[3539]-PCM (see Pulse Code Modulation)
+-[3541]-PCS (see Personal Communications Services)
+-[3543]-PDCP (see Packet Data Control Protocol)
+-[3545]-PEAP (see Protected Extensible Authentication Protocol)
+-[3547]-Peer, 35, 50
+-[3549]-Peer-to-peer, 705
+-[3551]-Peer-to-peer network, 715–721
+-[3553]-BitTorrent, 718–721
+-[3555]-Gnutella, 717–718
+-[3557]-Napster, 716–717
+-[3559]-Peer-to-peer system, 4–5
+-[3561]-Peering, 486
+-[3563]-Peering dispute, 492–493
+-[3565]-Per hop behavior, 420
+-[3567]-Perceptual coding, 684
+-[3569]-Performance, measuring, 592–594
+-[3570]-transport layer, 590–607
+-[3572]-Performance problems, 591–592
+-[3574]-Perlman, Radia, 342
+-[3576]-Persistence timer, 576
+-[3578]-Persistent connection, 671
+-[3580]-Persistent CSMA, 276–277
+-[3582]-Persistent storage, 90–91
+-[3584]-Person-to-person communication, 5
+-[3586]-Personal area network, 15–16
+-[3588]-Personal communications service, 158
+-[3590]-PGP (see Pretty Good Privacy)
+-[3592]-Phase shift keying, 121
+-[3594]-Phishing, 78, 744
+-[3596]-Phone phreaking, 731
+-[3598]-PHP, 663–664
+-[3600]-PHP hypertext preprocessor, 663
+-[3602]-Physical layer, 89–195
+-[3604]-Ethernet, 290–292
+-[3606]-IEEE 802.11,311–314
+-[3608]-Physical layer policy, 187–194
+-[3610]-Physical medium, 50
+-[3612]-Physical transfer, email, 646
+-[3614]-Picocell, 168
+-[3616]-Piconet, 325
+-[3618]-Piggybacking, 234
+-[3620]-PIM (see Protocol Independent Multicast)
+-[3622]-Ping, 472
+-[3624]-Ping of death, 736, 756
+-[3626]-Pipelining, 242
+-[3628]-Pixel, 684
+-[3630]-PKI (see Public Key Infrastructure)
+-[3632]-Plain old telephone service, 139
+-[3634]-Plaintext, 767
+-[3636]-Playback point, 556
+-[3638]-Playout with buffering and jitter control, 555–556
+-[3640]-Plug-in browser, 843
+-[3642]-Podcast, 695
+-[3644]-Point coordination function, 316–317
+-[3646]-Point of presence, 35, 193
+-[3648]-Point-to-point protocol, 207, 253–255
+-[3650]-Poisson model, 270
+-[3652]-POLA (see Principle of Least Authority)
+-[3654]-Policy, network layer, 492–494
+-[3656]-Policy at the physical layer, 187–194
+-[3658]-Policy issues, 75–80
+-[3660]-Pollution attack, 718
+-[3662]-Polynomial, generator, 221
+-[3664]-Polynomial code, 220–223
+-[3666]-PON (see Passive Optical Network)
+-[3668]-POP (see Point of Presence)
+-[3670]-POP3, 649 (see Post Office Protocol, version 3)
+-[3672]-Populating CDN caches, 712–713
+-[3674]-Port, 17, 514
+-[3676]-TCP, 559
+-[3678]-UDP, 547
+-[3680]-Port-based authentication, 323
+-[3682]-Port scanning, 740–742
+-[3684]-Portmapper, 516
+-[3686]-Post, telegraph & telephone administration, 70
+-[3688]-Post office protocol, version 3, 649
+-[3690]-POTS (see Plain Old Telephone Service)
+-[3692]-Power law, 706
+-[3694]-Power line, 94–95
+-[3696]-Power-line network, 7, 20, 95, 125, 217
+-[3698]-Power metric, 537
+-[3700]-Power-save mode, 319
+-[3702]-PPP (see Point-to-Point Protocol)
+-[3704]-PPP over ATM, 258
+-[3706]-PPPoA (see PPP over ATM)
+-[3708]-Preamble, 208
+-[3710]-Precision of IDS, 764
+-[3712]-Prefix, IP address, 448–449
+-[3714]-Premaster key, 839
+-[3716]-Pretty good privacy, 829–833
+-[3718]-Primitive, service, 56–58
+-[3720]-Principal, security, 775
+-[3722]-Principle of complete mediation, 735
+-[3724]-Principle of defense in depth, 766
+-[3726]-Principle of economy of mechanism, 735
+-[3728]-Principle of fail-safe default, 735
+-[3730]-Principle of least authority, 735
+-[3732]-Principle of least common mechanism, 735, 755
+-[3734]-Principle of open design, 736
+-[3736]-Principle of privilege separation, 735
+-[3738]-Principle of psychological acceptability, 736
+-[3740]-Prioritization and power control, 802.11, 324
+-[3742]-Privacy, 40, 78–79, 324, 844–847
+-[3744]-DNS, 629–631
+-[3746]-location, 79
+-[3748]-Web, 676–680
+-[3750]-Privacy amplification, 778
+-[3752]-Private network, virtual, 824
+-[3754]-Private-key ring, 833
+-[3756]-Process server, 516
+-[3758]-Product cipher, 780
+-[3760]-Profile, Bluetooth, 326
+-[3762]-Profiling, 78
+-[3764]-Programmable network telemetry, 440–441
+-[3766]-Progressive video, 685
+-[3768]-Promiscuous mode, 299, 742
+-[3770]-Proposed standard, 74
+-[3772]-Protected extensible authentication protocol, 323
+-[3774]-Protection against wrapped sequence number, 523
+-[3776]-Protocol, 49–53, 280–281, 546–557
+-[3778]-adaptive tree-walk, 285–287
+-[3780]-address resolution, 472–475
+-[3782]-ALOHA, 272–276
+-[3784]-ARQ, 230–234
+-[3786]-Protocol (continued)
+-[3788]-authentication, 805–819
+-[3790]-automatic repeat request, 230–234
+-[3792]-basic transmission,, 224–228
+-[3794]-binary countdown, 282–283–287
+-[3796]-bit-map, 280–281
+-[3798]-Bluetooth stack, 327–328
+-[3800]-border gateway, 430, 484–491
+-[3802]-carrier sense, 276
+-[3804]-carrier sense multiple access, 276–279
+-[3806]-challenge response, 807
+-[3808]-collision-free, 279–283
+-[3810]-data link, 223–261, 252–261
+-[3812]-datagram congestion control, 508
+-[3814]-Diffie-Hellman, 812–813
+-[3816]-distance vector multicast routing, 388
+-[3818]-dynamic host configuration, 475–476
+-[3820]-EAP-TLS, 323
+-[3822]-elementary data link, 223–252
+-[3824]-enhanced authentication, 323
+-[3826]-Ethernet, 292–295
+-[3828]-Ethernet MAC sublayer, 292–295
+-[3830]-extensible authentication, 827
+-[3832]-exterior gateway, 430, 479, 484–491
+-[3834]-exterior gateway routing, 484–491
+-[3836]-file transfer, 460
+-[3838]-FTP, 655
+-[3840]-full-duplex, 234–252
+-[3842]-go-back-n, 240–243
+-[3844]-HTTP, 653
+-[3846]-HTTPS, 653
+-[3848]-hypertext transfer, 664–676
+-[3850]-IEEE 802 MAC sublayer, 314–321
+-[3852]-IEEE 802.11 mac sublayer, 314–321
+-[3854]-IEEE 802.11 stack, 310–311
+-[3856]-initial connection, 516
+-[3858]-interior gateway, 430, 479
+-[3860]-interior gateway routing, 479–484
+-[3862]-Internet (IP), 62, 443–470
+-[3864]-Internet control, 470–476
+-[3866]-Internet control message, 62, 471–472
+-[3868]-Internet group management, 491
+-[3870]-Internet transport, 546–587
+-[3872]-IP version 4, 444–461
+-[3874]-IP version 6, 461–470
+-[3876]-Kerberos, 816–818
+-[3878]-label switching, 476–479
+-[3880]-limited-contention, 282–283, 283–284
+-[3882]-link control, 254
+-[3884]-logical link control adaptation, 328
+-[3886]-Protocol (continued)
+-[3888]-long fat network, 603–607
+-[3890]-MACA, 289–290
+-[3892]-multiple access, 271–290
+-[3894]-Needham-Schroeder, 815–816
+-[3896]-network, 47–59
+-[3898]-network control, 254
+-[3900]-Otway-Rees, 816
+-[3902]-packet data control, 167
+-[3904]-PAR, 230–234
+-[3906]-path vector, 487
+-[3908]-PEAP, 323
+-[3910]-point-to-point, 207, 253–255
+-[3912]-positive acknowledgment with transmission, 230–234
+-[3914]-protected extensible authentication, 323
+-[3916]-real time,689
+-[3918]-real-time transport, 552–557
+-[3920]-real-time transport control, 555
+-[3922]-relationship to services, 58–59
+-[3924]-reservation, 280
+-[3926]-resource reservation, 417–420
+-[3928]-RTCP, 555
+-[3930]-RTP, 552
+-[3932]-selective repeat, 243–252
+-[3934]-serial line, 253
+-[3936]-serial line Internet, 253
+-[3938]-session initiation, 701–703
+-[3940]-Simple Internet Protocol Plus, 462
+-[3942]-simplex link-layer, 228–234
+-[3944]-sliding window, 236–252
+-[3946]-SMTP, 634
+-[3948]-stop-and-wait, 229–230
+-[3950]-stream control transmission, 509
+-[3952]-TCP, 561–562
+-[3954]-token passing, 281–282
+-[3956]-token-passing, 281–282
+-[3958]-transmission control, 63, 557–587
+-[3960]-transport, 513
+-[3962]-transport protocol data unit, 505
+-[3964]-tree-walk, 285–287
+-[3966]-TTL, 323
+-[3968]-user datagram, 63, 546–557
+-[3970]-Wireless LAN, 287–290
+-[3972]-Protocol 1 (utopia), 229–230
+-[3974]-Protocol 2 (stop-and-wait), 231–234
+-[3976]-Protocol 3 (PAR), 234–238
+-[3978]-Protocol 4 (sliding window), 238–242
+-[3980]-Protocol 5 (go-back-n), 240–245
+-[3982]-Protocol 6 (selective repeat), 243–252
+-[3984]-Protocol header file, 226–228
+-[3986]-Protocol-independent multicast, 492
+-[3988]-Protocol-independent switch architecture, 438
+-[3990]-Protocol layering, 48–53, 49
+-[3992]-Protocol stack, 51–53
+-[3993]-Bluetooth, 327–328
+-[3995]-Provisioning, 393
+-[3997]-Proxy, reverse, 659
+-[3998]-Web, 709–711
+-[4000]-Proxy ARP, 475
+-[4002]-PSK (see Phase Shift Keying)
+-[4004]-PSTN (see Public Switched Telephone Network)
+-[4006]-Psychoacoustics, 684
+-[4008]-PTT (see Post Telegraph & Telephone administration)
+-[4010]-Public-key algorithm, 787–791
+-[4012]-Public-key authentication, 819
+-[4014]-Public-key cryptography, 787–791
+-[4016]-Public-key digital signature, 793–794
+-[4018]-Public-key infrastructure, 802–805
+-[4020]-Public-key management, 799–805
+-[4022]-Public-key ring, 833
+-[4024]-Public switched telephone network, 41, 131–149
+-[4026]-Pulse code modulation, 143
+-[4028]-Pure ALOHA, 272–275
+-[4030]-Push-to-talk system, 156
+-[4032]-# Q
+-[4034]-Q.931,699
+-[4036]-QAM-16, 122
+-[4038]-QAM-64, 122
+-[4040]-QNAME minimization, 616
+-[4042]-QoE (see Quality of Experience)
+-[4044]-QoS routing, 414
+-[4046]-QoS traffic scheduling, 324
+-[4048]-QPSK (see Quadrature Phase Shift Keying)
+-[4050]-Quadrature amplitude modulation, 122
+-[4052]-Quadrature phase shift keying, 121
+-[4054]-Quality of experience, 406, 694
+-[4056]-Quality of service, 48, 406–423
+-[4057]-requirements, 406–409
+-[4059]-Quantum cryptography, 775–778
+-[4061]-Qubit, 776
+-[4063]-Query, DNS, 620–627
+-[4065]-Queueing theory, 269
+-[4069]-QUIC (see Quick UDP Internet Connection)
+-[4071]-Quick UDP internet connection, 587–588
+-[4073]-# R
+-[4075]-RA (see Regional Authority)
+-[4077]-Radio access network, 38, 167
+-[4079]-Radio link control, 167
+-[4081]-Radio network controller, 38
+-[4083]-Radio transmission, 104–106
+-[4085]-RAN (see Radio Access Network)
+-[4087]-Random access channel, 162, 267
+-[4089]-Random early detection, 403–404
+-[4091]-Ranging, 175
+-[4092]-DOCSIS, 333
+-[4094]-RAS (see Registration/Admission/Status)
+-[4096]-RAS channel (see Registration/Admission Status channel)
+-[4098]-Rate adaptation, 312
+-[4100]-Rate anomaly, 320
+-[4102]-Rate-based flow control, 210
+-[4104]-RCP (see Routing Control Platform)
+-[4106]-Real-time audio, 680
+-[4108]-Real-time delivery, 48
+-[4110]-Real-time protocol, 689
+-[4112]-Real-time streaming, 694–703
+-[4114]-Real-time transport control protocol, 555
+-[4116]-Real-time transport protocol, 552, 552–557
+-[4118]-Real-time video, 680
+-[4120]-Realm, Kerberos, 818
+-[4122]-Reassociation, 322
+-[4124]-Recall, 764
+-[4126]-Receiving window, 236
+-[4128]-Reconfigurable match table, 438
+-[4130]-Reconnaissance, 737, 739–740, 740
+-[4132]-Rectilinear basis, 776
+-[4134]-Recursive lookup, 615
+-[4136]-Recursive resolver, trusted, 630
+-[4138]-RED (see Random Early Detection)
+-[4140]-Reducing packet count, 595
+-[4142]-Redundancy, cryptographic, 770–771
+-[4144]-Reed-Solomon code, 216
+-[4146]-Reference model, 59–68
+-[4147]-OSI, 59–61
+-[4149]-Reflection attack, 757, 808
+-[4151]-Reflection-based DDoS attack, 757–758
+-[4153]-Region, routing, 382
+-[4155]-Regional Authority, 803
+-[4157]-Registrar, 618
+-[4159]-Registration/admission/status channel, 699
+-[4161]-Registry, 618
+-[4163]-Relationship of services to protocols, 58–59
+-[4165]-Releasing a connection, 523–527
+-[4167]-Reliable byte stream, 508
+-[4171]-RFC 4987,567
+-[4173]-RFC 5246,841
+-[4175]-RFC 5280,801
+-[4177]-RFC 5321,634,638,640,645
+-[4179]-RFC 5322,634,637,638–640,639
+-[4181]-RFC 5681,586
+-[4183]-RFC 5795,602
+-[4185]-RFC 5961,753,754
+-[4187]-RFC 7540,673
+-[4189]-RFC 7816,616
+-[4191]-RFC 8216,694
+-[4193]-Rijmen, Vincent, 782
+-[4195]-Rijndael cipher, 782
+-[4197]-Rivest, Ron, 776, 789, 791
+-[4199]-Rivest Shamir Adleman (RSA) algorithm, 789
+-[4201]-RLC (see Radio Link Control)
+-[4203]-RMT (see Reconfigurable Match Tables)
+-[4205]-RNC (see Radio Network Controller)
+-[4207]-Robbed-bit signaling, 145
+-[4209]-Robust header compression, 602
+-[4211]-ROHC (see RObust Header Compression)
+-[4213]-Root name server, 628
+-[4215]-Round, DES, 780
+-[4217]-Route aggregation, 452
+-[4219]-Router, 22
+-[4221]-backbone, 481
+-[4223]-boundary, 482
+-[4225]-designated, 482
+-[4227]-internal, 481
+-[4229]-Routing, 48
+-[4231]-dynamic, 368
+-[4233]-hot potato, 489
+-[4235]-interdomain, 430, 484–487, 708
+-[4237]-internetwork, 430–431
+-[4239]-intradomain, 430
+-[4241]-session, 367
+-[4243]-static, 368
+-[4245]-Routing algorithm, 22, 363, 366–390
+-[4247]-adaptive, 368
+-[4249]-anycast, 389–390
+-[4251]-backward learning, 337
+-[4253]-Bellman-Ford, 374–377
+-[4255]-broadcast, 384–386
+-[4257]-distance-vector, 374–377
+-[4259]-flooding, 372–374
+-[4261]-hierarchical, 382–384
+-[4263]-link state, 377–384
+-[4265]-link-state, 381
+-[4267]-multicast, 386–389
+-[4269]-multidestination, 384
+-[4271]-Routing algorithm (continued)
+-[4273]-nonadaptive, 368
+-[4275]-reverse path forwarding, 385–386
+-[4277]-shortest path, 370–372
+-[4279]-traffic-aware, 393–395
+-[4281]-Routing area, 382
+-[4283]-Routing control platform, 437
+-[4285]-Routing policy, 431
+-[4287]-RPC (see Remote Procedure Call)
+-[4289]-RPR (see Resilient Packet Ring)
+-[4291]-RRSET (see Resource Record SET)
+-[4293]-RSA algorithm, 788–790
+-[4295]-RSVP (see Resource reSerVation Protocol)
+-[4297]-RTCP (see Real-time Transport Control Protocol)
+-[4299]-RTO (see Retransmission TimeOut)
+-[4301]-RTP (see Real Time Protocol)
+-[4303]-RTP (see Real-time Transport Protocol)
+-[4305]-RTS (see Request To Send)
+-[4307]-# S
+-[4309]-SA (seeSecurity Association)
+-[4311]-SACK (see Selective ACKnowledgement)
+-[4313]-Same-origin policy, 676
+-[4315]-Sandboxed environment, 842
+-[4317]-Satellite
+-[4319]-geostationary, 177–178
+-[4321]-low earth-orbit, 181–184
+-[4323]-medium earth-orbit, 18
+-[4325]-Satellite hub, 180
+-[4327]-Satellite network, 176–184
+-[4329]-Satellites versus terrestrial network, 186
+-[4331]-Sawtooth, 584
+-[4333]-S-box, 779
+-[4335]-Scalable network, 48
+-[4337]-Scatternet, 325
+-[4339]-Scheme, World Wide Web, 654
+-[4341]-SCO (see Synchronous Connection Oriented link)
+-[4343]-Scrambler, 118
+-[4345]-Scripting code, 842–843
+-[4347]-Scrubber, 759
+-[4349]-SCTP (see Stream Control Transmission Protocol)
+-[4351]-SDH (see Synchronous Digital Hierarchy)
+-[4353]-SDN (see Software Defined Networking
+-[4355]-SD-WAN (see Software Defined WAN)
+-[4357]-Second-generation cellular network, 158–162
+-[4359]-Sectored antenna, 166
+-[4361]-Secure hash algorithm, 795–797
+-[4363]-Secure HTTP, 559, 630, 652–655, 664–665, 713, 839
+-[4365]-Secure/MIME, 833–834
+-[4367]-Secure naming, 835–838
+-[4369]-Secure simple pairing, Bluetooth, 329
+-[4371]-Secure sockets layer, 838–842
+-[4373]-Security, 49
+-[4375]-communication, 819–829
+-[4377]-network, 77–78, 731–855
+-[4379]-Security association, 821
+-[4381]-Security by obscurity, 768
+-[4383]-Security principal, 775
+-[4385]-Security principles, 734–736
+-[4387]-complete mediation, 735
+-[4389]-economy of mechanism, 735
+-[4391]-fail-safe defaults, 735
+-[4393]-least authority, 735
+-[4395]-least common mechanism, 735
+-[4397]-open design, 736
+-[4399]-privilege separation, 735
+-[4401]-psychological acceptability, 736
+-[4403]-Seeder, BitTorrent, 719
+-[4405]-Segment, TCP, 562–565
+-[4407]-transport, 505
+-[4409]-UDP, 547
+-[4411]-Segment processing, 598–601
+-[4413]-Selective acknowledgement, 565
+-[4415]-Selective repeat protocol, 243–252
+-[4417]-Sending rate, 540–544
+-[4419]-Sending window, 236
+-[4421]-Sensor network, 11
+-[4423]-Serial line Internet protocol, 253
+-[4425]-Server, 14
+-[4427]-multithreaded, 658
+-[4429]-Server farm, 36, 707–709
+-[4431]-Server name indication, 842
+-[4433]-Server push, 674
+-[4435]-Server side, World Wide Web, 657–659
+-[4437]-Server stub, 549
+-[4439]-Service, connection-oriented, 54
+-[4441]-Service flow, 259
+-[4443]-DOCSIS, 333
+-[4445]-Service level agreement, 24, 398
+-[4447]-Service primitive, 56–58
+-[4449]-Service set identifier, 322
+-[4451]-Services, 802.11, 322–324
+-[4453]-Services for the network layer, 203–205
+-[4455]-Services provided to the transport layer, 361–362
+-[4457]-Serving gateway, 167
+-[4459]-Serving network gateway, 38
+-[4461]-Session initiation protocol, 701–703
+-[4463]-Session key, 806
+-[4465]-Session routing, 367
+-[4467]-Settlement-free interconnection, 486
+-[4469]-Settlement-free peering, 486
+-[4471]-S-GW (see Serving Gateway)
+-[4473]-SHA-1 (see Secure Hash Algorithm)
+-[4475]-SHA-2,795–797
+-[4477]-SHA-3,795–797
+-[4479]-Shannon, Claude, 114
+-[4481]-Shannon limit, 114
+-[4483]-Shared secret key authentication, 806–811
+-[4485]-Short interframe spacing, 319
+-[4487]-Short message service, 10
+-[4489]-Shortest path routing algorithm, 370–372
+-[4491]-Side-attack, 755
+-[4493]-SIFS (see Short InterFrame Spacing)
+-[4495]-Signal, balanced, 119–120
+-[4497]-Signal-to-noise ratio, 114
+-[4499]-Signaling, channel-associated, 145
+-[4501]-common-channel, 145
+-[4503]-in-band, 145
+-[4505]-robbed-bit, 145
+-[4507]-Signaling system 7, 194
+-[4509]-Signature, digital, 791–799
+-[4511]-Signature-based IDS, 763
+-[4513]-Silly window syndrome, 572
+-[4515]-SIM card, 159
+-[4517]-SIM card (see Subscriber Identity Module card)
+-[4519]-Simple Internet protocol plus, 462
+-[4521]-Simple mail transfer protocol, 634, 643–645
+-[4523]-Simplex, 92
+-[4525]-Simplex link-layer protocol, 228–234
+-[4527]-Single-mode fiber, 96
+-[4529]-Sink tree, 369
+-[4531]-SIP (see Session Initiation Protocol)
+-[4533]-SIP vs. H.323, 703–704
+-[4535]-SIPP (see Simple Internet Protocol Plus)
+-[4537]-Skin, 689
+-[4539]-SLA (see Service Level Agreement)
+-[4541]-SLA (see Service-Level Agreement)
+-[4543]-Sliding window, 528
+-[4545]-TCP, 570–573
+-[4547]-Sliding window protocol, 236–252
+-[4549]-one-bit, 236–240
+-[4551]-SLIP (see Serial Line Internet Protocol)
+-[4553]-Slotted ALOHA, 275–276
+-[4555]-Slow start, TCP, 579
+-[4557]-Slow start threshold, 581
+-[4559]-Smartphone, 10
+-[4561]-Smiley, 632
+-[4563]-S/MIME (see Secure MIME)
+-[4565]-SMTP (see Simple Mail Transfer Protocol)
+-[4567]-Snail mail, 632
+-[4569]-SNI (see Server Name Indication)
+-[4571]-Sniffing and snooping, 737, 742–744
+-[4573]-Sniffing in switched networks, 742–744
+-[4575]-Snooping, 742–744
+-[4577]-Snowmobile, Amazon, 90
+-[4579]-SNR (see Signal-to-Noise Ratio)
+-[4581]-Social engineering, 740
+-[4583]-Social issues, 75–80, 844–854
+-[4585]-Social network, 5
+-[4587]-Socket
+-[4589]-Berkeley, 31, 56, 506–513
+-[4591]-TCP, 558–559
+-[4593]-Socket programming, example, 509–513
+-[4595]-Soft-decision decoding, 216
+-[4597]-Soft handoff, 166
+-[4599]-Soft handover, 40
+-[4601]-Software defined networking, 25m 169, 435–441
+-[4603]-control plane, 436–438
+-[4605]-data plane, 438–440
+-[4607]-overview, 435–436
+-[4609]-Software-defined WAN, 24
+-[4611]-Soliton, 98
+-[4613]-SONET (see Synchronous Optical NETwork)
+-[4615]-Source port, 459
+-[4617]-Spam email, 78, 621, 632, 637–638
+-[4619]-Spanning tree, 386
+-[4621]-Spanning-tree bridge, 339–342
+-[4623]-SPE (see Synchronous Payload Envelope)
+-[4625]-Spectrum, electromagnetic, 101
+-[4627]-Spectrum allocation, 187–190
+-[4629]-auction, 188
+-[4631]-beauty contest, 188
+-[4633]-lottery, 188
+-[4635]-Spectrum auction, 188
+-[4637]-Speed of light, 101
+-[4639]-Splitter, 140
+-[4641]-Spoofing, 737, 743, 744–755
+-[4643]-DNS, 745
+-[4645]-Spot beam, 179
+-[4647]-Spread spectrum, 126
+-[4649]-direct sequence, 103–104
+-[4651]-Sprint, 107
+-[4653]-SS7 (see Signaling System 7)
+-[4655]-Ssh password attack, 762
+-[4657]-SSID (see Service Set IDentifier)
+-[4659]-SSL (see Secure Sockets Layer)
+-[4661]-SST (see Structured Stream Transport)
+-[4663]-Standard, de facto, 69
+-[4665]-de jure, 69
+-[4667]-telecommunications, 69–71
+-[4669]-Standardization, 68–74
+-[4671]-Stateful firewall, 761
+-[4673]-Static channel allocation, 268–269
+-[4675]-Static page, 653
+-[4677]-Static routing, 368
+-[4679]-Static Web object, 659–660
+-[4681]-Station, network, 270
+-[4683]-Station keeping, 178
+-[4685]-Statistical multiplexing, 48
+-[4687]-Statistical time division multiplexing, 125
+-[4689]-STDM (see Statistical Time Division Multiplexing)
+-[4691]-Steganography, 849–851
+-[4693]-Stop-and-wait protocol, 229–230, 528
+-[4695]-Store-and-forward packet switching, 360
+-[4697]-Store-and-forward switching, 54
+-[4699]-Stream cipher mode, 786–787
+-[4701]-Stream control transmission protocol, 509
+-[4703]-Streaming audio, 680–684
+-[4705]-Streaming media, 682
+-[4707]-Streaming stored media, 687–694
+-[4709]-Streaming video, 684–694
+-[4711]-Stresser, 756
+-[4713]-Strowger gear, 151
+-[4715]-Structure of the telephone system, 131–134
+-[4717]-Structured stream transport, 509
+-[4719]-STS-1 (see Synchronous transport signal-1)
+-[4721]-Stub area, 482
+-[4723]-Stub network, 486
+-[4725]-Stub resolver, 614
+-[4727]-Stuffing, bit, 207–209
+-[4729]-byte, 206–207
+-[4731]-Style sheet, 652, 660
+-[4733]-Subnet, 21
+-[4735]-IP, 449–451
+-[4737]-Subnet mask, 448
+-[4739]-Subnetting, 450
+-[4741]-Subscriber identity module, 40, 159
+-[4743]-Substitution cipher, 771–772
+-[4745]-Super cookie, 677
+-[4747]-Supergroup, 143
+-[4749]-Supernet, 452
+-[4751]-Swarm, BitTorrent, 719
+-[4753]-Switch, 17, 22
+-[4755]-Ethernet, 290, 298
+-[4757]-Switch table poisoning, 743
+-[4759]-Switched Ethernet, 17, 297–300
+-[4761]-Switching, 149–154
+-[4763]-cut-through, 338
+-[4765]-data link layer, 334–351
+-[4767]-packet, 151–154
+-[4769]-Switching circuit, 150–151
+-[4771]-Switching element, 22
+-[4773]-Symbol, 117
+-[4775]-Symbol rate, 117
+-[4777]-Symmetric-key algorithm, 779–787
+-[4779]-Symmetric-key cryptography, 779–787
+-[4781]-Symmetric-key digital signature, 791–793
+-[4783]-SYN cookie, 567, 756
+-[4785]-SYN flood, 566
+-[4787]-SYN flooding, 756–757
+-[4789]-Synchronous CDMA, 164
+-[4791]-Synchronous connection oriented link, 329
+-[4793]-Synchronous digital hierarchy, 146–149
+-[4795]-Synchronous optical network, 146–149
+-[4797]-Synchronous payload envelope, 148
+-[4799]-Synchronous transport signal-1, 148
+-[4801]-Systematic code, 212
+-[4803]-# T
+-[4805]-T1 line, 144
+-[4807]-Tag switching, 476
+-[4809]-Tail drop, 411
+-[4811]-Talkspurt, 557
+-[4813]-Tandem office, 133
+-[4815]-Target wake time, 314
+-[4817]-T-carrier, 144–146
+-[4819]-TCG (see Trusted Computing Group)
+-[4821]-TCM (see Trellis Coded Modulation)
+-[4823]-TCP (see Transmission Control Protocol)
+-[4825]-TCP connection hijacking, 751–752
+-[4827]-TCP connection spoofing, 749
+-[4829]-tcpdump, 742
+-[4831]-TCP-friendly congestion control, 544
+-[4833]-TCP/IP reference model, 61–64, 66–67
+-[4835]-TCP segment header, 562–565
+-[4837]-TCP spoofing, 749–751
+-[4839]-TDM (see Time Division Multiplexing)
+-[4841]-Telecommunications standards, 69–71
+-[4843]-Telephone modem, 135–137
+-[4845]-Telephone network, 192–194
+-[4847]-Temporal masking, 684
+-[4849]-Temporary key integrity protocol, 828
+-[4851]-Terminal, 698
+-[4853]-Terrestrial access networks, 184–186
+-[4855]-Text messaging, 10
+-[4857]-Texting, 10
+-[4859]-Theoretical basis for data communication, 110-113
+-[4861]-Third-generation cellular network, 162–166
+-[4863]-Third Generation Partnership Project, 69
+-[4865]-Third-party tracker, 677–679
+-[4867]-Threats to solutions, 738–739
+-[4869]-Threats to Websites, 834–835
+-[4871]-Three bears problem, 455
+-[4873]-Three-way handshake, 521–523
+-[4875]-Throttling, 394
+-[4877]-Tier 1 network, 36, 443
+-[4879]-Time division multiplexing, 125–126
+-[4881]-Time slot, 125
+-[4883]-Timeouts, avoiding, 597–598
+-[4885]-Timer management, TCP, 573–576
+-[4887]-Timestamp, 565
+-[4889]-Timing wheel, 600
+-[4891]-Tit-for-tat, 720
+-[4893]-TKIP (see Temporary Key Integrity Protocol)
+-[4895]-TLS (see Transport Layer Security)
+-[4897]-Token, 281
+-[4899]-Token bucket algorithm, 400–402
+-[4901]-Token bus, 282
+-[4903]-Token passing protocol, 281–282
+-[4905]-Token ring, 281
+-[4907]-Toll connecting trunk, 133
+-[4909]-Toll office, 133
+-[4911]-Top-level domain, 617–618
+-[4913]-Torrent, BitTorrent, 718
+-[4915]-TPDU (seeTransport Protocol Data Unit)
+-[4917]-TPM (see Trusted Platform Module)
+-[4919]-Traceroute, 471, 742
+-[4921]-Tracker, BitTorrent, 718, 719
+-[4923]-Tracking, 78
+-[4925]-Traffic analysis, 822
+-[4927]-Traffic-aware routing algorithm, 393–395
+-[4929]-Traffic engineering, 490–491
+-[4931]-Traffic management, 391, 393
+-[4933]-network, layer, 390–396
+-[4935]-Traffic policing, 399
+-[4937]-Traffic prioritization, 493–494
+-[4939]-Traffic shaping, 398–402
+-[4941]-Transit network, 12–13, 35
+-[4943]-Transit provider, 36
+-[4945]-Transit service, 485
+-[4947]-Transmission, baseband, 115
+-[4949]-light, 108–109
+-[4951]-passband, 115
+-[4953]-Transmission control protocol, 63, 557–587
+-[4955]-congestion control, 576–586
+-[4957]-connection establishment, 565–567
+-[4959]-connection management modeling, 567–570
+-[4961]-connection release, 567–570
+-[4963]-CUBIC, 586–587
+-[4965]-future, 590
+-[4967]-introduction, 558
+-[4969]-port, 559
+-[4971]-protocol, 561–562
+-[4973]-segment header, 562–565
+-[4975]-service model, 558–561
+-[4977]-sliding window, 570–573
+-[4979]-slow start, 579
+-[4981]-socket, 558
+-[4983]-timer management, 573–576
+-[4985]-Transmission line, 21
+-[4987]-Transmission of light through fiber, 97–98
+-[4989]-Transmission opportunity, 320
+-[4991]-Transmit power control, 324
+-[4993]-Transponder, 176
+-[4995]-Transport entity, 502
+-[4997]-Transport layer, 63, 501–608
+-[4999]-addressing, 514–517
+-[5001]-congestion control, 587–590
+-[5003]-Transport layer security, 664, 841–842, 855
+-[5005]-Transport mode, 821
+-[5007]-Transport protocol
+-[5009]-congestion control, 536–557
+-[5011]-elements, 513–536
+-[5013]-TCP, 557–587
+-[5015]-Transport protocol data unit, 505
+-[5017]-Transport service, 501–513
+-[5019]-Transport service access point, 514
+-[5021]-Transport service primitive, 504–506
+-[5023]-Transport service provider, 503
+-[5025]-Transport service user, 503
+-[5027]-Transposition cipher, 773, 773–774
+-[5029]-Tree-walk protocol, 285–287
+-[5031]-Trellis coded modulation, 136
+-[5033]-Trigram, 772
+-[5035]-Triple DES, 781
+-[5037]-Trojans, 844
+-[5039]-TRR (see Trusted Recursive Resolver)
+-[5041]-Trunk, telephone, 133
+-[5043]-Trunks and multiplexing, 143
+-[5045]-Trust anchor, 804
+-[5047]-Trusted computing, 853
+-[5049]-Trusted computing group, 853
+-[5051]-Trusted platform module, 853
+-[5053]-Trusted recursive resolver, 630
+-[5055]-TSAP (see Transport Service Access Point)
+-[5057]-Tunnel mode, 821
+-[5059]-Tunneling, 428
+-[5061]-Twisted pair, 91–93
+-[5063]-Two-army problem, 524–525
+-[5065]-TXOP (see Transmission opportunity)
+-[5067]-Tyndale, William, 846
+-[5069]-# U
+-[5071]-Ubiquitous computing, 7, 629
+-[5073]-UDP (see User Datagram Protocol)
+-[5075]-Ultra-peer, 717
+-[5077]-Ultra-wideband communication, 104
+-[5079]-UMTS (see Universal Mobile Telecommunication System)
+-[5081]-Unchoked node, BitTorrent, 720
+-[5083]-Unicast, 389
+-[5085]-Uniform resource locator, 654
+-[5087]-Universal mobile telecommunications system, 37, 164
+-[5089]-Universal serial bus, 118
+-[5091]-Unlicensed national information infrastructure, 189
+-[5093]-U-NII (see Unlicensed National Information Infrastructure)
+-[5095]-Unshielded Twisted Pair, 92
+-[5097]-Untrusted code, 842–844
+-[5099]-Upstream proxy, 710
+-[5101]-Urgent data, 560
+-[5103]-URL (see Uniform Resource Locator)
+-[5105]-USB (see Universal Serial Bus)
+-[5107]-User agent, email, 633, 635–637
+-[5109]-User datagram protocol, 63, 546–557
+-[5110]-header, 547
+-[5112]-introduction, 547–549
+-[5114]-real-time, 552–557
+-[5116]-remote procedure call, 549–551
+-[5118]-User-generated content, 75
+-[5120]-Using the spectrum for transmission, 104–109
+-[5122]-Utopia: no flow control or error correction, 228
+-[5124]-UTP (see Unshielded Twisted Pair)
+-[5126]-UWB (see Ultra-WideBand communication)
+-[5128]-# V
+-[5130]-V.32 modem, 136
+-[5132]-V.34 modem, 136
+-[5134]-V.90 modem, 137
+-[5136]-V.92 modem, 137
+-[5138]-VC (see Virtual Circuit)
+-[5140]-VDSL, 139
+-[5142]-VDSL2, 139
+-[5144]-Very small aperture terminal, 180
+-[5146]-Video
+-[5148]-720p, 684
+-[5150]-1080p, 684
+-[5152]-HD, 684
+-[5154]-4K, 684
+-[5156]-8K, 684
+-[5158]-progressive, 685
+-[5160]-Video compression, 685–687
+-[5162]-Video on demand, 687
+-[5164]-Virtual circuit, 257, 362
+-[5166]-Virtual-circuit network, 362
+-[5168]-Virtual LAN, 18, 345–348
+-[5170]-Virtual private network, 13–14, 23–25, 429, 824–825
+-[5172]-Visitor location register, 160
+-[5174]-VLAN (see Virtual LAN)
+-[5176]-VLR (see Visitor Location Register)
+-[5178]-VoD (see Video on Demand)
+-[5180]-Voice-grade line, 113
+-[5182]-Voice over IP, 14, 55, 167, 319, 681, 695–698
+-[5184]-Voice over LTE, 168
+-[5186]-VoIP (see Voice over IP)
+-[5188]-VoLTE (see Voice over LTE)
+-[5190]-Vplus, 139
+-[5192]-VPN (see Virtual Private Network)
+-[5194]-VPNs, 13
+-[5196]-VSAT (see Very Small Aperture Terminal)
+-[5198]-W3C (see World Wide Web Consortium)
+-[5200]-WAF (see Web Application Firewall)
+-[5202]-Walsh code, 127
+-[5204]-WAN (see Wide Area Network)
+-[5206]-Waterfall diagram, 655
+-[5208]-Watermarking, 851
+-[5210]-Waveform coding, 684
+-[5212]-Waveforms to bits, 109–130
+-[5214]-Wavelength, 101
+-[5216]-Wavelength division multiplexing, 129–130
+-[5218]-WCDMA (see Wideband CDMA)
+-[5220]-WDM (see Wavelength Division Multiplexing)
+-[5222]-Web application, 3
+-[5224]-Web application firewall, 759
+-[5226]-Web assembly, 842
+-[5228]-Web browser, 651
+-[5230]-Web page, 651
+-[5232]-Web privacy, 676–68
+-[5234]-Web proxy, 709–711
+-[5236]-Web security, 834–844
+-[5238]-Webmail, 649–650
+-[5240]-Website threat, 834–835
+-[5242]-Weighted fair queueing packet scheduling, 413–414
+-[5244]-Well-known port, 559
+-[5246]-WEP (see Wired Equivalent Privacy)
+-[5248]-WFQ (see Weighted Fair Queueing)
+-[5250]-White space, 190
+-[5252]-Wide area network, 21–25
+-[5254]-Wideband CDMA, 163–164
+-[5256]-WiFi (see Wireless network or IEEE 802.11)
+-[5258]-WiFi alliance, 68
+-[5260]-WiFi protected access, 46, 323, 826
+-[5262]-Wiki, 5
+-[5264]-Wikipedia, 5
+-[5266]-WiMAX, 21, 43, 73, 166
+-[5268]-Window probe, 570
+-[5270]-Window scale, 565
+-[5272]-Wine, shedding algorithm, 397
+-[5274]-Wired equivalent privacy, 46, 324, 826
+-[5276]-Wireless congestion control, 544–546
+-[5278]-Wireless LAN, 309–324
+-[5280]-Wireless LAN protocol, 287–290
+-[5282]-Wireless network, 8–11, 43–47
+-[5284]-Wireless router, 16
+-[5286]-Wireless security, 825–829
+-[5288]-Wireless transmission, 100
+-[5290]-Wireshark, 742
+-[5292]-Work factor, cryptographic, 769
+-[5294]-World Wide Web, 650–680
+-[5296]-architectural overview, 651–659
+-[5298]-client side, 653–657
+-[5300]-dynamic Web page, 660–662
+-[5302]-HTTP, 664–676
+-[5304]-HTTP Protocol, 653
+-[5306]-HTTPS, 664–676
+-[5308]-server side, 657–659
+-[5310]-static object, 659–660
+-[5312]-World Wide Web Consortium, 74, 651
+-[5314]-Wormhole routing, 338
+-[5316]-Wozniak, Steve, 732
+-[5318]-WPA (see WiFi Protected Access)
+-[5320]-WPA2 (see WiFi Protected Access 2)
+-[5322]-WPA3,826
+-[5324]-WWW (see World Wide Web)
+-[5326]-# X
+-[5328]-X.509 certificate, 799–802
+-[5330]-XDSL, 137
+-[5332]-Xmas scan, 741
+-[5334]-# Z
+-[5336]-Zero-rated service, 153
+-[5338]-Zero rating, 77
+-[5340]-Zipf's law, 706
+-[5342]-Zmap, 742
+-[5344]-Zone
+-[5346]-Demilitarized, 760–761
+-[5348]-DNS, 625–628, 836–837
+-[5350]-H.323,698
+-[5352]-# Also by Andrew S. Tanenbaum and Herbert Bos
+-[5354]-# Modern Operating Systems, 4th ed.
+-[5358]-# Also by Andrew S. Tanenbaum and Todd Austin
+-[5360]-# Structured Computer Organization, 6th ed.
+-[5364]-# About the authors

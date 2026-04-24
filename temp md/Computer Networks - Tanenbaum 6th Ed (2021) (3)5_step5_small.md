@@ -1,0 +1,1590 @@
+-[21]-<details>
+-[22]-<summary>flowchart</summary>
+-[24]-```mermaid
+-[25]-graph LR
+-[29]-    D --> A
+-[30]-    style A fill:#f9f,stroke:#333
+-[31]-    style B fill:#ccf,stroke:#333
+-[32]-    style C fill:#cfc,stroke:#333
+-[33]-    style D fill:#fcc,stroke:#333
+-[34]-```
+-[35]-</details>
+-[55]-<details>
+-[56]-<summary>flowchart</summary>
+-[58]-```mermaid
+-[59]-graph TD
+-[60]-    A["TCP sender"] -->|cwnd = 1| B["TCP receiver"]
+-[85]-```
+-[86]-</details>
+-[93]-/
+-[97]-/
+-[113]-/
+-[124]-<details>
+-[125]-<summary>flowchart</summary>
+-[127]-```mermaid
+-[128]-graph TD
+-[129]-    A["TCP sender"] --> B["ACKNOWLEDGEMENT"]
+-[130]-    B --> C["cwnd = 1"]
+-[131]-    B --> D["cwnd = 2"]
+-[132]-    B --> E["cwnd = 3"]
+-[133]-    B --> F["cwnd = 4"]
+-[134]-    B --> G["cwnd = 5"]
+-[135]-    H["TCP receiver"] --> I["Data"]
+-[136]-    I --> J["1 RTT, 1 packet"]
+-[137]-    I --> K["1 RTT, 2 packets"]
+-[138]-    I --> L["1 RTT, 3 packets"]
+-[139]-    I --> M["1 RTT, 4 packets"]
+-[140]-    I --> N["1 RTT, 4 packets (pipe is full)"]
+-[141]-```
+-[142]-</details>
+-[158]-<details>
+-[159]-<summary>line</summary>
+-[162]-| ------------------------- | ---------------------------------- |
+-[163]-| 0                         | 0                                  |
+-[164]-| 2                         | 2                                  |
+-[165]-| 4                         | 8                                  |
+-[166]-| 6                         | 32                                 |
+-[167]-| 8                         | 34                                 |
+-[168]-| 10                        | 36                                 |
+-[169]-| 12                        | 37                                 |
+-[170]-| 14                        | 39                                 |
+-[171]-| 16                        | 0                                  |
+-[172]-| 18                        | 8                                  |
+-[173]-| 20                        | 20                                 |
+-[174]-| 22                        | 22                                 |
+-[175]-| 24                        | 24                                 |
+-[176]-</details>
+-[194]-<details>
+-[195]-<summary>line</summary>
+-[198]-| ------------------------- | ---------------------------------- |
+-[199]-| 0                         | 0                                  |
+-[200]-| 4                         | 15                                 |
+-[201]-| 8                         | 32                                 |
+-[202]-| 12                        | 38                                 |
+-[203]-| 16                        | 20                                 |
+-[204]-| 32                        | 36                                 |
+-[205]-| 36                        | 17                                 |
+-[206]-| 48                        | 28                                 |
+-[207]-</details>
+-[221]-<details>
+-[222]-<summary>flowchart</summary>
+-[224]-```mermaid
+-[225]-graph LR
+-[226]-    A["Sender"] -->|Retransmit 2 and 5!| B["Lost packets"]
+-[227]-    B --> C["Receiver"]
+-[228]-    subgraph Packet1
+-[230]-    end
+-[231]-    subgraph Packet2
+-[232]-        J["ACK: 1"] --> K["ACK: 1"]
+-[233]-        L["SACK: 3"] --> M["ACK: 1"]
+-[234]-        N["SACK: 3-4"] --> O["ACK: 1"]
+-[235]-        P["SACK: 6, 3-4"] --> Q["ACK: 1"]
+-[236]-    end
+-[237]-```
+-[238]-</details>
+-[240]-Figure 6-48. Selective acknowledgements.
+-[256]-# 6.5.11 TCP CUBIC
+-[266]-<details>
+-[267]-<summary>line</summary>
+-[270]-| --------------------------------- | ----------------- |
+-[271]-| 0                                 | 0                 |
+-[272]-| 1                                 | Low               |
+-[273]-| 2                                 | Medium            |
+-[274]-| 3                                 | High              |
+-[275]-| 4                                 | High              |
+-[276]-| 5                                 | High              |
+-[277]-| 6                                 | High              |
+-[278]-| 7                                 | High              |
+-[279]-| 8                                 | High              |
+-[280]-| 9                                 | High              |
+-[281]-| 10                                | High              |
+-[282]-| 11                                | High              |
+-[283]-| 12                                | High              |
+-[284]-| 13                                | High              |
+-[285]-| 14                                | High              |
+-[286]-| 15                                | High              |
+-[287]-| 16                                | High              |
+-[288]-| 17                                | High              |
+-[289]-| 18                                | High              |
+-[290]-| 19                                | High              |
+-[291]-| 20                                | High              |
+-[292]-| 21                                | High              |
+-[293]-| 22                                | High              |
+-[294]-| 23                                | High              |
+-[295]-| 24                                | High              |
+-[296]-| 25                                | High              |
+-[297]-| 26                                | High              |
+-[298]-| 27                                | High              |
+-[299]-| 28                                | High              |
+-[300]-| 29                                | High              |
+-[301]-| 30                                | High              |
+-[302]-| 31                                | High              |
+-[303]-| 32                                | High              |
+-[304]-| 33                                | High              |
+-[305]-| 34                                | High              |
+-[306]-| 35                                | High              |
+-[307]-| 36                                | High              |
+-[308]-| 37                                | High              |
+-[309]-| 38                                | High              |
+-[310]-| 39                                | High              |
+-[311]-| 40                                | High              |
+-[312]-| 41                                | High              |
+-[313]-| 42                                | High              |
+-[314]-| 43                                | High              |
+-[315]-| 44                                | High              |
+-[316]-| 45                                | High              |
+-[317]-| 46                                | High              |
+-[318]-| 47                                | High              |
+-[319]-| 48                                | High              |
+-[320]-| 49                                | High              |
+-[321]-| 50                                | High              |
+-[322]-| 51                                | High              |
+-[323]-| 52                                | High              |
+-[324]-| 53                                | High              |
+-[325]-| 54                                | High              |
+-[326]-| 55                                | High              |
+-[327]-| 56                                | High              |
+-[328]-| 57                                | High              |
+-[329]-| 58                                | High              |
+-[330]-| 59                                | High              |
+-[331]-| 60                                | High              |
+-[332]-| 61                                | High              |
+-[333]-| 62                                | High              |
+-[334]-| 63                                | High              |
+-[335]-| 64                                | High              |
+-[336]-| 65                                | High              |
+-[337]-| 66                                | High              |
+-[338]-| 67                                | High              |
+-[339]-| 68                                | High              |
+-[340]-| 69                                | High              |
+-[341]-| 70                                | High              |
+-[342]-| 71                                | High              |
+-[343]-| 72                                | High              |
+-[344]-| 73                                | High              |
+-[345]-| 74                                | High              |
+-[346]-| 75                                | High              |
+-[347]-| 76                                | High              |
+-[348]-| 77                                | High              |
+-[349]-| 78                                | High              |
+-[350]-| 79                                | High              |
+-[351]-| 80                                | High              |
+-[352]-| 81                                | High              |
+-[353]-| 82                                | High              |
+-[354]-| 83                                | High              |
+-[355]-| 84                                | High              |
+-[356]-| 85                                | High              |
+-[357]-| 86                                | High              |
+-[358]-| 87                                | High              |
+-[359]-| 88                                | High              |
+-[360]-| 89                                | High              |
+-[361]-| 90                                | High              |
+-[362]-| 91                                | High              |
+-[363]-| 92                                | High              |
+-[364]-| 93                                | High              |
+-[365]-| 94                                | High              |
+-[366]-| 95                                | High              |
+-[367]-| 96                                | High              |
+-[368]-| 97                                | High              |
+-[369]-| 98                                | High              |
+-[370]-| 99                                | High              |
+-[371]-| 100                               | High              |
+-[372]-</details>
+-[374]-Figure 6-49. Evolution of TCP CUBIC Congestion Window.
+-[378]-# 6.6 TRANSPORT PROTOCOLS AND CONGESTION CONTROL
+-[382]-# 6.6.1 QUIC: Quick UDP Internet Connections
+-[392]-# 6.6.2 BBR: Congestion Control Based on Bottleneck Bandwidth
+-[405]-Figure 6-50. BBR Operating Point.
+-[413]-# 6.6.3 The Future of TCP
+-[419]-# 6.7 PERFORMANCE ISSUES
+-[429]-1. Performance problems.   
+-[430]-2. Measuring network performance.   
+-[431]-3. Measuring access network throughput.   
+-[432]-4. Measuring quality of experience.   
+-[433]-5. Host design for fast networks.   
+-[434]-6. Fast segment processing.   
+-[435]-7. Header compression.   
+-[436]-8. Protocols for “long fat” networks.
+-[440]-# 6.7.1 Performance Problems in Computer Networks
+-[458]-# 6.7.2 Network Performance Measurement
+-[464]-# 6.7.3 Measuring Access Network Throughput
+-[476]-# 6.7.4 Measuring Quality of Experience
+-[486]-# 6.7.5 Host Design for Fast Networks
+-[494]-# Host Speed Is More Important Than Network Speed
+-[499]-/
+-[504]-# Reduce Packet Count to Reduce Overhead
+-[512]-# Minimize Data Touching
+-[519]-/
+-[524]-# Minimize Context Switches
+-[534]-<details>
+-[535]-<summary>flowchart</summary>
+-[537]-```mermaid
+-[538]-graph TD
+-[540]-    B --> C["Network manager"]
+-[541]-    C --> D((2))
+-[542]-    D --> E["Receiving process"]
+-[543]-    E --> F((3))
+-[544]-    F --> G["(4)"]
+-[545]-    style A fill:#f9f,stroke:#333
+-[546]-    style B fill:#ccf,stroke:#333
+-[547]-    style C fill:#ccf,stroke:#333
+-[548]-    style D fill:#ccf,stroke:#333
+-[549]-    style E fill:#ccf,stroke:#333
+-[550]-    style F fill:#ccf,stroke:#333
+-[551]-    style G fill:#ccf,stroke:#333
+-[552]-```
+-[553]-</details>
+-[557]-# Avoiding Congestion Is Better Than Recovering from It
+-[561]-# Avoid Timeouts
+-[567]-# 6.7.6 Fast Segment Processing
+-[581]-<details>
+-[582]-<summary>flowchart</summary>
+-[584]-```mermaid
+-[585]-graph TD
+-[586]-    A["S"] --> B["Testing"]
+-[587]-    B --> C["Trap into the kernel to send segment"]
+-[588]-    C --> D["["]]
+-[589]-    D --> E["["]]
+-[590]-    E --> F["["]]
+-[591]-    F --> G["["]]
+-[592]-    G --> H["["]]
+-[593]-    H --> I["["]]
+-[594]-    I --> J["["]]
+-[595]-    J --> K["["]]
+-[596]-    K --> L["["]]
+-[597]-    L --> M["["]]
+-[598]-    M --> N["["]]
+-[599]-    N --> O["["]]
+-[600]-    O --> P["["]]
+-[601]-    P --> Q["["]]
+-[602]-    Q --> R["["]]
+-[603]-    R --> S["["]]
+-[604]-    S --> T["["]]
+-[605]-    T --> U["["]]
+-[606]-    U --> V["["]]
+-[607]-    V --> W["["]]
+-[608]-    W --> X["["]]
+-[609]-    X --> Y["["]]
+-[610]-    Y --> Z["["]]
+-[611]-    Z --> AA["["]]
+-[612]-    AA --> AB["["]]
+-[613]-    AB --> AC["["]]
+-[614]-    AC --> AD["["]]
+-[615]-    AD --> AE["["]]
+-[616]-    AE --> AF["["]]
+-[617]-    AF --> AG["["]]
+-[618]-    AG --> AH["["]]
+-[619]-    AH --> AI["["]]
+-[620]-    AI --> AJ["["]]
+-[621]-    AJ --> AK["["]]
+-[622]-    AK --> AL["["]]
+-[623]-    AL --> AM["["]]
+-[624]-    AM --> AN["["]]
+-[625]-    AN --> AO["["]]
+-[626]-    AO --> AP["["]]
+-[627]-    AP --> AQ["["]]
+-[628]-    AQ --> AR["["]]
+-[629]-    AR --> AS["["]]
+-[630]-    AS --> AT["["]]
+-[631]-    AT --> AU["["]]
+-[632]-    AU --> AV["["]]
+-[633]-    AV --> AW["["]]
+-[634]-    AW --> AX["["]]
+-[635]-    AX --> AY["["]]
+-[636]-```
+-[637]-</details>
+-[645]-<details>
+-[646]-<summary>flowchart</summary>
+-[648]-```mermaid
+-[649]-graph TD
+-[650]-    A["Source port"] --> B["Destination port"]
+-[651]-    C["Sequence number"] --> D["Acknowledgement number"]
+-[652]-    E["Len"] --> F["Unused"]
+-[653]-    F --> G["Checksum"]
+-[654]-    G --> H["Window size"]
+-[655]-    G --> I["Urgent pointer"]
+-[656]-```
+-[657]-</details>
+-[659]-(a)
+-[663]-<details>
+-[664]-<summary>flowchart</summary>
+-[666]-```mermaid
+-[667]-graph TD
+-[668]-    A["VER."] --> B["IHL"]
+-[669]-    B --> C["Diff. Serv."]
+-[670]-    C --> D["Total length"]
+-[671]-    E["Identification"] --> F["Fragment offset"]
+-[672]-    G["TTL"] --> H["Protocol"]
+-[673]-    H --> I["Header checksum"]
+-[674]-    J["Source address"] --> K["Destination address"]
+-[675]-```
+-[676]-</details>
+-[678]-(b)   
+-[690]-/
+-[702]-/
+-[706]-/
+-[707]-.
+-[713]-<details>
+-[714]-<summary>text_image</summary>
+-[716]-Slot
+-[717]-0
+-[718]-1 0
+-[719]-2 0
+-[720]-3 0
+-[721]-4 0
+-[722]-5 0
+-[723]-6 0
+-[724]-7
+-[725]-8 0
+-[726]-9 0
+-[727]-10 0
+-[728]-11 0
+-[729]-12 0
+-[730]-13 0
+-[731]-14
+-[732]-15 0
+-[733]-Pointer to list of timers for T + 12
+-[734]-Current time, T
+-[735]-Pointer to list of timers for T + 3
+-[736]-Pointer to list of timers for T + 10
+-[737]-</details>
+-[739]-Figure 6-54. A timing wheel.
+-[741]-# 6.7.7 Header Compression
+-[764]-/
+-[771]-# 6.7.8 Protocols for Long Fat Networks
+-[778]-/
+-[782]-/
+-[790]-/
+-[799]-/
+-[800]-sec. (c) After 20 msec. (d) After 40 msec.
+-[809]-/
+-[810]-efficiency: it is only
+-[813]-/
+-[814]-of the pipe's capacity.
+-[825]-/
+-[830]-<details>
+-[831]-<summary>line</summary>
+-[833]-| Data rate (bps) | File transfer time |
+-[834]-| --------------- | ------------------ |
+-[835]-| 1000            | 1000 sec           |
+-[836]-| 10000           | 100 sec            |
+-[837]-| 100000          | 10 sec             |
+-[838]-| 1000000         | 1 sec              |
+-[839]-| 10000000        | 100 msec           |
+-[840]-| 100000000       | 10 msec            |
+-[841]-| 1000000000      | 1 msec             |
+-[842]-| 10000000000     | 1 msec             |
+-[843]-| 100000000000    | 1 msec             |
+-[844]-| 1000000000000   | 1 msec             |
+-[845]-| 10000000000000  | 1 msec             |
+-[846]-| 100000000000000 | 1 msec             |
+-[847]-| 1000000000000000| 1 msec             |
+-[848]-| 10000000000000000| 1 msec          |
+-[849]-| 10000000000000000| 1 msec          |
+-[850]-| 1000000000000000 | 1 msec            |
+-[851]-| 10 |
+-[852]-</details>
+-[864]-Design for speed, not for bandwidth optimization.
+-[882]-# 6.8 SUMMARY
+-[900]-# PROBLEMS
+-[910]-(a) in the worst case?   
+-[911]-(b) when the data consumes 240 sequence numbers/min?
+-[913]-9. How would the following scenarios affect Fig. 6-10(b)?
+-[916]-(b) Maximum packet lifetime increases.   
+-[917]-(c) Clock tick-rate increases.
+-[921]-10. Why does the maximum packet lifetime,
+-[924]-/
+-[928]-13. Imagine a generalized
+-[931]-/
+-[934]-15. In Figure 6-20, suppose that a new flow
+-[937]-/
+-[938]-is added that takes a path from
+-[941]-/
+-[942]-to
+-[945]-/
+-[946]-to
+-[949]-/
+-[954]-/
+-[955]-goes through
+-[958]-/
+-[959]-,
+-[962]-/
+-[963]-, and
+-[966]-/
+-[967]-,
+-[970]-/
+-[971]-goes through
+-[974]-/
+-[975]-,
+-[978]-/
+-[979]-, and
+-[982]-/
+-[983]-,
+-[986]-/
+-[987]-goes through
+-[990]-/
+-[991]-,
+-[994]-/
+-[995]-, and
+-[998]-/
+-[999]-, and
+-[1002]-/
+-[1003]-goes through
+-[1006]-/
+-[1007]-,
+-[1010]-/
+-[1011]-, and
+-[1014]-/
+-[1015]-. What is the max-min bandwidth allocation?   
+-[1027]-25. Consider two networks,
+-[1030]-/
+-[1031]-and
+-[1034]-/
+-[1038]-/
+-[1039]-and a destination
+-[1042]-/
+-[1043]-. In
+-[1046]-/
+-[1050]-/
+-[1051]-,
+-[1054]-/
+-[1063]-/
+-[1067]-/
+-[1083]-/
+-[1084]-.   
+-[1109]-# 7
+-[1111]-# THE APPLICATION LAYER
+-[1117]-# 7.1 THE DOMAIN NAME SYSTEM (DNS)
+-[1125]-# 7.1.1 History and Overview
+-[1133]-# 7.1.2 The DNS Lookup Process
+-[1155]-# 7.1.3 The DNS Name Space and Hierarchy
+-[1163]-<details>
+-[1164]-<summary>flowchart</summary>
+-[1166]-```mermaid
+-[1167]-graph TD
+-[1168]-    A["Generic"] --> B["aero"]
+-[1169]-    A --> C["com"]
+-[1170]-    A --> D["edu"]
+-[1171]-    A --> E["gov"]
+-[1172]-    A --> F["museum"]
+-[1173]-    A --> G["org"]
+-[1174]-    A --> H["net"]
+-[1175]-    A --> I["au"]
+-[1176]-    A --> J["jp"]
+-[1177]-    A --> K["uk"]
+-[1178]-    A --> L["us"]
+-[1179]-    A --> M["nl"]
+-[1180]-    N["Countries"] --> O["cisco"]
+-[1181]-    N --> P["uchicago"]
+-[1182]-    N --> Q["acm ieee"]
+-[1183]-    N --> R["edu ac co"]
+-[1184]-    N --> S["uwa keio nec"]
+-[1185]-    N --> T["cs csl"]
+-[1186]-    N --> U["vu oce"]
+-[1187]-    N --> V["cs law"]
+-[1188]-    N --> W["flits fluit"]
+-[1189]-    B --> X["eng"]
+-[1190]-    C --> Y["cs eng"]
+-[1191]-    D --> Z["noise"]
+-[1192]-    E --> AA["jack jill"]
+-[1193]-    F --> AB["ieee"]
+-[1194]-    G --> AC["jill"]
+-[1195]-    H --> AD["edu"]
+-[1196]-    I --> AE["ac"]
+-[1197]-    J --> AF["co"]
+-[1198]-    K --> AG["uwa"]
+-[1199]-    L --> AH["keio"]
+-[1200]-    M --> AI["ncs"]
+-[1201]-```
+-[1202]-</details>
+-[1222]-<details>
+-[1223]-<summary>flowchart</summary>
+-[1225]-```mermaid
+-[1226]-graph TD
+-[1227]-    A["Register domains"] --> B["Registrar"]
+-[1228]-    B --> C["VERISIGN"]
+-[1229]-    C --> D["ICANN"]
+-[1230]-    style A fill:#f9f,stroke:#333
+-[1231]-    style B fill:#ccf,stroke:#333
+-[1232]-    style C fill:#cfc,stroke:#333
+-[1233]-    style D fill:#fcc,stroke:#333
+-[1234]-```
+-[1235]-</details>
+-[1237]-Figure 7-3. The relationship between registries and registrars.
+-[1253]-1. cs.chicago.edu (University of Chicago, in the U.S.).   
+-[1254]-2. cs.vu.nl (Vrije Universiteit, in The Netherlands).   
+-[1255]-3. ee.uwa.edu.au (University of Western Australia).
+-[1261]-# 7.1.4 DNS Queries and Responses
+-[1265]-# DNS Queries
+-[1273]-# Extensions and Enhancements to DNS Queries
+-[1287]-# DNS Responses and Resource Records
+-[1293]-# Domain\_name Time\_to\_live Class Type Value
+-[1307]-Figure 7-4. The principal DNS resource record types.
+-[1311]-# Common Record Types
+-[1315]-An important record type is the
+-[1318]-/
+-[1325]-www.cs.uchicago.edu 120 IN CNAME hnd.cs.uchicago.edu
+-[1339]-# DNSSEC Records
+-[1349]-# DNS Zones
+-[1373]-<details>
+-[1374]-<summary>flowchart</summary>
+-[1376]-```mermaid
+-[1377]-graph TD
+-[1378]-    A["Generic"] --> B["aero"]
+-[1379]-    A --> C["com"]
+-[1380]-    A --> D["edu"]
+-[1381]-    A --> E["gov"]
+-[1382]-    A --> F["museum"]
+-[1383]-    A --> G["org"]
+-[1384]-    A --> H["net"]
+-[1385]-    A --> I["au"]
+-[1386]-    A --> J["jp"]
+-[1387]-    A --> K["uk"]
+-[1388]-    A --> L["us"]
+-[1389]-    A --> M["nl"]
+-[1390]-    M --> N["vu"]
+-[1391]-    M --> O["oce"]
+-[1392]-    N --> P["cs"]
+-[1393]-    N --> Q["law"]
+-[1394]-    N --> R["flits"]
+-[1395]-    N --> S["fluit"]
+-[1396]-    C --> T["cisco"]
+-[1397]-    C --> U["eng"]
+-[1398]-    D --> V["uchicago"]
+-[1399]-    D --> W["eng"]
+-[1400]-    D --> X["cs"]
+-[1401]-    D --> Y["noise"]
+-[1402]-    E --> Z["gov"]
+-[1403]-    E --> AA["museum"]
+-[1404]-    E --> AB["org"]
+-[1405]-    E --> AC["net"]
+-[1406]-    F --> AD["acm"]
+-[1407]-    F --> AE["jack"]
+-[1408]-    F --> AF["jill"]
+-[1409]-    J --> AG["ieee"]
+-[1410]-    J --> AH["jill"]
+-[1411]-    K --> AI["edu"]
+-[1412]-    K --> AJ["ac"]
+-[1413]-    K --> AK["co"]
+-[1414]-    K --> AL["uwa"]
+-[1415]-    J --> AM["keio"]
+-[1416]-    J --> AN["cs"]
+-[1417]-    J --> AO["nec"]
+-[1418]-    J --> AP["CSL"]
+-[1419]-```
+-[1420]-</details>
+-[1426]-# 7.1.5 Name Resolution
+-[1436]-<details>
+-[1437]-<summary>flowchart</summary>
+-[1439]-```mermaid
+-[1440]-graph TD
+-[1441]-    A["filts.cs.vu.nl Originator"] -->|1: noise.cs.uchicago.edu| B["Local (cs.vu.nl) resolver"]
+-[1442]-    B -->|2: query| C["Root name server (a.root-servers.net)"]
+-[1443]-    B -->|3: edu| D["Edu name server (a.edu-servers.net)"]
+-[1444]-    B -->|4: query| E["uchicago name server"]
+-[1445]-    B -->|5: uchicago.edu| F["uchicago name server"]
+-[1446]-    B -->|6: query| G["..."]
+-[1447]-    B -->|7: cs.uchicago.edu| H["uchicago name server"]
+-[1448]-    B -->|8: query| I["uchicago cs name server"]
+-[1449]-    A -->|10: 128.135.24.19| B
+-[1450]-    B -->|9: 128.135.24.19| H
+-[1451]-```
+-[1452]-</details>
+-[1466]-# 7.1.6 Hands on with DNS
+-[1470]-dig ns @a.edu-servers.net cs.uchicago.edu
+-[1478]-# 7.1.7 DNS Privacy
+-[1494]-<details>
+-[1495]-<summary>flowchart</summary>
+-[1497]-```mermaid
+-[1498]-graph LR
+-[1499]-    A["Client"] --> B["Stub resolver"]
+-[1500]-    B --> C["Recessive resolver"]
+-[1501]-    C --> D["ODNS Authoritative server (Chicago)"]
+-[1504]-    style A fill:#f9f,stroke:#333
+-[1505]-    style B fill:#ccf,stroke:#333
+-[1506]-    style C fill:#cfc,stroke:#333
+-[1507]-    style D fill:#fcc,stroke:#333
+-[1508]-```
+-[1509]-</details>
+-[1511]-Figure 7-8. Oblivious DNS.
+-[1515]-# 7.1.8 Contention Over Names
+-[1521]-# 7.2 ELECTRONIC MAIL
+-[1533]-# 7.2.1 Architecture and Services
+-[1539]-<details>
+-[1540]-<summary>flowchart</summary>
+-[1542]-```mermaid
+-[1543]-graph LR
+-[1544]-    A["Sender User Agent"] --> B["Message Transfer Agent"]
+-[1545]-    B --> C["SMTP"]
+-[1546]-    C --> D["Message Transfer Agent"]
+-[1547]-    D --> E["Receiver User Agent"]
+-[1548]-    F["Mailbox"] --> C
+-[1549]-    G["1: Mail submission"] --> B
+-[1550]-    H["2: Message transfer"] --> C
+-[1551]-    I["3: Final delivery"] --> D
+-[1552]-```
+-[1553]-</details>
+-[1555]-Figure 7-9. Architecture of the email system.
+-[1579]-<details>
+-[1580]-<summary>text_image</summary>
+-[1582]-Mr. Daniel Dumkopf
+-[1583]-18 Willow Lane
+-[1584]-White Plains, NY 10604
+-[1585]-United Gizmo
+-[1586]-180 Main St
+-[1587]-Boston, MA 02120
+-[1588]-Feb. 14, 2020
+-[1589]-Subject: Invoice 1081
+-[1590]-Dear Mr. Dumkopf,
+-[1591]-Our computer records
+-[1592]-show that you still have
+-[1593]-not paid the above invoice
+-[1596]-Yours truly
+-[1597]-United Gizmo
+-[1598]-(a)
+-[1599]-Envelope
+-[1600]-Name: Mr. Daniel Dumkopf
+-[1601]-Street: 18 Willow Lane
+-[1602]-City: White Plains
+-[1603]-State: NY
+-[1604]-Zip code: 10604
+-[1605]-Priority: Urgent
+-[1606]-Encryption: None
+-[1607]-Header
+-[1608]-From: United Gizmo
+-[1609]-Address: 180 Main St.
+-[1610]-Location: Boston, MA 02120
+-[1611]-Date: Feb. 14, 2020
+-[1612]-Subject: Invoice 1081
+-[1613]-Body
+-[1614]-Dear Mr. Dumkopf,
+-[1615]-Our computer records
+-[1616]-show that you still have
+-[1617]-not paid the above invoice
+-[1620]-Yours truly
+-[1621]-United Gizmo
+-[1622]-(b)
+-[1623]-Envelope
+-[1624]-Message
+-[1625]-</details>
+-[1631]-# 7.2.2 The User Agent
+-[1639]-<details>
+-[1640]-<summary>flowchart</summary>
+-[1642]-```mermaid
+-[1643]-graph TD
+-[1644]-    A["Mail Folders"] --> B["All items"]
+-[1645]-    A --> C["Inbox"]
+-[1646]-    A --> D["Networks"]
+-[1647]-    A --> E["Travel"]
+-[1648]-    A --> F["Junk Mail"]
+-[1649]-    G["Search"] --> H["Mailbox search"]
+-[1650]-    H --> I["A. Student"]
+-[1652]-    I --> K["Message summary"]
+-[1653]-    L["From"] --> M["Subject"] --> N["Received"]
+-[1654]-    O["trudy"] --> P["Not all Trudys are nasty"] --> Q["Today"]
+-[1655]-    R["Andy"] --> S["Material on RFID privacy"] --> T["Today"]
+-[1656]-    U["djw"] --> V["Have you seen this?"] --> W["Mar 4"]
+-[1658]-    AA["guido"] --> AB["Re: Paper acceptance"] --> AC["Mar 3"]
+-[1659]-    AD["lazowska"] --> AE["More on that"] --> AF["Mar 2"]
+-[1660]-    AG["Olivia"] --> AH["I have an idea"] --> AI["Mar 2"]
+-[1661]-    AJ["..."] --> AK["..."]
+-[1662]-    AL["A. Student"] --> AM["Graduate studies?"] --> AN["Mar 1"]
+-[1663]-    AO["Message"] --> AP["..."]
+-[1664]-```
+-[1665]-</details>
+-[1667]-Figure 7-11. Typical elements of the user agent interface.
+-[1687]-# 7.2.3 Message Formats
+-[1691]-# RFC 5322—The Internet Message Format
+-[1698]-/
+-[1702]-/
+-[1706]-/
+-[1732]-/
+-[1736]-/
+-[1740]-/
+-[1741]--Fruit-of-the-Day: or
+-[1744]-/
+-[1745]--Disease-of-the-Week:, which are legal, although not always illuminating.
+-[1751]-# MIME—The Multipurpose Internet Mail Extensions
+-[1763]-Figure 7-14. Message headers added by MIME.
+-[1789]-Figure 7-15. MIME content types and example subtypes.
+-[1793]-# 7.2.4 Message Transfer
+-[1801]-# SMTP (Simple Mail Transfer Protocol) and Extensions
+-[1819]-```txt
+-[1820]-S: 220 ee.uwa.edu.au SMTP service ready
+-[1821]-C: HELO abcd.com
+-[1822]-S: 250 cs.uchicago.edu says hello to ee.uwa.edu.au
+-[1823]-C: MAIL FROM: <alice@cs.uchicago.edu>
+-[1824]-S: 250 sender ok
+-[1825]-C: RCPT TO: <bob@ee.uwa.edu.au>
+-[1826]-S: 250 recipient ok
+-[1827]-C: DATA
+-[1829]-C: From: alice@cs.uchicago.edu
+-[1830]-C: To: bob@ee.uwa.edu.au
+-[1831]-C: MIME-Version: 1.0
+-[1832]-C: Message-Id: <0704760941.AA00747@ee.uwa.edu.au>
+-[1833]-C: Content-Type: multipart/alternative; boundary=qwertyuiopasdfghjklzxcvbnm
+-[1834]-C: Subject: Earth orbits sun integral number of times
+-[1835]-C:
+-[1837]-C:
+-[1838]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1839]-C: Content-Type: text/html
+-[1840]-C:
+-[1841]-C: <p>Happy birthday to you
+-[1842]-C: Happy birthday to you
+-[1843]-C: Happy birthday dear <bold> Bob </bold>
+-[1844]-C: Happy birthday to you
+-[1845]-C:
+-[1846]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1847]-C: Content-Type: message/external-body;
+-[1848]-C: access-type="anon-ftp";
+-[1849]-C: site="bicycle.cs.uchicago.edu";
+-[1850]-C: directory="pub";
+-[1851]-C: name="birthday.snd"
+-[1852]-C:
+-[1853]-C: content-type: audio/basic
+-[1854]-C: content-transfer-encoding: base64
+-[1855]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1856]-C: .
+-[1857]-S: 250 message accepted
+-[1858]-C: QUIT
+-[1859]-S: 221 ee.uwa.edu.au closing connection 
+-[1860]-```  
+-[1873]-Figure 7-17. Some SMTP extensions.
+-[1877]-telnet mail.isp.com 25
+-[1881]-Trying 192.30.200.66...
+-[1883]-Connected to mail.isp.com
+-[1885]-Escape character is ”]’.
+-[1891]-# HELP
+-[1895]-# Mail Submission
+-[1907]-# Physical Transfer
+-[1914]-/
+-[1918]-/
+-[1929]-# 7.2.5 Final Delivery
+-[1937]-# IMAP—The Internet Message Access Protocol
+-[1943]-Figure 7-18. IMAP (version 4) commands.
+-[1955]-# Webmail
+-[1967]-# 7.3 THE WORLD WIDE WEB
+-[1981]-# 7.3.1 Architectural Overview
+-[1995]-<details>
+-[1996]-<summary>flowchart</summary>
+-[1998]-```mermaid
+-[1999]-graph TD
+-[2000]-    A["Web Browser"] -->|HTTPS Request| B["Object"]
+-[2001]-    A -->|HTTPS Response| C["Web Server"]
+-[2002]-    B --> D["Document"]
+-[2003]-    C --> E["Ads, Trackers, etc. (e.g., google-analytics.com)"]
+-[2004]-    D -->|Database| B
+-[2005]-    E -->|Data| B
+-[2006]-    style A fill:#f9f,stroke:#333
+-[2007]-    style B fill:#ccf,stroke:#333
+-[2008]-    style C fill:#cfc,stroke:#333
+-[2009]-    style D fill:#fcc,stroke:#333
+-[2010]-    style E fill:#cff,stroke:#333
+-[2011]-```
+-[2012]-</details>
+-[2026]-# The Client Side
+-[2034]-1. What is the page called?   
+-[2035]-2. Where is the page located?   
+-[2036]-3. How can the page be accessed?
+-[2044]-https://fcc.gov/
+-[2052]-3. DNS replies with 23.1.55.196.   
+-[2073]-Figure 7-20. Waterfall diagram for fcc.gov.
+-[2083]-www.ee.uwa.edu/\~rob://www.bank.com/accp://ftp.cs.vu.nl/pub/mi
+-[2085]-Figure 7-21. Some common URL schemes.
+-[2095]-# The Server Side
+-[2105]-3. Get the file (from disk).   
+-[2107]-5. Release the TCP connection.
+-[2118]-/
+-[2125]-<details>
+-[2126]-<summary>flowchart</summary>
+-[2128]-```mermaid
+-[2129]-graph LR
+-[2130]-    Client -->|Request| Server
+-[2131]-    Server -->|Response| FrontEnd
+-[2132]-    FrontEnd --> ProcessingModule["Processing module (thread)"]
+-[2133]-    FrontEnd --> Server
+-[2134]-    Server --> Cache["Cache"]
+-[2135]-    Cache --> Disk["Disk"]
+-[2136]-    Server --> Server
+-[2137]-    ProcessingModule -->|Feedback| FrontEnd
+-[2138]-    Server -->|Feedback| FrontEnd
+-[2139]-    Server -->|Feedback| FrontEnd
+-[2140]-    Server -->|Feedback| FrontEnd
+-[2141]-```
+-[2142]-</details>
+-[2152]-# 7.3.2 Static Web Objects
+-[2165]-/
+-[2169]-/
+-[2174]-# 7.3.3 Dynamic Web Pages and Web Applications
+-[2188]-<details>
+-[2189]-<summary>flowchart</summary>
+-[2191]-```mermaid
+-[2192]-graph LR
+-[2193]-    A["User"] --> B["Web page"]
+-[2194]-    B --> C["Program"]
+-[2195]-    C --> D["DB"]
+-[2196]-    D --> E["Program"]
+-[2197]-    E --> F["Program"]
+-[2198]-    F --> G["Web server"]
+-[2199]-    G --> H["Database"]
+-[2200]-    B <--> I["Web browser"]
+-[2201]-    C <--> J["1"]
+-[2202]-    C <--> K["3"]
+-[2203]-    C <--> L["5"]
+-[2204]-    C <--> M["7"]
+-[2205]-    D <--> N["2"]
+-[2206]-    D <--> O["6"]
+-[2207]-```
+-[2208]-</details>
+-[2210]-Figure 7-23. Dynamic pages.
+-[2216]-# Server-Side Dynamic Web Page Generation
+-[2232]-# Client-Side Dynamic Web Page Generation
+-[2242]-<details>
+-[2243]-<summary>flowchart</summary>
+-[2245]-```mermaid
+-[2246]-graph LR
+-[2247]-    User -->|1| Browser
+-[2248]-    Browser -->|2| Server
+-[2249]-    Server -->|3| PHP module
+-[2250]-    PHP module -->|4| User
+-[2251]-```
+-[2252]-</details>
+-[2256]-<details>
+-[2257]-<summary>flowchart</summary>
+-[2259]-```mermaid
+-[2260]-graph TD
+-[2261]-    A["User"] --> B["JavaScript"]
+-[2262]-    B --> C["1"]
+-[2263]-    B --> D["2"]
+-[2264]-    C --> E["Browser"]
+-[2265]-    D --> E
+-[2266]-```
+-[2267]-</details>
+-[2276]-# 7.3.4 HTTP and HTTPS
+-[2282]-# Overview
+-[2288]-# Methods
+-[2298]-Figure 7-25. The built-in HTTP request methods.
+-[2302]-GET filename HTTP/1.1
+-[2324]-Figure 7-26. The status code response groups.
+-[2328]-# Message Headers
+-[2338]-Figure 7-27. Some HTTP message headers.
+-[2364]-# Caching
+-[2378]-<details>
+-[2379]-<summary>flowchart</summary>
+-[2381]-```mermaid
+-[2382]-graph LR
+-[2383]-    A["1: Request"] --> B["2: Check expiry"]
+-[2384]-    B --> C["3: Conditional GET"]
+-[2385]-    C --> D["4a: Not modified"]
+-[2386]-    D --> E["5: Response"]
+-[2387]-    E --> F["6: Response"]
+-[2388]-    F --> G["7: Program"]
+-[2389]-    G --> H["8: Response"]
+-[2390]-    H --> I["9: Response"]
+-[2391]-    I --> J["10: Response"]
+-[2392]-    J --> K["11: Response"]
+-[2393]-    K --> L["12: Response"]
+-[2394]-    L --> M["13: Response"]
+-[2395]-    M --> N["14: Response"]
+-[2396]-    N --> O["15: Response"]
+-[2397]-    O --> P["16: Response"]
+-[2398]-    P --> Q["17: Response"]
+-[2399]-    Q --> R["18: Response"]
+-[2400]-    R --> S["19: Response"]
+-[2401]-    S --> T["20: Response"]
+-[2402]-    T --> U["21: Response"]
+-[2403]-    U --> V["22: Response"]
+-[2404]-    V --> W["23: Response"]
+-[2405]-    W --> X["24: Response"]
+-[2406]-    X --> Y["25: Response"]
+-[2407]-    Y --> Z["26: Response"]
+-[2408]-    Z --> AA["27: Response"]
+-[2409]-    AA --> AB["28: Response"]
+-[2410]-    AB --> AC["29: Response"]
+-[2411]-    AC --> AD["30: Response"]
+-[2412]-    AD --> AE["31: Response"]
+-[2413]-    AE --> AF["32: Response"]
+-[2414]-    AF --> AG["33: Response"]
+-[2415]-    AG --> AH["34: Response"]
+-[2416]-    AH --> AI["35: Response"]
+-[2417]-    AI --> AJ["36: Response"]
+-[2418]-    AJ --> AK["37: Response"]
+-[2419]-    AK --> AL["38: Response"]
+-[2420]-    AL --> AM["39: Response"]
+-[2421]-    AM --> AN["40: Response"]
+-[2422]-    AN --> AO["41: Response"]
+-[2423]-    AO --> AP["42: Response"]
+-[2424]-    AP --> AQ["43: Response"]
+-[2425]-    AQ --> AR["44: Response"]
+-[2426]-    AR --> AS["45: Response"]
+-[2427]-    AS --> AT["46: Response"]
+-[2428]-    AT --> AU["47: Response"]
+-[2429]-    AU --> AV["48: Response"]
+-[2430]-    AV --> AW["49: Response"]
+-[2431]-    AW --> AX["50: Response"]
+-[2432]-```
+-[2433]-</details>
+-[2435]-Figure 7-28. HTTP caching.
+-[2447]-# HTTP/1 and HTTP/1.1
+-[2461]-<details>
+-[2462]-<summary>flowchart</summary>
+-[2464]-```mermaid
+-[2465]-graph TD
+-[2466]-    A["Time"] --> B["Connection setup"]
+-[2467]-    B --> C["HTTP Request"]
+-[2468]-    B --> D["HTTP Response"]
+-[2469]-    B --> E["Connection setup"]
+-[2470]-    E --> F["Time"]
+-[2471]-    B --> G["Connection setup"]
+-[2472]-    G --> H["Time"]
+-[2473]-```
+-[2474]-</details>
+-[2476]-(a)
+-[2480]-<details>
+-[2481]-<summary>flowchart</summary>
+-[2483]-```mermaid
+-[2484]-graph TD
+-[2485]-    A["Input Line 1"] --> B["Shaded Region"]
+-[2486]-    C["Input Line 2"] --> B
+-[2487]-    D["Input Line 3"] --> B
+-[2488]-    E["Input Line 4"] --> B
+-[2489]-    F["Input Line 5"] --> B
+-[2490]-    G["Input Line 6"] --> B
+-[2491]-    H["Input Line 7"] --> B
+-[2492]-    I["Input Line 8"] --> B
+-[2493]-    J["Input Line 9"] --> B
+-[2494]-    K["Input Line 10"] --> B
+-[2495]-    L["Output Line 1"] --> M["Output"]
+-[2496]-    N["Output Line 2"] --> M
+-[2497]-    O["Output Line 3"] --> M
+-[2498]-    P["Output Line 4"] --> M
+-[2499]-    Q["Output Line 5"] --> M
+-[2500]-    R["Output Line 6"] --> M
+-[2501]-    S["Output Line 7"] --> M
+-[2502]-    T["Output Line 8"] --> M
+-[2503]-```
+-[2504]-</details>
+-[2506]-(b)
+-[2510]-<details>
+-[2511]-<summary>flowchart</summary>
+-[2513]-```mermaid
+-[2514]-graph TD
+-[2515]-    A["Pipelined requests"] --> B["Connection setup"]
+-[2516]-    B --> C["Output"]
+-[2517]-    style A fill:#f9f,stroke:#333
+-[2518]-    style B fill:#ccf,stroke:#333
+-[2519]-    style C fill:#cff,stroke:#333
+-[2520]-```
+-[2521]-</details>
+-[2523]-(c)   
+-[2534]-# HTTP/2
+-[2541]-2. Maintain compatibility with HTTP/1.1 as much as possible.   
+-[2542]-3. Improve performance with multiplexing, pipelining, compression, etc.   
+-[2553]-<details>
+-[2554]-<summary>flowchart</summary>
+-[2556]-```mermaid
+-[2557]-graph TD
+-[2558]-    A["Server"] -->|Request page| B["User"]
+-[2559]-    B -->|Here is the page| A
+-[2560]-    A -->|Request style sheet| C["User"]
+-[2561]-    C -->|Here is the style sheet| A
+-[2562]-    A -->|Request image 1| D["User"]
+-[2563]-    D -->|Here is image 1| A
+-[2564]-    A -->|Request image 2| E["User"]
+-[2565]-    E -->|Here is image 2| A
+-[2566]-```
+-[2567]-</details>
+-[2569]-(a)
+-[2573]-<details>
+-[2574]-<summary>flowchart</summary>
+-[2576]-```mermaid
+-[2577]-graph TD
+-[2578]-    A["Server 1"] -->|Request page + style sheet| B["Server 2"]
+-[2579]-    B -->|Request image 1| C["Server 3"]
+-[2580]-    C -->|Request image 2| D["Server 4"]
+-[2581]-    D -->|Here is image 1| E["Server 5"]
+-[2582]-    E -->|Here is image 2| F["Server 6"]
+-[2583]-    F -->|Request page + style sheet| A
+-[2584]-    style A fill:#f9f,stroke:#333
+-[2585]-    style B fill:#f9f,stroke:#333
+-[2586]-    style C fill:#f9f,stroke:#333
+-[2587]-    style D fill:#f9f,stroke:#333
+-[2588]-    style E fill:#f9f,stroke:#333
+-[2589]-    style F fill:#f9f,stroke:#333
+-[2590]-```
+-[2591]-</details>
+-[2593]-(b)   
+-[2604]-# HTTP/3
+-[2614]-# 7.3.5 Web Privacy
+-[2618]-# Cookies
+-[2637]-# Third-Party Trackers
+-[2665]-# Device and Browser Fingerprinting
+-[2671]-# Cookie Syncing
+-[2675]-# 7.4 STREAMING AUDIO AND VIDEO
+-[2690]-/
+-[2699]-# 7.4.1 Digital Audio
+-[2703]-The frequency range of the human ear runs from
+-[2706]-/
+-[2707]-to
+-[2710]-/
+-[2714]-/
+-[2715]-and
+-[2718]-/
+-[2719]-is conventionally expressed in dB (decibels) as the quantity
+-[2722]-/
+-[2726]-/
+-[2734]-/
+-[2738]-/
+-[2742]-/
+-[2747]-# Audio Compression
+-[2753]-<details>
+-[2754]-<summary>line</summary>
+-[2756]-| x       | y     |
+-[2757]-| ------- | ----- |
+-[2758]-| 0       | 0.00  |
+-[2759]-| 1/2 T   | 0.95  |
+-[2760]-| T       | 0.00  |
+-[2761]-</details>
+-[2765]-<details>
+-[2766]-<summary>bar</summary>
+-[2768]-| x     | y     |
+-[2769]-|-------|-------|
+-[2770]-| 0     | 0     |
+-[2771]-| 1/2   | 1/2   |
+-[2772]-| T     | 1/2   |
+-[2773]-| T     | 0     |
+-[2774]-</details>
+-[2778]-<details>
+-[2779]-<summary>bar</summary>
+-[2781]-| Category | Value |
+-[2782]-| -------- | ----- |
+-[2783]-| 1/2      | 1     |
+-[2784]-| T        | 0     |
+-[2785]-</details>
+-[2805]-# 7.4.2 Digital Video
+-[2812]-/
+-[2813]-(called 720p),
+-[2816]-/
+-[2817]-(called 1080p or HD video),
+-[2820]-/
+-[2821]-(called 4K) and
+-[2824]-/
+-[2825]-(called 8K).
+-[2833]-# Video Compression
+-[2840]-/
+-[2841]-or
+-[2844]-/
+-[2845]-pixels, each of which is processed separately. Separately, the
+-[2855]-<details>
+-[2856]-<summary>natural_image</summary>
+-[2859]-</details>
+-[2863]-<details>
+-[2864]-<summary>natural_image</summary>
+-[2867]-</details>
+-[2871]-<details>
+-[2872]-<summary>natural_image</summary>
+-[2875]-</details>
+-[2877]-Figure 7-32. Three consecutive frames.
+-[2882]-/
+-[2888]-/
+-[2889]-offset.
+-[2903]-# 7.4.3 Streaming Stored Media
+-[2913]-<details>
+-[2914]-<summary>flowchart</summary>
+-[2916]-```mermaid
+-[2917]-graph LR
+-[2918]-    A["Client"] -->|4: Play media| B["Media player"]
+-[2919]-    A -->|3: Save media| C["Browser"]
+-[2920]-    C -->|1: Media request (HTTP)| D["Server"]
+-[2921]-    C -->|2: Media response (HTTP)| D
+-[2922]-    D --> E["Web server"]
+-[2923]-    D --> F["Disk"]
+-[2924]-```
+-[2925]-</details>
+-[2935]-A media player has five major jobs to do:
+-[2937]-1. Manage the user interface.   
+-[2938]-2. Handle transmission errors.   
+-[2939]-3. Decompress the content.   
+-[2940]-4. Eliminate jitter.   
+-[2941]-5. Decrypt the file.
+-[2961]-<details>
+-[2962]-<summary>flowchart</summary>
+-[2964]-```mermaid
+-[2965]-graph LR
+-[2966]-    subgraph Client machine
+-[2967]-        A["Media player"] --> B["Buffer"]
+-[2968]-        B --> C["Low-water mark"]
+-[2969]-        B --> D["High-water mark"]
+-[2970]-    end
+-[2971]-    subgraph Server machine
+-[2972]-        E["Media server"] --> B
+-[2973]-    end
+-[2974]-    B --> A
+-[2975]-```
+-[2976]-</details>
+-[2990]-# DASH and HLS
+-[2995]-/
+-[2999]-/
+-[3009]-/
+-[3022]-<details>
+-[3023]-<summary>text_image</summary>
+-[3025]-Server
+-[3026]-Select movie
+-[3027]-OK Casablanca
+-[3028]-Get manifest
+-[3029]-Here is the manifest
+-[3030]-Measure bandwidth
+-[3031]-It is 100 Mbps
+-[3032]-Give me segment 0 in 8K
+-[3033]-Here is segment 0 in 8K
+-[3034]-Measure bandwidth
+-[3035]-It is 40 Mbps
+-[3036]-Give me segment 1 in 4K
+-[3037]-Here is segment 1 in 4K
+-[3038]-Measure bandwidth
+-[3039]-It is 10 Mbps
+-[3040]-Give me segment 2 in HD
+-[3041]-Here is segment 2 in HD
+-[3042]-User
+-[3043]-Time
+-[3044]-Movie plays in 8K
+-[3045]-Movie plays in 4K
+-[3046]-HD
+-[3047]-</details>
+-[3054]-/
+-[3071]-# 7.4.4 Real-Time Streaming
+-[3083]-# Voice over IP
+-[3115]-# H.323
+-[3123]-<details>
+-[3124]-<summary>flowchart</summary>
+-[3126]-```mermaid
+-[3127]-graph LR
+-[3128]-    subgraph "Zone"
+-[3129]-        A["Computer"] --> B["Internet"]
+-[3130]-        C["Gatekeeper"] --> B
+-[3131]-        D["Terminal"] --> B
+-[3132]-        B --> E["Gateway"]
+-[3133]-        E --> F["Telephone network"]
+-[3134]-    end
+-[3135]-    subgraph "Terminal"
+-[3136]-        G["Computer"] --> H["Internet"]
+-[3137]-        I["Gatekeeper"] --> H
+-[3138]-        J["Computer"] --> H
+-[3139]-        K["Computer"] --> H
+-[3140]-        L["Computer"] --> H
+-[3141]-        M["Computer"] --> H
+-[3142]-        N["Computer"] --> H
+-[3143]-        O["Computer"] --> H
+-[3144]-        P["Computer"] --> H
+-[3145]-        Q["Computer"] --> H
+-[3146]-        R["Computer"] --> H
+-[3147]-        S["Computer"] --> H
+-[3148]-        T["Computer"] --> H
+-[3149]-        U["Computer"] --> H
+-[3150]-    end
+-[3151]-    subgraph "Terminal"
+-[3152]-        V["Computer"] --> W["Internet"]
+-[3153]-        X["Gatekeeper"] --> W
+-[3154]-        Y["Computer"] --> W
+-[3155]-        Z["Computer"] --> W
+-[3156]-        AA["Computer"] --> W
+-[3157]-        AB["Computer"] --> W
+-[3158]-        AC["Computer"] --> W
+-[3159]-        AD["Computer"] --> W
+-[3160]-        AE["Computer"] --> W
+-[3161]-        AF["Computer"] --> W
+-[3162]-        AG["Computer"] --> W
+-[3163]-        AH["Computer"] --> W
+-[3164]-        AI["Computer"] --> W
+-[3165]-    end
+-[3166]-    subgraph "Terminal"
+-[3167]-        AJ["Computer"] --> AK["Internet"]
+-[3168]-        AL["Gatekeeper"] --> AK
+-[3169]-        AM["Computer"] --> AK
+-[3170]-        AN["Computer"] --> AK
+-[3171]-        AO["Computer"] --> AK
+-[3172]-        AP["Computer"] --> AK
+-[3173]-        AQ["Computer"] --> AK
+-[3174]-        AR["Computer"] --> AK
+-[3175]-        AS["Computer"] --> AK
+-[3176]-        AT["Computer"] --> AK
+-[3177]-        AU["Computer"] --> AK
+-[3178]-        AV["Computer"] --> AK
+-[3179]-        AW["Computer"] --> AK
+-[3180]-        AX["Computer"] --> AK
+-[3181]-        AY["Gateway"] --> AZ["Telephone network"]
+-[3182]-    end
+-[3183]-```
+-[3184]-</details>
+-[3186]-Figure 7-36. The H.323 architectural model for Internet telephony.
+-[3196]-Figure 7-37. The H.323 protocol stack.
+-[3218]-<details>
+-[3219]-<summary>flowchart</summary>
+-[3221]-```mermaid
+-[3222]-graph LR
+-[3223]-    A["Caller"] --> B["Call signaling channel (Q.931)"]
+-[3224]-    A --> C["Call control channel (H.245)"]
+-[3225]-    A --> D["Forward data channel (RTP)"]
+-[3226]-    A --> E["Reverse data channel (RTP)"]
+-[3227]-    A --> F["Data control channel (RTCP)"]
+-[3228]-    G["Callee"] --> B
+-[3229]-    G --> C
+-[3230]-    G --> D
+-[3231]-    G --> E
+-[3232]-    G --> F
+-[3233]-```
+-[3234]-</details>
+-[3240]-# SIP—The Session Initiation Protocol
+-[3256]-Figure 7-39. SIP methods.
+-[3270]-<details>
+-[3271]-<summary>flowchart</summary>
+-[3273]-```mermaid
+-[3274]-graph TD
+-[3275]-    Caller -->|1 INVITE 6 OK 7 ACK| Data["9 Data"]
+-[3276]-    Data -->|2 LOOKUP 3 REPLY| Proxy
+-[3277]-    Proxy -->|4 INVITE 5 OK 8 ACK| Callee
+-[3278]-    Callee --> Location server
+-[3279]-    Location server --> Proxy
+-[3280]-    Data -->|9 Data| Callee
+-[3281]-```
+-[3282]-</details>
+-[3288]-# Comparison of H.323 and SIP
+-[3296]-# 7.5 CONTENT DELIVERY
+-[3302]-Figure 7-41. Comparison of H.323 and SIP.
+-[3320]-# 7.5.1 Content and Internet Traffic
+-[3338]-<details>
+-[3339]-<summary>line</summary>
+-[3341]-| Rank | Relative Frequency |
+-[3342]-| ---- | ------------------ |
+-[3343]-| 1    | 1.0                |
+-[3344]-| 2    | 0.6                |
+-[3345]-| 3    | 0.4                |
+-[3346]-| 4    | 0.3                |
+-[3347]-| 5    | 0.25               |
+-[3348]-| 6    | 0.2                |
+-[3349]-| 7    | 0.18               |
+-[3350]-| 8    | 0.16               |
+-[3351]-| 9    | 0.15               |
+-[3352]-| 10   | 0.14               |
+-[3353]-| 11   | 0.13               |
+-[3354]-| 12   | 0.12               |
+-[3355]-| 13   | 0.11               |
+-[3356]-| 14   | 0.1                |
+-[3357]-| 15   | 0.09               |
+-[3358]-| 16   | 0.08               |
+-[3359]-| 17   | 0.07               |
+-[3360]-| 18   | 0.06               |
+-[3361]-| 19   | 0.05               |
+-[3362]-| 20   | 0.04               |
+-[3363]-</details>
+-[3365]-(a)
+-[3369]-<details>
+-[3370]-<summary>line</summary>
+-[3372]-| Rank | Relative Frequency |
+-[3373]-| ---- | ------------------ |
+-[3374]-| 1    | 1.0                |
+-[3375]-| 2    | 0.5                |
+-[3376]-| 3    | 0.3                |
+-[3377]-| 4    | 0.2                |
+-[3378]-| 5    | 0.15               |
+-[3379]-| 6    | 0.1                |
+-[3380]-| 7    | 0.08               |
+-[3381]-| 8    | 0.06               |
+-[3382]-| 9    | 0.05               |
+-[3383]-| 10   | 0.04               |
+-[3384]-| 20   | 0.02               |
+-[3385]-| 30   | 0.01               |
+-[3386]-| 40   | 0.008              |
+-[3387]-| 50   | 0.006              |
+-[3388]-| 60   | 0.005              |
+-[3389]-| 70   | 0.004              |
+-[3390]-| 80   | 0.003              |
+-[3391]-| 90   | 0.002              |
+-[3392]-| 100  | 0.001              |
+-[3393]-</details>
+-[3395]-(b)   
+-[3406]-# 7.5.2 Server Farms and Web Proxies
+-[3412]-# Server Farms
+-[3418]-<details>
+-[3419]-<summary>flowchart</summary>
+-[3421]-```mermaid
+-[3422]-graph TD
+-[3423]-    A["Client"] -->|Internet access| B["Front end"]
+-[3424]-    C["Client"] -->|Internet access| B
+-[3425]-    D["Client"] -->|Internet access| B
+-[3426]-    B --> E["Server farm"]
+-[3427]-    B --> F["Server"]
+-[3428]-    B --> G["Server"]
+-[3429]-    B --> H["Server"]
+-[3430]-    B --> I["Server"]
+-[3431]-    B --> J["Server"]
+-[3432]-    B --> K["Server"]
+-[3433]-    B --> L["Server"]
+-[3434]-    B --> M["Server"]
+-[3435]-    B --> N["Server"]
+-[3436]-    B --> O["Server"]
+-[3437]-    B --> P["Server"]
+-[3438]-    B --> Q["Server"]
+-[3439]-    B --> R["Server"]
+-[3440]-    B --> S["Server"]
+-[3441]-    B --> T["Server"]
+-[3442]-    B --> U["Server"]
+-[3443]-    B --> V["Server"]
+-[3444]-    B --> W["Server"]
+-[3445]-    B --> X["Server"]
+-[3446]-    B --> Y["Server"]
+-[3447]-    B --> Z["Server"]
+-[3448]-    B --> AA["Server"]
+-[3449]-    B --> AB["Server"]
+-[3450]-    B --> AC["Server"]
+-[3451]-    B --> AD["Server"]
+-[3452]-    B --> AE["Server"]
+-[3453]-    B --> AF["Server"]
+-[3454]-    B --> AG["Server"]
+-[3455]-    B --> AH["Server"]
+-[3456]-    B --> AI["Server"]
+-[3457]-    B --> AJ["Server"]
+-[3458]-    B --> AK["Server"]
+-[3459]-    B --> AL["Server"]
+-[3460]-    B --> AM["Server"]
+-[3461]-    B --> AN["Server"]
+-[3462]-    B --> AO["Server"]
+-[3463]-    B --> AP["Server"]
+-[3464]-    B --> AQ["Server"]
+-[3465]-    B --> AR["Server"]
+-[3466]-    B --> AS["Server"]
+-[3467]-    B --> AT["Server"]
+-[3468]-    B --> AU["Server"]
+-[3469]-    B --> AV["Server"]
+-[3470]-    B --> AW["Server"]
+-[3471]-    B --> AX["Server"]
+-[3472]-    B --> AY["Server"]
+-[3473]-    B --> AZ["Server"]
+-[3474]-    B --> BA["Server"]
+-[3475]-    B --> BB["Server"]
+-[3476]-    B --> BC["Server"]
+-[3477]-    B --> BD["Server"]
+-[3478]-    B --> BE["Server"]
+-[3479]-    B --> BF["Server"]
+-[3480]-    B --> BG["Server"]
+-[3481]-    B --> BH["Server"]
+-[3482]-    B --> BI["Server"]
+-[3483]-    B --> BJ["Server"]
+-[3484]-    B --> BK["Server"]
+-[3485]-    B --> BL["Server"]
+-[3486]-    B --> BM["Server"]
+-[3487]-    B --> BN["Server"]
+-[3488]-    B --> BO["Server"]
+-[3489]-    B --> BP["Server"]
+-[3490]-    B --> BQ["Server"]
+-[3491]-    B --> BR["Server"]
+-[3492]-    B --> BS["Server"]
+-[3493]-    B --> BT["Server"]
+-[3494]-    B --> BU["Server"]
+-[3495]-    B --> BV["Server"]
+-[3496]-    B --> BW["Server"]
+-[3497]-    B --> BX["Server"]
+-[3498]-    B --> BY["Server"]
+-[3499]-    B --> Z
+-[3500]-    B --> AA
+-[3501]-    B --> AB
+-[3502]-    B --> AC
+-[3503]-    B --> AD
+-[3504]-    B --> AE
+-[3505]-    B --> AF
+-[3506]-    B --> AG
+-[3507]-    B --> AH
+-[3508]-    B --> AI
+-[3509]-    B --> AJ
+-[3510]-    B --> AK
+-[3511]-    B --> AL
+-[3512]-    B --> AM
+-[3513]-    B --> AN
+-[3514]-    B --> AO
+-[3515]-    B --> AP
+-[3516]-    B --> AQ
+-[3517]-    B --> AR
+-[3518]-    B --> AS
+-[3519]-    B --> AT
+-[3520]-    B --> AU
+-[3521]-    B --> AV
+-[3522]-    B --> AW
+-[3523]-```
+-[3524]-</details>
+-[3526]-Figure 7-43. A server farm.
+-[3544]-# Web Proxies
+-[3562]-<details>
+-[3563]-<summary>flowchart</summary>
+-[3565]-```mermaid
+-[3566]-graph TD
+-[3567]-    A["Client 1"] -->|Browser cache| B["Proxy cache"]
+-[3568]-    C["Client 2"] -->|Browser cache| B
+-[3569]-    D["Client 3"] -->|Browser cache| B
+-[3570]-    E["Client 4"] -->|Browser cache| B
+-[3571]-    F["Clients"] --> B
+-[3572]-    B --> G["Organization"]
+-[3573]-    B --> H["Internet"]
+-[3574]-    G --> I["Server 1"]
+-[3575]-    G --> J["Server 2"]
+-[3576]-    G --> K["Server 3"]
+-[3577]-    H --> L["Server 4"]
+-[3578]-```
+-[3579]-</details>
+-[3591]-# 7.5.3 Content Delivery Networks
+-[3607]-# Populating CDN Cache Nodes
+-[3615]-<details>
+-[3616]-<summary>flowchart</summary>
+-[3618]-```mermaid
+-[3619]-graph TD
+-[3620]-    A["CDN origin server"] -->|CDN node| B["Sydney"]
+-[3621]-    A -->|Distribution to CDN nodes| C["Boston"]
+-[3622]-    A -->|Distribution to CDN nodes| D["Amsterdam"]
+-[3623]-    B --> E["Computer"]
+-[3624]-    B --> F["Computer"]
+-[3625]-    C --> G["Computer"]
+-[3626]-    C --> H["Computer"]
+-[3627]-    D --> I["Computer"]
+-[3628]-    D --> J["Computer"]
+-[3629]-    style A fill:#ccc,stroke:#333
+-[3630]-    style B fill:#ccc,stroke:#333
+-[3631]-    style C fill:#ccc,stroke:#333
+-[3632]-    style D fill:#ccc,stroke:#333
+-[3633]-    style E fill:#ccc,stroke:#333
+-[3634]-    style F fill:#ccc,stroke:#333
+-[3635]-    style G fill:#ccc,stroke:#333
+-[3636]-    style H fill:#ccc,stroke:#333
+-[3637]-    style I fill:#ccc,stroke:#333
+-[3638]-    style J fill:#ccc,stroke:#333
+-[3639]-    style K fill:#ccc,stroke:#333
+-[3640]-```
+-[3641]-</details>
+-[3643]-Figure 7-45. CDN distribution tree.
+-[3647]-# DNS Redirection and Client Mapping
+-[3659]-<details>
+-[3660]-<summary>flowchart</summary>
+-[3662]-```mermaid
+-[3663]-graph TD
+-[3664]-    A["Sydney CDN node"] -->|1: Distribute content| B["CDN origin server"]
+-[3665]-    B --> C["Amsterdam CDN node"]
+-[3666]-    A -->|4: Fetch page| D["Sydney clients"]
+-[3667]-    D -->|2: Query DNS| E["CDN DNS server"]
+-[3668]-    E -->|3: "Contact Sydney"| F["Amsterdam clients"]
+-[3669]-    F -->|"Contact Amsterdam"| G["Amsterdam clients"]
+-[3670]-    style A fill:#f9f,stroke:#333
+-[3671]-    style B fill:#ccf,stroke:#333
+-[3672]-    style C fill:#cfc,stroke:#333
+-[3673]-    style D fill:#fcc,stroke:#333
+-[3674]-    style E fill:#cff,stroke:#333
+-[3675]-    style F fill:#ffc,stroke:#333
+-[3676]-    style G fill:#fcc,stroke:#333
+-[3677]-```
+-[3678]-</details>
+-[3692]-# 7.5.4 Peer-to-Peer Networks
+-[3700]-# Overview
+-[3706]-# Early Peer-to-Peer Networks: Napster
+-[3714]-# Decentralizing the Directory: Gnutella
+-[3726]-# Coping with Scaling, Incentives, and Verification: BitTorrent
+-[3746]-<details>
+-[3747]-<summary>flowchart</summary>
+-[3749]-```mermaid
+-[3750]-graph TD
+-[3751]-    A["1: Get torrent metafile"] --> B["Torrent"]
+-[3752]-    C["2: Get peers from tracker"] --> D["Tracker"]
+-[3753]-    B --> E["Peer"]
+-[3754]-    D --> E
+-[3755]-    E --> F["3: Trade chunks with peers"]
+-[3756]-    F --> G["Seed peer"]
+-[3757]-    G --> H["Unchoked peers"]
+-[3758]-    H --> I["Unchoked peers"]
+-[3759]-    I --> G
+-[3760]-    G --> J["Source of content"]
+-[3761]-    F --> K["Unchoked peers"]
+-[3762]-    K --> L["Unchoked peers"]
+-[3763]-    L --> G
+-[3764]-```
+-[3765]-</details>
+-[3767]-Figure 7-47. BitTorrent.
+-[3791]-# 7.5.5 Evolution of the Internet
+-[3799]-3. Transmission lines (originally 56-kbps leased telephone lines).
+-[3801]-Each router was connected to one or more computers.
+-[3807]-<details>
+-[3808]-<summary>flowchart</summary>
+-[3810]-```mermaid
+-[3811]-graph TD
+-[3812]-    A["Host"] --> B["Router"]
+-[3813]-    C["Server 1"] --> B
+-[3814]-    D["Server 2"] --> B
+-[3815]-    E["Server 3"] --> B
+-[3816]-    F["Server 4"] --> B
+-[3817]-    G["Server 5"] --> B
+-[3818]-    H["Server 6"] --> B
+-[3819]-    I["Server 7"] --> B
+-[3820]-    J["Server 8"] --> B
+-[3821]-    K["Server 9"] --> B
+-[3822]-    L["Server 10"] --> B
+-[3823]-    M["Server 11"] --> B
+-[3824]-    N["Server 12"] --> B
+-[3825]-    O["Server 13"] --> B
+-[3826]-    P["Server 14"] --> B
+-[3827]-    Q["Server 15"] --> B
+-[3828]-    R["Server 16"] --> B
+-[3829]-    S["Server 17"] --> B
+-[3830]-    T["Server 18"] --> B
+-[3831]-    U["Server 19"] --> B
+-[3832]-    V["Server 20"] --> B
+-[3833]-    W["Server 21"] --> B
+-[3834]-    X["Server 22"] --> B
+-[3835]-    Y["Server 23"] --> B
+-[3836]-    Z["Server 24"] --> B
+-[3837]-    AA["Server 25"] --> B
+-[3838]-    AB["Server 26"] --> B
+-[3839]-    AC["Server 27"] --> B
+-[3840]-    AD["Server 28"] --> B
+-[3841]-    AE["Server 29"] --> B
+-[3842]-    AF["Server 30"] --> B
+-[3843]-    AG["Server 31"] --> B
+-[3844]-    AH["Server 32"] --> B
+-[3845]-    AI["Server 33"] --> B
+-[3846]-    AJ["Server 34"] --> B
+-[3847]-    AK["Server 35"] --> B
+-[3848]-    AL["Server 36"] --> B
+-[3849]-    AM["Server 37"] --> B
+-[3850]-    AN["Server 38"] --> B
+-[3851]-    AO["Server 39"] --> B
+-[3852]-    AP["Server 40"] --> B
+-[3853]-    AQ["Server 41"] --> B
+-[3854]-    AR["Server 42"] --> B
+-[3855]-    AS["Server 43"] --> B
+-[3856]-    AT["Server 44"] --> B
+-[3857]-    AU["Server 45"] --> B
+-[3858]-    AV["Server 46"] --> B
+-[3859]-    AW["Server 47"] --> B
+-[3860]-    AX["Server 48"] --> B
+-[3861]-    AY["Host"] --> AZ["Router"]
+-[3862]-    AZ --> BA["Transmission line"]
+-[3863]-```
+-[3864]-</details>
+-[3866]-Figure 7-48. The early Internet involved primarily point-to-point communications
+-[3880]-1. Buy a product at an e-commerce store.   
+-[3881]-2. Fetch an email message from an email provider.   
+-[3882]-3. Issue a payment order to a bank.   
+-[3884]-5. Update a Facebook page.   
+-[3885]-6. Ask an online newspaper to display an article.
+-[3891]-<details>
+-[3892]-<summary>flowchart</summary>
+-[3894]-```mermaid
+-[3895]-graph TD
+-[3896]-    A["Peering exchange"] --> B["AT&T"]
+-[3897]-    A --> C["Comcast"]
+-[3898]-    A --> D["Deutsche Telekom"]
+-[3899]-    A --> E["Clouds and CDNs"]
+-[3900]-    A --> F["To other exchanges"]
+-[3901]-    A --> G["Private interconnect"]
+-[3902]-    B -.-> E
+-[3903]-    C -.-> F
+-[3904]-    D -.-> G
+-[3905]-    E -.-> F
+-[3906]-    G -.-> F
+-[3907]-```
+-[3908]-</details>
+-[3920]-# 7.6 SUMMARY
+-[3934]-# PROBLEMS

@@ -1,0 +1,1522 @@
+-[3]-<details>
+-[4]-<summary>flowchart</summary>
+-[6]-```mermaid
+-[7]-graph LR
+-[8]-    Source -->|Packet| Router1["Router"]
+-[9]-    Router1 -->|Virtual circuit| MPLS["MPLS"]
+-[10]-    MPLS -->|Virtual circuit| Router2["Router"]
+-[11]-    Router2 --> Ethernet["Ethernet"]
+-[12]-    Ethernet --> Destination["Destination"]
+-[13]-    Source -->|802.11| Router1
+-[14]-```
+-[15]-</details>
+-[17]-(a)
+-[21]-<details>
+-[22]-<summary>flowchart</summary>
+-[24]-```mermaid
+-[25]-graph TD
+-[26]-    A["Data from transport layer"] --> B["802.11 IP"]
+-[27]-    B --> C["Physical"]
+-[28]-    C --> D["MPLS IP"]
+-[29]-    D --> E["802.11 IP"]
+-[30]-    E --> F["IP"]
+-[31]-    F --> G["MPLS IP"]
+-[32]-    G --> H["Eth IP"]
+-[33]-    H --> I["IP"]
+-[34]-    I --> J["Eth IP"]
+-[35]-    J --> K["Output"]
+-[36]-```
+-[37]-</details>
+-[39]-(b)   
+-[56]-# 5.5.4 Connecting Endpoints Across Heterogeneous Networks
+-[64]-<details>
+-[65]-<summary>flowchart</summary>
+-[67]-```mermaid
+-[68]-graph TD
+-[69]-    A["Paris"] -->|IPv6| B["Router"]
+-[70]-    B -->|IPv4| C["Router"]
+-[71]-    C -->|IPv6| D["London"]
+-[72]-    B -->|Tunnel| E["IPv4 IPv4 packet"]
+-[73]-    C -->|Tunnel| F["IPv6 packet"]
+-[74]-    E --> G["IPv6 packet"]
+-[75]-    F --> H["IPv6 packet"]
+-[76]-```
+-[77]-</details>
+-[79]-Figure 5-38. Tunneling a packet from Paris to London.
+-[91]-<details>
+-[92]-<summary>flowchart</summary>
+-[94]-```mermaid
+-[95]-graph LR
+-[96]-    A["Car"] --> B["Paris"]
+-[97]-    B --> C["English Channel"]
+-[98]-    C --> D["Railroad carriage"]
+-[99]-    D --> E["London"]
+-[100]-    E --> F["Railroad track"]
+-[101]-    style A fill:#f9f,stroke:#333
+-[102]-    style B fill:#ccf,stroke:#333
+-[103]-    style C fill:#cfc,stroke:#333
+-[104]-    style D fill:#fcc,stroke:#333
+-[105]-    style E fill:#cff,stroke:#333
+-[106]-    style F fill:#ffc,stroke:#333
+-[107]-```
+-[108]-</details>
+-[110]-Figure 5-39. Tunneling a car from France to England.
+-[112]-# 5.5.5 Internetwork Routing: Routing Across Multiple Networks
+-[132]-# 5.5.6 Supporting Different Packet Sizes: Packet Fragmentation
+-[136]-1. Hardware (e.g., the size of an Ethernet frame).   
+-[137]-2. Operating system (e.g., all buffers are 512 bytes).   
+-[139]-4. Compliance with some (inter)national standard.   
+-[140]-5. Desire to reduce error-induced retransmissions to some level.   
+-[156]-/
+-[160]-/
+-[171]-<details>
+-[172]-<summary>flowchart</summary>
+-[174]-```mermaid
+-[175]-graph LR
+-[176]-    A["Packet"] --> B["Network 1"]
+-[177]-    B --> C["G1 fragments a large packet"]
+-[178]-    C --> D["G2"]
+-[179]-    D --> E["Network 2"]
+-[180]-    E --> F["G3 fragments again"]
+-[181]-    F --> G["G4"]
+-[182]-    G --> H["Reassembly"]
+-[183]-    style B fill:#f9f,stroke:#333
+-[184]-    style E fill:#ccf,stroke:#333
+-[185]-```
+-[186]-</details>
+-[188]-(a)   
+-[191]-<details>
+-[192]-<summary>flowchart</summary>
+-[194]-```mermaid
+-[195]-graph LR
+-[196]-    A["Packet"] --> B["G1 fragments a large packet"]
+-[197]-    B --> C["G2"]
+-[198]-    C --> D["G3"]
+-[199]-    D --> E["G4"]
+-[200]-    style A fill:#fff,stroke:#000
+-[201]-    style B fill:#fff,stroke:#000
+-[202]-    style C fill:#fff,stroke:#000
+-[203]-    style D fill:#fff,stroke:#000
+-[204]-    style E fill:#fff,stroke:#000
+-[206]-```
+-[207]-</details>
+-[209]-(b)   
+-[210]-Figure 5-40. (a) Transparent fragmentation. (b) Nontransparent fragmentation.
+-[218]-Number of the first elementary fragment in this packet
+-[222]-<details>
+-[223]-<summary>text_image</summary>
+-[225]-Packet number
+-[226]-End of
+-[227]-packet bit
+-[229]-Header
+-[230]-1 byte
+-[231]-</details>
+-[233]-(a)
+-[237]-<details>
+-[238]-<summary>text_image</summary>
+-[241]-Header
+-[242]-</details>
+-[246]-<details>
+-[247]-<summary>text_image</summary>
+-[249]-27 8 1 I J
+-[250]-Header
+-[251]-</details>
+-[253]-(b)   
+-[256]-<details>
+-[257]-<summary>text_image</summary>
+-[259]-27 0 0 A B C D E
+-[260]-Header
+-[261]-</details>
+-[265]-<details>
+-[266]-<summary>text_image</summary>
+-[268]-27 5 0 F G H
+-[269]-Header
+-[270]-</details>
+-[274]-<details>
+-[275]-<summary>text_image</summary>
+-[277]-27 8 1 I J
+-[278]-Header
+-[279]-</details>
+-[281]-(c)   
+-[288]-<details>
+-[289]-<summary>flowchart</summary>
+-[291]-```mermaid
+-[292]-graph LR
+-[293]-    A["Source"] --> B["1400 Packet (with length)"]
+-[294]-    B --> C["1200 Network"]
+-[295]-    C --> D["900 Destination"]
+-[296]-    D --> E["Try 1200"]
+-[297]-    E --> F["Try 900"]
+-[298]-    F --> G["Destination"]
+-[299]-```
+-[300]-</details>
+-[302]-Figure 5-42. Path MTU discovery.
+-[310]-# 5.6 SOFTWARE-DEFINED NETWORKING
+-[314]-# 5.6.1 Overview
+-[324]-<details>
+-[325]-<summary>flowchart</summary>
+-[327]-```mermaid
+-[328]-graph TD
+-[329]-    A["Control Plane"] --> B["Data Plane"]
+-[330]-    B --> C["Hardware Switches"]
+-[331]-    D["Software Controller"] --> B
+-[332]-    E["Standardized Control Protocol (e.g., OpenFlow)"] --> B
+-[333]-```
+-[334]-</details>
+-[336]-Figure 5-43. Control and data plane separation in SDN.
+-[358]-# 5.6.3 The SDN Data Plane: Programmable Hardware
+-[368]-<details>
+-[369]-<summary>flowchart</summary>
+-[371]-```mermaid
+-[372]-graph LR
+-[373]-    A["In Packets"] --> B["Programmable Parser"]
+-[374]-    B --> C["State"]
+-[375]-    C --> D["Read/Modify"]
+-[376]-    D --> E["State"]
+-[377]-    E --> F["Read/Modify"]
+-[378]-    F --> G["State"]
+-[379]-    G --> H["Read/Modify"]
+-[380]-    H --> I["Programmable Deparser"]
+-[381]-    I --> J["Out Packets"]
+-[382]-```
+-[383]-</details>
+-[395]-<details>
+-[396]-<summary>flowchart</summary>
+-[398]-```mermaid
+-[399]-graph LR
+-[400]-    A["Ingress Pipeline"] --> B["Crossbar"]
+-[401]-    B --> C["Queueing"]
+-[402]-    C --> D["Egress Pipeline"]
+-[403]-    style A fill:#f9f,stroke:#333
+-[404]-    style B fill:#ccf,stroke:#333
+-[405]-    style C fill:#cfc,stroke:#333
+-[406]-    style D fill:#fcc,stroke:#333
+-[407]-```
+-[408]-</details>
+-[416]-# 5.6.4 Programmable Network Telemetry
+-[426]-# 5.7 THE NETWORK LAYER IN THE INTERNET
+-[450]-<details>
+-[451]-<summary>flowchart</summary>
+-[453]-```mermaid
+-[454]-graph TD
+-[455]-    A["A U.S. backbone"] --> B["Leased transatlantic lines"]
+-[456]-    A --> C["A European backbone"]
+-[457]-    D["Regional network"] --> E["Cable"]
+-[458]-    D --> F["Home network"]
+-[459]-    G["5G"] --> H["Mobile network"]
+-[460]-    I["IP router"] --> J["Company network"]
+-[461]-    K["Ethernet"] --> L["Network"]
+-[462]-    style A fill:#f9f,stroke:#333
+-[463]-    style B fill:#ccf,stroke:#333
+-[464]-    style C fill:#ccf,stroke:#333
+-[465]-    style D fill:#cfc,stroke:#333
+-[466]-    style E fill:#fcc,stroke:#333
+-[467]-    style F fill:#fcc,stroke:#333
+-[468]-    style G fill:#cff,stroke:#333
+-[469]-    style H fill:#ffc,stroke:#333
+-[470]-    style I fill:#ffc,stroke:#333
+-[471]-    style J fill:#ffc,stroke:#333
+-[472]-    style K fill:#ffc,stroke:#333
+-[473]-```
+-[474]-</details>
+-[486]-# 5.7.1 The IP Version 4 Protocol
+-[493]-/
+-[498]-<details>
+-[499]-<summary>flowchart</summary>
+-[501]-```mermaid
+-[502]-graph TD
+-[503]-    A["Version"] --> B["IHL"]
+-[504]-    B --> C["Differentiated services"]
+-[505]-    C --> D["Total length"]
+-[506]-    E["Identification"] --> F["Fragment offset"]
+-[507]-    G["Time to live"] --> H["Protocol"]
+-[508]-    H --> I["Header checksum"]
+-[509]-    J["Source address"] --> K["Destination address"]
+-[510]-    L["Options (0 or more words)"] --> M["..."]
+-[511]-```
+-[512]-</details>
+-[514]-Figure 5-47. The IPv4 (Internet Protocol version 4) header.
+-[526]-Then come two 1-bit fields related to fragmentation.
+-[529]-/
+-[533]-/
+-[552]-Figure 5-48. Some of the IP options.
+-[566]-# 5.7.2 IP Addresses
+-[570]-# Prefixes
+-[577]-/
+-[586]-<details>
+-[587]-<summary>text_image</summary>
+-[589]-32 bits
+-[590]-Prefix length = L bits
+-[591]-32 - L bits
+-[592]-Network	Host
+-[593]-Subnet
+-[595]-</details>
+-[597]-Figure 5-49. An IP prefix and a subnet mask.
+-[605]-# Subnets
+-[623]-<details>
+-[624]-<summary>flowchart</summary>
+-[626]-```mermaid
+-[627]-graph TD
+-[628]-    EE["EE"] -->|128.208.0.0/18| R["Router"]
+-[629]-    CS["CS"] -->|128.208.128.0/17| R
+-[630]-    Art["Art"] -->|128.208.96.0/19| R
+-[631]-    R -->|128.208.0.0/16 (to Internet)| Internet
+-[632]-```
+-[633]-</details>
+-[645]-# CIDR—Classless InterDomain Routing
+-[664]-/
+-[668]-/
+-[679]-Figure 5-51. A set of IP address assignments.
+-[683]-<details>
+-[684]-<summary>flowchart</summary>
+-[686]-```mermaid
+-[687]-graph LR
+-[688]-    A["New York\n192.24.0.0/19 (1 aggregate prefix)"] --> B["London\n(3 prefixes)"]
+-[689]-    B --> C["192.24.0.0/21"] --> D["Cambridge"]
+-[690]-    B --> E["192.24.16.0/20"] --> F["Oxford"]
+-[691]-    B --> G["192.24.8.0/22"] --> H["Edinburgh"]
+-[692]-```
+-[693]-</details>
+-[695]-Figure 5-52. Aggregation of IP prefixes.
+-[707]-<details>
+-[708]-<summary>flowchart</summary>
+-[710]-```mermaid
+-[711]-graph LR
+-[712]-    A["San Francisco"] -->|192.24.12.0/22| B["New York"]
+-[713]-    B -->|192.24.0.0/19| C["London"]
+-[714]-    C -->|192.24.8.0/22| D["End"]
+-[715]-    A -->|192.24.12.0/22| A
+-[716]-    B -->|192.24.0.0/19| B
+-[717]-    C -->|192.24.0.0/21| C
+-[718]-    D -->|192.24.16.0/20| D
+-[719]-```
+-[720]-</details>
+-[726]-# Classful and Special Addressing
+-[736]-<details>
+-[737]-<summary>other</summary>
+-[739]-| Class | 0 | Network | Host |
+-[740]-|-------|---|---------|------|
+-[741]-| A     | 0 | Network | Host |
+-[742]-| B     | 10 | Network | Host |
+-[743]-| C     | 110 | Network | Host |
+-[746]-</details>
+-[748]-Figure 5-54. IP address formats.
+-[766]-# NAT—Network Address Translation
+-[771]-/
+-[772]-of them and they are all gone.
+-[776]-<details>
+-[777]-<summary>text_image</summary>
+-[780]-This host
+-[783]-Broadcast on the
+-[784]-local network
+-[786]-distant network
+-[787]-127 (Anything) Loopback
+-[788]-</details>
+-[790]-Figure 5-55. Special IP addresses.
+-[812]-<details>
+-[813]-<summary>flowchart</summary>
+-[815]-```mermaid
+-[816]-graph LR
+-[817]-    A["User"] --> B["IP = 10.0.0.1 port = 5544"]
+-[818]-    B --> C["IP = 198.60.42.12 port = 3344"]
+-[819]-    C --> D["NAT box/firewall"]
+-[820]-    D --> E["ISP router"]
+-[821]-    E --> F["(to Internet)"]
+-[822]-    B --> G["Customer router and LAN"]
+-[823]-    G --> H["Boundary of customer premises"]
+-[824]-    style A fill:#f9f,stroke:#333
+-[825]-    style B fill:#ccf,stroke:#333
+-[826]-    style C fill:#cfc,stroke:#333
+-[827]-    style D fill:#fcc,stroke:#333
+-[828]-    style E fill:#cff,stroke:#333
+-[829]-    style F fill:#ffc,stroke:#333
+-[830]-    style G fill:#cfc,stroke:#333
+-[831]-    style H fill:#fcc,stroke:#333
+-[832]-```
+-[833]-</details>
+-[835]-Figure 5-56. Placement and operation of a NAT box.
+-[862]-/
+-[873]-# 5.7.3 IP Version 6
+-[880]-/
+-[881]-14 million) and selling them on the black market.
+-[888]-2. Reduce the size of the routing tables.   
+-[890]-4. Provide better security (authentication and privacy).   
+-[892]-6. Aid multicasting by allowing scopes to be specified.   
+-[894]-8. Allow the protocol to evolve in the future.   
+-[902]-/
+-[919]-# The Main IPv6 Header
+-[929]-<details>
+-[930]-<summary>text_image</summary>
+-[932]-32 Bits
+-[933]-Version	Diff. services	Flow label
+-[934]-Payload length	Next header	Hop limit
+-[935]-Source address
+-[936]-(16 bytes)
+-[937]-Destination address
+-[938]-(16 bytes)
+-[939]-</details>
+-[941]-Figure 5-57. The IPv6 fixed header (required).
+-[948]-/
+-[963]-8000:0000:0000:0000:0123:4567:89AB:CDEF
+-[967]-8000::123:4567:89AB:CDEF
+-[971]-::192.31.20.46
+-[976]-/
+-[977]-of them, which is approximately
+-[980]-/
+-[984]-/
+-[997]-# Extension Headers
+-[1007]-Figure 5-58. IPv6 extension headers.
+-[1025]-<details>
+-[1026]-<summary>flowchart</summary>
+-[1028]-```mermaid
+-[1029]-graph TD
+-[1030]-    A["Next header"] --> B["Header extension length"]
+-[1031]-    B --> C["Routing type"]
+-[1032]-    C --> D["Segments left"]
+-[1033]-```
+-[1034]-</details>
+-[1036]-Figure 5-60. The extension header for routing.
+-[1044]-# Controversies
+-[1074]-# 5.7.4 Internet Control Protocols
+-[1078]-# ICMP—The Internet Control Message Protocol
+-[1084]-Figure 5-61. The principal ICMP message types.
+-[1108]-# ARP—The Address Resolution Protocol
+-[1118]-<details>
+-[1119]-<summary>flowchart</summary>
+-[1121]-```mermaid
+-[1122]-graph LR
+-[1123]-    A["IP1 = 192.32.65.7"] --> B["E1"]
+-[1124]-    B --> C["Host 1"]
+-[1125]-    C --> D["CS Network 192.32.65.0/24"]
+-[1126]-    D --> E["E2"]
+-[1127]-    E --> F["Host 2"]
+-[1128]-    F --> G["IP2 = 192.32.65.5"]
+-[1129]-    G --> H["E3"]
+-[1130]-    H --> I["E4"]
+-[1131]-    I --> J["Router"]
+-[1132]-    J --> K["CS Network 192.32.63.1"]
+-[1133]-    K --> L["E5"]
+-[1134]-    L --> M["Host 3"]
+-[1135]-    M --> N["EE Network 192.32.63.0/24"]
+-[1136]-    N --> O["E6"]
+-[1137]-    O --> P["Host 4"]
+-[1138]-    P --> Q["IP3 = 192.32.63.3"]
+-[1139]-    Q --> R["IP4 = 192.32.63.8"]
+-[1140]-```
+-[1141]-</details>
+-[1166]-/
+-[1173]-# DHCP—The Dynamic Host Configuration Protocol
+-[1187]-# 5.7.5 Label Switching and MPLS
+-[1201]-<details>
+-[1202]-<summary>flowchart</summary>
+-[1204]-```mermaid
+-[1205]-graph TD
+-[1206]-    A["Headers"] --> B["PPP"]
+-[1207]-    A --> C["MPLS"]
+-[1208]-    A --> D["IP"]
+-[1209]-    A --> E["TCP"]
+-[1210]-    A --> F["User data"]
+-[1211]-    A --> G["CRC"]
+-[1212]-    H["Bits"] --> I["Label"]
+-[1213]-    I --> J["20"]
+-[1214]-    I --> K["3"]
+-[1215]-    I --> L["1"]
+-[1216]-    I --> M["8"]
+-[1217]-    N["QoS"] --> O["S"]
+-[1218]-    P["TtL"] --> Q["S"]
+-[1219]-    style H stroke-dasharray: 5 5
+-[1220]-    style I stroke-dasharray: 5 5
+-[1221]-    style J stroke-dasharray: 5 5
+-[1222]-    style K stroke-dasharray: 5 5
+-[1223]-    style L stroke-dasharray: 5 5
+-[1224]-    style M stroke-dasharray: 5 5
+-[1225]-```
+-[1226]-</details>
+-[1242]-<details>
+-[1243]-<summary>flowchart</summary>
+-[1245]-```mermaid
+-[1246]-graph TD
+-[1247]-    A["IP"] --> B["Label"]
+-[1248]-    B --> C["Label edge router"]
+-[1249]-    C --> D["Label switch router"]
+-[1250]-    D --> E["Label switch router"]
+-[1251]-    E --> F["Label"]
+-[1252]-    F --> G["Remove label"]
+-[1253]-    G --> H["Label"]
+-[1254]-    H --> I["(to next network)"]
+-[1255]-    B --> J["Add label"]
+-[1256]-    D --> K["Switching on label only"]
+-[1257]-```
+-[1258]-</details>
+-[1274]-# 5.7.6 OSPF—An Interior Gateway Routing Protocol
+-[1300]-<details>
+-[1301]-<summary>flowchart</summary>
+-[1303]-```mermaid
+-[1304]-graph LR
+-[1305]-    LAN1["LAN 1"] --> R1["R1"]
+-[1306]-    LAN2["LAN 2"] --> R2["R2"]
+-[1307]-    R1 --> R3["R3"]
+-[1308]-    R2 --> R3
+-[1309]-    R3 --> R4["R4"]
+-[1310]-    R4 --> LAN3["LAN 3"]
+-[1311]-    R5["R5"] --> LAN4["LAN 4"]
+-[1312]-```
+-[1313]-</details>
+-[1317]-<details>
+-[1318]-<summary>flowchart</summary>
+-[1320]-```mermaid
+-[1321]-graph TD
+-[1322]-    LAN1["LAN 1"] -->|1| R1["R1"]
+-[1323]-    LAN2["LAN 2"] -->|1| R2["R2"]
+-[1324]-    R1 -->|5| R3["R3"]
+-[1325]-    R2 -->|4| R1
+-[1326]-    R2 -->|8| R3
+-[1327]-    R3 -->|3| LAN3["LAN 3"]
+-[1328]-    R3 -->|0| R5["R5"]
+-[1329]-    R4["R4"] -->|3| LAN3
+-[1330]-    R4 -->|0| LAN3
+-[1331]-    R5 -->|4| LAN4["LAN 4"]
+-[1332]-    R5 -->|0| LAN3
+-[1333]-```
+-[1334]-</details>
+-[1354]-<details>
+-[1355]-<summary>flowchart</summary>
+-[1357]-```mermaid
+-[1358]-graph TD
+-[1359]-    A["One autonomous system"] --> B["Area 0 (backbone)"]
+-[1360]-    A --> C["Area 1"]
+-[1361]-    A --> D["Area 2 (stub)"]
+-[1362]-    B --> E["Backbone router"]
+-[1363]-    B --> F["AS boundary router"]
+-[1364]-    C --> G["Internal router"]
+-[1365]-    D --> H["Area border router"]
+-[1366]-    style A fill:#f9f,stroke:#333
+-[1367]-    style B fill:#ccf,stroke:#333
+-[1368]-    style C fill:#cfc,stroke:#333
+-[1369]-    style D fill:#fcc,stroke:#333
+-[1370]-    style E fill:#ffc,stroke:#333
+-[1371]-    style F fill:#cfc,stroke:#333
+-[1372]-    style G fill:#cfc,stroke:#333
+-[1373]-    style H fill:#cfc,stroke:#333
+-[1374]-```
+-[1375]-</details>
+-[1399]-Figure 5-67. The five types of OSPF messages.
+-[1403]-# 5.7.7 BGP—The Exterior Gateway Routing Protocol
+-[1425]-<details>
+-[1426]-<summary>flowchart</summary>
+-[1428]-```mermaid
+-[1429]-graph TD
+-[1430]-    A["AS1"] -->|CU| AS2["AS2"]
+-[1431]-    A -->|TR| AS3["AS3"]
+-[1432]-    A -->|CU| AS4["AS4"]
+-[1433]-    AS2 -->|PE| A
+-[1434]-    AS3 -->|PE| B["B"]
+-[1435]-    AS4 -->|C| C["C"]
+-[1436]-    AS2 -.->|Path of IP packets (solid)| A
+-[1437]-    AS3 -.->|Path of BGP routing advertisements (dash)| AS2
+-[1439]-```
+-[1440]-</details>
+-[1442]-Figure 5-68. Routing policies between four autonomous systems.
+-[1468]-<details>
+-[1469]-<summary>flowchart</summary>
+-[1471]-```mermaid
+-[1472]-graph TD
+-[1473]-    subgraph AS1
+-[1474]-        A1["AS1"] -->|C, AS2, AS3, R1a| R1a["R1a"]
+-[1475]-        B1["AS1"] -->|C, AS2, AS3, R1b| R1b["R1b"]
+-[1476]-        A1 -.->|R1a| R2a["R2a"]
+-[1477]-        B1 -.->|R1b| R2b["R2b"]
+-[1478]-        A1 -.->|R1a| R2c["R2c"]
+-[1479]-        B1 -.->|R1b| R2d["R2d"]
+-[1480]-        A1 -.->|R2a| R3a["R3a"]
+-[1481]-        B1 -.->|R2b| R3b["R3b"]
+-[1482]-        A1 -.->|R2c| R3a
+-[1483]-        B1 -.->|R2d| R3b
+-[1484]-    end
+-[1485]-    subgraph AS2
+-[1486]-        A2["AS2"] -->|C, AS2, AS3, R2a| R2a["R2a"]
+-[1487]-        B2["AS2"] -->|C, AS2, AS3, R2b| R2b["R2b"]
+-[1488]-        A2 -.->|R2a| R3a["R3a"]
+-[1489]-        B2 -.->|R2b| R3b["R3b"]
+-[1490]-        A2 -.->|R2c| R3a
+-[1491]-        B2 -.->|R2d| R3b
+-[1492]-    end
+-[1493]-    subgraph AS3
+-[1494]-        A3["AS3"] -->|C, AS3, R3a| R3a["R3a"]
+-[1495]-        B3["AS3"] -->|C, AS3, R3b| R3b["R3b"]
+-[1496]-        A3 -.->|Path of packets| End
+-[1497]-    end
+-[1499]-```
+-[1500]-</details>
+-[1502]-Figure 5-69. Propagation of BGP route advertisements.
+-[1535]-# Interdomain Traffic Engineering
+-[1543]-# 5.7.8 Internet Multicasting
+-[1551]-224.0.0.1 All systems on a LAN
+-[1553]-224.0.0.2 All routers on a LAN
+-[1555]-224.0.0.5 All OSPF routers on a LAN
+-[1557]-224.0.0.251 All DNS servers on a LAN
+-[1565]-# 5.8 POLICY AT THE NETWORK LAYER
+-[1569]-# 5.8.1 Peering Disputes
+-[1579]-# 5.8.2 Traffic Prioritization
+-[1589]-1. No blocking.   
+-[1590]-2. No throttling.   
+-[1591]-3. No paid prioritization.   
+-[1592]-4. Disclosure of any prioritization practices.
+-[1596]-# 5.9 SUMMARY
+-[1614]-# PROBLEMS
+-[1633]-/
+-[1634]-: from
+-[1637]-/
+-[1638]-: (5, 0, 8, 12, 6, 2); from
+-[1641]-/
+-[1642]-: (16, 12, 6, 0, 9, 10); and from
+-[1645]-/
+-[1649]-/
+-[1650]-to
+-[1653]-/
+-[1654]-,
+-[1657]-/
+-[1658]-, and
+-[1661]-/
+-[1662]-, are 6, 3, and 5, respectively. What is
+-[1665]-/
+-[1670]-11. Explain the difference between routing, forwarding, and switching.
+-[1675]-/
+-[1681]-/
+-[1687]-/
+-[1688]-clusters of
+-[1691]-/
+-[1692]-regions of
+-[1695]-/
+-[1696]-routers is close to optimal, which means that
+-[1699]-/
+-[1707]-/
+-[1708]-, using
+-[1710]-(a) reverse path forwarding?   
+-[1711]-(b) the sink tree?
+-[1716]-/
+-[1717]-and
+-[1720]-/
+-[1723]-18. Compute a multicast spanning tree for router
+-[1726]-/
+-[1730]-/
+-[1731]-, and
+-[1734]-/
+-[1735]-.
+-[1739]-<details>
+-[1740]-<summary>text_image</summary>
+-[1742]-A
+-[1743]-B
+-[1744]-C
+-[1745]-D
+-[1746]-E
+-[1747]-F
+-[1748]-K
+-[1749]-G
+-[1750]-H
+-[1751]-I
+-[1752]-J
+-[1753]-L
+-[1754]-</details>
+-[1760]-/
+-[1764]-/
+-[1770]-/
+-[1798]-(a) 135.46.63.10   
+-[1799]-(b) 135.46.57.14   
+-[1800]-(c) 135.46.52.2   
+-[1801]-(d) 192.53.40.7   
+-[1802]-(e) 192.53.56.7
+-[1804]-41. Aggregate these three address ranges:
+-[1806]-37.60.64.0/18   
+-[1807]-37.60.96.0/19   
+-[1808]-37.60.128.0/17
+-[1831]-/
+-[1832]-lines are flooded. Compare flooding with deterministic routing (
+-[1835]-/
+-[1841]-www.berkeley.edu (California)
+-[1843]-www.mit.edu (Massachusetts)
+-[1845]-www.vu.nl (Amsterdam)
+-[1847]-www.ucl.ac.uk (London)
+-[1849]-www.usyd.edu.au (Sydney)
+-[1851]-www.u-tokyo.ac.jp (Tokyo)
+-[1853]-www.uct.ac.za (Cape Town)
+-[1855]-# 6
+-[1857]-# THE TRANSPORT LAYER
+-[1861]-# 6.1 THE TRANSPORT SERVICE
+-[1865]-# 6.1.1 Services Provided to the Upper Layers
+-[1871]-<details>
+-[1872]-<summary>flowchart</summary>
+-[1874]-```mermaid
+-[1875]-graph LR
+-[1876]-    subgraph_Host1["Host 1"]
+-[1877]-        A["Application (or session) layer"] --> B["Transport entity"]
+-[1878]-        B --> C["Network layer"]
+-[1879]-        D["Network address"] --> B
+-[1880]-        E["Transport address"] --> B
+-[1881]-    end
+-[1883]-    subgraph_Host2["Host 2"]
+-[1884]-        F["Application (or session) layer"] --> G["Transport entity"]
+-[1885]-        G --> H["Network layer"]
+-[1886]-        I["Transport protocol"] --> G
+-[1887]-    end
+-[1889]-    B --> J["Segment"]
+-[1890]-    J --> G
+-[1891]-    style Host1 fill:#f9f,stroke:#333
+-[1892]-    style Host2 fill:#bbf,stroke:#333
+-[1893]-```
+-[1894]-</details>
+-[1896]-Figure 6-1. The network, transport, and application layers.
+-[1914]-# 6.1.2 Transport Service Primitives
+-[1934]-Figure 6-2. The primitives for a simple transport service.
+-[1944]-<details>
+-[1945]-<summary>text_image</summary>
+-[1947]-Frame header
+-[1948]-Packet header
+-[1949]-Segment header
+-[1950]-Segment payload
+-[1951]-Packet payload
+-[1952]-Frame payload
+-[1953]-</details>
+-[1955]-Figure 6-3. Nesting of segments, packets, and frames.
+-[1971]-# 6.1.3 Berkeley Sockets
+-[1977]-<details>
+-[1978]-<summary>flowchart</summary>
+-[1980]-```mermaid
+-[1981]-graph TD
+-[1982]-    A["IDLE"] -->|Connect primitive executed| B["ACTIVE ESTABLISHED PENDING"]
+-[1983]-    B -->|Connect primitive executed| C["PASSIVE ESTABLISHED PENDING"]
+-[1984]-    C -->|Connect primitive executed| D["ESTABLISHED"]
+-[1985]-    D -->|Connection accepted segment received| E["ACTIVE DISCONNECT PENDING"]
+-[1986]-    E -->|Disconnection request segment received| F["IDLE"]
+-[1987]-    F -->|Disconnect primitive executed| G["PASSIVE DISCONNECT PENDING"]
+-[1988]-    G -->|Disconnection request segment received| H["ESTABLISHED"]
+-[1989]-    H -->|Disconnect primitive executed| I["Active DISCONNECT PENDING"]
+-[1990]-    I -->|Disconnection request segment received| J["IDLE"]
+-[1991]-    J -->|Disconnection request segment received| K["PASSIVE DISCONNECT PENDING"]
+-[1992]-    K -->|Connect primitive executed| L["IDLE"]
+-[1993]-    L -->|Connect request segment received| M["PASSIVE ESTABLISHED PENDING"]
+-[1994]-    M -->|Connect primitive executed| N["ACTIVE ESTABLISHED PENDING"]
+-[1995]-    N -->|Connection accepted segment received| O["ESTABLISHED"]
+-[1996]-    O -->|Disconnection request segment received| P["IDLE"]
+-[1997]-```
+-[1998]-</details>
+-[2006]-Figure 6-5. The socket primitives for TCP.
+-[2040]-```c
+-[2043]-*/
+-[2045]-#include <sys/types.h>
+-[2046]-#include <unistd.h>
+-[2047]-#include <string.h>
+-[2048]-#include <stdio.h>
+-[2049]-#include <stdlib.h>
+-[2050]-#include <sys/socket.h>
+-[2051]-#include <netinet/in.h>
+-[2052]-#include <netdb.h>
+-[2055]-#define BUF_SIZE 4096    /* block transfer size */
+-[2057]-int main(int argc, char * *argv)
+-[2058]-{
+-[2059]-    int c, s, bytes;
+-[2060]-    char buf[BUF_SIZE];    /* buffer for incoming file */
+-[2061]-    struct hostent *h;    /* info about server */
+-[2062]-    struct sockaddr_in channel;    /* holds IP address */
+-[2064]-    if (argc != 3) {printf("Usage: client server-name file-name0); exit(-1);}
+-[2066]-    if (!h) {printf("gethostbyname failed to locate %s0, argv[1]); exit(-1);}
+-[2067]-    s = socket(PF_INET, SOCK_STREAM, IPPROTO_TCP);
+-[2068]-    if (s < 0) {printf("socket call failed0); exit(-1);}
+-[2069]-    memset(&channel, 0, sizeof(channel));
+-[2070]-    channel.sin_family= AF_INET;
+-[2071]-    memcpy(&channel.sin_addr.s_addr, h->h_addr, h->h_length);
+-[2072]-    channel.sin_port= htons(SERVER_PORT);
+-[2073]-    c = connect(s, (struct sockaddr *) &channel, sizeof(channel));
+-[2074]-    if (c < 0) {printf("connect failed0); exit(-1);}
+-[2076]-    write(s, argv[2], strlen(argv[2])+1);
+-[2079]-    while (1) {
+-[2082]-    write(1, buf, bytes);    /* write to standard output */
+-[2083]-    }
+-[2084]-} 
+-[2085]-```  
+-[2088]-```c
+-[2089]-#include <sys/types.h>    /* This is the server code */
+-[2090]-#include <string.h>
+-[2091]-#include <stdio.h>
+-[2092]-#include <stdlib.h>
+-[2093]-#include <sys/fcntl.h>
+-[2094]-#include <sys/socket.h>
+-[2095]-#include <netinet/in.h>
+-[2096]-#include <netdb.h>
+-[2099]-#define BUF_SIZE 4096    /* block transfer size */
+-[2101]-#define QUEUE_SIZE 10
+-[2103]-int main(int argc, char *argv[])
+-[2105]-char buf[BUF_SIZE];    /* buffer for outgoing file */
+-[2106]-struct sockaddr_in channel;    /* holds IP address */
+-[2108]-/* Build address structure to bind to socket. */
+-[2109]-memset(&channel, 0, sizeof(channel));    /* zero channel */
+-[2110]-channel.sin_family = AF_INET;
+-[2111]-channel.sin_addr.s_addr = htonl(INADDR_ANY);
+-[2112]-channel.sin_port = htons(SERVER_PORT);
+-[2114]-/* Passive open. Wait for connection. */
+-[2115]-s = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);    /* create socket */
+-[2116]-if (s < 0) {printf("socket call failed0); exit(-1);}
+-[2117]-setsockopt(s, SOL_SOCKET, SO_REUSEADDR, (char *) &on, sizeof(on));
+-[2118]-b = bind(s, (struct sockaddr *) &channel, sizeof(channel));
+-[2119]-if (b < 0) {printf("bind failed0); exit(-1).}
+-[2121]-l = listen(s, QUEUE_SIZE);    /* specify queue size */
+-[2122]-if (l < 0) {printf("listen failed0); exit(-1).}
+-[2125]-while (1) {
+-[2127]-    if (sa < 0) {printf("accept failed0); exit(-1).}
+-[2131]-    /* Get and return the file. */
+-[2133]-    if (fd < 0) {printf("open failed");
+-[2135]-    while (1) {
+-[2138]-    write(sa, buf, bytes);    /* write bytes to socket */
+-[2139]-    }
+-[2140]-    close(fd);    /* close file */
+-[2141]-    close(sa);    /* close connection */
+-[2142]-} 
+-[2143]-```
+-[2148]-/
+-[2157]-client flits.cs.vu.nl /usr/tom/filename >f
+-[2173]-# 6.2 ELEMENTS OF TRANSPORT PROTOCOLS
+-[2181]-<details>
+-[2182]-<summary>flowchart</summary>
+-[2184]-```mermaid
+-[2185]-graph TD
+-[2186]-    A["Router"] --> B["Physical communication channel"]
+-[2187]-    B --> C["End"]
+-[2188]-```
+-[2189]-</details>
+-[2191]-(a)
+-[2195]-<details>
+-[2196]-<summary>flowchart</summary>
+-[2198]-```mermaid
+-[2199]-graph LR
+-[2200]-    Router --> Network
+-[2201]-    Network --> Host
+-[2202]-    style Router fill:#f9f,stroke:#333
+-[2203]-    style Network fill:#ccf,stroke:#333
+-[2204]-    style Host fill:#cfc,stroke:#333
+-[2205]-```
+-[2206]-</details>
+-[2208]-(b)   
+-[2221]-# 6.2.1 Addressing
+-[2231]-<details>
+-[2232]-<summary>flowchart</summary>
+-[2234]-```mermaid
+-[2235]-graph TD
+-[2236]-    subgraph Host 1
+-[2237]-        A["Application process"] --> B["TSAP 1208"]
+-[2238]-        B --> C["Transport connection"]
+-[2239]-        C --> D["NSAP"]
+-[2240]-    end
+-[2241]-    subgraph Host 2
+-[2242]-        E["Server 1"] --> F["TSAP 1522"]
+-[2243]-        G["Server 2"] --> H["TSAP1836"]
+-[2244]-        I["Network layer"] --> J["NSAP"]
+-[2245]-        K["Data link layer"] --> L["Physical layer"]
+-[2246]-    end
+-[2247]-    A -.-> C
+-[2248]-    E -.-> G
+-[2249]-    F -.-> I
+-[2250]-    H -.-> K
+-[2251]-```
+-[2252]-</details>
+-[2254]-Figure 6-8. TSAPs, NSAPs, and transport connections.
+-[2260]-3. The application process sends over the mail message.   
+-[2262]-5. The transport connection is released.
+-[2283]-# 6.2.2 Connection Establishment
+-[2287]-# Problem: Delayed and Duplicate Packets
+-[2313]-1. Restricted network design.   
+-[2314]-2. Putting a hop counter in each packet.   
+-[2315]-3. Timestamping each packet.
+-[2338]-/
+-[2343]-<details>
+-[2344]-<summary>line</summary>
+-[2346]-| Time | Sequence numbers |
+-[2347]-| ---- | ---------------- |
+-[2348]-| 60   | 70               |
+-[2349]-</details>
+-[2351]-(a)
+-[2355]-<details>
+-[2356]-<summary>line</summary>
+-[2358]-| Time | Sequence numbers |
+-[2359]-| ---- | ---------------- |
+-[2360]-| 0    | 0                |
+-[2361]-| T    | 1                |
+-[2362]-</details>
+-[2364]-(b)   
+-[2367]-a clock rate of
+-[2370]-/
+-[2371]-and a sequence number space of size
+-[2374]-/
+-[2375]-, we must have
+-[2378]-/
+-[2385]-# Solution: Three-Way Handshake
+-[2393]-<details>
+-[2394]-<summary>flowchart</summary>
+-[2396]-```mermaid
+-[2397]-graph TD
+-[2398]-    A["Host 1"] -->|CR (seq = x)| B["Host 2"]
+-[2399]-    B -->|ACK (seq = y, ACK = x)| A
+-[2400]-    A -->|DATA (seq = x, ACK = y)| B
+-[2401]-    style A fill:#f9f,stroke:#333
+-[2402]-    style B fill:#bbf,stroke:#333
+-[2403]-```
+-[2404]-</details>
+-[2406]-(a)
+-[2410]-<details>
+-[2411]-<summary>flowchart</summary>
+-[2413]-```mermaid
+-[2414]-graph TD
+-[2415]-    A["Host 1"] -->|CR (seq = x)| B["Host 2"]
+-[2416]-    B -->|ACK (seq = y, ACK = x)| A
+-[2417]-    A -->|REJECT (ACK = y)| B
+-[2418]-    style A fill:#f9f,stroke:#333
+-[2419]-    style B fill:#bbf,stroke:#333
+-[2420]-```
+-[2421]-</details>
+-[2423]-(b)
+-[2427]-<details>
+-[2428]-<summary>flowchart</summary>
+-[2430]-```mermaid
+-[2431]-graph TD
+-[2432]-    A["Host 1"] -->|CR (seq = x)| B["Host 2"]
+-[2433]-    B -->|ACK (seq = y, ACK = x)| A
+-[2434]-    A -->|ACK (seq = y, ACK = z)| B
+-[2435]-    B -->|DATA (seq = x, ACK = z)| A
+-[2436]-    A -->|Old duplicate| B
+-[2437]-    B -->|Old duplicate| A
+-[2438]-    A -->|REJECT (ACK = y)| B
+-[2439]-    B -->|REJECT (ACK = y)| A
+-[2440]-    A -->|Time| A
+-[2441]-```
+-[2442]-</details>
+-[2444]-(c)   
+-[2453]-# 6.2.3 Connection Release
+-[2463]-<details>
+-[2464]-<summary>flowchart</summary>
+-[2466]-```mermaid
+-[2467]-graph TD
+-[2468]-    A["Host 1"] -->|CR| B["Host 2"]
+-[2469]-    B -->|ACK| A
+-[2470]-    A -->|DATA| B
+-[2471]-    B -->|DATA| A
+-[2472]-    A -->|DR| B
+-[2474]-```
+-[2475]-</details>
+-[2477]-Figure 6-12. Abrupt disconnection with loss of data.
+-[2489]-6.2
+-[2491]-ELEMEN TRANSPORT PROTOCOL
+-[2495]-<details>
+-[2496]-<summary>text_image</summary>
+-[2498]-Blue
+-[2499]-Army
+-[2500]-B
+-[2501]-</details>
+-[2505]-<details>
+-[2506]-<summary>text_image</summary>
+-[2508]-W
+-[2509]-Army
+-[2510]-</details>
+-[2512]-6-13. The two-army problem
+-[2528]-<details>
+-[2529]-<summary>flowchart</summary>
+-[2531]-```mermaid
+-[2532]-graph LR
+-[2534]-    C["Release connection"] -->|DR| B
+-[2535]-    D["Send ACK"] -->|ACK| B
+-[2536]-```
+-[2537]-</details>
+-[2539]-(a)
+-[2543]-<details>
+-[2544]-<summary>flowchart</summary>
+-[2546]-```mermaid
+-[2547]-graph LR
+-[2548]-    A["Host 1"] -->|DR| B["Host 2"]
+-[2549]-    C["Send DR + start timer"] -->|DR| B
+-[2550]-    D["Release connection"] -->|DR| B
+-[2551]-    E["Send ACK"] -->|ACK| F["Lost"]
+-[2552]-    B --> G["Send DR + start timer"]
+-[2553]-    G --> H["(Timeout) release connection"]
+-[2554]-```
+-[2555]-</details>
+-[2557]-(b)
+-[2561]-<details>
+-[2562]-<summary>flowchart</summary>
+-[2564]-```mermaid
+-[2565]-graph LR
+-[2566]-    subgraph Host 1
+-[2569]-        E["Release connection"] -->|DR| F["Release connection"]
+-[2570]-        G["Send ACK"] -->|ACK| H["Send ACK"]
+-[2571]-    end
+-[2572]-    subgraph Host 2
+-[2575]-        M["Release connection"] -->|DR| N["Release connection"]
+-[2576]-        O["Send ACK"] -->|ACK| P["Send ACK"]
+-[2577]-    end
+-[2578]-```
+-[2579]-</details>
+-[2581]-(c)
+-[2585]-<details>
+-[2586]-<summary>flowchart</summary>
+-[2588]-```mermaid
+-[2589]-graph LR
+-[2590]-    subgraph Host 1
+-[2592]-        B --> C["(N Timeouts) release connection"]
+-[2593]-        D["DR"] --> E["Send DR & start timer"]
+-[2594]-        E --> F["(Timeout) release connection"]
+-[2595]-    end
+-[2596]-    subgraph Host 2
+-[2597]-        G["Lost"] --> H["Send DR & start timer"]
+-[2598]-        H --> I["(Timeout) release connection"]
+-[2599]-        J["Lost"] --> K["Send DR & start timer"]
+-[2600]-        K --> L["(Timeout) release connection"]
+-[2601]-    end
+-[2602]-```
+-[2603]-</details>
+-[2605]-(d)   
+-[2626]-# 6.2.4 Error Control and Flow Control
+-[2661]-<details>
+-[2662]-<summary>flowchart</summary>
+-[2664]-```mermaid
+-[2665]-graph LR
+-[2666]-    A[" "] --> B[" "]
+-[2667]-    B --> C[" "]
+-[2668]-```
+-[2669]-</details>
+-[2671]-(a)
+-[2675]-<details>
+-[2676]-<summary>flowchart</summary>
+-[2678]-```mermaid
+-[2679]-graph TD
+-[2680]-    A[" "] --> B[" "]
+-[2681]-    B --> C[" "]
+-[2682]-    C --> D[" "]
+-[2683]-    D --> E[" "]
+-[2684]-    style A fill:#fff,stroke:#000
+-[2685]-    style B fill:#fff,stroke:#000
+-[2686]-    style C fill:#fff,stroke:#000
+-[2687]-    style D fill:#fff,stroke:#000
+-[2688]-    style E fill:#fff,stroke:#000
+-[2689]-    note right of B: Unused space
+-[2690]-```
+-[2691]-</details>
+-[2693]-(c)   
+-[2713]-/
+-[2714]-</td><td>
+-[2717]-/
+-[2718]-</td><td>
+-[2721]-/
+-[2722]-</td><td>A wants 8 buffers</td></tr><tr><td>2</td><td>
+-[2725]-/
+-[2726]-</td><td></td><td>
+-[2729]-/
+-[2730]-</td><td>B grants messages 0-3 only</td></tr><tr><td>3</td><td>
+-[2733]-/
+-[2734]-</td><td></td><td>
+-[2737]-/
+-[2738]-</td><td>A has 3 buffers left now</td></tr><tr><td>4</td><td>
+-[2741]-/
+-[2742]-</td><td></td><td>
+-[2745]-/
+-[2746]-</td><td>A has 2 buffers left now</td></tr><tr><td>5</td><td>
+-[2749]-/
+-[2750]-</td><td></td><td>
+-[2753]-/
+-[2754]-</td><td>Message lost but A thinks it has 1 left</td></tr><tr><td>6</td><td>
+-[2757]-/
+-[2758]-</td><td></td><td>
+-[2761]-/
+-[2762]-</td><td>B acknowledges 0 and 1, permits 2-4</td></tr><tr><td>7</td><td>
+-[2765]-/
+-[2766]-</td><td></td><td>
+-[2769]-/
+-[2770]-</td><td>A has 1 buffer left</td></tr><tr><td>8</td><td>
+-[2773]-/
+-[2774]-</td><td></td><td>
+-[2777]-/
+-[2778]-</td><td>A has 0 buffers left, and must stop</td></tr><tr><td>9</td><td>
+-[2781]-/
+-[2782]-</td><td></td><td>
+-[2785]-/
+-[2786]-</td><td>A times out and retransmits</td></tr><tr><td>10</td><td>
+-[2789]-/
+-[2790]-</td><td></td><td>
+-[2793]-/
+-[2794]-</td><td>Everything acknowledged, but A still blocked</td></tr><tr><td>11</td><td>
+-[2797]-/
+-[2798]-</td><td></td><td>
+-[2801]-/
+-[2802]-</td><td>A may now send 5</td></tr><tr><td>12</td><td>
+-[2805]-/
+-[2806]-</td><td></td><td>
+-[2809]-/
+-[2810]-</td><td>B found a new buffer somewhere</td></tr><tr><td>13</td><td>
+-[2813]-/
+-[2814]-</td><td></td><td>
+-[2817]-/
+-[2818]-</td><td>A has 1 buffer left</td></tr><tr><td>14</td><td>
+-[2821]-/
+-[2822]-</td><td></td><td>
+-[2825]-/
+-[2826]-</td><td>A is now blocked again</td></tr><tr><td>15</td><td>
+-[2829]-/
+-[2830]-</td><td></td><td>
+-[2833]-/
+-[2834]-</td><td>A is still blocked</td></tr><tr><td>16</td><td>
+-[2837]-/
+-[2838]-</td><td></td><td>
+-[2841]-/
+-[2842]-</td><td>Potential deadlock</td></tr></table>
+-[2852]-# 6.2.5 Multiplexing
+-[2858]-<details>
+-[2859]-<summary>flowchart</summary>
+-[2861]-```mermaid
+-[2862]-graph TD
+-[2863]-    A["Layer 1"] --> B["Router lines"]
+-[2864]-    B --> C["Layer 2"]
+-[2865]-    C --> D["Layer 3"]
+-[2866]-    D --> E["Layer 4"]
+-[2867]-    E --> F["Router lines"]
+-[2868]-    style A fill:#f9f,stroke:#333
+-[2869]-    style B fill:#ccf,stroke:#333
+-[2870]-    style C fill:#cfc,stroke:#333
+-[2871]-    style D fill:#fcc,stroke:#333
+-[2872]-    style E fill:#cff,stroke:#333
+-[2873]-    style F fill:#ffc,stroke:#333
+-[2874]-```
+-[2875]-</details>
+-[2877]-(a)
+-[2881]-<details>
+-[2882]-<summary>flowchart</summary>
+-[2884]-```mermaid
+-[2885]-graph TD
+-[2886]-    A["Center Node"] --> B["Node 1"]
+-[2887]-    A --> C["Node 2"]
+-[2888]-    A --> D["Node 3"]
+-[2889]-    A --> E["Node 4"]
+-[2890]-    A --> F["Node 5"]
+-[2891]-    G["Transport address"] --> A
+-[2892]-    H["Network address"] --> A
+-[2893]-    I["Downward arrows"] --> A
+-[2894]-    J["Downward arrows"] --> A
+-[2895]-```
+-[2896]-</details>
+-[2898]-(b)   
+-[2899]-Figure 6-17. (a) Multiplexing. (b) Inverse multiplexing.
+-[2903]-# 6.2.6 Crash Recovery
+-[2916]-/
+-[2920]-/
+-[2930]-/
+-[2931]-, writing to the output process
+-[2934]-/
+-[2935]-, and crashing
+-[2938]-/
+-[2939]-. The three events can occur in six
+-[2941]-different orderings:
+-[2944]-/
+-[2945]-, AWC,
+-[2948]-/
+-[2949]-,
+-[2952]-/
+-[2953]-, WAC, and
+-[2956]-/
+-[2959]-Strategy used by receiving host 
+-[2963]-OK = Protocol functions correctly
+-[2964]-DUP = Protocol generates a duplicate message
+-[2965]-LOST = Protocol loses a message
+-[2967]-Figure 6-18. Different combinations of client and server strategies.
+-[2974]-/
+-[2981]-# 6.3 CONGESTION CONTROL
+-[2987]-# 6.3.1 Desirable Bandwidth Allocation
+-[2991]-# Efficiency and Power
+-[2999]-<details>
+-[3000]-<summary>line</summary>
+-[3002]-| Offered load (packets/sec) | Goodput (packets/sec) |
+-[3003]-| -------------------------- | --------------------- |
+-[3004]-| 0                          | 0                     |
+-[3005]-| Low                        | Low                   |
+-[3006]-| Medium                     | Medium                |
+-[3007]-| High                       | High                  |
+-[3008]-</details>
+-[3010]-(a)
+-[3014]-<details>
+-[3015]-<summary>line</summary>
+-[3017]-| Offered load (packets/sec) | Delay (seconds) |
+-[3018]-| -------------------------- | --------------- |
+-[3019]-| 0                          | 0               |
+-[3020]-| 1                          | ~5              |
+-[3021]-| 2                          | ~10             |
+-[3022]-| 3                          | ~15             |
+-[3023]-| 4                          | ~20             |
+-[3024]-| 5                          | ~25             |
+-[3025]-| 6                          | ~30             |
+-[3026]-| 7                          | ~35             |
+-[3027]-| 8                          | ~40             |
+-[3028]-| 9                          | ~45             |
+-[3029]-| 10                         | ~50             |
+-[3030]-| 11                         | ~55             |
+-[3031]-| 12                         | ~60             |
+-[3032]-| 13                         | ~65             |
+-[3033]-| 14                         | ~70             |
+-[3034]-| 15                         | ~75             |
+-[3035]-| 16                         | ~80             |
+-[3036]-| 17                         | ~85             |
+-[3037]-| 18                         | ~90             |
+-[3038]-| 19                         | ~95             |
+-[3039]-| 20                         | ~100            |
+-[3040]-</details>
+-[3042]-(b)   
+-[3055]-# Max-Min Fairness
+-[3064]-/
+-[3068]-/
+-[3078]-/
+-[3079]-,
+-[3082]-/
+-[3083]-,
+-[3086]-/
+-[3087]-, and
+-[3090]-/
+-[3094]-/
+-[3101]-<details>
+-[3102]-<summary>flowchart</summary>
+-[3104]-```mermaid
+-[3105]-graph LR
+-[3106]-    A["Router A"] -->|2/3| R1["Router R1"]
+-[3107]-    R1 -->|2/3| R2["Router R2"]
+-[3108]-    R2 -->|1/3| R3["Router R3"]
+-[3109]-    R3 -->|A| B["Router B"]
+-[3110]-    R4["Router C"] -->|1/3| R5["Router R5"]
+-[3111]-    R5 -->|1/3| R6["Router R6"]
+-[3112]-    R6 -->|C| D["Router D"]
+-[3113]-    R4 -->|1/3| R5
+-[3114]-    R5 -->|1/3| R6
+-[3115]-```
+-[3116]-</details>
+-[3118]-Figure 6-20. Max-min bandwidth allocation for four flows.
+-[3124]-# Convergence
+-[3135]-/
+-[3139]-/
+-[3143]-/
+-[3147]-/
+-[3152]-<details>
+-[3153]-<summary>line</summary>
+-[3155]-| Time (secs) | Bandwidth allocation |
+-[3156]-|-------------|----------------------|
+-[3157]-| 0           | 1                    |
+-[3158]-| 1           | 0.5                  |
+-[3159]-| 4           | 0.5                  |
+-[3160]-| 9           | 0.8                  |
+-[3161]-</details>
+-[3163]-Figure 6-21. Changing bandwidth allocation over time.
+-[3165]-# 6.3.2 Regulating the Sending Rate
+-[3184]-Figure 6-23. Signals of some congestion control protocols.
+-[3194]-<details>
+-[3195]-<summary>line</summary>
+-[3197]-| User 1's bandwidth | User 2's bandwidth |
+-[3198]-| ------------------ | ------------------ |
+-[3199]-| 0                  | 0                  |
+-[3200]-| 100                | 100                |
+-[3201]-</details>
+-[3203]-Figure 6-24. Additive and multiplicative bandwidth adjustments.
+-[3215]-<details>
+-[3216]-<summary>line</summary>
+-[3218]-| User 1's bandwidth | User 2's bandwidth |
+-[3219]-| ------------------ | ------------------ |
+-[3220]-| 0                  | 0                  |
+-[3221]-| 100%               | 100%               |
+-[3222]-</details>
+-[3224]-Figure 6-25. Additive Increase Multiplicative Decrease (AIMD) control law.
+-[3232]-# 6.3.3 Wireless Issues
+-[3246]-<details>
+-[3247]-<summary>flowchart</summary>
+-[3249]-```mermaid
+-[3250]-graph LR
+-[3251]-    Sender["Sender"] -->|Wired link| Router1["Router"]
+-[3252]-    Router1 -->|Wireless link| Router2["Router"]
+-[3253]-    Router2 -.-> Receiver["Receiver"]
+-[3254]-    Router1 -.-> Packet["Link layer retransmission (loss = transmission error)"]
+-[3256]-```
+-[3257]-</details>
+-[3275]-# 6.4 THE INTERNET TRANSPORT PROTOCOLS: UDP
+-[3283]-# 6.4.1 Introduction to UDP
+-[3291]-<details>
+-[3292]-<summary>text_image</summary>
+-[3294]-32 Bits
+-[3295]-Source port	Destination port
+-[3296]-UDP length	UDP checksum
+-[3297]-</details>
+-[3299]-Figure 6-27. The UDP header.
+-[3313]-<details>
+-[3314]-<summary>text_image</summary>
+-[3316]-32 Bits
+-[3317]-Source address
+-[3318]-Destination address
+-[3320]-</details>
+-[3332]-# 6.4.2 Remote Procedure Call
+-[3346]-<details>
+-[3347]-<summary>flowchart</summary>
+-[3349]-```mermaid
+-[3350]-graph TD
+-[3351]-    subgraph_Client_CPU["Client CPU"]
+-[3352]-        A["Client"] -->|1| B["Client stub"]
+-[3353]-        B -->|2| C["Operating system"]
+-[3354]-    end
+-[3355]-    subgraph_Server_CPU["Server CPU"]
+-[3356]-        D["Server"] -->|5| E["Server stub"]
+-[3357]-        E -->|4| F["Operating system"]
+-[3358]-    end
+-[3359]-    C -->|3| G["Network"]
+-[3360]-    E -->|4| G
+-[3361]-    style Client_CPU fill:#f9f,stroke:#333
+-[3362]-    style Server_CPU fill:#bbf,stroke:#333
+-[3363]-```
+-[3364]-</details>
+-[3386]-# 6.4.3 Real-Time Transport Protocols
+-[3394]-<details>
+-[3395]-<summary>flowchart</summary>
+-[3397]-```mermaid
+-[3398]-graph TD
+-[3399]-    A["User space"] --> B["Multimedia application"]
+-[3400]-    B --> C["RTP"]
+-[3401]-    C --> D["Socket interface"]
+-[3402]-    E["OS Kernel"] --> F["UDP"]
+-[3403]-    E --> G["IP"]
+-[3404]-    E --> H["Ethernet"]
+-[3405]-```
+-[3406]-</details>
+-[3410]-<details>
+-[3411]-<summary>flowchart</summary>
+-[3413]-```mermaid
+-[3414]-graph TD
+-[3415]-    A["Ethernet header"] --> B["IP header"]
+-[3416]-    B --> C["UDP header"]
+-[3417]-    C --> D["RTP header"]
+-[3418]-    D --> E["RTP payload"]
+-[3419]-    E --> F["UDP payload"]
+-[3420]-    F --> G["IP payload"]
+-[3421]-    G --> H["Ethernet payload"]
+-[3422]-    style A fill:#ccc,stroke:#333
+-[3423]-    style B fill:#ccc,stroke:#333
+-[3424]-    style C fill:#ccc,stroke:#333
+-[3425]-    style D fill:#ccc,stroke:#333
+-[3426]-    style E fill:#ccc,stroke:#333
+-[3427]-    style F fill:#ccc,stroke:#333
+-[3428]-    style G fill:#ccc,stroke:#333
+-[3429]-    style H fill:#ccc,stroke:#333
+-[3430]-```
+-[3431]-</details>
+-[3441]-# RTP—The Real-time Transport Protocol
+-[3459]-<details>
+-[3460]-<summary>text_image</summary>
+-[3462]-32 bits
+-[3463]-Ver. P X CC M Payload type Sequence number
+-[3464]-Timestamp
+-[3465]-Synchronization source identifier
+-[3466]-Contributing source identifier
+-[3467]-</details>
+-[3469]-Figure 6-31. The RTP header.
+-[3479]-# RTCP—The Real-time Transport Control Protocol
+-[3493]-# Playout with Buffering and Jitter Control
+-[3503]-<details>
+-[3504]-<summary>flowchart</summary>
+-[3506]-```mermaid
+-[3507]-graph TD
+-[3512]-    I["Gap in playback"] --> J["8"]
+-[3513]-```
+-[3514]-</details>
+-[3516]-Figure 6-32. Smoothing the output stream by buffering packets.
+-[3526]-<details>
+-[3527]-<summary>line</summary>
+-[3529]-| Delay | Fraction of packets |
+-[3530]-|-------|---------------------|
+-[3531]-| Low   | 0                   |
+-[3532]-| High  | Peak                |
+-[3533]-</details>
+-[3535]-(a)
+-[3539]-<details>
+-[3540]-<summary>line</summary>
+-[3542]-| Delay | Fraction of packets |
+-[3543]-|-------|---------------------|
+-[3544]-| Low jitter | Peak (approximate) |
+-[3545]-</details>
+-[3547]-(b)   
+-[3548]-Figure 6-33. (a) High jitter. (b) Low jitter.
+-[3554]-# 6.5 THE INTERNET TRANSPORT PROTOCOLS: TCP
+-[3558]-# 6.5.1 Introduction to TCP
+-[3568]-# 6.5.2 The TCP Service Model
+-[3580]-Figure 6-34. Some assigned ports.
+-[3592]-<details>
+-[3593]-<summary>text_image</summary>
+-[3595]-IP header
+-[3596]-TCP header
+-[3597]-A B C D
+-[3598]-(a)
+-[3599]-A B C D
+-[3600]-(b)
+-[3601]-</details>
+-[3615]-# 6.5.3 The TCP Protocol
+-[3633]-# 6.5.4 The TCP Segment Header
+-[3647]-<details>
+-[3648]-<summary>text_image</summary>
+-[3650]-32 Bits
+-[3651]-Source port
+-[3652]-Destination port
+-[3653]-Sequence number
+-[3654]-Acknowledgement number
+-[3655]-TCP
+-[3656]-header
+-[3657]-length
+-[3659]-Window size
+-[3660]-Checksum
+-[3661]-Urgent pointer
+-[3662]-Options (0 or more 32-bit words)
+-[3663]-Data (optional)
+-[3664]-</details>
+-[3666]-Figure 6-36. The TCP header.
+-[3678]-The
+-[3681]-/
+-[3703]-/
+-[3709]-/
+-[3710]-bytes. Most TCP implementations support this option.
+-[3716]-# 6.5.5 TCP Connection Establishment
+-[3726]-<details>
+-[3727]-<summary>flowchart</summary>
+-[3729]-```mermaid
+-[3730]-graph TD
+-[3731]-    A["Host 1"] -->|SYN (SEQ = x)| B["Host 2"]
+-[3734]-    B -->|Time| A
+-[3735]-```
+-[3736]-</details>
+-[3738]-(a)
+-[3742]-<details>
+-[3743]-<summary>flowchart</summary>
+-[3745]-```mermaid
+-[3746]-graph TD
+-[3747]-    A["Host 1"] -->|SYN (SEQ = x)| B["Host 2"]
+-[3748]-    B -->|SYN (SEQ = y)| A
+-[3751]-```
+-[3752]-</details>
+-[3754]-(b)   
+-[3762]-/
+-[3766]-/
+-[3767]-.
+-[3772]-/
+-[3773]-sec.
+-[3779]-# 6.5.6 TCP Connection Release
+-[3787]-# 6.5.7 TCP Connection Management Modeling
+-[3805]-<details>
+-[3806]-<summary>flowchart</summary>
+-[3808]-```mermaid
+-[3809]-graph TD
+-[3810]-    A["CLOSED"] -->|START| B["LISTEN"]
+-[3811]-    B -->|CLOSE/-| C["CONNECT/SYN (Step 1 of the 3-way handshake)"]
+-[3812]-    C --> D["SYN SENT"]
+-[3813]-    D -->|CLOSE/-| B
+-[3814]-    B -->|RST/-| E["SYN RCVD"]
+-[3815]-    E -->|CLOSE/FIN| F["FIN WAIT 1"]
+-[3816]-    F -->|FIN/ACK| G["CLOSING"]
+-[3817]-    G -->|ACK/-| H["TIME WAIT"]
+-[3818]-    H -->|FIN/ACK| I["CLOSED"]
+-[3819]-    I -->|ACK/-| J["LAST ACK"]
+-[3820]-    J -->|CLOSE/FIN| K["CLOSE Wait"]
+-[3821]-    K -->|CLOSE/FIN| L["FIN/ACK"]
+-[3822]-    L -->|FIN/ACK| M["FIN WAIT 2"]
+-[3823]-    M -->|FIN/ACK| N["FIN WAIT 1"]
+-[3824]-    N -->|FIN/ACK| O["CLOSED"]
+-[3825]-    O -->|GO back to start| P["ACK/-"]
+-[3826]-    P --> Q["DATA transfer state"]
+-[3827]-    Q -->|SYN/SYN + ACK| R["LISTEN"]
+-[3828]-    R -->|SYN/SYN + ACK| S["SYN RCVD"]
+-[3829]-    S -->|SYN/SYN + ACK| T["ESTABLISHED"]
+-[3831]-    U -->|SEND/SYN| D
+-[3832]-    style A fill:#f9f,stroke:#333
+-[3833]-    style C fill:#f9f,stroke:#333
+-[3834]-    style D fill:#f9f,stroke:#333
+-[3835]-    style E fill:#ccf,stroke:#333
+-[3836]-    style F fill:#cfc,stroke:#333
+-[3837]-    style G fill:#fcc,stroke:#333
+-[3838]-    style H fill:#fcc,stroke:#333
+-[3839]-    style I fill:#fcc,stroke:#333
+-[3840]-    style J fill:#fcc,stroke:#333
+-[3841]-    style K fill:#fcc,stroke:#333
+-[3842]-    style L fill:#fcc,stroke:#333
+-[3843]-    style M fill:#fcc,stroke:#333
+-[3844]-    style N fill:#fcc,stroke:#333
+-[3845]-    style O fill:#fcc,stroke:#333
+-[3846]-    style P fill:#fcc,stroke:#333
+-[3847]-    style Q fill:#fcc,stroke:#333
+-[3848]-    style R fill:#fcc,stroke:#333
+-[3849]-    style S fill:#fcc,stroke:#333
+-[3850]-    style T fill:#fcc,stroke:#333
+-[3851]-    style U fill:#fcc,stroke:#333
+-[3852]-    style V fill:#fcc,stroke:#333
+-[3853]-    style W fill:#fcc,stroke:#333
+-[3854]-    style X fill:#fcc,stroke:#333
+-[3855]-```
+-[3856]-</details>
+-[3868]-# 6.5.8 TCP Sliding Window
+-[3882]-<details>
+-[3883]-<summary>flowchart</summary>
+-[3885]-```mermaid
+-[3886]-graph TD
+-[3887]-    A["Sender"] --> B["Application does a 2-KB write"]
+-[3888]-    B --> C{ACK=2048 WIN=2048}
+-[3889]-    C --> D["2 KB SEQ=0"]
+-[3890]-    C --> E["2 KB SEQ=2048"]
+-[3891]-    D --> F["Receiver: Empty 0 4 KB"]
+-[3892]-    E --> G["Receiver: Full 0 4 KB"]
+-[3893]-    H["Sender is blocked"] --> I["ACK=4096 WIN=0"]
+-[3894]-    I --> J["ACK=4096 WIN=2048"]
+-[3895]-    J --> K["Sender may send up to 2-KB"]
+-[3896]-    K --> L["1 KB SEQ=4096"]
+-[3898]-    M --> N["Empty 0 4 KB"]
+-[3899]-    M --> O["Full 0 4 KB"]
+-[3900]-```
+-[3901]-</details>
+-[3903]-Figure 6-40. Window management in TCP.
+-[3925]-<details>
+-[3926]-<summary>flowchart</summary>
+-[3928]-```mermaid
+-[3929]-graph TD
+-[3930]-    A["Receiver's buffer is full"] --> B["Application reads 1 byte"]
+-[3931]-    B --> C["Room for one more byte"]
+-[3932]-    C --> D["Window update segment sent"]
+-[3933]-    D --> E["New byte arrives"]
+-[3934]-    E --> F["Receiver's buffer is full"]
+-[3935]-    G["Header"] --> H["1 Byte"]
+-[3936]-    I["Header"] --> J["1 Byte"]
+-[3937]-    K["Header"] --> L["1 Byte"]
+-[3938]-    M["Header"] --> N["1 Byte"]
+-[3939]-    O["Header"] --> P["1 Byte"]
+-[3940]-```
+-[3941]-</details>
+-[3943]-Figure 6-41. Silly window syndrome.
+-[3951]-# 6.5.9 TCP Timer Management
+-[3961]-<details>
+-[3962]-<summary>line</summary>
+-[3964]-| Round-trip time (microseconds) | Probability |
+-[3965]-| ------------------------------ | ----------- |
+-[3966]-| 20                             | 0.28        |
+-[3967]-</details>
+-[3969]-(a)
+-[3973]-<details>
+-[3974]-<summary>line</summary>
+-[3976]-| Round-trip time (milliseconds) | Probability |
+-[3977]-| ------------------------------ | ----------- |
+-[3978]-| 0                              | 0.0         |
+-[3979]-| 10                             | ~0.03       |
+-[3980]-| 20                             | ~0.04       |
+-[3981]-| 30                             | ~0.03       |
+-[3982]-| 40                             | ~0.01       |
+-[3983]-| 50                             | 0.0         |
+-[3984]-</details>
+-[3986]-(b)   
+-[3992]-/
+-[3996]-/
+-[4005]-where
+-[4008]-/
+-[4012]-/
+-[4021]-This is an EWMA as before, and typically
+-[4024]-/
+-[4025]-. The retransmission timeout,
+-[4028]-/
+-[4029]-, is set to be
+-[4036]-/
+-[4049]-# 6.5.10 TCP Congestion Control

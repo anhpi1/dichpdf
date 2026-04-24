@@ -1,0 +1,1757 @@
+-[1]-# Computer Networks
+-[3]-Tanenbaum • Feamster • Wetherall
+-[5]-SIXTH EDITION
+-[7]-# Computer Networks
+-[9]-Tanenbaum • Feamster • Wetherall
+-[11]-SIXTH EDITION
+-[15]-# COMPUTER NETWORKS
+-[17]-SIXTH EDITION
+-[19]-This page is intentionally left blank
+-[21]-# COMPUTER NETWORKS
+-[23]-SIXTH EDITION
+-[25]-Global Edition
+-[27]-# ANDREW S. TANENBAUM
+-[29]-Vrije Universiteit
+-[30]-Amsterdam, The Netherlands
+-[32]-# NICK FEAMSTER
+-[34]-University of Chicago
+-[35]-Chicago, IL
+-[37]-# DAVID WETHERALL
+-[39]-Google
+-[41]-Pearson Education Limited
+-[43]-KAO Two
+-[45]-KAO Park
+-[47]-Hockham Way
+-[49]-Harlow
+-[51]-CM17 9SR
+-[53]-United Kingdom
+-[55]-and Associated Companies throughout the world
+-[57]-Visit us on the World Wide Web at: www.pearsonglobaleditions.com
+-[59]-© Pearson Education Limited, 2021
+-[71]-# British Library Cataloguing-in-Publication Data
+-[75]-ISBN 10: 1-292-37406-3
+-[77]-ISBN 13: 978-1-292-37406-2
+-[79]-eBook ISBN 13: 9781292374017
+-[83]-To Marshini, Mila, and Kira (NF)
+-[85]-To Katrin, Lucy, and Pepper (DJW)
+-[87]-This page is intentionally left blank
+-[89]-# CONTENTS
+-[91]-# PREFACE
+-[93]-# xix
+-[95]-# 1 INTRODUCTION
+-[97]-# 1
+-[99]-1.1 USES OF COMPUTER NETWORKS 1
+-[101]-1.1.1 Access to Information 2   
+-[102]-1.1.2 Person-to-Person Communication 5   
+-[103]-1.1.3 Electronic Commerce 6   
+-[104]-1.1.4 Entertainment 6   
+-[105]-1.1.5 The Internet of Things 7
+-[107]-1.2 TYPES OF COMPUTER NETWORKS 7
+-[109]-1.2.1 Broadband Access Networks 8   
+-[110]-1.2.2 Mobile and Wireless Access Networks 8   
+-[111]-1.2.3 Content Provider Networks 11   
+-[112]-1.2.4 Transit Networks 12   
+-[113]-1.2.5 Enterprise Networks 13
+-[115]-1.3 NETWORK TECHNOLOGY, FROM LOCAL TO GLOBAL 15
+-[117]-1.3.1 Personal Area Networks 15   
+-[118]-1.3.2 Local Area Networks 16   
+-[119]-1.3.3 Home Networks 18   
+-[120]-1.3.4 Metropolitan Area Networks 20   
+-[121]-1.3.5 Wide Area Networks 21   
+-[122]-1.3.6 Internetworks 25
+-[124]-# 1.4 EXAMPLES OF NETWORKS 26
+-[126]-1.4.1 The Internet 26   
+-[127]-1.4.2 Mobile Networks 36   
+-[128]-1.4.3 Wireless Networks (WiFi) 43
+-[130]-# 1.5 NETWORK PROTOCOLS 47
+-[132]-1.5.1 Design Goals 47   
+-[133]-1.5.2 Protocol Layering 49   
+-[134]-1.5.3 Connections and Reliability 53   
+-[135]-1.5.4 Service Primitives 56   
+-[136]-1.5.5 The Relationship of Services to Protocols 58
+-[138]-# 1.6 REFERENCE MODELS 59
+-[140]-1.6.1 The OSI Reference Model 59   
+-[141]-1.6.2 The TCP/IP Reference Model 61   
+-[144]-1.6.5 The Model Used in This Book 67
+-[146]-# 1.7 STANDARDIZATION 68
+-[148]-1.7.1 Standardization and Open Source 68   
+-[149]-1.7.2 Who's Who in the Telecommunications World 69   
+-[150]-1.7.3 Who's Who in the International Standards World 71   
+-[151]-1.7.4 Who's Who in the Internet Standards World 72
+-[153]-# 1.8 POLICY, LEGAL, AND SOCIAL ISSUES 75
+-[155]-1.8.1 Online Speech 75   
+-[156]-1.8.2 Net Neutrality 76   
+-[157]-1.8.3 Security 77   
+-[158]-1.8.4 Privacy 78   
+-[159]-1.8.5 Disinformation 79
+-[161]-# 1.9 METRIC UNITS 80
+-[165]-# 1.11 SUMMARY 82
+-[167]-# 2 THE PHYSICAL LAYER
+-[169]-# 2.1 GUIDED TRANSMISSION MEDIA 90
+-[171]-2.1.1 Persistent Storage 90   
+-[172]-2.1.2 Twisted Pairs 91   
+-[173]-2.1.3 Coaxial Cable 93   
+-[174]-2.1.4 Power Lines 94   
+-[175]-2.1.5 Fiber Optics 95
+-[177]-# 2.2 WIRELESS TRANSMISSION 100
+-[179]-2.2.1 The Electromagnetic Spectrum 101   
+-[180]-2.2.2 Frequency Hopping Spread Spectrum 103   
+-[181]-2.2.3 Direct Sequence Spread Spectrum 103   
+-[182]-2.2.4 Ultra-Wideband Communication 104
+-[184]-# 2.3 USING THE SPECTRUM FOR TRANSMISSION 104
+-[186]-2.3.1 Radio Transmission 104   
+-[187]-2.3.2 Microwave Transmission 106   
+-[188]-2.3.3 Infrared Transmission 107   
+-[189]-2.3.4 Light Transmission 108
+-[191]-# 2.4 FROM WAVEFORMS TO BITS 109
+-[193]-2.4.1 The Theoretical Basis for Data Communication 110   
+-[194]-2.4.2 The Maximum Data Rate of a Channel 114   
+-[195]-2.4.3 Digital Modulation 115   
+-[196]-2.4.4 Multiplexing 123
+-[198]-# 2.5 THE PUBLIC SWITCHED TELEPHONE NETWORK 131
+-[200]-2.5.1 Structure of the Telephone System 131   
+-[202]-2.5.3 Trunks and Multiplexing 143   
+-[203]-2.5.4 Switching 149
+-[205]-# 2.6 CELLULAR NETWORKS 154
+-[207]-2.6.1 Common Concepts: Cells, Handoff, Paging 155   
+-[208]-2.6.2 First-Generation (1G) Technology: Analog Voice 156   
+-[209]-2.6.3 Second-Generation (2G) Technology: Digital Voice 158   
+-[210]-2.6.4 GSM: The Global System for Mobile Communications 159   
+-[211]-2.6.5 Third-Generation (3G) Technology: Digital Voice and Data 162   
+-[212]-2.6.6 Fourth-Generation (4G) Technology: Packet Switching 166   
+-[213]-2.6.7 Fifth-Generation (5G) Technology 168
+-[215]-2.7 CABLE NETWORKS 169
+-[218]-2.7.2 Broadband Internet Access Over Cable: HFC Networks 170   
+-[219]-2.7.3 DOCSIS 173   
+-[222]-2.8 COMMUNICATION SATELLITES 176
+-[224]-2.8.1 Geostationary Satellites 177   
+-[225]-2.8.2 Medium-Earth Orbit Satellites 181   
+-[226]-2.8.3 Low-Earth Orbit Satellites 181
+-[228]-2.9 COMPARING DIFFERENT ACCESS NETWORKS 184
+-[230]-2.9.1 Terrestrial Access Networks: Cable, Fiber, and ADSL 184   
+-[231]-2.9.2 Satellites Versus Terrestrial Networks 186
+-[233]-2.10 POLICY AT THE PHYSICAL LAYER 187
+-[235]-2.10.1 Spectrum Allocation 187   
+-[236]-2.10.2 The Cellular Network 190   
+-[237]-2.10.3 The Telephone Network 192
+-[239]-2.11 SUMMARY 194
+-[241]-# 3 THE DATA LINK LAYER
+-[243]-201
+-[245]-3.1 DATA LINK LAYER DESIGN ISSUES 202
+-[247]-3.1.1 Services Provided to the Network Layer 203   
+-[248]-3.1.2 Framing 205   
+-[249]-3.1.3 Error Control 208   
+-[250]-3.1.4 Flow Control 209
+-[252]-3.2 ERROR DETECTION AND CORRECTION 210
+-[254]-3.2.1 Error-Correcting Codes 212   
+-[255]-3.2.2 Error-Detecting Codes 217
+-[257]-3.3 ELEMENTARY DATA LINK PROTOCOLS 223
+-[259]-3.3.1 Initial Simplifying Assumptions 223   
+-[260]-3.3.2 Basic Transmission and Receipt 224   
+-[261]-3.3.3 Simplex Link-Layer Protocols 228
+-[263]-# 3.4 IMPROVING EFFICIENCY 234
+-[265]-3.4.1 Goal: Bidirectional Transmission, Multiple Frames in Flight 234   
+-[266]-3.4.2 Examples of Full-Duplex, Sliding Window Protocols 238
+-[268]-# 3.5 DATA LINK PROTOCOLS IN PRACTICE 252
+-[270]-3.5.1 Packet over SONET 253   
+-[271]-3.5.2 ADSL (Asymmetric Digital Subscriber Loop) 256   
+-[272]-3.5.3 Data Over Cable Service Interface Specification (DOCSIS) 259
+-[274]-# 3.6 SUMMARY 261
+-[276]-# 4 THE MEDIUM ACCESS CONTROL SUBLAYER 267
+-[278]-# 4.1 THE CHANNEL ALLOCATION PROBLEM 268
+-[280]-4.1.1 Static Channel Allocation 268   
+-[281]-4.1.2 Assumptions for Dynamic Channel Allocation 270
+-[283]-# 4.2 MULTIPLE ACCESS PROTOCOLS 271
+-[285]-4.2.1 ALOHA 272   
+-[286]-4.2.2 Carrier Sense Multiple Access Protocols 276   
+-[287]-4.2.3 Collision-Free Protocols 279   
+-[288]-4.2.4 Limited-Contention Protocols 283   
+-[289]-4.2.5 Wireless LAN Protocols 287
+-[291]-# 4.3 ETHERNET 290
+-[293]-4.3.1 Classic Ethernet Physical Layer 290   
+-[294]-4.3.2 Classic Ethernet MAC Sublayer Protocol 292   
+-[295]-4.3.3 Ethernet Performance 296   
+-[296]-4.3.4 Switched Ethernet 297   
+-[297]-4.3.5 Fast Ethernet 300   
+-[298]-4.3.6 Gigabit Ethernet 302   
+-[299]-4.3.7 10-Gigabit Ethernet 306   
+-[300]-4.3.8 40- and 100-Gigabit Ethernet 307   
+-[301]-4.3.9 Retrospective on Ethernet 308
+-[303]-# 4.4 WIRELESS LANS 309
+-[305]-4.4.1 The 802.11 Architecture and Protocol Stack 310   
+-[306]-4.4.2 The 802.11 Physical Layer 311
+-[308]-4.4.3 The 802.11 MAC Sublayer Protocol 314   
+-[309]-4.4.4 The 802.11 Frame Structure 321   
+-[310]-4.4.5 Services 322
+-[312]-# 4.5 BLUETOOTH 324
+-[314]-4.5.1 Bluetooth Architecture 325   
+-[315]-4.5.2 Bluetooth Applications 326   
+-[316]-4.5.3 The Bluetooth Protocol Stack 327   
+-[317]-4.5.4 The Bluetooth Radio Layer 328   
+-[318]-4.5.5 The Bluetooth Link Layers 329   
+-[319]-4.5.6 The Bluetooth Frame Structure 330   
+-[320]-4.5.7 Bluetooth 5 331
+-[322]-# 4.6 DOCSIS 332
+-[324]-4.6.1 Overview 332   
+-[325]-4.6.2 Ranging 333   
+-[326]-4.6.3 Channel Bandwidth Allocation 333
+-[328]-# 4.7 DATA LINK LAYER SWITCHING 334
+-[330]-4.7.1 Uses of Bridges 335   
+-[331]-4.7.2 Learning Bridges 336   
+-[332]-4.7.3 Spanning-Tree Bridges 339   
+-[333]-4.7.4 Repeaters, Hubs, Bridges, Switches, Routers, and Gateways 342   
+-[334]-4.7.5 Virtual LANs 345
+-[336]-# 4.8 SUMMARY 351
+-[338]-# 5 THE NETWORK LAYER
+-[340]-359
+-[342]-# 5.1 NETWORK LAYER DESIGN ISSUES 360
+-[344]-5.1.1 Store-and-Forward Packet Switching 360   
+-[345]-5.1.2 Services Provided to the Transport Layer 361   
+-[346]-5.1.3 Implementation of Connectionless Service 362   
+-[347]-5.1.4 Implementation of Connection-Oriented Service 363   
+-[348]-5.1.5 Comparison of Virtual-Circuit and Datagram Networks 365
+-[350]-# 5.2 ROUTING ALGORITHMS IN A SINGLE NETWORK 366
+-[352]-5.2.1 The Optimality Principle 368   
+-[353]-5.2.2 Shortest Path Algorithm 370
+-[355]-5.2.3 Flooding 372
+-[357]-5.2.4 Distance Vector Routing 374
+-[359]-5.2.5 Link State Routing 377
+-[361]-5.2.6 Hierarchical Routing within a Network 382
+-[363]-5.2.7 Broadcast Routing 384
+-[365]-5.2.8 Multicast Routing 386
+-[367]-5.2.9 Anycast Routing 389
+-[369]-# 5.3 TRAFFIC MANAGEMENT AT THE NETWORK LAYER 390
+-[371]-5.3.1 The Need for Traffic Management: Congestion 390
+-[373]-5.3.2 Approaches to Traffic Management 393
+-[375]-# 5.4 QUALITY OF SERVICE AND APPLICATION QOE 406
+-[377]-5.4.1 Application QoS Requirements 406
+-[379]-5.4.2 Overprovisioning 409
+-[381]-5.4.3 Packet Scheduling 410
+-[383]-5.4.4 Integrated Services 417
+-[385]-5.4.5 Differentiated Services 420
+-[387]-# 5.5 INTERNETWORKING 423
+-[389]-5.5.1 Internetworks: An Overview 423
+-[391]-5.5.2 How Networks Differ 424
+-[393]-5.5.3 Connecting Heterogeneous Networks 425
+-[395]-5.5.4 Connecting Endpoints Across Heterogeneous Networks 428
+-[397]-5.5.5 Internetwork Routing: Routing Across Multiple Networks 430
+-[399]-5.5.6 Supporting Different Packet Sizes: Packet Fragmentation 431
+-[401]-# 5.6 SOFTWARE-DEFINED NETWORKING 435
+-[403]-5.6.1 Overview 435
+-[407]-5.6.3 The SDN Data Plane: Programmable Hardware 438
+-[409]-5.6.4 Programmable Network Telemetry 440
+-[411]-# 5.7 THE NETWORK LAYER IN THE INTERNET 441
+-[413]-5.7.1 The IP Version 4 Protocol 444
+-[415]-5.7.2 IP Addresses 448
+-[417]-5.7.3 IP Version 6 461
+-[419]-5.7.4 Internet Control Protocols 470
+-[421]-5.7.5 Label Switching and MPLS 476
+-[423]-5.7.6 OSPF—An Interior Gateway Routing Protocol 479
+-[425]-5.7.7 BGP—The Exterior Gateway Routing Protocol 484
+-[427]-5.7.8 Internet Multicasting 491
+-[429]-5.8 POLICY AT THE NETWORK LAYER 492
+-[431]-5.8.1 Peering Disputes 492
+-[433]-5.8.2 Traffic Prioritization 493
+-[435]-5.9 SUMMARY 494
+-[437]-# 6 THE TRANSPORT LAYER
+-[439]-# 501
+-[441]-6.1 THE TRANSPORT SERVICE 501
+-[443]-6.1.1 Services Provided to the Upper Layers 502
+-[445]-6.1.2 Transport Service Primitives 504
+-[447]-6.1.3 Berkeley Sockets 506
+-[451]-6.2 ELEMENTS OF TRANSPORT PROTOCOLS 513
+-[453]-6.2.1 Addressing 514
+-[455]-6.2.2 Connection Establishment 517
+-[457]-6.2.3 Connection Release 523
+-[459]-6.2.4 Error Control and Flow Control 528
+-[461]-6.2.5 Multiplexing 533
+-[463]-6.2.6 Crash Recovery 533
+-[465]-6.3 CONGESTION CONTROL 536
+-[467]-6.3.1 Desirable Bandwidth Allocation 536
+-[469]-6.3.2 Regulating the Sending Rate 540
+-[471]-6.3.3 Wireless Issues 544
+-[473]-6.4 THE INTERNET TRANSPORT PROTOCOLS: UDP 546
+-[475]-6.4.1 Introduction to UDP 547
+-[477]-6.4.2 Remote Procedure Call 549
+-[479]-6.4.3 Real-Time Transport Protocols 552
+-[481]-6.5 THE INTERNET TRANSPORT PROTOCOLS: TCP 557
+-[483]-6.5.1 Introduction to TCP 558
+-[485]-6.5.2 The TCP Service Model 558
+-[487]-6.5.3 The TCP Protocol 561
+-[489]-6.5.4 The TCP Segment Header 562
+-[491]-6.5.5 TCP Connection Establishment 565
+-[493]-6.5.6 TCP Connection Release 567
+-[495]-# CONTENTS
+-[497]-6.5.7 TCP Connection Management Modeling 567
+-[499]-6.5.8 TCP Sliding Window 570
+-[501]-6.5.9 TCP Timer Management 573
+-[503]-6.5.10 TCP Congestion Control 576
+-[505]-6.5.11 TCP CUBIC 586
+-[507]-6.6 TRANSPORT PROTOCOLS AND CONGESTION CONTROL 587
+-[509]-6.6.1 QUIC: Quick UDP Internet Connections 587
+-[511]-6.6.2 BBR: Congestion Control Based on Bottleneck Bandwidth 588
+-[513]-6.6.3 The Future of TCP 590
+-[515]-6.7 PERFORMANCE ISSUES 590
+-[517]-6.7.1 Performance Problems in Computer Networks 591
+-[519]-6.7.2 Network Performance Measurement 592
+-[521]-6.7.3 Measuring Access Network Throughput 593
+-[523]-6.7.4 Measuring Quality of Experience 594
+-[525]-6.7.5 Host Design for Fast Networks 595
+-[527]-6.7.6 Fast Segment Processing 598
+-[529]-6.7.7 Header Compression 601
+-[531]-6.7.8 Protocols for Long Fat Networks 603
+-[533]-6.8 SUMMARY 607
+-[535]-# 7 THE APPLICATION LAYER
+-[537]-613
+-[539]-7.1 THE DOMAIN NAME SYSTEM (DNS) 613
+-[541]-7.1.1 History and Overview 614
+-[543]-7.1.2 The DNS Lookup Process 614
+-[545]-7.1.3 The DNS Name Space and Hierarchy 617
+-[547]-7.1.4 DNS Queries and Responses 620
+-[549]-7.1.5 Name Resolution 627
+-[551]-7.1.6 Hands on with DNS 629
+-[553]-7.1.7 DNS Privacy 629
+-[555]-7.1.8 Contention Over Names 631
+-[557]-7.2 ELECTRONIC MAIL 632
+-[559]-7.2.1 Architecture and Services 633
+-[561]-7.2.2 The User Agent 635
+-[563]-7.2.3 Message Formats 637
+-[565]-7.2.4 Message Transfer 642
+-[567]-7.2.5 Final Delivery 647
+-[569]-# 7.3 THE WORLD WIDE WEB 650
+-[571]-7.3.1 Architectural Overview 651   
+-[572]-7.3.2 Static Web Objects 659   
+-[573]-7.3.3 Dynamic Web Pages and Web Applications 660   
+-[574]-7.3.4 HTTP and HTTPS 664   
+-[575]-7.3.5 Web Privacy 676
+-[577]-# 7.4 STREAMING AUDIO AND VIDEO 680
+-[579]-7.4.1 Digital Audio 682   
+-[580]-7.4.2 Digital Video 684   
+-[581]-7.4.3 Streaming Stored Media 687   
+-[582]-7.4.4 Real-Time Streaming 694
+-[584]-# 7.5 CONTENT DELIVERY 703
+-[586]-7.5.1 Content and Internet Traffic 705   
+-[587]-7.5.2 Server Farms and Web Proxies 707   
+-[588]-7.5.3 Content Delivery Networks 711   
+-[589]-7.5.4 Peer-to-Peer Networks 715   
+-[590]-7.5.5 Evolution of the Internet 721
+-[592]-# 7.6 SUMMARY 725
+-[594]-# 8 NETWORK SECURITY
+-[596]-# 8.1 FUNDAMENTALS OF NETWORK SECURITY 733
+-[598]-8.1.1 Fundamental Security Principles 734   
+-[599]-8.1.2 Fundamental Attack Principles 736   
+-[600]-8.1.3 From Threats to Solutions 738
+-[602]-# 8.2 THE CORE INGREDIENTS OF AN ATTACK 739
+-[604]-8.2.1 Reconnaissance 739   
+-[606]-8.2.3 Spoofing (beyond ARP) 744   
+-[607]-8.2.4 Disruption 755
+-[609]-8.3 FIREWALLS AND INTRUSION DETECTION SYSTEMS 759
+-[611]-8.3.1 Firewalls 760
+-[613]-8.3.2 Intrusion Detection and Prevention 762
+-[615]-8.4 CRYPTOGRAPHY 766
+-[617]-8.4.1 Introduction to Cryptography 767
+-[619]-8.4.2 Two Fundamental Cryptographic Principles 769
+-[621]-8.4.3 Substitution Ciphers 771
+-[623]-8.4.4 Transposition Ciphers 773
+-[625]-8.4.5 One-Time Pads 774
+-[627]-8.5 SYMMETRIC-KEY ALGORITHMS 779
+-[629]-8.5.1 The Data Encryption Standard 780
+-[631]-8.5.2 The Advanced Encryption Standard 781
+-[633]-8.5.3 Cipher Modes 783
+-[635]-8.6 PUBLIC-KEY ALGORITHMS 787
+-[637]-8.6.1 RSA 788
+-[639]-8.6.2 Other Public-Key Algorithms 790
+-[641]-8.7 DIGITAL SIGNATURES 791
+-[643]-8.7.1 Symmetric-Key Signatures 791
+-[645]-8.7.2 Public-Key Signatures 793
+-[647]-8.7.3 Message Digests 795
+-[649]-8.7.4 The Birthday Attack 797
+-[651]-8.8 MANAGEMENT OF PUBLIC KEYS 799
+-[653]-8.8.1 Certificates 799
+-[655]-8.8.2 X.509 801
+-[657]-8.8.3 Public Key Infrastructures 802
+-[659]-8.9 AUTHENTICATION PROTOCOLS 805
+-[661]-8.9.1 Authentication Based on a Shared Secret Key 806
+-[665]-8.9.3 Authentication Using a Key Distribution Center 813
+-[667]-8.9.4 Authentication Using Kerberos 816
+-[669]-8.9.5 Authentication Using Public-Key Cryptography 819
+-[671]-8.10 COMMUNICATION SECURITY 819
+-[673]-8.10.1 IPsec 820
+-[675]-8.10.2 Virtual Private Networks 824
+-[677]-8.10.3 Wireless Security 825
+-[679]-8.11 EMAIL SECURITY 829
+-[681]-8.11.1 Pretty Good Privacy 829
+-[683]-8.11.2 S/MIME 833
+-[685]-8.12 WEB SECURITY 834
+-[687]-8.12.1 Threats 834
+-[689]-8.12.2 Secure Naming and DNSSEC 835
+-[691]-8.12.3 Transport Layer Security 838
+-[693]-8.12.4 Running Untrusted Code 842
+-[695]-8.13 SOCIAL ISSUES 844
+-[697]-8.13.1 Confidential and Anonymous Communication 844
+-[699]-8.13.2 Freedom of Speech 847
+-[701]-8.13.3 Copyright 851
+-[703]-8.14 SUMMARY 854
+-[705]-# 9 READING LIST AND BIBLIOGRAPHY
+-[707]-863
+-[709]-9.1 SUGGESTIONS FOR FURTHER READING 863
+-[711]-9.1.1 Introduction and General Works 864
+-[713]-9.1.2 The Physical Layer 865
+-[715]-9.1.3 The Data Link Layer 866
+-[717]-9.1.4 The Medium Access Control Sublayer 867
+-[719]-9.1.5 The Network Layer 868
+-[721]-9.1.6 The Transport Layer 869
+-[723]-9.1.7 The Application Layer 870
+-[725]-9.1.8 Network Security 871
+-[727]-9.2 ALPHABETICAL BIBLIOGRAPHY 872
+-[729]-INDEX
+-[731]-891
+-[733]-# PREFACE
+-[737]-# New in the Sixth Edition
+-[767]-# List of Acronyms
+-[771]-# Instructors' Resource Materials
+-[775]-- Solutions manual   
+-[776]-- PowerPoint lecture slides
+-[778]-# Students' Resource Materials
+-[782]-• Figures, tables, and programs from the book   
+-[783]-• Steganography demo   
+-[784]-- Protocol simulators
+-[786]-# Acknowledgements
+-[800]-ANDREW S. TANENBAUM
+-[802]-NICK FEAMSTER
+-[804]-DAVID J. WETHERALL
+-[806]-# 1
+-[808]-# INTRODUCTION
+-[814]-# 1.1 USES OF COMPUTER NETWORKS
+-[824]-# 1.1.1 Access to Information
+-[840]-<details>
+-[841]-<summary>flowchart</summary>
+-[843]-```mermaid
+-[844]-graph TD
+-[845]-    A["Client"] --> C["Network"]
+-[846]-    B["Client"] --> C["Network"]
+-[847]-    C --> D["Server"]
+-[848]-```
+-[849]-</details>
+-[861]-<details>
+-[862]-<summary>flowchart</summary>
+-[864]-```mermaid
+-[865]-graph LR
+-[866]-    A["Client process"] -->|Request| B["Network"]
+-[867]-    B -->|Reply| C["Server process"]
+-[868]-    C --> D["Client machine"]
+-[869]-    D -->|Request| B
+-[870]-    B -->|Reply| C
+-[871]-```
+-[872]-</details>
+-[874]-Figure 1-2. The client-server model involves requests and replies.
+-[880]-<details>
+-[881]-<summary>flowchart</summary>
+-[883]-```mermaid
+-[884]-graph TD
+-[885]-    A["User"] --> B["Computer"]
+-[886]-    B --> C["Server"]
+-[887]-    C --> D["Computer"]
+-[888]-    D --> E["Server"]
+-[889]-    E --> F["Computer"]
+-[890]-    F --> G["Server"]
+-[891]-    G --> H["Computer"]
+-[892]-    H --> I["Server"]
+-[893]-    I --> J["Computer"]
+-[894]-    J --> K["Server"]
+-[895]-    K --> L["Computer"]
+-[896]-    L --> M["Server"]
+-[897]-    M --> N["Computer"]
+-[898]-    N --> O["Server"]
+-[899]-    O --> P["Computer"]
+-[900]-    P --> Q["Server"]
+-[901]-    Q --> R["Computer"]
+-[902]-    R --> S["Server"]
+-[903]-    S --> T["Computer"]
+-[904]-    T --> U["Server"]
+-[905]-    U --> V["Computer"]
+-[906]-    V --> W["Server"]
+-[907]-    W --> X["Computer"]
+-[908]-    X --> Y["Server"]
+-[909]-    Y --> Z["Computer"]
+-[910]-```
+-[911]-</details>
+-[919]-# 1.1.2 Person-to-Person Communication
+-[931]-# 1.1.3 Electronic Commerce
+-[943]-Figure 1-4. Some forms of e-commerce.
+-[945]-# 1.1.4 Entertainment
+-[955]-# 1.1.5 The Internet of Things
+-[961]-# 1.2 TYPES OF COMPUTER NETWORKS
+-[967]-# 1.2.1 Broadband Access Networks
+-[975]-# 1.2.2 Mobile and Wireless Access Networks
+-[989]-Figure 1-5. Combinations of wireless networks and mobile computing.
+-[1015]-# 1.2.3 Content Provider Networks
+-[1027]-# 1.2.4 Transit Networks
+-[1037]-# 1.2.5 Enterprise Networks
+-[1061]-# 1.3 NETWORK TECHNOLOGY, FROM LOCAL TO GLOBAL
+-[1065]-# 1.3.1 Personal Area Networks
+-[1077]-<details>
+-[1078]-<summary>natural_image</summary>
+-[1081]-</details>
+-[1083]-Figure 1-6. Bluetooth PAN configuration.
+-[1085]-# 1.3.2 Local Area Networks
+-[1094]-/
+-[1099]-<details>
+-[1100]-<summary>flowchart</summary>
+-[1102]-```mermaid
+-[1103]-graph TD
+-[1104]-    A["Access point"] --> B["To wired network"]
+-[1105]-    B --> C["Laptop 1"]
+-[1106]-    B --> D["Laptop 2"]
+-[1107]-    B --> E["Laptop 3"]
+-[1108]-    B --> F["Laptop 4"]
+-[1109]-```
+-[1110]-</details>
+-[1114]-<details>
+-[1115]-<summary>flowchart</summary>
+-[1117]-```mermaid
+-[1118]-graph TD
+-[1119]-    A["Ethernet switch"] --> B["Ports"]
+-[1120]-    A --> C["To rest of network"]
+-[1121]-    A --> D["Computer 1"]
+-[1122]-    A --> E["Computer 2"]
+-[1123]-    A --> F["Computer 3"]
+-[1124]-```
+-[1125]-</details>
+-[1145]-# 1.3.3 Home Networks
+-[1167]-# 1.3.4 Metropolitan Area Networks
+-[1179]-<details>
+-[1180]-<summary>flowchart</summary>
+-[1182]-```mermaid
+-[1183]-graph TD
+-[1184]-    A["Antenna"] --> B["Head end"]
+-[1185]-    B --> C["Internet"]
+-[1186]-    B --> D["Junction box"]
+-[1187]-    D --> E["House 1"]
+-[1188]-    D --> F["House 2"]
+-[1189]-    D --> G["House 3"]
+-[1190]-    D --> H["House 4"]
+-[1191]-    D --> I["House 5"]
+-[1192]-    D --> J["House 6"]
+-[1193]-    D --> K["House 7"]
+-[1194]-    D --> L["House 8"]
+-[1195]-    D --> M["House 9"]
+-[1196]-    D --> N["House 10"]
+-[1197]-```
+-[1198]-</details>
+-[1204]-# 1.3.5 Wide Area Networks
+-[1214]-<details>
+-[1215]-<summary>flowchart</summary>
+-[1217]-```mermaid
+-[1218]-graph TD
+-[1219]-    Perth["Perth"] -->|Router| Central["Central Line"]
+-[1220]-    Melbourne["Melbourne"] -->|Subnet| Brisbane["Brisbane"]
+-[1221]-    Brisbane -->|Transmission line| Subnet
+-[1222]-    Subnet -->|Transmission line| Perth
+-[1223]-    Perth -->|Subnet| Melbourne
+-[1224]-    Melbourne -->|Subnet| Brisbane
+-[1225]-    Melbourne -->|Subnet| Perth
+-[1226]-```
+-[1227]-</details>
+-[1245]-# Virtual Private Networks and SD-WANs
+-[1253]-<details>
+-[1254]-<summary>flowchart</summary>
+-[1256]-```mermaid
+-[1257]-graph TD
+-[1258]-    A["Perth"] --> B["Link via the internet"]
+-[1259]-    C["Brisbane"] --> B
+-[1260]-    D["Melbourne"] --> B
+-[1261]-    B --> E["Internet"]
+-[1262]-    style A fill:#f9f,stroke:#333
+-[1263]-    style C fill:#ccf,stroke:#333
+-[1264]-    style D fill:#cfc,stroke:#333
+-[1265]-    style E fill:#ffc,stroke:#333
+-[1266]-```
+-[1267]-</details>
+-[1269]-Figure 1-10. WAN using a virtual private network.
+-[1281]-<details>
+-[1282]-<summary>flowchart</summary>
+-[1284]-```mermaid
+-[1285]-graph TD
+-[1286]-    Perth["Perth"] -->|Customer network| ISP["ISP network"]
+-[1287]-    Perth -->|Transmission line| Melbourne["Melbourne"]
+-[1288]-    Melbourne -->|Brisbane| Brisbane["Brisbane"]
+-[1289]-    Brisbane -->|Transmission line| Melbourne
+-[1290]-    Melbourne -->|Transmission line| Perth
+-[1291]-    Perth -->|Transmission line| Melbourne
+-[1292]-    Melbourne -->|Transmission line| Brisbane
+-[1293]-    Brisbane -->|Transmission line| Perth
+-[1294]-```
+-[1295]-</details>
+-[1297]-Figure 1-11. WAN using an ISP network.
+-[1301]-# 1.3.6 Internetworks
+-[1313]-# 1.4 EXAMPLES OF NETWORKS
+-[1319]-# 1.4.1 The Internet
+-[1327]-# The ARPANET
+-[1333]-<details>
+-[1334]-<summary>flowchart</summary>
+-[1336]-```mermaid
+-[1337]-graph TD
+-[1338]-    A["Switching office"] --> B["Node"]
+-[1339]-    C["Toll office"] --> D["Node"]
+-[1340]-    B --> E["Node"]
+-[1341]-    D --> F["Node"]
+-[1342]-    E --> G["Node"]
+-[1343]-    F --> H["Node"]
+-[1344]-    G --> I["Node"]
+-[1345]-    H --> J["Node"]
+-[1346]-    I --> K["Node"]
+-[1347]-    J --> L["Node"]
+-[1348]-    K --> M["Node"]
+-[1349]-    L --> N["Node"]
+-[1350]-    M --> O["Node"]
+-[1351]-    N --> P["Node"]
+-[1352]-    O --> Q["Node"]
+-[1353]-    P --> R["Node"]
+-[1354]-    Q --> S["Node"]
+-[1355]-    R --> T["Node"]
+-[1356]-    S --> U["Node"]
+-[1357]-    T --> V["Node"]
+-[1358]-    U --> W["Node"]
+-[1359]-    V --> X["Node"]
+-[1360]-    W --> Y["Node"]
+-[1361]-    X --> Z["Node"]
+-[1362]-    Y --> AA["Node"]
+-[1363]-    Z --> AB["Node"]
+-[1364]-```
+-[1365]-</details>
+-[1367]-(a)
+-[1371]-<details>
+-[1372]-<summary>natural_image</summary>
+-[1375]-</details>
+-[1377]-(b)   
+-[1400]-<details>
+-[1401]-<summary>flowchart</summary>
+-[1403]-```mermaid
+-[1404]-graph TD
+-[1405]-    A["Host-IMP protocol"] -->|Source IMP to destination IMP protocol| B["Host"]
+-[1406]-    B --> C["IMP-IMP protocol"]
+-[1407]-    C --> D["IMP-IMP protocol"]
+-[1408]-    D --> E["Subnet"]
+-[1409]-    E --> F["IMP"]
+-[1410]-    F --> G["Host-host protocol"]
+-[1411]-    G --> H["Host-IMP protocol"]
+-[1412]-```
+-[1413]-</details>
+-[1415]-Figure 1-13. The original ARPANET design.
+-[1427]-<details>
+-[1428]-<summary>flowchart</summary>
+-[1430]-```mermaid
+-[1431]-graph TD
+-[1432]-    UCSB --> SRI
+-[1433]-    UCSB --> UCLA
+-[1434]-    SRI --> UTAH
+-[1435]-```
+-[1436]-</details>
+-[1438]-(a)
+-[1442]-<details>
+-[1443]-<summary>flowchart</summary>
+-[1445]-```mermaid
+-[1446]-graph TD
+-[1447]-    UCSB --> SRI
+-[1448]-    UCSB --> UCLA
+-[1449]-    UCLA --> RAND
+-[1450]-    RAND --> BBN
+-[1451]-    RAND --> SDC
+-[1452]-    SRC --> UTAH
+-[1453]-    SRC --> MIT
+-[1454]-    SRI --> MIT
+-[1455]-    UCLA --> MIT
+-[1456]-    RAND --> MIT
+-[1457]-    BBN --> MIT
+-[1458]-```
+-[1459]-</details>
+-[1461]-(b)
+-[1465]-<details>
+-[1466]-<summary>flowchart</summary>
+-[1468]-```mermaid
+-[1469]-graph TD
+-[1470]-    UCSB -->|STAN| UCLA
+-[1471]-    UCLA --> RAND
+-[1472]-    RAND --> BBN
+-[1473]-    BBN --> HARVARD
+-[1474]-    HARVARD --> BURROUGHS
+-[1475]-    BURROUGHS --> CARN
+-[1476]-    SRI --> UTAH
+-[1477]-    UTAH --> ILLINOIS
+-[1478]-    ILLINOIS --> MIT
+-[1479]-    MIT --> LINCOLN
+-[1480]-    LINCOLN --> CASE
+-[1481]-    RAND --> SDC
+-[1482]-```
+-[1483]-</details>
+-[1485]-(c)
+-[1489]-<details>
+-[1490]-<summary>flowchart</summary>
+-[1492]-```mermaid
+-[1493]-graph TD
+-[1494]-    A["UCLA"] --> B["RAND"]
+-[1495]-    B --> C["TINKER"]
+-[1496]-    C --> D["BBN"]
+-[1497]-    D --> E["Harvard"]
+-[1498]-    E --> F["NBS"]
+-[1499]-    G["STAN O"] --> H["USC"]
+-[1500]-    I["UCSB"] --> J["AMES O"]
+-[1501]-    K["SRI"] --> L["UTAH"]
+-[1502]-    M["NCAR"] --> N["ILLINOIS"]
+-[1503]-    O["GWC"] --> P["MIT"]
+-[1504]-    Q["LINC"] --> R["RADC"]
+-[1505]-    S["CARN"] --> T["CASE"]
+-[1506]-    U["ETAC"] --> V["MITRE"]
+-[1507]-    W["MCCLLELLAN"] --> X["LINE"]
+-[1508]-    Y["UNICOLN"] --> Z["LINE"]
+-[1509]-    style A fill:#f9f,stroke:#333
+-[1510]-    style B fill:#f9f,stroke:#333
+-[1511]-    style C fill:#f9f,stroke:#333
+-[1512]-    style D fill:#f9f,stroke:#333
+-[1513]-    style E fill:#f9f,stroke:#333
+-[1514]-    style F fill:#f9f,stroke:#333
+-[1515]-    style G fill:#f9f,stroke:#333
+-[1516]-    style H fill:#f9f,stroke:#333
+-[1517]-    style I fill:#f9f,stroke:#333
+-[1518]-    style J fill:#f9f,stroke:#333
+-[1519]-    style K fill:#f9f,stroke:#333
+-[1520]-    style L fill:#f9f,stroke:#333
+-[1521]-    style M fill:#f9f,stroke:#333
+-[1522]-    style N fill:#f9f,stroke:#333
+-[1523]-    style O fill:#f9f,stroke:#333
+-[1524]-    style P fill:#f9f,stroke:#333
+-[1525]-    style Q fill:#f9f,stroke:#333
+-[1526]-    style R fill:#f9f,stroke:#333
+-[1527]-    style S fill:#f9f,stroke:#333
+-[1528]-    style T fill:#f9f,stroke:#333
+-[1529]-    style U fill:#f9f,stroke:#333
+-[1530]-    style V fill:#f9f,stroke:#333
+-[1531]-```
+-[1532]-</details>
+-[1534]-(d)
+-[1538]-<details>
+-[1539]-<summary>flowchart</summary>
+-[1541]-```mermaid
+-[1542]-graph TD
+-[1543]-    SRI --> LBL
+-[1544]-    LBL --> MCCLELLAN
+-[1545]-    MCCLELLAN --> UTAH
+-[1546]-    UTAH --> ILLINOIS
+-[1547]-    ILLINOIS --> MIT
+-[1548]-    MIT --> CCA
+-[1549]-    CCA --> BBN
+-[1550]-    BBN --> HARVARD
+-[1551]-    HARVARD --> LINC
+-[1552]-    X-PARC --> AMES TIP
+-[1553]-    X-PARC --> AMES IMP
+-[1554]-    X-PARC --> STANFORD
+-[1555]-    STANFORD --> RAND
+-[1556]-    RAND --> TINKER
+-[1557]-    TINKER --> ETAC
+-[1558]-    ETAC --> NBS
+-[1559]-    NBS --> HARVARD
+-[1560]-    HARVARD --> BERN
+-[1561]-    BERN --> LINC
+-[1562]-    LINC --> RADC
+-[1563]-    RADC --> SAAC
+-[1564]-    SAAC --> BELVOIR
+-[1565]-    BELVOIR --> CMU
+-[1566]-    CMU --> CASE
+-[1567]-    CASE --> GWC
+-[1568]-    GWC --> NOAA
+-[1569]-    NOAA --> USC
+-[1570]-    USC --> UCLA
+-[1571]-    UCLA --> UCSD
+-[1572]-    UCSD --> UCSB
+-[1573]-    UCSB --> FNVCC
+-[1574]-    FNVCC --> X-PARC
+-[1575]-```
+-[1576]-</details>
+-[1578]-(e)   
+-[1580]-(c) March 1971. (d) April 1972. (e) September 1972.
+-[1592]-# NSFNET
+-[1604]-<details>
+-[1605]-<summary>flowchart</summary>
+-[1607]-```mermaid
+-[1608]-graph TD
+-[1609]-    A["NSF Supercomputer center"] --> B["NSF Midlevel network"]
+-[1610]-    B --> C["Both"]
+-[1611]-    D["NSF Midlevel network"] --> E["All"]
+-[1612]-    F["NSF Supercomputer center"] --> G["All"]
+-[1613]-    H["NSF Midlevel network"] --> I["All"]
+-[1614]-    J["All"] --> K["All"]
+-[1615]-    style A fill:#fff,stroke:#000
+-[1616]-    style B fill:#fff,stroke:#000
+-[1617]-    style C fill:#fff,stroke:#000
+-[1618]-    style D fill:#fff,stroke:#000
+-[1619]-    style E fill:#fff,stroke:#000
+-[1620]-    style F fill:#fff,stroke:#000
+-[1621]-    style G fill:#fff,stroke:#000
+-[1622]-    style H fill:#fff,stroke:#000
+-[1623]-    style I fill:#fff,stroke:#000
+-[1624]-    style J fill:#fff,stroke:#000
+-[1625]-    style K fill:#fff,stroke:#000
+-[1626]-```
+-[1627]-</details>
+-[1629]-Figure 1-15. The NSFNET backbone in 1988.
+-[1647]-# The Internet Architecture
+-[1657]-<details>
+-[1658]-<summary>flowchart</summary>
+-[1660]-```mermaid
+-[1661]-graph TD
+-[1662]-    A["DSL"] -->|DSL modem| B["Fiber (FTTX)"]
+-[1663]-    A -->|DSLAM| C["Data Center"]
+-[1664]-    A -->|Point of Presence (POP)| D["Content Delivery Network/Distributed Cloud"]
+-[1665]-    A -->|Interconnection (Peering)| E["Internet Service Provider"]
+-[1666]-    A -->|Data path| F["Cable"]
+-[1667]-    A --> G["CMTS"]
+-[1668]-    A --> H["Cable modem"]
+-[1669]-    A --> I["Mobile Device"]
+-[1670]-    A --> J["Backbone Network"]
+-[1671]-    A --> K["Router"]
+-[1672]-```
+-[1673]-</details>
+-[1675]-Figure 1-16. Overview of the Internet architecture.
+-[1701]-# 1.4.2 Mobile Networks
+-[1706]-/
+-[1711]-<details>
+-[1712]-<summary>flowchart</summary>
+-[1714]-```mermaid
+-[1715]-graph TD
+-[1716]-    A["National Backbone Operators"] --> B["Backbone Provider"]
+-[1717]-    A --> C["Regional ISP"]
+-[1718]-    A --> D["Regional ISP"]
+-[1719]-    A --> E["Regional ISP"]
+-[1720]-    B --> F["ISP 1"]
+-[1721]-    B --> G["ISP 2"]
+-[1722]-    C --> H["ISP 3"]
+-[1723]-    C --> I["ISP 4"]
+-[1724]-    D --> J["..."]
+-[1725]-    E --> K["..."]
+-[1726]-    L["Local Access Providers"] --> M["ISP 1"]
+-[1727]-    L --> N["ISP 2"]
+-[1728]-    L --> O["ISP 3"]
+-[1729]-    L --> P["ISP 4"]
+-[1730]-    L --> Q["..."]
+-[1731]-    R["Customer IP Networks"] --> S["..."]
+-[1732]-    style A fill:#f9f,stroke:#333
+-[1733]-    style L fill:#ccf,stroke:#333
+-[1734]-    style R fill:#cfc,stroke:#333
+-[1735]-    style S fill:#fcc,stroke:#333
+-[1736]-    style T fill:#ffc,stroke:#333
+-[1737]-    style U fill:#cfc,stroke:#333
+-[1738]-    style V fill:#cfc,stroke:#333
+-[1739]-    style W fill:#cfc,stroke:#333
+-[1740]-    style X fill:#cfc,stroke:#333
+-[1741]-    style Y fill:#cfc,stroke:#333
+-[1742]-    style Z fill:#cfc,stroke:#333
+-[1743]-```
+-[1744]-</details>
+-[1750]-# Mobile Network Architecture
+-[1758]-<details>
+-[1759]-<summary>flowchart</summary>
+-[1761]-```mermaid
+-[1762]-graph TD
+-[1763]-    subgraph "National Backbone Operators"
+-[1764]-        A["Backbone Provider"] --> B["Backbone Provider"]
+-[1765]-        C["Regional ISP"] --> D["Regional ISP"]
+-[1766]-        E["Regional ISP"] --> F["Regional ISP"]
+-[1767]-    end
+-[1769]-    subgraph "Regional Access Providers"
+-[1770]-        G["National ISP"] --> H["Regional ISP"]
+-[1771]-        I["Regional ISP"] --> J["Regional ISP"]
+-[1772]-    end
+-[1774]-    subgraph "Customer IP Networks"
+-[1775]-        K["Peering"] --> L["Consumers and Business Customers"]
+-[1776]-        M["Transit"] --> N["Consumers and Business Customers"]
+-[1777]-    end
+-[1779]-    A -.-> G
+-[1780]-    A -.-> I
+-[1781]-    A -.-> K
+-[1782]-    B -.-> G
+-[1783]-    B -.-> I
+-[1784]-    B -.-> M
+-[1785]-    B -.-> N
+-[1786]-    C -.-> G
+-[1787]-    C -.-> I
+-[1788]-    C -.-> M
+-[1789]-    C -.-> N
+-[1790]-    D -.-> G
+-[1791]-    D -.-> I
+-[1792]-    D -.-> M
+-[1793]-    D -.-> N
+-[1794]-    E -.-> G
+-[1795]-    E -.-> I
+-[1796]-    E -.-> M
+-[1797]-    E -.-> N
+-[1798]-    F -.-> G
+-[1799]-    F -.-> I
+-[1800]-    F -.-> M
+-[1801]-    F -.-> N
+-[1802]-    G -.-> K
+-[1803]-    G -.-> L
+-[1804]-    G -.-> M
+-[1805]-    H -.-> K
+-[1806]-    H -.-> L
+-[1807]-    H -.-> M
+-[1808]-    I -.-> K
+-[1809]-    I -.-> L
+-[1810]-    I -.-> M
+-[1811]-    J -.-> K
+-[1812]-    J -.-> L
+-[1813]-    J -.-> M
+-[1814]-    K -.-> L
+-[1815]-    L -.-> M
+-[1816]-```
+-[1817]-</details>
+-[1819]-Figure 1-18. Flattening of the Internet hierarchy.
+-[1829]-Figure 1-19. Simplified 4G LTE network architecture.
+-[1837]-<details>
+-[1838]-<summary>text_image</summary>
+-[1841]-</details>
+-[1843]-(a)
+-[1847]-<details>
+-[1848]-<summary>text_image</summary>
+-[1851]-</details>
+-[1853]-(b)   
+-[1854]-Figure 1-20. Mobile phone handover (a) before. (b) after.
+-[1870]-# Packet Switching and Circuit Switching
+-[1882]-# Early Generation Mobile Networks: 1G, 2G, and 3G
+-[1896]-<details>
+-[1897]-<summary>flowchart</summary>
+-[1899]-```mermaid
+-[1900]-graph TD
+-[1901]-    A["Cells"] --> B["Cell 1"]
+-[1902]-    B --> C["Cell 2"]
+-[1903]-    C --> D["Cell 3"]
+-[1904]-    D --> E["Cell 4"]
+-[1905]-    E --> F["Cell 5"]
+-[1906]-    F --> G["Cell 6"]
+-[1907]-    G --> H["Cell 7"]
+-[1908]-    H --> I["Cell 8"]
+-[1909]-    I --> J["Base station"]
+-[1910]-```
+-[1911]-</details>
+-[1913]-Figure 1-21. Cellular design of mobile phone networks.
+-[1915]-# Modern Mobile Networks: 4G and 5G
+-[1923]-# 1.4.3 Wireless Networks (WiFi)
+-[1930]-/
+-[1934]-/
+-[1947]-<details>
+-[1948]-<summary>flowchart</summary>
+-[1950]-```mermaid
+-[1951]-graph TD
+-[1952]-    A["Access point"] --> B["Laptop 1"]
+-[1953]-    A --> C["Laptop 2"]
+-[1954]-    A --> D["Laptop 3"]
+-[1955]-    B --> E["Wireless Link"]
+-[1956]-    C --> F["Wireless Link"]
+-[1957]-    D --> G["Wireless Link"]
+-[1958]-    style A fill:#f9f,stroke:#333
+-[1959]-    style B fill:#ccf,stroke:#333
+-[1960]-    style C fill:#ccf,stroke:#333
+-[1961]-    style D fill:#ccf,stroke:#333
+-[1962]-```
+-[1963]-</details>
+-[1965]-(a)
+-[1969]-<details>
+-[1970]-<summary>flowchart</summary>
+-[1972]-```mermaid
+-[1973]-graph TD
+-[1974]-    A["Laptop"] --> B["Laptop"]
+-[1975]-    B --> C["Laptop"]
+-[1976]-    C --> D["Wireless Link"]
+-[1977]-    style A fill:#f9f,stroke:#333
+-[1978]-    style B fill:#ccf,stroke:#333
+-[1979]-    style C fill:#cfc,stroke:#333
+-[1980]-    style D fill:#fcc,stroke:#333
+-[1981]-```
+-[1982]-</details>
+-[1984]-(b)   
+-[1995]-<details>
+-[1996]-<summary>flowchart</summary>
+-[1998]-```mermaid
+-[1999]-graph TD
+-[2000]-    A["Wireless transmitter"] -->|Multiple paths| B["Reflector"]
+-[2001]-    A --> C["Non-faded signal"]
+-[2002]-    A --> D["Faded signal"]
+-[2003]-    B --> E["Wireless receiver"]
+-[2004]-    C --> E
+-[2005]-    D --> E
+-[2006]-```
+-[2007]-</details>
+-[2009]-Figure 1-23. Multipath fading.
+-[2016]-/
+-[2017]-is transmitting to computer
+-[2020]-/
+-[2021]-, but the radio range of
+-[2024]-/
+-[2025]-'s transmitter is too short to reach computer
+-[2028]-/
+-[2029]-. If
+-[2032]-/
+-[2033]-wants to transmit to
+-[2036]-/
+-[2040]-/
+-[2041]-to hear
+-[2044]-/
+-[2051]-<details>
+-[2052]-<summary>text_image</summary>
+-[2054]-Range of A's radio
+-[2055]-A
+-[2056]-B
+-[2057]-C
+-[2058]-Range of C's radio
+-[2059]-</details>
+-[2073]-# 1.5 NETWORK PROTOCOLS
+-[2077]-# 1.5.1 Design Goals
+-[2081]-# Reliability
+-[2093]-# Resource Allocation
+-[2103]-# Evolvability
+-[2111]-# Security
+-[2116]-/
+-[2119]-# 1.5.2 Protocol Layering
+-[2125]-When layer
+-[2128]-/
+-[2129]-on one machine carries on a conversation with layer
+-[2132]-/
+-[2136]-/
+-[2145]-<details>
+-[2146]-<summary>flowchart</summary>
+-[2148]-```mermaid
+-[2149]-graph TD
+-[2150]-    subgraph Host_1
+-[2151]-        A["Layer 5"] -->|Layer 4/5 interface| B["Layer 4"]
+-[2152]-        B --> C["Layer 3"]
+-[2153]-        C --> D["Layer 2"]
+-[2154]-        D --> E["Layer 1"]
+-[2155]-    end
+-[2157]-    subgraph Host_2
+-[2158]-        F["Layer 5"] -->|Layer 4 protocol| G["Layer 4"]
+-[2159]-        G --> H["Layer 3"]
+-[2160]-        H --> I["Layer 2"]
+-[2161]-        I --> J["Layer 1"]
+-[2162]-    end
+-[2164]-    C <-->|Layer 3 protocol| H
+-[2165]-    D <-->|Layer 2 protocol| I
+-[2166]-    E <-->|Layer 1 protocol| J
+-[2167]-    style Host_1 fill:#f9f,stroke:#333
+-[2168]-    style Host_2 fill:#f9f,stroke:#333
+-[2169]-    note right of H "Layer 3 protocol"
+-[2170]-    note right of I "Layer 1 protocol"
+-[2171]-    note right of J "Layer 1 protocol"
+-[2172]-    note right of I "Physical medium"
+-[2173]-```
+-[2174]-</details>
+-[2176]-Figure 1-25. Layers, protocols, and interfaces.
+-[2194]-<details>
+-[2195]-<summary>flowchart</summary>
+-[2197]-```mermaid
+-[2198]-graph TD
+-[2199]-    subgraph_Location_A["Location A"]
+-[2200]-        I["I like rabbits"] --> Message["Message"]
+-[2203]-        I --> Philosopher["J'aime bien les lapins"]
+-[2204]-        L --> Translator["L: Dutch<br>Ik vind konijnen leuk"]
+-[2205]-        Fax --> Secretary["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2206]-    end
+-[2207]-    subgraph_Location_B["Location B"]
+-[2208]-        J["'Philosopher'"] --> Translator
+-[2209]-        L --> Translator
+-[2210]-        Secretary --> Secretary
+-[2211]-    end
+-[2212]-    I --> J["'Philosopher'"]
+-[2213]-    J --> L["'Philosopher'"]
+-[2214]-    L --> Scott["Secretary"]
+-[2215]-    Scott --> Fax["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2216]-    Scott --> Scott["Secretary"]
+-[2217]-    Scott --> J["'Philosopher'"]
+-[2218]-    J --> J["'Philosopher'"]
+-[2219]-    style Location_A fill:#f9f,stroke:#333
+-[2220]-    style Location_B fill:#bbf,stroke:#333
+-[2221]-```
+-[2222]-</details>
+-[2224]-Figure 1-26. The philosopher-translator-secretary architecture.
+-[2231]-/
+-[2232]-and
+-[2235]-/
+-[2236]-, that will be transmitted separately.
+-[2242]-<details>
+-[2243]-<summary>flowchart</summary>
+-[2245]-```mermaid
+-[2246]-graph TD
+-[2247]-    A["Source machine"] --> B["Layer 1"]
+-[2248]-    A --> C["Layer 2"]
+-[2249]-    A --> D["Layer 3"]
+-[2250]-    A --> E["Layer 4"]
+-[2251]-    A --> F["Layer 5"]
+-[2252]-    B --> G["H2 H3 H4 M1 T2"]
+-[2253]-    C --> H["H2 H3 M2 T2"]
+-[2254]-    D --> I["H3 H4 M1"]
+-[2255]-    E --> J["H3 H4 M1 T2"]
+-[2256]-    F --> K["H3 M2"]
+-[2257]-    G --> L["H4 M1"]
+-[2258]-    H --> M["H4 M2"]
+-[2259]-    I --> N["H4 M1"]
+-[2260]-    J --> O["H4 M2"]
+-[2261]-    K --> P["H4 M1"]
+-[2262]-    L --> Q["H4 M2"]
+-[2263]-    M --> R["H4 M1"]
+-[2264]-    N --> S["H4 M2"]
+-[2265]-    O --> T["H4 M1"]
+-[2266]-    P --> U["H4 M2"]
+-[2267]-    Q --> V["H4 M1"]
+-[2268]-    R --> W["H4 M2"]
+-[2269]-    S --> X["H4 M1"]
+-[2270]-    T --> Y["H4 M2"]
+-[2271]-    U --> Z["H4 M1"]
+-[2272]-    V --> AA["H4 M2"]
+-[2273]-    W --> AB["H4 M1"]
+-[2274]-    X --> AC["H4 M2"]
+-[2275]-    Y --> AD["H4 M1"]
+-[2276]-    Z --> AE["H4 M2"]
+-[2277]-```
+-[2278]-</details>
+-[2288]-# 1.5.3 Connections and Reliability
+-[2292]-# Connection-Oriented Service
+-[2298]-# Connectionless Service
+-[2304]-# Reliability
+-[2322]-Figure 1-28 summarizes the types of services discussed above.
+-[2326]-<details>
+-[2327]-<summary>text_image</summary>
+-[2329]-Service
+-[2330]-Reliable message stream
+-[2331]-Reliable byte stream
+-[2332]-Unreliable connection
+-[2333]-Unreliable datagram
+-[2334]-Acknowledged datagram
+-[2335]-Request-reply
+-[2336]-Example
+-[2337]-Sequence of pages
+-[2338]-Movie download
+-[2339]-Voice over IP
+-[2340]-Electronic junk mail
+-[2341]-Text messaging
+-[2342]-Database query
+-[2343]-</details>
+-[2345]-Figure 1-28. Six different types of service.
+-[2347]-# 1.5.4 Service Primitives
+-[2367]-<details>
+-[2368]-<summary>flowchart</summary>
+-[2370]-```mermaid
+-[2371]-graph TD
+-[2372]-    A["Client machine"] -->|Connect request| B["Server machine"]
+-[2373]-    A -->|Accept response| B
+-[2374]-    A -->|Request for data| B
+-[2375]-    A -->|Reply| B
+-[2376]-    A -->|Disconnect| B
+-[2377]-    A -->|Disconnect| B
+-[2378]-    C["Operating system"] --> D["Kernel"]
+-[2379]-    C --> E["Protocol stack"]
+-[2380]-    C --> F["Drivers"]
+-[2381]-    G["System process"] --> H["Kernel"]
+-[2382]-    G --> I["Protocol stack"]
+-[2383]-    G --> J["Drivers"]
+-[2384]-    style A fill:#f9f,stroke:#333
+-[2385]-    style B fill:#ccf,stroke:#333
+-[2386]-    style C fill:#cfc,stroke:#333
+-[2387]-```
+-[2388]-</details>
+-[2390]-Figure 1-30. A simple client-server interaction using acknowledged datagrams.
+-[2408]-# 1.5.5 The Relationship of Services to Protocols
+-[2420]-<details>
+-[2421]-<summary>flowchart</summary>
+-[2423]-```mermaid
+-[2424]-graph TD
+-[2426]-    B -->|Protocol| C["Layer k"]
+-[2427]-    C -->|Service provided by layer k| A
+-[2429]-    D -->|Service provision by layer k| A
+-[2430]-```
+-[2431]-</details>
+-[2439]-# 1.6 REFERENCE MODELS
+-[2443]-# 1.6.1 The OSI Reference Model
+-[2451]-<details>
+-[2452]-<summary>flowchart</summary>
+-[2454]-```mermaid
+-[2455]-graph TD
+-[2456]-    A["1: Physical Host A"] --> B["2: Data link"]
+-[2457]-    B --> C["3: Network"]
+-[2458]-    C --> D["4: Transport"]
+-[2459]-    D --> E["5: Session"]
+-[2460]-    E --> F["6: Presentation"]
+-[2461]-    F --> G["7: Application"]
+-[2463]-    subgraph Layer
+-[2464]-        H["Network"] --> I["Data link"]
+-[2465]-    end
+-[2467]-    subgraph Host_A
+-[2468]-        J["Physical Host A"] --> K["Data link"]
+-[2469]-    end
+-[2471]-    subgraph Host_B
+-[2472]-        L["Physical Router"] --> M["Data link"]
+-[2473]-    end
+-[2475]-    N["Internal subnet protocol"] --> O["Network"]
+-[2476]-    O --> P["Data link"]
+-[2477]-    P --> Q["Data link"]
+-[2478]-    Q --> R["Network"]
+-[2479]-    R --> S["Transport"]
+-[2480]-    S --> T["SPDU"]
+-[2481]-    T --> U["PPDU"]
+-[2482]-    U --> V["APDU"]
+-[2484]-    style A fill:#f9f,stroke:#333
+-[2485]-    style B fill:#f9f,stroke:#333
+-[2486]-    style C fill:#f9f,stroke:#333
+-[2487]-    style D fill:#f9f,stroke:#333
+-[2488]-    style E fill:#f9f,stroke:#333
+-[2489]-    style F fill:#f9f,stroke:#333
+-[2490]-    style G fill:#f9f,stroke:#333
+-[2491]-    style H fill:#f9f,stroke:#333
+-[2492]-    style I fill:#f9f,stroke:#333
+-[2493]-    style J fill:#f9f,stroke:#333
+-[2494]-    style K fill:#f9f,stroke:#333
+-[2495]-    style L fill:#f9f,stroke:#333
+-[2496]-    style M fill:#f9f,stroke:#333
+-[2497]-    style N fill:#f9f,stroke:#333
+-[2498]-    style O fill:#f9f,stroke:#333
+-[2499]-    style P fill:#f9f,stroke:#333
+-[2500]-    style Q fill:#f9f,stroke:#333
+-[2501]-    style R fill:#f9f,stroke:#333
+-[2502]-    style S fill:#f9f,stroke:#333
+-[2503]-    style T fill:#f9f,stroke:#333
+-[2504]-    style U fill:#f9f,stroke:#333
+-[2505]-    style V fill:#f9f,stroke:#333
+-[2506]-```
+-[2507]-</details>
+-[2509]-Figure 1-32. The OSI reference model.
+-[2514]-2. Each layer should perform a well-defined function.   
+-[2520]-Three concepts are central to the OSI model:
+-[2522]-1. Services.   
+-[2523]-2. Interfaces.   
+-[2524]-3. Protocols.
+-[2530]-# 1.6.2 The TCP/IP Reference Model
+-[2536]-# The Link Layer
+-[2540]-# The Internet Layer
+-[2546]-<details>
+-[2547]-<summary>flowchart</summary>
+-[2549]-```mermaid
+-[2550]-graph TD
+-[2551]-    subgraph OSI
+-[2552]-        A["Application"] --> B["Presentation"]
+-[2553]-        C["Session"] --> D["Transport"]
+-[2554]-        E["Network"] --> F["Data link"]
+-[2555]-        G["Physical"] --> H["Link"]
+-[2556]-    end
+-[2557]-    subgraph TCP/IP
+-[2558]-        I["Application"] --> J["Transport"]
+-[2559]-        K["Internet"] --> L["Link"]
+-[2560]-    end
+-[2561]-    style OSI fill:#f9f,stroke:#333
+-[2562]-    style TCP/IP fill:#ccf,stroke:#333
+-[2563]-    note right of J: Not present in the model
+-[2564]-```
+-[2565]-</details>
+-[2567]-Figure 1-33. The TCP/IP reference model.
+-[2575]-# The Transport Layer
+-[2583]-<details>
+-[2584]-<summary>flowchart</summary>
+-[2586]-```mermaid
+-[2587]-graph TD
+-[2588]-    A["Application"] --> B["HTTP"]
+-[2589]-    A --> C["SMTP"]
+-[2590]-    A --> D["RTP"]
+-[2591]-    A --> E["DNS"]
+-[2592]-    F["Transport"] --> G["TCP"]
+-[2593]-    F --> H["UDP"]
+-[2594]-    I["Internet"] --> J["IP"]
+-[2595]-    I --> K["ICMP"]
+-[2596]-    L["Link"] --> M["DSL"]
+-[2597]-    L --> N["SONET"]
+-[2598]-    L --> O["802.11"]
+-[2599]-    L --> P["Ethernet"]
+-[2600]-    Q["Protocols"] --> R["HTTPS"]
+-[2601]-    Q --> S["SMTP"]
+-[2602]-    Q --> T["RTP"]
+-[2603]-    Q --> U["DNS"]
+-[2604]-```
+-[2605]-</details>
+-[2609]-# The Application Layer
+-[2621]-# Bad Timing
+-[2627]-<details>
+-[2628]-<summary>line</summary>
+-[2630]-| Time Point | Activity |
+-[2631]-| ---------- | -------- |
+-[2632]-| Research   | High     |
+-[2633]-| Standards  | Low      |
+-[2634]-| Billion dollar investment | High    |
+-[2635]-</details>
+-[2637]-Figure 1-35. The apocalypse of the two elephants.
+-[2647]-# Bad Design
+-[2659]-# Bad Implementations
+-[2667]-# Bad Politics
+-[2687]-# 1.6.5 The Model Used in This Book
+-[2693]-Figure 1-36. The reference model used in this book.
+-[2705]-# 1.7 STANDARDIZATION
+-[2709]-# 1.7.1 Standardization and Open Source
+-[2727]-# 1.7.2 Who's Who in the Telecommunications World
+-[2753]-# 1.7.3 Who's Who in the International Standards World
+-[2758]-/
+-[2775]-# 1.7.4 Who's Who in the Internet Standards World
+-[2786]-/
+-[2787]-gave up and stopped.
+-[2805]-# 1.8 POLICY, LEGAL, AND SOCIAL ISSUES
+-[2809]-# 1.8.1 Online Speech
+-[2823]-# 1.8.2 Net Neutrality
+-[2835]-# 1.8.3 Security
+-[2847]-# 1.8.4 Privacy
+-[2859]-# 1.8.5 Disinformation
+-[2865]-# 1.9 METRIC UNITS
+-[2870]-/
+-[2871]-bits/sec and a 100-psec (or 100-ps) clock ticks every
+-[2874]-/
+-[2878]-/
+-[2879]-” (the Greek letter mu) is used for micro.
+-[2884]-/
+-[2885]-</td><td>0.001</td><td>milli</td><td>
+-[2888]-/
+-[2889]-</td><td>1,000</td><td>Kilo</td></tr><tr><td>
+-[2892]-/
+-[2893]-</td><td>0.000001</td><td>micro</td><td>
+-[2896]-/
+-[2897]-</td><td>1,000,000</td><td>Mega</td></tr><tr><td>
+-[2900]-/
+-[2901]-</td><td>0.000000001</td><td>nano</td><td>
+-[2904]-/
+-[2905]-</td><td>1,000,000,000</td><td>Giga</td></tr><tr><td>
+-[2908]-/
+-[2909]-</td><td>0.000000000001</td><td>pico</td><td>
+-[2912]-/
+-[2913]-</td><td>1,000,000,000,000</td><td>Tera</td></tr><tr><td>
+-[2916]-/
+-[2917]-</td><td>0.000000000000001</td><td>femto</td><td>
+-[2920]-/
+-[2921]-</td><td>1,000,000,000,000,000</td><td>Peta</td></tr><tr><td>
+-[2924]-/
+-[2925]-</td><td>0.000000000000000001</td><td>atto</td><td>
+-[2928]-/
+-[2929]-</td><td>1,000,000,000,000,000,000</td><td>Exa</td></tr><tr><td>
+-[2932]-/
+-[2933]-</td><td>0.0000000000000000000001</td><td>zepto</td><td>
+-[2936]-/
+-[2937]-</td><td>1,000,000,000,000,000,000,000</td><td>Zetta</td></tr><tr><td>
+-[2940]-/
+-[2941]-</td><td>0.000000000000000000000001</td><td>yocto</td><td>
+-[2944]-/
+-[2945]-</td><td>1,000,000,000,000,000,000,000,000</td><td>Yotta</td></tr></table>
+-[2947]-Figure 1-38. The principal metric prefixes.
+-[2952]-/
+-[2953]-(1024) rather than
+-[2956]-/
+-[2960]-/
+-[2961]-(1,048,576) bytes, a 1-GB memory contains
+-[2964]-/
+-[2965]-(1,073,741,824) bytes, and a 1-TB database contains
+-[2968]-/
+-[2974]-/
+-[2975]-,
+-[2978]-/
+-[2979]-,
+-[2982]-/
+-[2983]-, and
+-[2986]-/
+-[2990]-/
+-[2991]-,
+-[2994]-/
+-[2995]-,
+-[2998]-/
+-[2999]-, and
+-[3002]-/
+-[3003]-bits/sec, respectively.
+-[3005]-# 1.10 OUTLINE OF THE REST OF THE BOOK
+-[3025]-The authors' Web sites:
+-[3027]-https://www.pearsonhighered.com/tanenbaum (https://www.pearsonhighered.com/tanenbau
+-[3029]-https://computernetworksbook.com
+-[3031]-have additional information that may be of interest.
+-[3033]-# 1.11 SUMMARY
+-[3049]-# PROBLEMS
+-[3061]-/
+-[3066]-9. A group of
+-[3069]-/
+-[3074]-/
+-[3075]-hosts attempting to use the channel with probability
+-[3078]-/
+-[3094]-/
+-[3098]-(a) Dividing the transmitted bit stream into frames.
+-[3100]-(b) Determining which route through the subnet to use.
+-[3104]-22. A system has an
+-[3107]-/
+-[3108]--layer protocol hierarchy. Applications generate messages of length
+-[3111]-/
+-[3112]-bytes. At each of the layers, an
+-[3115]-/
+-[3130]-/
+-[3131]-the speed of light in vacuum.   
+-[3132]-30. An image is
+-[3135]-/
+-[3144]-/
+-[3145]-is changed. How does this impact operations at layers
+-[3148]-/
+-[3149]-and
+-[3152]-/
+-[3153]-?   
+-[3157]-/
+-[3158]-?   
+-[3170]-This page is intentionally left blank
+-[3172]-# 2
+-[3174]-# THE PHYSICAL LAYER
+-[3184]-# 2.1 GUIDED TRANSMISSION MEDIA
+-[3188]-# 2.1.1 Persistent Storage
+-[3195]-/
+-[3201]-/
+-[3205]-/
+-[3214]-# 2.1.2 Twisted Pairs
+-[3226]-Twisted pair
+-[3230]-<details>
+-[3231]-<summary>natural_image</summary>
+-[3234]-</details>
+-[3250]-# 2.1.3 Coaxial Cable
+-[3258]-<details>
+-[3259]-<summary>text_image</summary>
+-[3261]-Copper
+-[3262]-core
+-[3263]-Insulating
+-[3264]-material
+-[3265]-Braided
+-[3266]-outer
+-[3267]-conductor
+-[3268]-Protective
+-[3269]-plastic
+-[3270]-covering
+-[3271]-</details>
+-[3273]-Figure 2-2. A coaxial cable.
+-[3277]-# 2.1.4 Power Lines
+-[3287]-<details>
+-[3288]-<summary>flowchart</summary>
+-[3290]-```mermaid
+-[3291]-graph LR
+-[3292]-    A["Electric cable"] --> B["Data signal"]
+-[3293]-    B --> C["Power signal"]
+-[3294]-    C --> D["TV screen"]
+-[3295]-```
+-[3296]-</details>
+-[3298]-Figure 2-3. A network that uses household electrical wiring.
+-[3304]-# 2.1.5 Fiber Optics
+-[3311]-/
+-[3325]-/
+-[3326]-emerging at an angle
+-[3329]-/
+-[3339]-# Transmission of Light Through Fiber
+-[3346]-/
+-[3350]-/
+-[3354]-/
+-[3355]-to
+-[3358]-/
+-[3359]-, but we will stick with traditional usage.
+-[3364]-/
+-[3371]-<details>
+-[3372]-<summary>line</summary>
+-[3374]-| Wavelength (microns) | Attenuation (dB/km) |
+-[3375]-| --------------------- | ------------------- |
+-[3376]-| 0.85                  | 2.0                 |
+-[3377]-| 1.30                  | 0.7                 |
+-[3378]-| 1.55                  | 0.2                 |
+-[3379]-</details>
+-[3385]-# Fiber Cables
+-[3391]-<details>
+-[3392]-<summary>text_image</summary>
+-[3394]-Core
+-[3395]-(glass)
+-[3396]-Cladding
+-[3397]-(glass)
+-[3398]-Jacket
+-[3399]-(plastic)
+-[3400]-(a)
+-[3401]-</details>
+-[3405]-<details>
+-[3406]-<summary>text_image</summary>
+-[3408]-Sheath
+-[3409]-Jacket
+-[3410]-Core
+-[3411]-Cladding
+-[3412]-(b)
+-[3413]-</details>
+-[3426]-/
+-[3430]-/
+-[3443]-# Comparison of Fiber Optics and Copper Wire
+-[3451]-# 2.2 WIRELESS TRANSMISSION
+-[3459]-# 2.2.1 The Electromagnetic Spectrum
+-[3464]-/
+-[3468]-/
+-[3469]-(lambda).
+-[3476]-/
+-[3477]-, is approximately
+-[3480]-/
+-[3483]-The fundamental relation between
+-[3486]-/
+-[3487]-, and
+-[3490]-/
+-[3491]-(in a vacuum) is
+-[3495]-Since
+-[3498]-/
+-[3499]-is a constant, if we know
+-[3502]-/
+-[3503]-, we can find
+-[3506]-/
+-[3510]-/
+-[3511]-is in meters and
+-[3514]-/
+-[3515]-is in MHz,
+-[3518]-/
+-[3527]-<details>
+-[3528]-<summary>bar_stacked</summary>
+-[3531]-|------|------------------|----------------------|
+-[3532]-| LF   |               | 10^4                 |
+-[3533]-| MF   |               | 10^5                 |
+-[3534]-| HF   |               | 10^6                 |
+-[3535]-| VHF  |               | 10^7                 |
+-[3536]-| UHF  |               | 10^8                 |
+-[3537]-| SHF  |               | 10^9                 |
+-[3538]-| EHF  |               | 10^10                |
+-[3539]-| THF  |               | 10^11                |
+-[3540]-| Fiber optics |             | 10^12                |
+-[3541]-| Visible light |             | 10^13                |
+-[3542]-| UV   |               | 10^14                |
+-[3543]-| X-ray |               | 10^15                |
+-[3544]-| Gamma ray |             | 10^16                |
+-[3545]-</details>
+-[3552]-/
+-[3560]-/
+-[3563]-# 2.2.2 Frequency Hopping Spread Spectrum
+-[3571]-# 2.2.3 Direct Sequence Spread Spectrum
+-[3577]-<details>
+-[3578]-<summary>flowchart</summary>
+-[3580]-```mermaid
+-[3581]-graph LR
+-[3582]-    A["Ultrawideband underlay"] --> B["(CDMA user with different code)"]
+-[3583]-    B --> C["(CDMA user with different code)"]
+-[3584]-    C --> D["Direct sequence spread spectrum"]
+-[3585]-    D --> E["Frequency hopping spread spectrum"]
+-[3586]-    E --> F["Output"]
+-[3587]-```
+-[3588]-</details>
+-[3590]-Figure 2-9. Spread spectrum and ultra-wideband (UWB) communication.
+-[3592]-# 2.2.4 Ultra-Wideband Communication
+-[3596]-# 2.3 USING THE SPECTRUM FOR TRANSMISSION
+-[3600]-# 2.3.1 Radio Transmission
+-[3613]-/
+-[3624]-<details>
+-[3625]-<summary>text_image</summary>
+-[3627]-Ground wave
+-[3628]-Earth's surface
+-[3629]-</details>
+-[3631]-(a)
+-[3635]-<details>
+-[3636]-<summary>text_image</summary>
+-[3638]-Ionosphere
+-[3639]-( (((+) ) )
+-[3640]-Earth's surface
+-[3641]-(b)
+-[3642]-</details>
+-[3648]-# 2.3.2 Microwave Transmission
+-[3664]-# 2.3.3 Infrared Transmission
+-[3672]-# 2.3.4 Light Transmission
+-[3679]-/
+-[3690]-<details>
+-[3691]-<summary>text_image</summary>
+-[3693]-Photodetector
+-[3694]-Region of
+-[3695]-turbulent seeing
+-[3696]-Heat rising
+-[3697]-off the building
+-[3698]-Laser beam
+-[3699]-misses the detector
+-[3700]-Laser
+-[3701]-</details>
+-[3707]-# 2.4 FROM WAVEFORMS TO BITS
+-[3711]-# 2.4.1 The Theoretical Basis for Data Communication
+-[3716]-/
+-[3719]-# Fourier Analysis
+-[3724]-/
+-[3729]-where
+-[3732]-/
+-[3733]-is the fundamental frequency,
+-[3736]-/
+-[3737]-and
+-[3740]-/
+-[3741]-are the sine and cosine amplitudes of the
+-[3744]-/
+-[3745]-th harmonics (terms), and
+-[3748]-/
+-[3752]-/
+-[3757]-The
+-[3760]-/
+-[3761]-amplitudes can be computed for any given
+-[3764]-/
+-[3765]-by multiplying both sides of Eq. (2-2) by
+-[3768]-/
+-[3769]-and then integrating from 0 to T. Since
+-[3773]-only one term of the summation survives:
+-[3776]-/
+-[3777]-. The
+-[3780]-/
+-[3781]-summation vanishes completely. Similarly, by multiplying Eq. (2-2) by
+-[3784]-/
+-[3785]-and integrating between 0 and T, we can derive
+-[3788]-/
+-[3793]-# Bandwidth-Limited Signals
+-[3801]-The root-mean-square amplitudes,
+-[3804]-/
+-[3810]-/
+-[3827]-/
+-[3828]-, or 24,000/b (the cutoff is not sharp).
+-[3838]-# 2.4.2 The Maximum Data Rate of a Channel
+-[3845]-/
+-[3849]-/
+-[3850]-(exact) samples per second. Sampling the line faster than
+-[3853]-/
+-[3857]-/
+-[3858]-discrete levels, Nyquist's theorem states:
+-[3867]-/
+-[3871]-/
+-[3872]-).
+-[3877]-/
+-[3878]-Hz and whose signal-to-noise ratio is
+-[3881]-/
+-[3882]-, is given by:
+-[3892]-# 2.4.3 Digital Modulation
+-[3902]-# Baseband Transmission
+-[3909]-(a) Bit stream   
+-[3910]-(b) Non-Return to Zero (NRZ)   
+-[3911]-(c) NRZ Invert (NRZI)   
+-[3912]-(d) Manchester   
+-[3913]-(Clock that is XORed with bits)   
+-[3914]-(e) Bipolar encoding (also Alternate Mark Inversion, AMI)
+-[3922]-# Bandwidth Efficiency
+-[3934]-# Clock Recovery
+-[3954]-Figure 2-15. 4B/5B mapping.
+-[3964]-# Balanced Signals
+-[3974]-# Passband Transmission
+-[3981]-/
+-[3999]-<details>
+-[4000]-<summary>scatter</summary>
+-[4002]-| X | Y |
+-[4003]-|---|---|
+-[4004]-| 0 | 90 |
+-[4005]-| 180 | 0 |
+-[4006]-| 270 | 0 |
+-[4007]-| 0 | 180 |
+-[4008]-| 90 | 0 |
+-[4009]-| 180 | 270 |
+-[4010]-| 270 | 0 |
+-[4011]-</details>
+-[4013]-(a)
+-[4017]-<details>
+-[4018]-<summary>scatter</summary>
+-[4020]-| X  | Y  |
+-[4021]-|----|----|
+-[4022]-| 0  | 270 |
+-[4023]-| 0  | 90 |
+-[4024]-| 0  | 0  |
+-[4025]-| 0  | -90 |
+-[4026]-| 1  | 270 |
+-[4027]-| 1  | 90 |
+-[4028]-| 1  | 0  |
+-[4029]-| 1  | -90 |
+-[4030]-| 2  | 270 |
+-[4031]-| 2  | 90 |
+-[4032]-| 2  | 0  |
+-[4033]-| 2  | -90 |
+-[4034]-| 3  | 270 |
+-[4035]-| 3  | 90 |
+-[4036]-| 3  | 0  |
+-[4037]-| 3  | -90 |
+-[4038]-| 4  | 270 |
+-[4039]-| 4  | 90 |
+-[4040]-| 4  | 0  |
+-[4041]-| 4  | -90 |
+-[4042]-| ...| ...|
+-[4043]-| ...| ...|
+-[4044]-| ...| ...|
+-[4045]-| ...| ...|
+-[4046]-| ...| ...|
+-[4047]-| ...| ...|
+-[4048]-| ...| ...|
+-[4049]-| ...| ...|
+-[4050]-| ...| ...|
+-[4051]-| ...| ...|
+-[4052]-| ...| ...|
+-[4053]-| ...| ...|
+-[4054]-| ...| ...|
+-[4055]-| ...| ...|
+-[4056]-| ...| ...|
+-[4057]-| ...| ...|
+-[4058]-| ...| ...|
+-[4059]-| ...| ...|
+-[4060]-| ...| ...|
+-[4061]-| ...| ...|
+-[4062]-| ...| ...|
+-[4063]-</details>
+-[4065]-(b)
+-[4069]-<details>
+-[4070]-<summary>scatter</summary>
+-[4072]-| X  | Y  |
+-[4073]-|----|----|
+-[4074]-| 180| 90 |
+-[4075]-| 270| 90 |
+-[4076]-| 270| 270 |
+-[4077]-| 180| 0  |
+-[4078]-</details>
+-[4080]-(c)   
+-[4081]-Figure 2-17. (a) QPSK. (b) QAM-16. (c) QAM-64.
+-[4089]-When 1101 is sent: 
+-[4093]-Figure 2-18. Gray-coded QAM-16.
+-[4095]-# 2.4.4 Multiplexing
+-[4099]-# Frequency Division Multiplexing
+-[4109]-<details>
+-[4110]-<summary>line</summary>
+-[4113]-| --------------- | ---------------------------- | ---------------------------- | ---------------------------- |
+-[4114]-| 300             | 1                            | 1                            | 1                            |
+-[4115]-| 3100            | 1                            | 1                            | 1                            |
+-[4116]-| 60              | 0                            | 0                            | 0                            |
+-[4117]-| 64              | 0                            | 0                            | 0                            |
+-[4118]-| 68              | 0                            | 0                            | 1                            |
+-[4119]-| 72              | 0                            | 0                            | 1                            |
+-[4120]-</details>
+-[4130]-<details>
+-[4131]-<summary>line</summary>
+-[4133]-| Frequency | Power |
+-[4134]-| --------- | ----- |
+-[4135]-| f₁        | 0     |
+-[4136]-| f₂        | 0     |
+-[4137]-| f₃        | 0     |
+-[4138]-| f₄        | 0     |
+-[4139]-| f₅        | 0     |
+-[4140]-</details>
+-[4142]-Figure 2-20. Orthogonal frequency division multiplexing (OFDM).
+-[4146]-# Time Division Multiplexing
+-[4154]-<details>
+-[4155]-<summary>flowchart</summary>
+-[4157]-```mermaid
+-[4158]-graph LR
+-[4159]-    A["1"] --> B["Round-robin TDM multiplexer"]
+-[4160]-    C["2"] --> B
+-[4161]-    D["3"] --> B
+-[4162]-    B --> E["2"]
+-[4163]-    E --> F["1"]
+-[4164]-    F --> G["3"]
+-[4165]-    G --> H["2"]
+-[4166]-    H --> I["1"]
+-[4167]-    I --> J["3"]
+-[4168]-    J --> K["2"]
+-[4169]-    K --> L["Output"]
+-[4170]-    style B fill:#f9f,stroke:#333
+-[4171]-    note right of B Guard time
+-[4172]-```
+-[4173]-</details>
+-[4175]-Figure 2-21. Time Division Multiplexing (TDM).
+-[4177]-# Code Division Multiplexing
+-[4188]-/
+-[4192]-/

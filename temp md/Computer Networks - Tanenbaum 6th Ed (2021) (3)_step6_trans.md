@@ -1,0 +1,1757 @@
+-[1]-# Mạng máy tính
+-[3]-Tanenbaum • Feamster • Wetherall
+-[5]-PHIÊN BẢN THỨ SÁU
+-[7]-# Mạng máy tính
+-[9]-Tanenbaum • Feamster • Wetherall
+-[11]-PHIÊN BẢN THỨ SÁU
+-[15]-# MẠNG MÁY TÍNH
+-[17]-PHIÊN BẢN THỨ SÁU
+-[19]-Trang này được cố ý để trống
+-[21]-# MẠNG MÁY TÍNH
+-[23]-PHIÊN BẢN THỨ SÁU
+-[25]-Phiên bản toàn cầu
+-[27]-# ANDREW S. TANENBAUM
+-[29]-Vrije Đại học
+-[30]-Amsterdam, Hà Lan
+-[32]-# NICK FEAMSTER
+-[34]-Đại học Chicago
+-[35]-Chicago, IL
+-[37]-# DAVID WETHERALL
+-[39]-Google
+-[41]-Công ty TNHH Giáo Dục Pearson
+-[43]-KAO Hai
+-[45]-KAO Park
+-[47]-Hockham Way
+-[49]-Harlow
+-[51]-CM17 9SR
+-[53]-Vương quốc Anh
+-[55]-và các công ty liên kết trên toàn thế giới
+-[57]-Ghé thăm chúng tôi trên World Wide Web tại: www.pearsonglobaleditions.com
+-[59]-© Pearson Education Limited, 2021
+-[71]-# Dữ liệu Biên mục trong Xuất bản của Thư viện Anh
+-[75]-ISBN 10: 1-292-37406-3
+-[77]-ISBN 13: 978-1-292-37406-2
+-[79]-Sách điện tử ISBN 13: 9781292374017
+-[83]-Gửi Marshini, Mila và Kira (NF)
+-[85]-Gửi Katrin, Lucy và Pepper (DJW)
+-[87]-Trang này được cố ý để trống
+-[89]-# NỘI DUNG
+-[91]-# MỞ ĐẦU
+-[93]-# xix
+-[95]-#1 GIỚI THIỆU
+-[97]-# 1
+-[99]-1.1 CÔNG DỤNG MẠNG MÁY TÍNH 1
+-[101]-1.1.1 Tiếp cận thông tin 2   
+-[102]-1.1.2 Giao tiếp giữa người với người 5   
+-[103]-1.1.3 Thương mại điện tử 6   
+-[104]-1.1.4 Giải trí 6   
+-[105]-1.1.5 Internet vạn vật 7
+-[107]-1.2 CÁC LOẠI MẠNG MÁY TÍNH 7
+-[109]-1.2.1 Mạng truy cập băng thông rộng 8   
+-[110]-1.2.2 Mạng truy cập di động và không dây 8   
+-[111]-1.2.3 Mạng Nhà cung cấp Nội dung 11   
+-[112]-1.2.4 Mạng lưới chuyển tuyến 12   
+-[113]-1.2.5 Mạng doanh nghiệp 13
+-[115]-1.3 CÔNG NGHỆ MẠNG, TỪ ĐỊA PHƯƠNG ĐẾN TOÀN CẦU 15
+-[117]-1.3.1 Mạng khu vực cá nhân 15   
+-[118]-1.3.2 Mạng cục bộ 16   
+-[119]-1.3.3 Mạng gia đình 18   
+-[120]-1.3.4 Mạng khu vực đô thị 20   
+-[121]-1.3.5 Mạng diện rộng 21   
+-[122]-1.3.6 Internetworks 25
+-[124]-# 1.4 VÍ DỤ VỀ MẠNG 26
+-[126]-1.4.1 Internet 26   
+-[127]-1.4.2 Mạng di động 36   
+-[128]-1.4.3 Mạng không dây (WiFi) 43
+-[130]-# 1.5 GIAO THỨC MẠNG 47
+-[132]-1.5.1 Mục tiêu thiết kế 47   
+-[133]-1.5.2 Phân lớp giao thức 49   
+-[134]-1.5.3 Kết nối và độ tin cậy 53   
+-[135]-1.5.4 Nguyên thủy dịch vụ 56   
+-[136]-1.5.5 Mối quan hệ của dịch vụ với giao thức 58
+-[138]-# 1.6 MÔ HÌNH THAM KHẢO 59
+-[140]-1.6.1 Mô hình tham chiếu OSI 59   
+-[141]-1.6.2 Mô hình tham chiếu TCP/IP 61   
+-[144]-1.6.5 Mô hình được sử dụng trong cuốn sách này 67
+-[146]-# 1.7 TIÊU CHUẨN 68
+-[148]-1.7.1 Tiêu chuẩn hóa và Nguồn mở 68   
+-[149]-1.7.2 Ai Là Ai Trong Thế Giới Viễn Thông 69   
+-[150]-1.7.3 Ai Là Ai Trong Tiêu Chuẩn Quốc Tế Thế Giới 71   
+-[151]-1.7.4 Ai là ai trong Tiêu chuẩn Internet Thế giới 72
+-[153]-# 1.8 CÁC VẤN ĐỀ CHÍNH SÁCH, PHÁP LÝ VÀ XÃ HỘI 75
+-[155]-1.8.1 Bài phát biểu trực tuyến 75   
+-[156]-1.8.2 Tính trung lập ròng 76   
+-[157]-1.8.3 Bảo mật 77   
+-[158]-1.8.4 Quyền riêng tư 78   
+-[159]-1.8.5 Thông tin sai lệch 79
+-[161]-# 1,9 ĐƠN VỊ SỐ 80
+-[165]-# 1.11 TÓM TẮT 82
+-[167]-# 2 LỚP VẬT LÝ
+-[169]-# 2.1 PHƯƠNG TIỆN TRUYỀN CÓ HƯỚNG DẪN 90
+-[171]-2.1.1 Lưu trữ liên tục 90   
+-[172]-2.1.2 Xoắn Đôi 91   
+-[173]-2.1.3 Cáp Đồng Trục 93   
+-[174]-2.1.4 Đường dây 94   
+-[175]-2.1.5 Sợi quang 95
+-[177]-# 2.2 TRUYỀN KHÔNG DÂY 100
+-[179]-2.2.1 Phổ điện từ 101   
+-[180]-2.2.2 Trải phổ nhảy tần 103   
+-[181]-2.2.3 Trải phổ chuỗi trực tiếp 103   
+-[182]-2.2.4 Truyền thông siêu băng rộng 104
+-[184]-# 2.3 SỬ DỤNG PHỔ ĐỂ TRUYỀN 104
+-[186]-2.3.1 Truyền sóng vô tuyến 104   
+-[187]-2.3.2 Truyền vi sóng 106   
+-[188]-2.3.3 Truyền hồng ngoại 107   
+-[189]-2.3.4 Truyền ánh sáng 108
+-[191]-# 2.4 TỪ DẠNG SÓNG ĐẾN BITS 109
+-[193]-2.4.1 Cơ sở lý thuyết về truyền dữ liệu 110   
+-[194]-2.4.2 Tốc độ dữ liệu tối đa của kênh 114   
+-[195]-2.4.3 Điều chế kỹ thuật số 115   
+-[196]-2.4.4 Ghép kênh 123
+-[198]-# 2.5 MẠNG ĐIỆN THOẠI CÔNG CỘNG 131
+-[200]-2.5.1 Cấu trúc hệ thống điện thoại 131   
+-[202]-2.5.3 Đường trục và ghép kênh 143   
+-[203]-2.5.4 Chuyển mạch 149
+-[205]-# 2.6 MẠNG DI ĐỘNG 154
+-[207]-2.6.1 Các khái niệm phổ biến: Ô, Chuyển giao, Phân trang 155   
+-[208]-2.6.2 Công nghệ thế hệ thứ nhất (1G): Giọng nói Analog 156   
+-[209]-2.6.3 Công nghệ thế hệ thứ hai (2G): Giọng nói kỹ thuật số 158   
+-[210]-2.6.4 GSM: Hệ thống thông tin di động toàn cầu 159   
+-[211]-2.6.5 Công nghệ thế hệ thứ ba (3G): Dữ liệu và thoại kỹ thuật số 162
+-[212]-2.6.6 Công nghệ thế hệ thứ tư (4G): Chuyển mạch gói 166   
+-[213]-2.6.7 Công nghệ thế hệ thứ năm (5G) 168
+-[215]-2.7 MẠNG CÁP 169
+-[218]-2.7.2 Truy cập Internet băng thông rộng qua cáp: Mạng HFC 170   
+-[219]-2.7.3 DOCSIS 173   
+-[222]-2.8 VỆ TINH TRUYỀN THÔNG 176
+-[224]-2.8.1 Vệ tinh địa tĩnh 177   
+-[225]-2.8.2 Vệ tinh quỹ đạo Trái đất trung bình 181   
+-[226]-2.8.3 Vệ tinh quỹ đạo Trái đất thấp 181
+-[228]-2.9 SO SÁNH CÁC MẠNG TRUY CẬP KHÁC NHAU 184
+-[230]-2.9.1 Mạng truy cập mặt đất: Cáp, cáp quang và ADSL 184   
+-[231]-2.9.2 Vệ tinh so với mạng mặt đất 186
+-[233]-2.10 CHÍNH SÁCH TẠI LỚP VẬT LÝ 187
+-[235]-2.10.1 Phân bổ phổ 187   
+-[236]-2.10.2 Mạng di động 190   
+-[237]-2.10.3 Mạng Điện Thoại 192
+-[239]-2.11 TÓM TẮT 194
+-[241]-# 3 LỚP LIÊN KẾT DỮ LIỆU
+-[243]-201
+-[245]-3.1 VẤN ĐỀ THIẾT KẾ LỚP LIÊN KẾT DỮ LIỆU 202
+-[247]-3.1.1 Dịch vụ được cung cấp cho Lớp mạng 203   
+-[248]-3.1.2 Đóng khung 205   
+-[249]-3.1.3 Kiểm soát lỗi 208   
+-[250]-3.1.4 Kiểm soát luồng 209
+-[252]-3.2 PHÁT HIỆN VÀ SỬA LỖI 210
+-[254]-3.2.1 Mã sửa lỗi 212   
+-[255]-3.2.2 Mã phát hiện lỗi 217
+-[257]-3.3 GIAO THỨC LIÊN KẾT DỮ LIỆU CƠ BẢN 223
+-[259]-3.3.1 Giả định đơn giản hóa ban đầu 223   
+-[260]-3.3.2 Truyền và nhận cơ bản 224   
+-[261]-3.3.3 Giao thức lớp liên kết đơn giản 228
+-[263]-# 3.4 NÂNG CAO HIỆU QUẢ 234
+-[265]-3.4.1 Mục tiêu: Truyền hai chiều, Nhiều khung hình trong Chuyến bay 234   
+-[266]-3.4.2 Ví dụ về Giao thức cửa sổ trượt, song công hoàn toàn 238
+-[268]-# 3.5 GIAO THỨC LIÊN KẾT DỮ LIỆU TRONG THỰC HÀNH 252
+-[270]-3.5.1 Gói qua SONET 253   
+-[271]-3.5.2 ADSL (Vòng thuê bao kỹ thuật số không đối xứng) 256   
+-[272]-3.5.3 Đặc tả giao diện dịch vụ dữ liệu qua cáp (DOCSIS) 259
+-[274]-# 3.6 TÓM TẮT 261
+-[276]-# 4 LỚP PHỤ KIỂM SOÁT TRUY CẬP TRUNG BÌNH 267
+-[278]-# 4.1 VẤN ĐỀ PHÂN PHỐI KÊNH 268
+-[280]-4.1.1 Phân bổ kênh tĩnh 268   
+-[281]-4.1.2 Giả định về phân bổ kênh động 270
+-[283]-# 4.2 GIAO THỨC TRUY CẬP NHIỀU 271
+-[285]-4.2.1 ALOHA 272   
+-[286]-4.2.2 Giao thức đa truy cập của Carrier Sense 276   
+-[287]-4.2.3 Giao thức không va chạm 279   
+-[288]-4.2.4 Giao thức tranh chấp giới hạn 283   
+-[289]-4.2.5 Giao thức mạng LAN không dây 287
+-[291]-# 4.3 ETHERNET 290
+-[293]-4.3.1 Lớp vật lý Ethernet cổ điển 290   
+-[294]-4.3.2 Giao thức lớp con MAC Ethernet cổ điển 292   
+-[295]-4.3.3 Hiệu suất Ethernet 296   
+-[296]-4.3.4 Chuyển mạch Ethernet 297   
+-[297]-4.3.5 Fast Ethernet 300   
+-[298]-4.3.6 Gigabit Ethernet 302   
+-[299]-4.3.7 10-Gigabit Ethernet 306   
+-[300]-4.3.8 Ethernet 307 40 và 100 Gigabit   
+-[301]-4.3.9 Hồi tưởng về Ethernet 308
+-[303]-# 4.4 MẠNG LAN KHÔNG DÂY 309
+-[305]-4.4.1 Ngăn xếp giao thức và kiến trúc 802.11 310   
+-[306]-4.4.2 Lớp vật lý 802.11 311
+-[308]-4.4.3 Giao thức lớp con MAC 802.11 314   
+-[309]-4.4.4 Cấu trúc khung 802.11 321   
+-[310]-4.4.5 Dịch vụ 322
+-[312]-# 4.5 BLUETOOTH 324
+-[314]-4.5.1 Kiến trúc Bluetooth 325   
+-[315]-4.5.2 Ứng dụng Bluetooth 326   
+-[316]-4.5.3 Ngăn xếp giao thức Bluetooth 327   
+-[317]-4.5.4 Lớp vô tuyến Bluetooth 328   
+-[318]-4.5.5 Lớp liên kết Bluetooth 329   
+-[319]-4.5.6 Cấu trúc khung Bluetooth 330   
+-[320]-4.5.7 Bluetooth 5 331
+-[322]-# 4.6 DOCSIS 332
+-[324]-4.6.1 Tổng quan 332   
+-[325]-4.6.2 Khoảng 333   
+-[326]-4.6.3 Phân bổ băng thông kênh 333
+-[328]-# 4.7 CHUYỂN ĐỔI LỚP LIÊN KẾT DỮ LIỆU 334
+-[330]-4.7.1 Công dụng của cầu 335   
+-[331]-4.7.2 Cầu nối học tập 336   
+-[332]-4.7.3 Cầu cây nhịp 339   
+-[333]-4.7.4 Bộ lặp, Hub, Cầu nối, Bộ chuyển mạch, Bộ định tuyến và Cổng 342   
+-[334]-4.7.5 Mạng LAN ảo 345
+-[336]-# 4.8 TÓM TẮT 351
+-[338]-# 5 LỚP MẠNG
+-[340]-359
+-[342]-# 5.1 CÁC VẤN ĐỀ THIẾT KẾ LỚP MẠNG 360
+-[344]-5.1.1 Chuyển mạch gói lưu trữ và chuyển tiếp 360   
+-[345]-5.1.2 Dịch vụ được cung cấp cho Lớp vận chuyển 361   
+-[346]-5.1.3 Triển khai Dịch vụ không kết nối 362   
+-[347]-5.1.4 Triển khai Dịch vụ hướng kết nối 363   
+-[348]-5.1.5 So sánh Mạng mạch ảo và mạng Datagram 365
+-[350]-# 5.2 Thuật toán định tuyến trong một mạng duy nhất 366
+-[352]-5.2.1 Nguyên lý tối ưu 368   
+-[353]-5.2.2 Thuật toán đường đi ngắn nhất 370
+-[355]-5.2.3 Lũ lụt 372
+-[357]-5.2.4 Định tuyến vectơ khoảng cách 374
+-[359]-5.2.5 Định tuyến trạng thái liên kết 377
+-[361]-5.2.6 Định tuyến phân cấp trong Mạng 382
+-[363]-5.2.7 Định tuyến phát sóng 384
+-[365]-5.2.8 Định tuyến đa hướng 386
+-[367]-5.2.9 Định tuyến Anycast 389
+-[369]-# 5.3 QUẢN LÝ GIAO THÔNG TẠI LỚP MẠNG 390
+-[371]-5.3.1 Sự cần thiết phải quản lý giao thông: Tắc nghẽn 390
+-[373]-5.3.2 Các phương pháp quản lý giao thông 393
+-[375]-# 5.4 CHẤT LƯỢNG DỊCH VỤ VÀ ỨNG DỤNG QOE 406
+-[377]-5.4.1 Yêu cầu QoS của ứng dụng 406
+-[379]-5.4.2 Cung cấp quá mức 409
+-[381]-5.4.3 Lập kế hoạch gói 410
+-[383]-5.4.4 Dịch vụ tích hợp 417
+-[385]-5.4.5 Dịch vụ khác biệt 420
+-[387]-# 5.5 INTERNETWORK 423
+-[389]-5.5.1 Internetworks: Tổng quan 423
+-[391]-5.5.2 Mạng khác nhau như thế nào 424
+-[393]-5.5.3 Kết nối các mạng không đồng nhất 425
+-[395]-5.5.4 Kết nối các điểm cuối trên các mạng không đồng nhất 428
+-[397]-5.5.5 Định tuyến Internetwork: Định tuyến qua nhiều mạng 430
+-[399]-5.5.6 Hỗ trợ các kích cỡ gói khác nhau: Phân mảnh gói 431
+-[401]-# 5.6 MẠNG ĐƯỢC XÁC ĐỊNH PHẦN MỀM 435
+-[403]-5.6.1 Tổng quan 435
+-[407]-5.6.3 Mặt phẳng dữ liệu SDN: Phần cứng có thể lập trình 438
+-[409]-5.6.4 Đo từ xa mạng có thể lập trình 440
+-[411]-# 5.7 LỚP MẠNG TRÊN INTERNET 441
+-[413]-5.7.1 Giao thức IP Phiên bản 4 444
+-[415]-5.7.2 Địa chỉ IP 448
+-[417]-5.7.3 IP Phiên bản 6 461
+-[419]-5.7.4 Giao thức điều khiển Internet 470
+-[421]-5.7.5 Chuyển mạch nhãn và MPLS 476
+-[423]-5.7.6 OSPF—Giao thức định tuyến cổng nội bộ 479
+-[425]-5.7.7 BGP—Giao thức định tuyến cổng bên ngoài 484
+-[427]-5.7.8 Internet Multicasting 491
+-[429]-5.8 CHÍNH SÁCH TẠI LỚP MẠNG 492
+-[431]-5.8.1 Tranh chấp ngang hàng 492
+-[433]-5.8.2 Ưu tiên lưu lượng 493
+-[435]-5.9 TÓM TẮT 494
+-[437]-# 6 LỚP VẬN CHUYỂN
+-[439]-# 501
+-[441]-6.1 DỊCH VỤ VẬN TẢI 501
+-[443]-6.1.1 Dịch vụ được cung cấp cho các lớp trên 502
+-[445]-6.1.2 Dịch vụ vận tải nguyên thủy 504
+-[447]-6.1.3 Ổ cắm Berkeley 506
+-[451]-6.2 CÁC YẾU TỐ CỦA GIAO THỨC VẬN CHUYỂN 513
+-[453]-6.2.1 Đánh địa chỉ 514
+-[455]-6.2.2 Thiết lập kết nối 517
+-[457]-6.2.3 Phiên bản kết nối 523
+-[459]-6.2.4 Kiểm soát lỗi và Kiểm soát luồng 528
+-[461]-6.2.5 Ghép kênh 533
+-[463]-6.2.6 Phục hồi sự cố 533
+-[465]-6.3 KIỂM SOÁT TẮC TẮC 536
+-[467]-6.3.1 Phân bổ băng thông mong muốn 536
+-[469]-6.3.2 Điều chỉnh tốc độ gửi 540
+-[471]-6.3.3 Sự cố không dây 544
+-[473]-6.4 GIAO THỨC VẬN CHUYỂN INTERNET: UDP 546
+-[475]-6.4.1 Giới thiệu về UDP 547
+-[477]-6.4.2 Thủ tục từ xa Gọi 549
+-[479]-6.4.3 Giao thức truyền tải thời gian thực 552
+-[481]-6.5 GIAO THỨC VẬN CHUYỂN INTERNET: TCP 557
+-[483]-6.5.1 Giới thiệu về TCP 558
+-[485]-6.5.2 Mô hình dịch vụ TCP 558
+-[487]-6.5.3 Giao thức TCP 561
+-[489]-6.5.4 Tiêu đề phân đoạn TCP 562
+-[491]-6.5.5 Thiết lập kết nối TCP 565
+-[493]-6.5.6 Phiên bản kết nối TCP 567
+-[495]-# NỘI DUNG
+-[497]-6.5.7 Mô hình quản lý kết nối TCP 567
+-[499]-6.5.8 Cửa sổ trượt TCP 570
+-[501]-6.5.9 Quản lý bộ định thời TCP 573
+-[503]-6.5.10 Kiểm soát tắc nghẽn TCP 576
+-[505]-6.5.11 TCP CUBIC 586
+-[507]-6.6 GIAO THỨC VẬN CHUYỂN VÀ KIỂM SOÁT TẮC TẮC 587
+-[509]-6.6.1 QUIC: Kết nối Internet UDP nhanh 587
+-[511]-6.6.2 BBR: Kiểm soát tắc nghẽn dựa trên băng thông cổ chai 588
+-[513]-6.6.3 Tương lai của TCP 590
+-[515]-6.7 VẤN ĐỀ HIỆU SUẤT 590
+-[517]-6.7.1 Các vấn đề về hiệu suất trong mạng máy tính 591
+-[519]-6.7.2 Đo hiệu suất mạng 592
+-[521]-6.7.3 Đo thông lượng mạng truy cập 593
+-[523]-6.7.4 Đo lường Chất lượng Trải nghiệm 594
+-[525]-6.7.5 Thiết kế máy chủ cho mạng nhanh 595
+-[527]-6.7.6 Xử lý phân đoạn nhanh 598
+-[529]-6.7.7 Nén tiêu đề 601
+-[531]-6.7.8 Giao thức cho mạng lưới dài 603
+-[533]-6.8 TÓM TẮT 607
+-[535]-# 7 LỚP ỨNG DỤNG
+-[537]-613
+-[539]-7.1 HỆ THỐNG TÊN MIỀN (DNS) 613
+-[541]-7.1.1 Lịch sử và Tổng quan 614
+-[543]-7.1.2 Quá trình tra cứu DNS 614
+-[545]-7.1.3 Không gian tên DNS và hệ thống phân cấp 617
+-[547]-7.1.4 Truy vấn và phản hồi DNS 620
+-[549]-7.1.5 Tên Độ phân giải 627
+-[551]-7.1.6 Bắt tay với DNS 629
+-[553]-7.1.7 Quyền riêng tư DNS 629
+-[555]-7.1.8 Tranh Chấp Tên 631
+-[557]-7.2 THƯ ĐIỆN TỬ 632
+-[559]-7.2.1 Kiến trúc và Dịch vụ 633
+-[561]-7.2.2 Tác nhân người dùng 635
+-[563]-7.2.3 Định dạng tin nhắn 637
+-[565]-7.2.4 Truyền tin nhắn 642
+-[567]-7.2.5 Giao hàng cuối cùng 647
+-[569]-# 7.3 TRÊN WEB THẾ GIỚI 650
+-[571]-7.3.1 Tổng quan về kiến trúc 651   
+-[572]-7.3.2 Đối tượng web tĩnh 659   
+-[573]-7.3.3 Trang web động và ứng dụng web 660   
+-[574]-7.3.4 HTTP và HTTPS 664   
+-[575]-7.3.5 Quyền riêng tư trên web 676
+-[577]-# 7.4 ÂM THANH VÀ VIDEO 680
+-[579]-7.4.1 Âm thanh kỹ thuật số 682   
+-[580]-7.4.2 Video kỹ thuật số 684   
+-[581]-7.4.3 Truyền phát phương tiện lưu trữ 687
+-[582]-7.4.4 Truyền phát theo thời gian thực 694
+-[584]-# 7.5 GIAO HÀNG NỘI DUNG 703
+-[586]-7.5.1 Nội dung và lưu lượng truy cập Internet 705   
+-[587]-7.5.2 Cụm máy chủ và proxy web 707   
+-[588]-7.5.3 Mạng phân phối nội dung 711   
+-[589]-7.5.4 Mạng ngang hàng 715   
+-[590]-7.5.5 Sự phát triển của Internet 721
+-[592]-# 7.6 TÓM TẮT 725
+-[594]-#8 AN NINH MẠNG
+-[596]-# 8.1 CƠ BẢN VỀ AN NINH MẠNG 733
+-[598]-8.1.1 Nguyên tắc bảo mật cơ bản 734   
+-[599]-8.1.2 Nguyên tắc tấn công cơ bản 736   
+-[600]-8.1.3 Từ mối đe dọa đến giải pháp 738
+-[602]-# 8.2 THÀNH PHẦN CỐT LÕI CỦA MỘT CUỘC TẤN CÔNG 739
+-[604]-8.2.1 Trinh sát 739   
+-[606]-8.2.3 Giả mạo (ngoài ARP) 744   
+-[607]-8.2.4 Gián đoạn 755
+-[609]-8.3 HỆ THỐNG PHÁT HIỆN TƯỜNG CHÁY VÀ XÂM NHẬP 759
+-[611]-8.3.1 Tường lửa 760
+-[613]-8.3.2 Phát hiện và ngăn chặn xâm nhập 762
+-[615]-8.4 MẬT MÃ 766
+-[617]-8.4.1 Giới thiệu về Mật mã học 767
+-[619]-8.4.2 Hai nguyên tắc mật mã cơ bản 769
+-[621]-8.4.3 Mật mã thay thế 771
+-[623]-8.4.4 Mã chuyển vị 773
+-[625]-8.4.5 Miếng đệm một lần 774
+-[627]-8.5 THUỐC TÍNH KHÓA ĐỐI XỨC 779
+-[629]-8.5.1 Chuẩn Mã Hóa Dữ Liệu 780
+-[631]-8.5.2 Tiêu chuẩn mã hóa nâng cao 781
+-[633]-8.5.3 Chế độ mã hóa 783
+-[635]-8.6 Thuật toán KHÓA CÔNG CỘNG 787
+-[637]-8.6.1 RSA 788
+-[639]-8.6.2 Các thuật toán khóa công khai khác 790
+-[641]-8.7 CHỮ KÝ SỐ 791
+-[643]-8.7.1 Chữ ký khóa đối xứng 791
+-[645]-8.7.2 Chữ ký khóa công khai 793
+-[647]-8.7.3 Thông báo tóm tắt 795
+-[649]-8.7.4 Cuộc tấn công sinh nhật 797
+-[651]-8.8 QUẢN LÝ KHÓA CÔNG CỘNG 799
+-[653]-8.8.1 Chứng chỉ 799
+-[655]-8.8.2 X.509 801
+-[657]-8.8.3 Cơ sở hạ tầng khóa công khai 802
+-[659]-8.9 GIAO THỨC XÁC THỰC 805
+-[661]-8.9.1 Xác thực dựa trên Khóa bí mật chung 806
+-[665]-8.9.3 Xác thực bằng Trung tâm phân phối khóa 813
+-[667]-8.9.4 Xác thực bằng Kerberos 816
+-[669]-8.9.5 Xác thực bằng mật mã khóa công khai 819
+-[671]-8.10 AN NINH TRUYỀN THÔNG 819
+-[673]-8.10.1 IPsec 820
+-[675]-8.10.2 Mạng riêng ảo 824
+-[677]-8.10.3 Bảo mật không dây 825
+-[679]-8.11 BẢO MẬT EMAIL 829
+-[681]-8.11.1 Quyền riêng tư khá tốt 829
+-[683]-8.11.2 S/MIME 833
+-[685]-8.12 BẢO MẬT WEB 834
+-[687]-8.12.1 Mối đe dọa 834
+-[689]-8.12.2 Đặt tên an toàn và DNSSEC 835
+-[691]-8.12.3 Bảo mật lớp vận chuyển 838
+-[693]-8.12.4 Chạy mã không đáng tin cậy 842
+-[695]-8.13 CÁC VẤN ĐỀ XÃ HỘI 844
+-[697]-8.13.1 Thông tin liên lạc bí mật và ẩn danh 844
+-[699]-8.13.2 Tự do ngôn luận 847
+-[701]-8.13.3 Copyright 851
+-[703]-8.14 TÓM TẮT 854
+-[705]-# 9 DANH SÁCH ĐỌC VÀ THƯ VIỆN
+-[707]-863
+-[709]-9.1 GỢI Ý ĐỌC THÊM 863
+-[711]-9.1.1 Giới thiệu và Tác phẩm chung 864
+-[713]-9.1.2 Lớp vật lý 865
+-[715]-9.1.3 Lớp liên kết dữ liệu 866
+-[717]-9.1.4 Lớp con kiểm soát truy cập trung bình 867
+-[719]-9.1.5 Lớp Mạng 868
+-[721]-9.1.6 Lớp vận chuyển 869
+-[723]-9.1.7 Lớp ứng dụng 870
+-[725]-9.1.8 An ninh mạng 871
+-[727]-9.2 THƯ VIỆN CHỮ CÁI 872
+-[729]-INDEX
+-[731]-891
+-[733]-# MỞ ĐẦU
+-[737]-# Mới trong ấn bản thứ sáu
+-[767]-# Danh sách từ viết tắt
+-[771]-# Tài liệu dành cho giảng viên
+-[775]-- Hướng dẫn giải   
+-[776]-- Slide bài giảng PowerPoint
+-[778]-# Tài liệu học sinh
+-[782]-$ Các số liệu, bảng biểu và chương trình trong sách   
+-[783]-$ Bản thử nghiệm kỹ thuật Steganography   
+-[784]-- Trình mô phỏng giao thức
+-[786]-# Lời cảm ơn
+-[800]-ANDREW S. TANENBAUM
+-[802]-NICK FEAMSTER
+-[804]-DAVID J. WETHERALL
+-[806]-# 1
+-[808]-# GIỚI THIỆU
+-[814]-# 1.1 SỬ DỤNG MẠNG MÁY TÍNH
+-[824]-# 1.1.1 Truy cập thông tin
+-[840]-<chi tiết>
+-[841]-<tóm tắt>sơ đồ</tóm tắt>
+-[843]-```nàng tiên cá
+-[844]-đồ thị TD
+-[845]- A["Khách hàng"] --> C["Mạng"]
+-[846]- B["Khách hàng"] --> C["Mạng"]
+-[847]- C --> D["Server"]
+-[848]-```
+-[849]-</details>
+-[861]-<chi tiết>
+-[862]-<summary>sơ đồ</summary>
+-[864]-```nàng tiên cá
+-[865]-đồ thị LR
+-[866]- A["Quy trình khách hàng"] -->|Yêu cầu| B["Mạng"]
+-[867]- B -->|Trả lời| C["Quy trình máy chủ"]
+-[868]- C --> D["Máy khách"]
+-[869]- D -->|Yêu cầu| B
+-[870]- B -->|Trả lời| C
+-[871]-```
+-[872]-</details>
+-[874]-Hình 1-2. Mô hình client-server bao gồm các yêu cầu và phản hồi.
+-[880]-<chi tiết>
+-[881]-<tóm tắt>sơ đồ</tóm tắt>
+-[883]-```nàng tiên cá
+-[884]-đồ thị TD
+-[885]- A["Người dùng"] --> B["Máy tính"]
+-[886]- B --> C["Server"]
+-[887]- C --> D["Máy tính"]
+-[888]- D --> E["Server"]
+-[889]- E --> F["Máy tính"]
+-[890]- F --> G["Server"]
+-[891]- G --> H["Máy tính"]
+-[892]- H --> I["Server"]
+-[893]- Tôi --> J["Máy Tính"]
+-[894]- J --> K["Server"]
+-[895]- K --> L["Máy tính"]
+-[896]- L --> M["Server"]
+-[897]- M --> N["Máy tính"]
+-[898]- N --> O["Server"]
+-[899]- O --> P["Máy tính"]
+-[900]- P --> Q["Server"]
+-[901]- Q --> R["Máy tính"]
+-[902]- R --> S["Server"]
+-[903]- S --> T["Máy tính"]
+-[904]- T --> U["Server"]
+-[905]- U --> V["Máy tính"]
+-[906]- V --> W["Server"]
+-[907]- W --> X["Máy tính"]
+-[908]- X --> Y["Server"]
+-[909]- Y --> Z["Máy tính"]
+-[910]-```
+-[911]-</details>
+-[919]-# 1.1.2 Giao tiếp giữa người với người
+-[931]-# 1.1.3 Thương mại điện tử
+-[943]-Hình 1-4. Một số hình thức thương mại điện tử.
+-[945]-# 1.1.4 Giải trí
+-[955]-# 1.1.5 Internet vạn vật
+-[961]-# 1.2 LOẠI MẠNG MÁY TÍNH
+-[967]-# 1.2.1 Mạng truy cập băng thông rộng
+-[975]-# 1.2.2 Mạng truy cập di động và không dây
+-[989]-Hình 1-5. Sự kết hợp của mạng không dây và điện toán di động.
+-[1015]-# 1.2.3 Mạng nhà cung cấp nội dung
+-[1027]-# 1.2.4 Mạng chuyển tuyến
+-[1037]-# 1.2.5 Mạng doanh nghiệp
+-[1061]-# 1.3 CÔNG NGHỆ MẠNG, TỪ ĐỊA PHƯƠNG ĐẾN TOÀN CẦU
+-[1065]-# 1.3.1 Mạng khu vực cá nhân
+-[1077]-<chi tiết>
+-[1078]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[1081]-</details>
+-[1083]-Hình 1-6. Cấu hình Bluetooth PAN.
+-[1085]-# 1.3.2 Mạng cục bộ
+-[1094]-/
+-[1099]-<chi tiết>
+-[1100]-<tóm tắt>sơ đồ</tóm tắt>
+-[1102]-```nàng tiên cá
+-[1103]-đồ thị TD
+-[1104]- A["Điểm truy cập"] --> B["Tới mạng có dây"]
+-[1105]- B --> C["Máy tính xách tay 1"]
+-[1106]- B --> D["Máy tính xách tay 2"]
+-[1107]- B --> E["Laptop 3"]
+-[1108]- B --> F["Laptop 4"]
+-[1109]-```
+-[1110]-</details>
+-[1114]-<chi tiết>
+-[1115]-<tóm tắt>sơ đồ</tóm tắt>
+-[1117]-```nàng tiên cá
+-[1118]-đồ thị TD
+-[1119]- A["Ethernet switch"] --> B["Ports"]
+-[1120]- A --> C["Đến phần còn lại của mạng"]
+-[1121]- A --> D["Máy tính 1"]
+-[1122]- A --> E["Máy tính 2"]
+-[1123]- A --> F["Máy tính 3"]
+-[1124]-```
+-[1125]-</details>
+-[1145]-# 1.3.3 Mạng gia đình
+-[1167]-# 1.3.4 Mạng khu vực đô thị
+-[1179]-<chi tiết>
+-[1180]-<tóm tắt>sơ đồ</tóm tắt>
+-[1182]-```nàng tiên cá
+-[1183]-đồ thị TD
+-[1184]- A["Ăng-ten"] --> B["Đầu cuối"]
+-[1185]- B --> C["Internet"]
+-[1186]- B --> D["Hộp nối"]
+-[1187]- D --> E["Nhà 1"]
+-[1188]- D --> F["Nhà 2"]
+-[1189]- D --> G["Nhà 3"]
+-[1190]- D --> H["Nhà 4"]
+-[1191]- D --> I["Nhà 5"]
+-[1192]- D --> J["Nhà 6"]
+-[1193]- D --> K["Nhà 7"]
+-[1194]- D --> L["Nhà 8"]
+-[1195]- D --> M["Nhà 9"]
+-[1196]- D --> N["Nhà 10"]
+-[1197]-```
+-[1198]-</details>
+-[1204]-# 1.3.5 Mạng diện rộng
+-[1214]-<chi tiết>
+-[1215]-<tóm tắt>sơ đồ</tóm tắt>
+-[1217]-```nàng tiên cá
+-[1218]-đồ thị TD
+-[1219]- Perth["Perth"] -->|Bộ định tuyến| Trung tâm["Đường trung tâm"]
+-[1220]- Melbourne["Melbourne"] -->|Subnet| Brisbane["Brisbane"]
+-[1221]- Brisbane -->|Đường truyền| Mạng con
+-[1222]- Mạng con -->|Đường truyền| Perth
+-[1223]- Perth -->|Mạng con| Melbourne
+-[1224]- Melbourne -->|Mạng con| Brisbane
+-[1225]- Melbourne -->|Mạng con| Perth
+-[1226]-```
+-[1227]-</details>
+-[1245]-# Mạng riêng ảo và SD-WAN
+-[1253]-<chi tiết>
+-[1254]-<tóm tắt>sơ đồ</tóm tắt>
+-[1256]-```nàng tiên cá
+-[1257]-đồ thị TD
+-[1258]- A["Perth"] --> B["Liên kết qua internet"]
+-[1259]- C["Brisbane"] --> B
+-[1260]- D["Melbourne"] --> B
+-[1261]- B --> E["Internet"]
+-[1262]- kiểu A điền:#f9f,đột quỵ:#333
+-[1263]- kiểu C điền:#ccf,đột quỵ:#333
+-[1264]- kiểu D điền:#cfc,đột quỵ:#333
+-[1265]- kiểu E điền:#ffc,đột quỵ:#333
+-[1266]-```
+-[1267]-</details>
+-[1269]-Hình 1-10. WAN sử dụng mạng riêng ảo.
+-[1281]-<chi tiết>
+-[1282]-<tóm tắt>sơ đồ</tóm tắt>
+-[1284]-```nàng tiên cá
+-[1285]-đồ thị TD
+-[1286]- Perth["Perth"] -->|Mạng lưới khách hàng| ISP["Mạng ISP"]
+-[1287]- Perth -->|Đường truyền| Melbourne["Melbourne"]
+-[1288]- Melbourne -->|Brisbane| Brisbane["Brisbane"]
+-[1289]- Brisbane -->|Đường truyền| Melbourne
+-[1290]- Melbourne -->|Đường dây truyền tải| Perth
+-[1291]- Perth -->|Đường truyền| Melbourne
+-[1292]- Melbourne -->|Đường dây truyền tải| Brisbane
+-[1293]- Brisbane -->|Đường truyền| Perth
+-[1294]-```
+-[1295]-</details>
+-[1297]-Hình 1-11. WAN sử dụng mạng ISP.
+-[1301]-# 1.3.6 Internetwork
+-[1313]-# 1.4 VÍ DỤ VỀ MẠNG
+-[1319]-# 1.4.1 Internet
+-[1327]-# ARPANET
+-[1333]-<chi tiết>
+-[1334]-<tóm tắt>sơ đồ</tóm tắt>
+-[1336]-```nàng tiên cá
+-[1337]-đồ thị TD
+-[1338]- A["Văn phòng chuyển mạch"] --> B["Node"]
+-[1339]- C["Văn phòng thu phí"] --> D["Nút"]
+-[1340]- B --> E["Nút"]
+-[1341]- D --> F["Nút"]
+-[1342]- E --> G["Nút"]
+-[1343]- F --> H["Nút"]
+-[1344]- G --> I["Nút"]
+-[1345]- H --> J["Nút"]
+-[1346]- Tôi --> K["Nút"]
+-[1347]- J --> L["Nút"]
+-[1348]- K --> M["Nút"]
+-[1349]- L --> N["Nút"]
+-[1350]- M --> O["Nút"]
+-[1351]- N --> P["Nút"]
+-[1352]- O --> Q["Nút"]
+-[1353]- P --> R["Nút"]
+-[1354]- Q --> S["Nút"]
+-[1355]- R --> T["Nút"]
+-[1356]- S --> U["Nút"]
+-[1357]- T --> V["Nút"]
+-[1358]- U --> W["Nút"]
+-[1359]- V --> X["Nút"]
+-[1360]- W --> Y["Nút"]
+-[1361]- X --> Z["Nút"]
+-[1362]- Y --> AA["Nút"]
+-[1363]- Z --> AB["Nút"]
+-[1364]-```
+-[1365]-</details>
+-[1367]-(a)
+-[1371]-<chi tiết>
+-[1372]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[1375]-</details>
+-[1377]-(b)   
+-[1400]-<chi tiết>
+-[1401]-<tóm tắt>sơ đồ</tóm tắt>
+-[1403]-```nàng tiên cá
+-[1404]-đồ thị TD
+-[1405]- A["Giao thức Host-IMP"] --|IMP nguồn đến giao thức IMP đích| B["Máy chủ"]
+-[1406]- B --> C["Giao thức IMP-IMP"]
+-[1407]- C --> D["Giao thức IMP-IMP"]
+-[1408]- D --> E["Mạng con"]
+-[1409]- E --> F["IMP"]
+-[1410]- F --> G["Giao thức máy chủ-máy chủ"]
+-[1411]- G --> H["Giao thức Host-IMP"]
+-[1412]-```
+-[1413]-</details>
+-[1415]-Hình 1-13. Thiết kế ARPANET ban đầu.
+-[1427]-<chi tiết>
+-[1428]-<tóm tắt>sơ đồ</tóm tắt>
+-[1430]-```nàng tiên cá
+-[1431]-đồ thị TD
+-[1432]- UCSB --> SRI
+-[1433]- UCSB --> UCLA
+-[1434]- SRI --> UTAH
+-[1435]-```
+-[1436]-</details>
+-[1438]-(a)
+-[1442]-<chi tiết>
+-[1443]-<tóm tắt>sơ đồ</tóm tắt>
+-[1445]-```nàng tiên cá
+-[1446]-đồ thị TD
+-[1447]- UCSB --> SRI
+-[1448]- UCSB --> UCLA
+-[1449]- UCLA --> RAND
+-[1450]- RAND --> BBN
+-[1451]- RAND --> SDC
+-[1452]- SRC --> UTAH
+-[1453]- SRC --> MIT
+-[1454]- SRI --> MIT
+-[1455]- UCLA --> MIT
+-[1456]- RAND --> MIT
+-[1457]- BBN --> MIT
+-[1458]-```
+-[1459]-</details>
+-[1461]-(b)
+-[1465]-<chi tiết>
+-[1466]-<tóm tắt>sơ đồ</tóm tắt>
+-[1468]-```nàng tiên cá
+-[1469]-đồ thị TD
+-[1470]- UCSB -->|STAN| UCLA
+-[1471]- UCLA --> RAND
+-[1472]- RAND --> BBN
+-[1473]- BBN --> HARVARD
+-[1474]- HARVARD --> BURROUGHS
+-[1475]- BURROUGHS --> CARN
+-[1476]- SRI --> UTAH
+-[1477]- UTAH --> ILLINOIS
+-[1478]- ILLINOIS --> MIT
+-[1479]- MIT --> LINCOLN
+-[1480]- LINCOLN --> TRƯỜNG HỢP
+-[1481]- RAND --> SDC
+-[1482]-```
+-[1483]-</details>
+-[1485]-(c)
+-[1489]-<chi tiết>
+-[1490]-<tóm tắt>sơ đồ</tóm tắt>
+-[1492]-```nàng tiên cá
+-[1493]-đồ thị TD
+-[1494]- A["UCLA"] --> B["RAND"]
+-[1495]- B --> C["TINKER"]
+-[1496]- C --> D["BBN"]
+-[1497]- D --> E["Harvard"]
+-[1498]- E --> F["NBS"]
+-[1499]- G["STAN O"] --> H["USC"]
+-[1500]- I["UCSB"] --> J["AMES O"]
+-[1501]- K["SRI"] --> L["UTAH"]
+-[1502]- M["NCAR"] --> N["ILLINOIS"]
+-[1503]- O["GWC"] --> P["MIT"]
+-[1504]- Q["LINC"] --> R["RADC"]
+-[1505]- S["CARN"] --> T["CASE"]
+-[1506]- U["ETAC"] --> V["MITRE"]
+-[1507]- W["MCCLLELLAN"] --> X["LINE"]
+-[1508]- Y["UNICOLN"] --> Z["LINE"]
+-[1509]- kiểu A điền:#f9f,đột quỵ:#333
+-[1510]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[1511]- kiểu C điền:#f9f,đột quỵ:#333
+-[1512]- kiểu D điền:#f9f,đột quỵ:#333
+-[1513]- kiểu E điền:#f9f,đột quỵ:#333
+-[1514]- tô màu kiểu F:#f9f,đột quỵ:#333
+-[1515]- kiểu G tô:#f9f,đột quỵ:#333
+-[1516]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[1517]- kiểu tôi điền:#f9f,đột quỵ:#333
+-[1518]- kiểu J điền:#f9f,đột quỵ:#333
+-[1519]- kiểu K điền:#f9f,đột quỵ:#333
+-[1520]- tô màu kiểu L:#f9f,đột quỵ:#333
+-[1521]- kiểu M điền:#f9f,đột quỵ:#333
+-[1522]- kiểu N điền:#f9f,đột quỵ:#333
+-[1523]- kiểu O điền:#f9f,đột quỵ:#333
+-[1524]- kiểu P điền:#f9f,đột quỵ:#333
+-[1525]- kiểu Q điền:#f9f,đột quỵ:#333
+-[1526]- kiểu R điền:#f9f,đột quỵ:#333
+-[1527]- kiểu S tô màu:#f9f,đột quỵ:#333
+-[1528]- kiểu T điền:#f9f,đột quỵ:#333
+-[1529]- kiểu chữ U điền:#f9f,đột quỵ:#333
+-[1530]- tô màu kiểu V:#f9f,đột quỵ:#333
+-[1531]-```
+-[1532]-</details>
+-[1534]-(d)
+-[1538]-<chi tiết>
+-[1539]-<tóm tắt>sơ đồ</tóm tắt>
+-[1541]-```nàng tiên cá
+-[1542]-đồ thị TD
+-[1543]- SRI --> LBL
+-[1544]- LBL --> MCCLELLAN
+-[1545]- MCCLELLAN --> UTAH
+-[1546]- UTAH --> ILLINOIS
+-[1547]- ILLINOIS --> MIT
+-[1548]- MIT --> CCA
+-[1549]- CCA --> BBN
+-[1550]- BBN --> HARVARD
+-[1551]- HARVARD --> LINC
+-[1552]- X-PARC --> MẸO AMES
+-[1553]- X-PARC --> AMES IMP
+-[1554]- X-PARC --> STANFORD
+-[1555]- STANFORD --> RAND
+-[1556]- RAND --> TINKER
+-[1557]- TINKER --> ETAC
+-[1558]- ETAC --> NBS
+-[1559]- NBS --> HARVARD
+-[1560]- HARVARD --> BERN
+-[1561]- BERN --> LINC
+-[1562]- LINC --> RADC
+-[1563]- RADC --> SAAC
+-[1564]- SAAC --> BELVOIR
+-[1565]- BELVOIR --> CMU
+-[1566]- CMU --> TRƯỜNG HỢP
+-[1567]- TRƯỜNG HỢP --> GWC
+-[1568]- GWC --> NOAA
+-[1569]- NOAA --> USC
+-[1570]- USC --> UCLA
+-[1571]- UCLA --> UCSD
+-[1572]- UCSD --> UCSB
+-[1573]- UCSB --> FNVCC
+-[1574]- FNVCC --> X-PARC
+-[1575]-```
+-[1576]-</details>
+-[1578]-(e)   
+-[1580]-(c) Tháng 3 năm 1971. (d) Tháng 4 năm 1972. (e) Tháng 9 năm 1972.
+-[1592]-#NSFNET
+-[1604]-<chi tiết>
+-[1605]-<tóm tắt>sơ đồ</tóm tắt>
+-[1607]-```nàng tiên cá
+-[1608]-đồ thị TD
+-[1609]- A["Trung tâm siêu máy tính NSF"] --> B["Mạng trung cấp NSF"]
+-[1610]- B --> C["Cả hai"]
+-[1611]- D["NSF Mạng cấp trung"] --> E["Tất cả"]
+-[1612]- F["Trung tâm siêu máy tính NSF"] --> G["All"]
+-[1613]- H["NSF Mạng cấp trung"] --> I["All"]
+-[1614]- J["Tất cả"] --> K["Tất cả"]
+-[1615]- kiểu A điền:#fff,đột quỵ:#000
+-[1616]- kiểu B điền:#fff,đột quỵ:#000
+-[1617]- kiểu C điền:#fff,đột quỵ:#000
+-[1618]- kiểu D điền:#fff,đột quỵ:#000
+-[1619]- kiểu E điền:#fff,đột quỵ:#000
+-[1620]- kiểu F điền:#fff,đột quỵ:#000
+-[1621]- kiểu G điền:#fff,đột quỵ:#000
+-[1622]- kiểu H điền:#fff,đột quỵ:#000
+-[1623]- kiểu tôi điền:#fff,đột quỵ:#000
+-[1624]- kiểu J điền:#fff,đột quỵ:#000
+-[1625]- kiểu K điền:#fff,đột quỵ:#000
+-[1626]-```
+-[1627]-</details>
+-[1629]-Hình 1-15. Đường trục NSFNET vào năm 1988.
+-[1647]-# Kiến trúc Internet
+-[1657]-<chi tiết>
+-[1658]-<tóm tắt>sơ đồ</tóm tắt>
+-[1660]-```nàng tiên cá
+-[1661]-đồ thị TD
+-[1662]- A["DSL"] -->|modem DSL| B["Sợi (FTTX)"]
+-[1663]- A -->|DSLAM| C["Trung tâm dữ liệu"]
+-[1664]- A -->|Điểm hiện diện (POP)| D["Mạng phân phối nội dung/Đám mây phân tán"]
+-[1665]- A -->|Kết nối (Peering)| E["Nhà cung cấp dịch vụ Internet"]
+-[1666]- A -->|Đường dẫn dữ liệu| F["Cáp"]
+-[1667]- A --> G["CMTS"]
+-[1668]- A --> H["Modem cáp"]
+-[1669]- A --> I["Thiết Bị Di Động"]
+-[1670]- A --> J["Mạng đường trục"]
+-[1671]- A --> K["Bộ định tuyến"]
+-[1672]-```
+-[1673]-</details>
+-[1675]-Hình 1-16. Tổng quan về kiến ​​trúc Internet.
+-[1701]-# 1.4.2 Mạng di động
+-[1706]-/
+-[1711]-<chi tiết>
+-[1712]-<tóm tắt>sơ đồ</tóm tắt>
+-[1714]-```nàng tiên cá
+-[1715]-đồ thị TD
+-[1716]- A["Nhà khai thác đường trục quốc gia"] --> B["Nhà cung cấp đường trục"]
+-[1717]- A --> C["ISP khu vực"]
+-[1718]- A --> D["ISP khu vực"]
+-[1719]- A --> E["ISP khu vực"]
+-[1720]- B --> F["ISP 1"]
+-[1721]- B --> G["ISP 2"]
+-[1722]- C --> H["ISP 3"]
+-[1723]- C --> I["ISP 4"]
+-[1724]- D --> J["..."]
+-[1725]- E --> K["..."]
+-[1726]- L["Nhà cung cấp dịch vụ truy cập cục bộ"] --> M["ISP 1"]
+-[1727]- L --> N["ISP 2"]
+-[1728]- L --> O["ISP 3"]
+-[1729]- L --> P["ISP 4"]
+-[1730]- L --> Q["..."]
+-[1731]- R["Mạng IP của Khách hàng"] --> S["..."]
+-[1732]- kiểu A điền:#f9f,đột quỵ:#333
+-[1733]- kiểu L điền:#ccf,đột quỵ:#333
+-[1734]- kiểu R điền:#cfc,đột quỵ:#333
+-[1735]- kiểu S điền:#fcc,đột quỵ:#333
+-[1736]- kiểu T điền:#ffc,đột quỵ:#333
+-[1737]- kiểu chữ U điền:#cfc,đột quỵ:#333
+-[1738]- tô màu kiểu V:#cfc,đột quỵ:#333
+-[1739]- kiểu W điền:#cfc,đột quỵ:#333
+-[1740]- kiểu X điền:#cfc,đột quỵ:#333
+-[1741]- kiểu Y điền:#cfc,đột quỵ:#333
+-[1742]- kiểu Z điền:#cfc,đột quỵ:#333
+-[1743]-```
+-[1744]-</details>
+-[1750]-# Kiến trúc mạng di động
+-[1758]-<chi tiết>
+-[1759]-<tóm tắt>sơ đồ</tóm tắt>
+-[1761]-```nàng tiên cá
+-[1762]-đồ thị TD
+-[1763]- tiểu mục "Các nhà khai thác xương sống quốc gia"
+-[1764]- A["Nhà cung cấp xương sống"] --> B["Nhà cung cấp xương sống"]
+-[1765]- C["ISP khu vực"] --> D["ISP khu vực"]
+-[1766]- E["ISP khu vực"] --> F["ISP khu vực"]
+-[1767]- kết thúc
+-[1769]- tiểu mục "Nhà cung cấp quyền truy cập khu vực"
+-[1770]- G["ISP Quốc gia"] --> H["ISP khu vực"]
+-[1771]- I["ISP khu vực"] --> J["ISP khu vực"]
+-[1772]- kết thúc
+-[1774]- tiểu mục "Mạng IP của khách hàng"
+-[1775]- K["Peering"] --> L["Người tiêu dùng và khách hàng doanh nghiệp"]
+-[1776]- M["Transit"] --> N["Người tiêu dùng và khách hàng doanh nghiệp"]
+-[1777]- kết thúc
+-[1779]- A -.-> G
+-[1780]- A -.-> Tôi
+-[1781]- A -.-> K
+-[1782]- B -.-> G
+-[1783]- B -.-> Tôi
+-[1784]- B -.-> M
+-[1785]- B -.-> N
+-[1786]- C -.-> G
+-[1787]- C -.-> Tôi
+-[1788]- C -.-> M
+-[1789]- C -.-> N
+-[1790]- D -.-> G
+-[1791]- D -.-> Tôi
+-[1792]- D -.-> M
+-[1793]- D -.-> N
+-[1794]- E -.-> G
+-[1795]- E -.-> Tôi
+-[1796]- E -.-> M
+-[1797]- E -.-> N
+-[1798]- F -.-> G
+-[1799]- F -.-> Tôi
+-[1800]- F -.-> M
+-[1801]- F -.-> N
+-[1802]- G -.-> K
+-[1803]- G -.-> L
+-[1804]- G -.-> M
+-[1805]- H -.-> K
+-[1806]- H -.-> L
+-[1807]- H -.-> M
+-[1808]- Tôi -.-> K
+-[1809]- Tôi -.-> L
+-[1810]- Tôi -.-> M
+-[1811]- J -.-> K
+-[1812]- J -.-> L
+-[1813]- J -.-> M
+-[1814]- K -.-> L
+-[1815]- L -.-> M
+-[1816]-```
+-[1817]-</details>
+-[1819]-Hình 1-18. Làm phẳng hệ thống phân cấp Internet.
+-[1829]-Hình 1-19. Kiến trúc mạng 4G LTE được đơn giản hóa.
+-[1837]-<chi tiết>
+-[1838]-<summary>text_image</summary>
+-[1841]-</details>
+-[1843]-(a)
+-[1847]-<chi tiết>
+-[1848]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1851]-</details>
+-[1853]-(b)   
+-[1854]-Hình 1-20. Bàn giao điện thoại di động (a) trước đây. (b) sau đó.
+-[1870]-# Chuyển mạch gói và chuyển mạch
+-[1882]-# Mạng di động thế hệ đầu: 1G, 2G và 3G
+-[1896]-<chi tiết>
+-[1897]-<tóm tắt>sơ đồ</tóm tắt>
+-[1899]-```nàng tiên cá
+-[1900]-đồ thị TD
+-[1901]- A["Ô"] --> B["Ô 1"]
+-[1902]- B --> C["Ô 2"]
+-[1903]- C --> D["Ô 3"]
+-[1904]- D --> E["Ô 4"]
+-[1905]- E --> F["Ô 5"]
+-[1906]- F --> G["Ô 6"]
+-[1907]- G --> H["Ô 7"]
+-[1908]- H --> I["Ô 8"]
+-[1909]- I --> J["Trạm cơ sở"]
+-[1910]-```
+-[1911]-</details>
+-[1913]-Hình 1-21. Thiết kế mạng di động của mạng điện thoại di động.
+-[1915]-# Mạng di động hiện đại: 4G và 5G
+-[1923]-# 1.4.3 Mạng không dây (WiFi)
+-[1930]-/
+-[1934]-/
+-[1947]-<chi tiết>
+-[1948]-<tóm tắt>sơ đồ</tóm tắt>
+-[1950]-```nàng tiên cá
+-[1951]-đồ thị TD
+-[1952]- A["Điểm truy cập"] --> B["Laptop 1"]
+-[1953]- A --> C["Laptop 2"]
+-[1954]- A --> D["Laptop 3"]
+-[1955]- B --> E["Liên kết không dây"]
+-[1956]- C --> F["Liên kết không dây"]
+-[1957]- D --> G["Liên kết không dây"]
+-[1958]- kiểu A điền:#f9f,đột quỵ:#333
+-[1959]- kiểu B điền:#ccf,đột quỵ:#333
+-[1960]- kiểu C điền:#ccf,đột quỵ:#333
+-[1961]- kiểu D điền:#ccf,đột quỵ:#333
+-[1962]-```
+-[1963]-</details>
+-[1965]-(a)
+-[1969]-<chi tiết>
+-[1970]-<tóm tắt>sơ đồ</tóm tắt>
+-[1972]-```nàng tiên cá
+-[1973]-đồ thị TD
+-[1974]- A["Laptop"] --> B["Laptop"]
+-[1975]- B --> C["Máy tính xách tay"]
+-[1976]- C --> D["Liên kết không dây"]
+-[1977]- kiểu A điền:#f9f,đột quỵ:#333
+-[1978]- kiểu B điền:#ccf,đột quỵ:#333
+-[1979]- kiểu C điền:#cfc,đột quỵ:#333
+-[1980]- kiểu D điền:#fcc,đột quỵ:#333
+-[1981]-```
+-[1982]-</details>
+-[1984]-(b)   
+-[1995]-<chi tiết>
+-[1996]-<tóm tắt>sơ đồ</tóm tắt>
+-[1998]-```nàng tiên cá
+-[1999]-đồ thị TD
+-[2000]- A["Bộ phát không dây"] -->|Nhiều đường dẫn| B["Phản xạ"]
+-[2001]- A --> C["Tín hiệu không bị mờ"]
+-[2002]- A --> D["Tín hiệu bị mờ"]
+-[2003]- B --> E["Bộ thu không dây"]
+-[2004]- C --> E
+-[2005]- D --> E
+-[2006]-```
+-[2007]-</details>
+-[2009]-Hình 1-23. Phai đa đường.
+-[2016]-/
+-[2017]-đang truyền tới máy tính
+-[2020]-/
+-[2021]-, nhưng phạm vi vô tuyến của
+-[2024]-/
+-[2025]-bộ phát của nó quá ngắn để có thể kết nối với máy tính
+-[2028]-/
+-[2029]-. Nếu
+-[2032]-/
+-[2033]-muốn truyền tới
+-[2036]-/
+-[2040]-/
+-[2041]-để nghe
+-[2044]-/
+-[2051]-<chi tiết>
+-[2052]-<summary>text_image</summary>
+-[2054]-Phạm vi đài của A
+-[2055]-A
+-[2056]-B
+-[2057]-C
+-[2058]-Phạm vi đài của C
+-[2059]-</details>
+-[2073]-# 1.5 GIAO THỨC MẠNG
+-[2077]-# 1.5.1 Mục tiêu thiết kế
+-[2081]-# Độ tin cậy
+-[2093]-# Phân bổ tài nguyên
+-[2103]-# Khả năng tiến hóa
+-[2111]-# Bảo mật
+-[2116]-/
+-[2119]-# 1.5.2 Phân lớp giao thức
+-[2125]-Khi lớp
+-[2128]-/
+-[2129]-trên một máy thực hiện cuộc trò chuyện với lớp
+-[2132]-/
+-[2136]-/
+-[2145]-<chi tiết>
+-[2146]-<tóm tắt>sơ đồ</tóm tắt>
+-[2148]-```nàng tiên cá
+-[2149]-đồ thị TD
+-[2150]- sơ đồ con Host_1
+-[2151]- A["Lớp 5"] -->|Giao diện lớp 4/5| B["Lớp 4"]
+-[2152]- B --> C["Lớp 3"]
+-[2153]- C --> D["Lớp 2"]
+-[2154]- D --> E["Lớp 1"]
+-[2155]- kết thúc
+-[2157]- sơ đồ con Host_2
+-[2158]- F["Lớp 5"] -->|Giao thức lớp 4| G["Lớp 4"]
+-[2159]- G --> H["Lớp 3"]
+-[2160]- H --> I["Lớp 2"]
+-[2161]- Tôi --> J["Lớp 1"]
+-[2162]- kết thúc
+-[2164]- C <-->|Giao thức lớp 3| H
+-[2165]- D <-->|Giao thức lớp 2| tôi
+-[2166]- E <-->|Giao thức lớp 1| J
+-[2167]- kiểu Host_1 điền:#f9f,đột quỵ:#333
+-[2168]- kiểu Host_2 điền:#f9f,đột quỵ:#333
+-[2169]- lưu ý bên phải của H "Giao thức lớp 3"
+-[2170]- lưu ý bên phải của I "Giao thức lớp 1"
+-[2171]- lưu ý bên phải của J "Giao thức lớp 1"
+-[2172]- lưu ý bên phải phần I "Phương tiện vật lý"
+-[2173]-```
+-[2174]-</details>
+-[2176]-Hình 1-25. Các lớp, giao thức và giao diện.
+-[2194]-<chi tiết>
+-[2195]-<tóm tắt>sơ đồ</tóm tắt>
+-[2197]-```nàng tiên cá
+-[2198]-đồ thị TD
+-[2199]- subgraph_Location_A["Vị trí A"]
+-[2200]- Tôi["Tôi thích thỏ"] --> Message["Message"]
+-[2203]- Tôi --> Triết gia["J'aime bien les lapins"]
+-[2204]- L --> Translator["L: Dutch<br>Ik vind konijnen leuk"]
+-[2205]- Fax --> Thư ký["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2206]- kết thúc
+-[2207]- subgraph_Location_B["Vị trí B"]
+-[2208]- J["'Triết gia'"] --> Người phiên dịch
+-[2209]- L --> Trình dịch
+-[2210]- Thư ký --> Thư ký
+-[2211]- kết thúc
+-[2212]- Tôi --> J["'Triết gia'"]
+-[2213]- J --> L["'Triết gia'"]
+-[2214]- L --> Scott["Thư ký"]
+-[2215]- Scott --> Fax["Fax#---L: Dutch<br>Ik vind konijnen leuk"]
+-[2216]- Scott --> Scott["Thư ký"]
+-[2217]- Scott --> J["'Triết gia'"]
+-[2218]- J --> J["'Triết gia'"]
+-[2219]- kiểu Location_A điền:#f9f,đột quỵ:#333
+-[2220]- kiểu Location_B điền:#bbf,đột quỵ:#333
+-[2221]-```
+-[2222]-</details>
+-[2224]-Hình 1-26. Kiến trúc triết gia-dịch giả-thư ký.
+-[2231]-/
+-[2232]-và
+-[2235]-/
+-[2236]-, nó sẽ được truyền riêng.
+-[2242]-<chi tiết>
+-[2243]-<tóm tắt>sơ đồ</tóm tắt>
+-[2245]-```nàng tiên cá
+-[2246]-đồ thị TD
+-[2247]- A["Máy nguồn"] --> B["Lớp 1"]
+-[2248]- A --> C["Lớp 2"]
+-[2249]- A --> D["Lớp 3"]
+-[2250]- A --> E["Lớp 4"]
+-[2251]- A --> F["Lớp 5"]
+-[2252]- B --> G["H2 H3 H4 M1 T2"]
+-[2253]- C --> H["H2 H3 M2 T2"]
+-[2254]- D --> I["H3 H4 M1"]
+-[2255]- E --> J["H3 H4 M1 T2"]
+-[2256]- F --> K["H3 M2"]
+-[2257]- G --> L["H4 M1"]
+-[2258]- H --> M["H4 M2"]
+-[2259]- Tôi --> N["H4 M1"]
+-[2260]- J --> O["H4 M2"]
+-[2261]- K --> P["H4 M1"]
+-[2262]- L --> Q["H4 M2"]
+-[2263]- M --> R["H4 M1"]
+-[2264]- N --> S["H4 M2"]
+-[2265]- O --> T["H4 M1"]
+-[2266]- P --> U["H4 M2"]
+-[2267]- Q --> V["H4 M1"]
+-[2268]- R --> W["H4 M2"]
+-[2269]- S --> X["H4 M1"]
+-[2270]- T --> Y["H4 M2"]
+-[2271]- U --> Z["H4 M1"]
+-[2272]- V --> AA["H4 M2"]
+-[2273]- W --> AB["H4 M1"]
+-[2274]- X --> AC["H4 M2"]
+-[2275]- Y --> AD["H4 M1"]
+-[2276]- Z --> AE["H4 M2"]
+-[2277]-```
+-[2278]-</details>
+-[2288]-# 1.5.3 Kết nối và độ tin cậy
+-[2292]-# Dịch vụ hướng kết nối
+-[2298]-# Dịch vụ không kết nối
+-[2304]-# Độ tin cậy
+-[2322]-Hình 1-28 tóm tắt các loại dịch vụ đã thảo luận ở trên.
+-[2326]-<chi tiết>
+-[2327]-<summary>text_image</summary>
+-[2329]-Dịch vụ
+-[2330]-Luồng tin nhắn đáng tin cậy
+-[2331]-Luồng byte đáng tin cậy
+-[2332]-Kết nối không đáng tin cậy
+-[2333]-Gói dữ liệu không đáng tin cậy
+-[2334]-Gdatagram được xác nhận
+-[2335]-Yêu cầu-trả lời
+-[2336]-Ví dụ
+-[2337]-Trình tự các trang
+-[2338]-Tải phim
+-[2339]-Thoại qua IP
+-[2340]-Thư rác điện tử
+-[2341]-Tin nhắn văn bản
+-[2342]-Truy vấn cơ sở dữ liệu
+-[2343]-</details>
+-[2345]-Hình 1-28. Sáu loại dịch vụ khác nhau.
+-[2347]-# 1.5.4 Nguyên thủy dịch vụ
+-[2367]-<chi tiết>
+-[2368]-<tóm tắt>sơ đồ</tóm tắt>
+-[2370]-```nàng tiên cá
+-[2371]-đồ thị TD
+-[2372]- A["Máy khách"] --|Yêu cầu kết nối| B["Máy chủ"]
+-[2373]- A -->|Chấp nhận phản hồi| B
+-[2374]- A -->|Yêu cầu dữ liệu| B
+-[2375]- A -->|Trả lời| B
+-[2376]- A -->|Ngắt kết nối| B
+-[2377]- A -->|Ngắt kết nối| B
+-[2378]- C["Hệ điều hành"] --> D["Hạt nhân"]
+-[2379]- C --> E["Ngăn xếp giao thức"]
+-[2380]- C --> F["Trình điều khiển"]
+-[2381]- G["Quy trình hệ thống"] --> H["Hạt nhân"]
+-[2382]- G --> I["Ngăn xếp giao thức"]
+-[2383]- G --> J["Trình điều khiển"]
+-[2384]- kiểu A điền:#f9f,đột quỵ:#333
+-[2385]- kiểu B điền:#ccf,đột quỵ:#333
+-[2386]- kiểu C điền:#cfc,đột quỵ:#333
+-[2387]-```
+-[2388]-</details>
+-[2390]-Hình 1-30. Một tương tác giữa máy khách và máy chủ đơn giản bằng cách sử dụng các gói dữ liệu được xác nhận.
+-[2408]-# 1.5.5 Mối quan hệ của dịch vụ với giao thức
+-[2420]-<chi tiết>
+-[2421]-<tóm tắt>sơ đồ</tóm tắt>
+-[2423]-```nàng tiên cá
+-[2424]-đồ thị TD
+-[2426]- B -->|Giao thức| C["Lớp k"]
+-[2427]- C -->|Dịch vụ được cung cấp bởi lớp k| A
+-[2429]- D -->|Cung cấp dịch vụ theo lớp k| A
+-[2430]-```
+-[2431]-</details>
+-[2439]-# 1.6 MÔ HÌNH THAM KHẢO
+-[2443]-# 1.6.1 Mô hình tham chiếu OSI
+-[2451]-<chi tiết>
+-[2452]-<tóm tắt>sơ đồ</tóm tắt>
+-[2454]-```nàng tiên cá
+-[2455]-đồ thị TD
+-[2456]- A["1: Máy chủ vật lý A"] --> B["2: Liên kết dữ liệu"]
+-[2457]- B --> C["3: Mạng"]
+-[2458]- C --> D["4: Vận chuyển"]
+-[2459]- D --> E["5: Phiên"]
+-[2460]- E --> F["6: Trình bày"]
+-[2461]- F --> G["7: Ứng dụng"]
+-[2463]- Lớp sơ đồ con
+-[2464]- H["Mạng"] --> I["Liên kết dữ liệu"]
+-[2465]- kết thúc
+-[2467]- sơ đồ con Host_A
+-[2468]- J["Máy chủ vật lý A"] --> K["Liên kết dữ liệu"]
+-[2469]- kết thúc
+-[2471]- sơ đồ con Host_B
+-[2472]- L["Bộ định tuyến vật lý"] --> M["Liên kết dữ liệu"]
+-[2473]- kết thúc
+-[2475]- N["Giao thức mạng con nội bộ"] --> O["Mạng"]
+-[2476]- O --> P["Liên kết dữ liệu"]
+-[2477]- P --> Q["Liên kết dữ liệu"]
+-[2478]- Q --> R["Mạng"]
+-[2479]- R --> S["Vận chuyển"]
+-[2480]- S --> T["SPDU"]
+-[2481]- T --> U["PPDU"]
+-[2482]- U --> V["APDU"]
+-[2484]- kiểu A điền:#f9f,đột quỵ:#333
+-[2485]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[2486]- kiểu C điền:#f9f,đột quỵ:#333
+-[2487]- tô màu kiểu D:#f9f,đột quỵ:#333
+-[2488]- kiểu E điền:#f9f,đột quỵ:#333
+-[2489]- tô màu kiểu F:#f9f,đột quỵ:#333
+-[2490]- kiểu G tô:#f9f,đột quỵ:#333
+-[2491]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[2492]- kiểu tôi điền:#f9f,đột quỵ:#333
+-[2493]- kiểu J điền:#f9f,đột quỵ:#333
+-[2494]- kiểu K điền:#f9f,đột quỵ:#333
+-[2495]- tô màu kiểu L:#f9f,đột quỵ:#333
+-[2496]- kiểu M điền:#f9f,đột quỵ:#333
+-[2497]- kiểu N điền:#f9f,đột quỵ:#333
+-[2498]- tô màu kiểu O:#f9f,đột quỵ:#333
+-[2499]- kiểu P điền:#f9f,đột quỵ:#333
+-[2500]- kiểu Q điền:#f9f,đột quỵ:#333
+-[2501]- kiểu R điền:#f9f,đột quỵ:#333
+-[2502]- kiểu S tô màu:#f9f,đột quỵ:#333
+-[2503]- kiểu T điền:#f9f,đột quỵ:#333
+-[2504]- kiểu chữ U điền:#f9f,đột quỵ:#333
+-[2505]- tô màu kiểu V:#f9f,đột quỵ:#333
+-[2506]-```
+-[2507]-</details>
+-[2509]-Hình 1-32. Mô hình tham chiếu OSI
+-[2514]-2. Mỗi lớp phải thực hiện một chức năng được xác định rõ ràng.   
+-[2520]-Ba khái niệm trọng tâm của mô hình OSI:
+-[2522]-1. Dịch vụ.   
+-[2523]-2. Giao diện.   
+-[2524]-3. Giao thức.
+-[2530]-# 1.6.2 Mô hình tham chiếu TCP/IP
+-[2536]-# Lớp liên kết
+-[2540]-# Lớp Internet
+-[2546]-<chi tiết>
+-[2547]-<tóm tắt>sơ đồ</tóm tắt>
+-[2549]-```nàng tiên cá
+-[2550]-đồ thị TD
+-[2551]- đồ thị con OSI
+-[2552]- A["Ứng dụng"] --> B["Trình bày"]
+-[2553]- C["Phiên"] --> D["Vận chuyển"]
+-[2554]- E["Mạng"] --> F["Liên kết dữ liệu"]
+-[2555]- G["Vật lý"] --> H["Liên kết"]
+-[2556]- kết thúc
+-[2557]- sơ đồ con TCP/IP
+-[2558]- I["Ứng dụng"] --> J["Giao thông vận tải"]
+-[2559]- K["Internet"] --> L["Liên kết"]
+-[2560]- kết thúc
+-[2561]- kiểu điền OSI:#f9f,đột quỵ:#333
+-[2562]- kiểu điền TCP/IP:#ccf,đột quỵ:#333
+-[2563]- lưu ý bên phải của J: Không có trong mô hình
+-[2564]-```
+-[2565]-</details>
+-[2567]-Hình 1-33. Mô hình tham chiếu TCP/IP
+-[2575]-# Lớp vận chuyển
+-[2583]-<chi tiết>
+-[2584]-<tóm tắt>sơ đồ</tóm tắt>
+-[2586]-```nàng tiên cá
+-[2587]-đồ thị TD
+-[2588]- A["Ứng dụng"] --> B["HTTP"]
+-[2589]- A --> C["SMTP"]
+-[2590]- A --> D["RTP"]
+-[2591]- A --> E["DNS"]
+-[2592]- F["Transport"] --> G["TCP"]
+-[2593]- F --> H["UDP"]
+-[2594]- Tôi["Internet"] --> J["IP"]
+-[2595]- Tôi --> K["ICMP"]
+-[2596]- L["Link"] --> M["DSL"]
+-[2597]- L --> N["SONET"]
+-[2598]- L --> O["802.11"]
+-[2599]- L --> P["Ethernet"]
+-[2600]- Q["Giao thức"] --> R["HTTPS"]
+-[2601]- Q --> S["SMTP"]
+-[2602]- Q --> T["RTP"]
+-[2603]- Q --> U["DNS"]
+-[2604]-```
+-[2605]-</details>
+-[2609]-# Lớp ứng dụng
+-[2621]-# Thời điểm không hợp lệ
+-[2627]-<chi tiết>
+-[2628]-<tóm tắt>dòng</tóm tắt>
+-[2630]-| Điểm thời gian | Hoạt động |
+-[2631]-| ---------- | -------- |
+-[2632]-| Nghiên cứu | Cao |
+-[2633]-| Tiêu chuẩn | Thấp |
+-[2634]-| Đầu tư tỷ đô | Cao |
+-[2635]-</details>
+-[2637]-Hình 1-35. Ngày tận thế của hai con voi.
+-[2647]-# Thiết kế tồi
+-[2659]-# Triển khai kém
+-[2667]-# Chính trị tồi tệ
+-[2687]-# 1.6.5 Mô hình được sử dụng trong cuốn sách này
+-[2693]-Hình 1-36. Mô hình tham khảo được sử dụng trong cuốn sách này.
+-[2705]-# 1.7 TIÊU CHUẨN HÓA
+-[2709]-# 1.7.1 Tiêu chuẩn hóa và mã nguồn mở
+-[2727]-# 1.7.2 Ai là ai trong thế giới viễn thông
+-[2753]-# 1.7.3 Ai Là Ai Trong Thế Giới Tiêu Chuẩn Quốc Tế
+-[2758]-/
+-[2775]-# 1.7.4 Ai là ai trong thế giới tiêu chuẩn Internet
+-[2786]-/
+-[2787]-bỏ cuộc và dừng lại.
+-[2805]-# 1.8 CÁC VẤN ĐỀ CHÍNH SÁCH, PHÁP LUẬT VÀ XÃ HỘI
+-[2809]-# 1.8.1 Bài phát biểu trực tuyến
+-[2823]-# 1.8.2 Tính trung lập ròng
+-[2835]-# 1.8.3 Bảo mật
+-[2847]-# 1.8.4 Quyền riêng tư
+-[2859]-# 1.8.5 Thông tin sai lệch
+-[2865]-# 1.9 ĐƠN VỊ METRIC
+-[2870]-/
+-[2871]-bit/giây và đồng hồ 100 psec (hoặc 100 ps) tích tắc mỗi lần
+-[2874]-/
+-[2878]-/
+-[2879]-” (chữ cái mu trong tiếng Hy Lạp) được dùng cho micro.
+-[2884]-/
+-[2885]-</td><td>0,001</td><td>milli</td><td>
+-[2888]-/
+-[2889]-</td><td>1.000</td><td>Kilô</td></tr><tr><td>
+-[2892]-/
+-[2893]-</td><td>0,000001</td><td>vi mô</td><td>
+-[2896]-/
+-[2897]-</td><td>1.000.000</td><td>Mega</td></tr><tr><td>
+-[2900]-/
+-[2901]-</td><td>0,000000001</td><td>nano</td><td>
+-[2904]-/
+-[2905]-</td><td>1.000.000.000</td><td>Giga</td></tr><tr><td>
+-[2908]-/
+-[2909]-</td><td>0,000000000001</td><td>pico</td><td>
+-[2912]-/
+-[2913]-</td><td>1.000.000.000.000</td><td>Tera</td></tr><tr><td>
+-[2916]-/
+-[2917]-</td><td>0,0000000000000001</td><td>femto</td><td>
+-[2920]-/
+-[2921]-</td><td>1.000.000.000.000.000</td><td>Peta</td></tr><tr><td>
+-[2924]-/
+-[2925]-</td><td>0,00000000000000000001</td><td>atto</td><td>
+-[2928]-/
+-[2929]-</td><td>1.000.000.000.000.000.000</td><td>Exa</td></tr><tr><td>
+-[2932]-/
+-[2933]-</td><td>0,000000000000000000000001</td><td>zepto</td><td>
+-[2936]-/
+-[2937]-</td><td>1.000.000.000.000.000.000.000</td><td>Zetta</td></tr><tr><td>
+-[2940]-/
+-[2941]-</td><td>0,00000000000000000000000001</td><td>yocto</td><td>
+-[2944]-/
+-[2945]-</td><td>1.000.000.000.000.000.000.000.000</td><td>Yotta</td></tr></table>
+-[2947]-Hình 1-38. Tiền tố số liệu chính.
+-[2952]-/
+-[2953]-(1024) chứ không phải
+-[2956]-/
+-[2960]-/
+-[2961]-(1.048.576) byte, bộ nhớ 1 GB chứa
+-[2964]-/
+-[2965]-(1.073.741.824) byte và cơ sở dữ liệu 1 TB chứa
+-[2968]-/
+-[2974]-/
+-[2975]-,
+-[2978]-/
+-[2979]-,
+-[2982]-/
+-[2983]-, và
+-[2986]-/
+-[2990]-/
+-[2991]-,
+-[2994]-/
+-[2995]-,
+-[2998]-/
+-[2999]-, và
+-[3002]-/
+-[3003]-bit/giây tương ứng.
+-[3005]-# 1.10 NỘI DUNG PHẦN PHẦN LẠI CỦA SÁCH
+-[3025]-Website của các tác giả:
+-[3027]-https://www.pearsonhighered.com/tanenbaum (https://www.pearsonhighered.com/tanenbau
+-[3029]-https://computernetworksbook.com
+-[3031]-có thông tin bổ sung có thể được quan tâm.
+-[3033]-# 1.11 TÓM TẮT
+-[3049]-# VẤN ĐỀ
+-[3061]-/
+-[3066]-9. Một nhóm
+-[3069]-/
+-[3074]-/
+-[3075]-máy chủ cố gắng sử dụng kênh có xác suất
+-[3078]-/
+-[3094]-/
+-[3098]-(a) Chia luồng bit được truyền thành các khung.
+-[3100]-(b) Xác định tuyến nào sẽ sử dụng qua mạng con.
+-[3104]-22. Một hệ thống có một
+-[3107]-/
+-[3108]--phân cấp giao thức lớp. Ứng dụng tạo tin nhắn có độ dài
+-[3111]-/
+-[3112]-byte. Tại mỗi lớp, một
+-[3115]-/
+-[3130]-/
+-[3131]-tốc độ ánh sáng trong chân không.   
+-[3132]-30. Một hình ảnh là
+-[3135]-/
+-[3144]-/
+-[3145]-đã thay đổi. Điều này tác động như thế nào đến hoạt động ở các lớp
+-[3148]-/
+-[3149]-và
+-[3152]-/
+-[3153]-?   
+-[3157]-/
+-[3158]-?   
+-[3170]-Trang này được cố ý để trống
+-[3172]-# 2
+-[3174]-# LỚP VẬT LÝ
+-[3184]-# 2.1 PHƯƠNG TIỆN TRUYỀN CÓ HƯỚNG DẪN
+-[3188]-# 2.1.1 Lưu trữ liên tục
+-[3195]-/
+-[3201]-/
+-[3205]-/
+-[3214]-# 2.1.2 Cặp xoắn
+-[3226]-Cặp xoắn
+-[3230]-<chi tiết>
+-[3231]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[3234]-</details>
+-[3250]-# 2.1.3 Cáp Đồng Trục
+-[3258]-<chi tiết>
+-[3259]-<summary>text_image</summary>
+-[3261]-Đồng
+-[3262]-lõi
+-[3263]-Cách điện
+-[3264]-chất liệu
+-[3265]-Bện
+-[3266]-ngoài
+-[3267]-dây dẫn
+-[3268]-Bảo vệ
+-[3269]-nhựa
+-[3270]-bao phủ
+-[3271]-</details>
+-[3273]-Hình 2-2. Một cáp đồng trục.
+-[3277]-# 2.1.4 Đường dây điện
+-[3287]-<chi tiết>
+-[3288]-<tóm tắt>sơ đồ</tóm tắt>
+-[3290]-```nàng tiên cá
+-[3291]-đồ thị LR
+-[3292]- A["Cáp điện"] --> B["Tín hiệu dữ liệu"]
+-[3293]- B --> C["Tín hiệu nguồn"]
+-[3294]- C --> D["Màn hình TV"]
+-[3295]-```
+-[3296]-</details>
+-[3298]-Hình 2-3. Một mạng sử dụng hệ thống dây điện gia dụng.
+-[3304]-# 2.1.5 Sợi quang
+-[3311]-/
+-[3325]-/
+-[3326]-nổi lên một góc
+-[3329]-/
+-[3339]-# Truyền ánh sáng qua sợi quang
+-[3346]-/
+-[3350]-/
+-[3354]-/
+-[3355]-đến
+-[3358]-/
+-[3359]-, nhưng chúng tôi sẽ tiếp tục sử dụng cách sử dụng truyền thống.
+-[3364]-/
+-[3371]-<chi tiết>
+-[3372]-<tóm tắt>dòng</tóm tắt>
+-[3374]-| Bước sóng (microns) | Độ suy giảm (dB/km) |
+-[3375]-| --------------------- | ------------------- |
+-[3376]-| 0,85 | 2.0 |
+-[3377]-| 1h30 | 0,7 |
+-[3378]-| 1,55 | 0,2 |
+-[3379]-</details>
+-[3385]-# Cáp quang
+-[3391]-<chi tiết>
+-[3392]-<summary>text_image</summary>
+-[3394]-Core
+-[3395]-(thủy tinh)
+-[3396]-Tấm ốp
+-[3397]-(thủy tinh)
+-[3398]-Áo khoác
+-[3399]-(nhựa)
+-[3400]-(a)
+-[3401]-</details>
+-[3405]-<chi tiết>
+-[3406]-<summary>text_image</summary>
+-[3408]-Vỏ bọc
+-[3409]-Áo khoác
+-[3410]-Core
+-[3411]-Tấm ốp
+-[3412]-(b)
+-[3413]-</details>
+-[3426]-/
+-[3430]-/
+-[3443]-# So sánh sợi quang và dây đồng
+-[3451]-# 2.2 TRUYỀN KHÔNG DÂY
+-[3459]-# 2.2.1 Quang phổ điện từ
+-[3464]-/
+-[3468]-/
+-[3469]-(lambda).
+-[3476]-/
+-[3477]-, xấp xỉ
+-[3480]-/
+-[3483]-Mối quan hệ cơ bản giữa
+-[3486]-/
+-[3487]-, và
+-[3490]-/
+-[3491]-(trong chân không) là
+-[3495]-Vì
+-[3498]-/
+-[3499]-là một hằng số, nếu chúng ta biết
+-[3502]-/
+-[3503]-, chúng ta có thể tìm thấy
+-[3506]-/
+-[3510]-/
+-[3511]-được tính bằng mét và
+-[3514]-/
+-[3515]-tính bằng MHz,
+-[3518]-/
+-[3527]-<chi tiết>
+-[3528]-<tóm tắt>bar_stacked</tóm tắt>
+-[3531]-|------|-------------------|----------------------|
+-[3532]-| LF |               | 10^4 |
+-[3533]-| MF |               | 10^5 |
+-[3534]-| HF |               | 10^6 |
+-[3535]-| VHF |               | 10^7 |
+-[3536]-| UHF |               | 10^8 |
+-[3537]-| SHF |               | 10^9 |
+-[3538]-| EHF |               | 10^10 |
+-[3539]-| THF |               | 10^11 |
+-[3540]-| Sợi quang học |             | 10^12 |
+-[3541]-| Ánh sáng nhìn thấy được |             | 10^13 |
+-[3542]-| UV |               | 10^14 |
+-[3543]-| X-quang |               | 10^15 |
+-[3544]-| Tia gamma |             | 10^16 |
+-[3545]-</details>
+-[3552]-/
+-[3560]-/
+-[3563]-# 2.2.2 Trải phổ nhảy tần
+-[3571]-# 2.2.3 Phổ trải rộng chuỗi trực tiếp
+-[3577]-<chi tiết>
+-[3578]-<tóm tắt>sơ đồ</tóm tắt>
+-[3580]-```nàng tiên cá
+-[3581]-đồ thị LR
+-[3582]- A["Lớp lót băng thông siêu rộng"] --> B["(Người dùng CDMA có mã khác)"]
+-[3583]- B --> C["(Người dùng CDMA có mã khác)"]
+-[3584]- C --> D["Trải phổ chuỗi trực tiếp"]
+-[3585]- D --> E["Trải phổ nhảy tần"]
+-[3586]- E --> F["Đầu ra"]
+-[3587]-```
+-[3588]-</details>
+-[3590]-Hình 2-9. Truyền thông trải phổ và băng thông siêu rộng (UWB).
+-[3592]-# 2.2.4 Giao tiếp băng thông siêu rộng
+-[3596]-# 2.3 SỬ DỤNG PHỔ ĐỂ TRUYỀN
+-[3600]-#2.3.1 Truyền sóng vô tuyến
+-[3613]-/
+-[3624]-<chi tiết>
+-[3625]-<summary>text_image</summary>
+-[3627]-Sóng đất
+-[3628]-Bề mặt Trái Đất
+-[3629]-</details>
+-[3631]-(a)
+-[3635]-<chi tiết>
+-[3636]-<summary>text_image</summary>
+-[3638]-Tầng điện ly
+-[3639]-( (((+) ) )
+-[3640]-Bề mặt Trái Đất
+-[3641]-(b)
+-[3642]-</details>
+-[3648]-# 2.3.2 Truyền vi sóng
+-[3664]-# 2.3.3 Truyền hồng ngoại
+-[3672]-# 2.3.4 Truyền ánh sáng
+-[3679]-/
+-[3690]-<chi tiết>
+-[3691]-<summary>text_image</summary>
+-[3693]-Bộ tách sóng quang
+-[3694]-Vùng
+-[3695]-nhìn hỗn loạn
+-[3696]-Nhiệt tăng
+-[3697]-ngoài tòa nhà
+-[3698]-Chùm tia laze
+-[3699]-nhớ máy dò
+-[3700]-Laser
+-[3701]-</details>
+-[3707]-# 2.4 TỪ DẠNG SÓNG ĐẾN BITS
+-[3711]-# 2.4.1 Cơ sở lý thuyết về truyền dữ liệu
+-[3716]-/
+-[3719]-# Phân tích Fourier
+-[3724]-/
+-[3729]-ở đâu
+-[3732]-/
+-[3733]-là tần số cơ bản,
+-[3736]-/
+-[3737]-và
+-[3740]-/
+-[3741]-là biên độ sin và cosin của
+-[3744]-/
+-[3745]-th hài âm (thuật ngữ) và
+-[3748]-/
+-[3752]-/
+-[3757]-Cái
+-[3760]-/
+-[3761]-biên độ có thể được tính toán cho bất kỳ giá trị nào
+-[3764]-/
+-[3765]-bằng cách nhân cả hai vế của phương trình. (2-2) bởi
+-[3768]-/
+-[3769]-và sau đó lấy tích phân từ 0 đến T. Vì
+-[3773]-chỉ có một số hạng của phép tính tổng tồn tại:
+-[3776]-/
+-[3777]-. các
+-[3780]-/
+-[3781]-summation biến mất hoàn toàn. Tương tự, bằng cách nhân phương trình. (2-2) bởi
+-[3784]-/
+-[3785]-và tích phân giữa 0 và T, chúng ta có thể suy ra
+-[3788]-/
+-[3793]-# Tín hiệu giới hạn băng thông
+-[3801]-Biên độ căn bậc hai,
+-[3804]-/
+-[3810]-/
+-[3827]-/
+-[3828]-, hoặc 24.000/b (ngưỡng không sắc nét).
+-[3838]-# 2.4.2 Tốc độ dữ liệu tối đa của kênh
+-[3845]-/
+-[3849]-/
+-[3850]-(chính xác) mẫu mỗi giây. Lấy mẫu dòng nhanh hơn
+-[3853]-/
+-[3857]-/
+-[3858]-các mức rời rạc, định lý Nyquist phát biểu:
+-[3867]-/
+-[3871]-/
+-[3872]-).
+-[3877]-/
+-[3878]-Hz và có tỷ lệ tín hiệu trên tạp âm là
+-[3881]-/
+-[3882]-, được cho bởi:
+-[3892]-# 2.4.3 Điều chế kỹ thuật số
+-[3902]-# Truyền băng cơ sở
+-[3909]-(a) Dòng bit   
+-[3910]-(b) Không quay về 0 (NRZ)   
+-[3911]-(c) Đảo ngược NRZ (NRZI)   
+-[3912]-(d) Manchester   
+-[3913]-(Đồng hồ được XOR với bit)   
+-[3914]-(e) Mã hóa lưỡng cực (cũng là Đảo ngược dấu thay thế, AMI)
+-[3922]-# Hiệu suất băng thông
+-[3934]-# Khôi phục đồng hồ
+-[3954]-Hình 2-15. Ánh xạ 4B/5B.
+-[3964]-# Tín hiệu cân bằng
+-[3974]-# Truyền băng thông
+-[3981]-/
+-[3999]-<chi tiết>
+-[4000]-<tóm tắt>phân tán</tóm tắt>
+-[4002]-| X | Y |
+-[4003]-|---|---|
+-[4004]-| 0 | 90 |
+-[4005]-| 180 | 0 |
+-[4006]-| 270 | 0 |
+-[4007]-| 0 | 180 |
+-[4008]-| 90 | 0 |
+-[4009]-| 180 | 270 |
+-[4010]-| 270 | 0 |
+-[4011]-</details>
+-[4013]-(a)
+-[4017]-<chi tiết>
+-[4018]-<tóm tắt>phân tán</tóm tắt>
+-[4020]-| X | Y |
+-[4021]-|----|----|
+-[4022]-| 0 | 270 |
+-[4023]-| 0 | 90 |
+-[4024]-| 0 | 0 |
+-[4025]-| 0 | -90 |
+-[4026]-| 1 | 270 |
+-[4027]-| 1 | 90 |
+-[4028]-| 1 | 0 |
+-[4029]-| 1 | -90 |
+-[4030]-| 2 | 270 |
+-[4031]-| 2 | 90 |
+-[4032]-| 2 | 0 |
+-[4033]-| 2 | -90 |
+-[4034]-| 3 | 270 |
+-[4035]-| 3 | 90 |
+-[4036]-| 3 | 0 |
+-[4037]-| 3 | -90 |
+-[4038]-| 4 | 270 |
+-[4039]-| 4 | 90 |
+-[4040]-| 4 | 0 |
+-[4041]-| 4 | -90 |
+-[4042]-| ...| ...|
+-[4043]-| ...| ...|
+-[4044]-| ...| ...|
+-[4045]-| ...| ...|
+-[4046]-| ...| ...|
+-[4047]-| ...| ...|
+-[4048]-| ...| ...|
+-[4049]-| ...| ...|
+-[4050]-| ...| ...|
+-[4051]-| ...| ...|
+-[4052]-| ...| ...|
+-[4053]-| ...| ...|
+-[4054]-| ...| ...|
+-[4055]-| ...| ...|
+-[4056]-| ...| ...|
+-[4057]-| ...| ...|
+-[4058]-| ...| ...|
+-[4059]-| ...| ...|
+-[4060]-| ...| ...|
+-[4061]-| ...| ...|
+-[4062]-| ...| ...|
+-[4063]-</details>
+-[4065]-(b)
+-[4069]-<chi tiết>
+-[4070]-<tóm tắt>phân tán</tóm tắt>
+-[4072]-| X | Y |
+-[4073]-|----|----|
+-[4074]-| 180| 90 |
+-[4075]-| 270| 90 |
+-[4076]-| 270| 270 |
+-[4077]-| 180| 0 |
+-[4078]-</details>
+-[4080]-(c)   
+-[4081]-Hình 2-17. (a) QPSK. (b) QAM-16. (c) QAM-64.
+-[4089]-Khi 1101 được gửi: 
+-[4093]-Hình 2-18. QAM-16 có mã màu xám.
+-[4095]-# 2.4.4 Ghép kênh
+-[4099]-# Ghép kênh phân chia tần số
+-[4109]-<chi tiết>
+-[4110]-<tóm tắt>dòng</tóm tắt>
+-[4113]-| --------------- | ---------------------------- | ---------------------------- | ---------------------------- |
+-[4114]-| 300 | 1 | 1 | 1 |
+-[4115]-| 3100 | 1 | 1 | 1 |
+-[4116]-| 60 | 0 | 0 | 0 |
+-[4117]-| 64 | 0 | 0 | 0 |
+-[4118]-| 68 | 0 | 0 | 1 |
+-[4119]-| 72 | 0 | 0 | 1 |
+-[4120]-</details>
+-[4130]-<chi tiết>
+-[4131]-<tóm tắt>dòng</tóm tắt>
+-[4133]-| Tần số | Quyền lực |
+-[4134]-| --------- | ----- |
+-[4135]-| f₁ | 0 |
+-[4136]-| f₂ | 0 |
+-[4137]-| f₃ | 0 |
+-[4138]-| f₄ | 0 |
+-[4139]-| f₅ | 0 |
+-[4140]-</details>
+-[4142]-Hình 2-20. Ghép kênh phân chia tần số trực giao (OFDM).
+-[4146]-# Ghép kênh phân chia thời gian
+-[4154]-<chi tiết>
+-[4155]-<tóm tắt>sơ đồ</tóm tắt>
+-[4157]-```nàng tiên cá
+-[4158]-đồ thị LR
+-[4159]- A["1"] --> B["Bộ ghép kênh TDM quay vòng"]
+-[4160]- C["2"] --> B
+-[4161]- D["3"] --> B
+-[4162]- B --> E["2"]
+-[4163]- E --> F["1"]
+-[4164]- F --> G["3"]
+-[4165]- G --> H["2"]
+-[4166]- H --> I["1"]
+-[4167]- Tôi --> J["3"]
+-[4168]- J --> K["2"]
+-[4169]- K --> L["Đầu Ra"]
+-[4170]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[4171]- lưu ý đúng thời gian B Guard
+-[4172]-```
+-[4173]-</details>
+-[4175]-Hình 2-21. Ghép kênh phân chia thời gian (TDM).
+-[4177]-# Ghép kênh phân chia mã
+-[4188]-/
+-[4192]-/

@@ -1,0 +1,2374 @@
+-[17]-<details>
+-[18]-<summary>line</summary>
+-[32]-</details>
+-[36]-# CSMA with Collision Detection
+-[45]-/
+-[52]-<details>
+-[53]-<summary>flowchart</summary>
+-[55]-```mermaid
+-[56]-graph LR
+-[57]-    A["Frame"] --> B["Transmission period"]
+-[58]-    B --> C["Contention period"]
+-[59]-    C --> D["Frame"]
+-[60]-    D --> E["Contention slots"]
+-[61]-    E --> F["Frame"]
+-[62]-    F --> G["Idle period"]
+-[63]-    G --> H["Frame"]
+-[64]-    style A fill:#f9f,stroke:#333
+-[65]-    style H fill:#f9f,stroke:#333
+-[66]-    note1["t₀"]
+-[67]-    note2["Time"]
+-[68]-    note3["Contention period"]
+-[69]-```
+-[70]-</details>
+-[77]-/
+-[85]-/
+-[86]-. At
+-[89]-/
+-[90]-, one station begins transmitting. At
+-[93]-/
+-[97]-/
+-[101]-/
+-[102]-without hearing a collision.
+-[107]-/
+-[108]-. On a 1-km-long coaxial cable,
+-[111]-/
+-[114]-# 4.2.3 Collision-Free Protocols
+-[121]-/
+-[128]-# A Bit-Map Protocol
+-[134]-<details>
+-[135]-<summary>flowchart</summary>
+-[137]-```mermaid
+-[138]-graph TD
+-[139]-    A["8 Contention slots"] --> B["Frames"]
+-[140]-    B --> C["8 Contention slots"]
+-[141]-    C --> D["1"]
+-[142]-    C --> E["5"]
+-[143]-    D --> F["2"]
+-[144]-    E --> G["7"]
+-[145]-    style A fill:#f9f,stroke:#333
+-[146]-    style B fill:#ccf,stroke:#333
+-[147]-    style C fill:#cfc,stroke:#333
+-[148]-    style D fill:#fcc,stroke:#333
+-[149]-    style E fill:#cff,stroke:#333
+-[150]-    style F fill:#ffc,stroke:#333
+-[151]-    style G fill:#cfc,stroke:#333
+-[152]-```
+-[153]-</details>
+-[155]-Figure 4-6. The basic bit-map protocol.
+-[170]-/
+-[171]-.
+-[176]-/
+-[180]-/
+-[183]-# Token Passing
+-[193]-<details>
+-[194]-<summary>flowchart</summary>
+-[196]-```mermaid
+-[197]-graph TD
+-[198]-    A["Station"] --> B["Token"]
+-[199]-    B --> C["Direction of transmission"]
+-[200]-    C --> A
+-[201]-```
+-[202]-</details>
+-[204]-Figure 4-7. Token ring.
+-[212]-# Binary Countdown
+-[224]-<details>
+-[225]-<summary>text_image</summary>
+-[227]-Bit time
+-[228]-0 1 2 3
+-[229]-0 0 1 0 0 -- --
+-[230]-0 1 0 0 0 -- --
+-[231]-1 0 0 1 1 0 0 --
+-[232]-1 0 1 0 1 0 1 0
+-[233]-Result 1 0 1 0
+-[234]-Stations 0010
+-[235]-and 0100 see this
+-[236]-1 and give up
+-[237]-Station 1001
+-[238]-sees this 1
+-[239]-and gives up
+-[240]-</details>
+-[244]-The channel efficiency of this method is
+-[247]-/
+-[251]-/
+-[252]-bits are not wasted, and the efficiency is
+-[255]-/
+-[256]-.
+-[260]-# 4.2.4 Limited-Contention Protocols
+-[273]-/
+-[284]-<details>
+-[285]-<summary>line</summary>
+-[288]-| ------------------------ | ---------------------- |
+-[289]-| 0                        | 1.0                    |
+-[290]-| 5                        | 0.4                    |
+-[291]-| 10                       | 0.38                   |
+-[292]-| 15                       | 0.37                   |
+-[293]-| 20                       | 0.36                   |
+-[294]-| 25                       | 0.35                   |
+-[295]-</details>
+-[297]-Figure 4-9. Acquisition probability for a symmetric contention channel.
+-[302]-/
+-[305]-# The Adaptive Tree-Walk Protocol
+-[315]-<details>
+-[316]-<summary>flowchart</summary>
+-[318]-```mermaid
+-[319]-graph TD
+-[320]-    A["1"] --> B["2"]
+-[321]-    A --> C["3"]
+-[322]-    B --> D["4"]
+-[323]-    B --> E["5"]
+-[324]-    C --> F["6"]
+-[325]-    C --> G["7"]
+-[326]-    D --> H["A"]
+-[327]-    D --> I["B"]
+-[328]-    E --> J["C"]
+-[329]-    E --> K["D"]
+-[330]-    F --> L["E"]
+-[331]-    F --> M["F"]
+-[332]-    G --> N["G"]
+-[333]-    G --> O["H"]
+-[334]-    O --> P["Stations"]
+-[335]-```
+-[336]-</details>
+-[338]-Figure 4-10. The tree for eight stations.
+-[347]-/
+-[351]-/
+-[355]-/
+-[356]-. Solving this equation, we find that
+-[359]-/
+-[360]-.
+-[366]-# 4.2.5 Wireless LAN Protocols
+-[384]-<details>
+-[385]-<summary>flowchart</summary>
+-[387]-```mermaid
+-[388]-graph TD
+-[389]-    A["A"] --> B["B"]
+-[390]-    B <--> C["C"]
+-[391]-    C <--> D["D"]
+-[392]-    style A fill:#f9f,stroke:#333
+-[393]-    style B fill:#ccf,stroke:#333
+-[394]-    style C fill:#cfc,stroke:#333
+-[395]-    style D fill:#fcc,stroke:#333
+-[396]-    note right of C Radio range
+-[397]-```
+-[398]-</details>
+-[400]-(a)
+-[404]-<details>
+-[405]-<summary>flowchart</summary>
+-[407]-```mermaid
+-[408]-graph LR
+-[409]-    A["A"] <--> B["B"]
+-[410]-    B --> C["C"]
+-[411]-    C --> D["D"]
+-[412]-    D -.-> C
+-[413]-    C --> B
+-[414]-    B --> A
+-[415]-    style A fill:#fff,stroke:#000
+-[416]-    style B fill:#fff,stroke:#000
+-[417]-    style C fill:#fff,stroke:#000
+-[418]-    style D fill:#fff,stroke:#000
+-[419]-    note right of A Radio range
+-[420]-```
+-[421]-</details>
+-[423]-(b)   
+-[440]-<details>
+-[441]-<summary>text_image</summary>
+-[443]-Range of A's transmitter
+-[444]-C
+-[445]-A RTS B
+-[446]-D
+-[447]-E
+-[448]-</details>
+-[450]-(a)
+-[454]-<details>
+-[455]-<summary>text_image</summary>
+-[457]-Range of B's transmitter
+-[458]-C
+-[459]-A CTS B
+-[460]-D
+-[461]-E
+-[462]-</details>
+-[464]-(b)   
+-[473]-# 4.3 ETHERNET
+-[481]-# 4.3.1 Classic Ethernet Physical Layer
+-[495]-<details>
+-[496]-<summary>flowchart</summary>
+-[498]-```mermaid
+-[499]-graph LR
+-[500]-    A["Computer monitor"] --> B["Transceiver"]
+-[501]-    B --> C["Interface cable"]
+-[502]-    C --> D["Computer monitor"]
+-[503]-    D --> E["Transceiver"]
+-[504]-    E --> F["Interface cable"]
+-[505]-    F --> G["Computer monitor"]
+-[506]-    G --> H["Transceiver"]
+-[507]-    H --> I["Interface cable"]
+-[508]-    I --> J["Computer monitor"]
+-[509]-    J --> K["Transceiver"]
+-[510]-    K --> L["Interface cable"]
+-[511]-    L --> M["Computer monitor"]
+-[512]-    M --> N["Transceiver"]
+-[513]-    N --> O["Interface cable"]
+-[514]-    O --> P["Computer monitor"]
+-[515]-    P --> Q["Transceiver"]
+-[516]-    Q --> R["Interface cable"]
+-[517]-    R --> S["Computer monitor"]
+-[518]-    S --> T["Transceiver"]
+-[519]-    T --> U["Interface cable"]
+-[520]-    U --> V["Computer monitor"]
+-[521]-    V --> W["Transceiver"]
+-[522]-    W --> X["Interface cable"]
+-[523]-```
+-[524]-</details>
+-[526]-Figure 4-13. Architecture of classic Ethernet.
+-[534]-# 4.3.2 Classic Ethernet MAC Sublayer Protocol
+-[539]-/
+-[544]-<details>
+-[545]-<summary>text_image</summary>
+-[547]-Bytes 8 6 6 2 0-1500 0-46 4
+-[549]-sum
+-[551]-sum
+-[552]-</details>
+-[561]-/
+-[579]-/
+-[583]-/
+-[587]-/
+-[592]-<details>
+-[593]-<summary>text_image</summary>
+-[595]-Packet starts
+-[596]-at time 0
+-[597]-A
+-[598]-B
+-[599]-(a)
+-[600]-</details>
+-[604]-<details>
+-[605]-<summary>text_image</summary>
+-[607]-Packet almost
+-[608]-at B at τ - ε
+-[609]-(b)
+-[610]-</details>
+-[614]-<details>
+-[615]-<summary>text_image</summary>
+-[617]-A
+-[618]-(b)
+-[619]-Collision at
+-[620]-time τ
+-[621]-B
+-[622]-</details>
+-[626]-<details>
+-[627]-<summary>text_image</summary>
+-[629]-Noise burst gets
+-[630]-back to A at 2τ
+-[631]-(d)
+-[632]-</details>
+-[634]-Figure 4-15. Collision detection can take as long as
+-[637]-/
+-[638]-.
+-[643]-/
+-[647]-/
+-[651]-/
+-[658]-# CSMA/CD with Binary Exponential Backoff
+-[665]-/
+-[669]-/
+-[670]-sec.
+-[675]-/
+-[676]-.
+-[681]-/
+-[690]-# 4.3.3 Ethernet Performance
+-[696]-A is maximized when
+-[699]-/
+-[700]-, with
+-[703]-/
+-[704]-as
+-[707]-/
+-[711]-/
+-[716]-Since each slot has a duration
+-[719]-/
+-[720]-, the mean contention interval, w, is
+-[723]-/
+-[727]-/
+-[728]-.
+-[745]-/
+-[749]-/
+-[750]-. This result is much better than the
+-[753]-/
+-[754]-efficiency of slotted ALOHA.
+-[758]-<details>
+-[759]-<summary>line</summary>
+-[769]-</details>
+-[775]-# 4.3.4 Switched Ethernet
+-[783]-<details>
+-[784]-<summary>flowchart</summary>
+-[786]-```mermaid
+-[787]-graph TD
+-[788]-    A["Port"] --> B["Line"]
+-[789]-    A --> C["Line"]
+-[790]-    A --> D["Line"]
+-[791]-    A --> E["Line"]
+-[792]-    A --> F["Line"]
+-[793]-    A --> G["Line"]
+-[794]-    H["Hub"] --> I["Line"]
+-[795]-    H --> J["Line"]
+-[796]-    H --> K["Line"]
+-[797]-    H --> L["Line"]
+-[798]-    H --> M["Line"]
+-[799]-```
+-[800]-</details>
+-[802]-(a)
+-[806]-<details>
+-[807]-<summary>flowchart</summary>
+-[809]-```mermaid
+-[810]-graph TD
+-[811]-    A["Port"] --> B["Grid"]
+-[812]-    C["Line"] --> B
+-[813]-    D["Switch"] --> B
+-[814]-    B --> E["Grid"]
+-[815]-    style A fill:#f9f,stroke:#333
+-[816]-    style C fill:#f9f,stroke:#333
+-[817]-    style D fill:#f9f,stroke:#333
+-[818]-    style E fill:#ccf,stroke:#333
+-[819]-```
+-[820]-</details>
+-[822]-(b)   
+-[823]-Figure 4-17. (a) Hub. (b) Switch.
+-[835]-<details>
+-[836]-<summary>text_image</summary>
+-[838]-Switch
+-[839]-Switch ports
+-[840]-Hub
+-[841]-Twisted pair
+-[842]-</details>
+-[844]-Figure 4-18. An Ethernet switch.
+-[858]-# 4.3.5 Fast Ethernet
+-[878]-Figure 4-19. The original fast Ethernet cabling.
+-[883]-/
+-[884]-, only
+-[887]-/
+-[888]-faster than standard Ethernet's
+-[891]-/
+-[904]-# 4.3.6 Gigabit Ethernet
+-[924]-/
+-[925]-.
+-[937]-Figure 4-21. Gigabit Ethernet cabling.
+-[953]-# 4.3.7 10-Gigabit Ethernet
+-[964]-/
+-[968]-/
+-[969]-(long) and
+-[972]-/
+-[976]-/
+-[981]-Figure 4-22. 10-Gigabit Ethernet cabling.
+-[989]-# 4.3.8 40- and 100-Gigabit Ethernet
+-[995]-1. Backward compatibility with 802.3 standards to 1 gigabit/sec.   
+-[997]-3. Handle bit-error rates of
+-[1000]-/
+-[1001]-and better.   
+-[1002]-4. Work well on optical networks.   
+-[1010]-# 4.3.9 Retrospective on Ethernet
+-[1029]-/
+-[1034]-# 4.4 WIRELESS LANS
+-[1040]-# 4.4.1 The 802.11 Architecture and Protocol Stack
+-[1046]-<details>
+-[1047]-<summary>flowchart</summary>
+-[1049]-```mermaid
+-[1050]-graph TD
+-[1051]-    Client -->|Access point| Switch1["Switch"]
+-[1052]-    Switch1 -->|To network| Switch2["Switch"]
+-[1053]-    Switch2 -->|Access point| Client
+-[1054]-    Switch1 -->|Access point| Laptop1["Laptop"]
+-[1055]-    Switch2 -->|Access point| Laptop2["Laptop"]
+-[1056]-    Switch1 -->|Access point| Laptop3["Laptop"]
+-[1057]-    Switch2 -->|Access point| Laptop4["Laptop"]
+-[1058]-```
+-[1059]-</details>
+-[1061]-(a)
+-[1065]-<details>
+-[1066]-<summary>flowchart</summary>
+-[1068]-```mermaid
+-[1069]-graph TD
+-[1070]-    A[" "] --> B[" "]
+-[1071]-    C[" "] --> D[" "]
+-[1072]-    E[" "] --> F[" "]
+-[1073]-```
+-[1074]-</details>
+-[1076]-(b)   
+-[1087]-<details>
+-[1088]-<summary>bar_stacked</summary>
+-[1091]-|---|---|---|---|---|---|---|---|
+-[1094]-Release date: 1997—1999 1999 1999 2003 2009 2013 2019
+-[1095]-Upper layers
+-[1096]-Data link layer
+-[1097]-Data link layer
+-[1098]-Physical layer
+-[1099]-</details>
+-[1101]-Figure 4-24. Part of the 802.11 protocol stack.
+-[1113]-# 4.4.2 The 802.11 Physical Layer
+-[1132]-/
+-[1153]-# 4.4.3 The 802.11 MAC Sublayer Protocol
+-[1167]-<details>
+-[1168]-<summary>flowchart</summary>
+-[1170]-```mermaid
+-[1171]-graph TD
+-[1172]-    A["Station A"] -->|A sends to D Ack| B["Data"]
+-[1173]-    B --> C["B ready to send"]
+-[1174]-    C --> D["Wait for idle Backoff"]
+-[1175]-    D --> E["Data"]
+-[1176]-    E --> F["B sends to D Ack"]
+-[1177]-    F --> G["D acks B"]
+-[1178]-    G --> H["Rest of backoff"]
+-[1179]-    H --> I["Data"]
+-[1180]-    I --> J["C ready to send"]
+-[1181]-    J --> K["Wait for idle Backoff"]
+-[1182]-    K --> L["Data"]
+-[1183]-    L --> M["C sends to D Ack"]
+-[1184]-    M --> N["D acks C"]
+-[1185]-    N --> O["Time"]
+-[1186]-```
+-[1187]-</details>
+-[1189]-Figure 4-25. Sending a frame with CSMA/CA.
+-[1212]-<details>
+-[1213]-<summary>flowchart</summary>
+-[1215]-```mermaid
+-[1216]-graph TD
+-[1217]-    A["RTS"] --> B["CTS"]
+-[1218]-    B --> C["NAV"]
+-[1219]-    D["Data"] --> E["ACK"]
+-[1220]-    C --> F["NAV"]
+-[1221]-    style A fill:#f9f,stroke:#333
+-[1222]-    style B fill:#ccf,stroke:#333
+-[1223]-    style C fill:#cfc,stroke:#333
+-[1224]-    style D fill:#fcc,stroke:#333
+-[1225]-    style E fill:#ffc,stroke:#333
+-[1226]-    style F fill:#fcc,stroke:#333
+-[1227]-```
+-[1228]-</details>
+-[1230]-Figure 4-27. Virtual channel sensing using CSMA/CA.
+-[1247]-/
+-[1248]-. For example, for
+-[1251]-/
+-[1257]-/
+-[1280]-<details>
+-[1281]-<summary>flowchart</summary>
+-[1283]-```mermaid
+-[1284]-graph LR
+-[1285]-    SIFS --> AIFS1
+-[1286]-    AIFS1 --> DIFS
+-[1287]-    DIFS --> AIFS4
+-[1288]-    AIFS4 --> EIFS
+-[1289]-    EIFS -->|Bad frame recovery done| DIFS
+-[1290]-    DIFS -->|Regular DCF frame here| AIFS1
+-[1291]-    AIFS1 -->|High-priority frame here| SIFS
+-[1293]-    IIFS1 -->|ACK| SIFS
+-[1294]-    style SIFS fill:#f9f,stroke:#333
+-[1295]-    style IIFS fill:#ccf,stroke:#333
+-[1296]-```
+-[1297]-</details>
+-[1299]-Figure 4-28. Interframe spacing in 802.11.
+-[1304]-/
+-[1308]-/
+-[1317]-# 4.4.4 The 802.11 Frame Structure
+-[1324]-Figure 4-29. Format of the 802.11 data frame.
+-[1334]-# 4.4.5 Services
+-[1338]-# Association and Data Delivery
+-[1351]-/
+-[1354]-# Security and Privacy
+-[1368]-# Prioritization and Power Control
+-[1376]-# 4.5 BLUETOOTH
+-[1388]-# 4.5.1 Bluetooth Architecture
+-[1398]-<details>
+-[1399]-<summary>flowchart</summary>
+-[1401]-```mermaid
+-[1402]-graph TD
+-[1403]-    subgraph_Piconet_1["1"]
+-[1404]-        A["W"] --> B["C"]
+-[1405]-        C["W"] --> B
+-[1406]-        D["W"] --> B
+-[1407]-        E["Active worker"] --> B
+-[1408]-        F["W"] --> B
+-[1409]-        G["W"] --> B
+-[1410]-    end
+-[1411]-    subgraph_Piconet_2["2"]
+-[1412]-        H["W"] --> I["C"]
+-[1413]-        J["W"] --> I
+-[1414]-        K["W"] --> I
+-[1415]-        L["W"] --> I
+-[1416]-        M["Parked worker"] --> N["W"]
+-[1417]-        O["W"] --> N
+-[1418]-        P["Bridge worker"] --> Q["W"]
+-[1419]-    end
+-[1420]-```
+-[1421]-</details>
+-[1425]-# 4.5.2 Bluetooth Applications
+-[1441]-# 4.5.3 The Bluetooth Protocol Stack
+-[1447]-<details>
+-[1448]-<summary>flowchart</summary>
+-[1450]-```mermaid
+-[1451]-graph TD
+-[1452]-    A["Host-controller interface"] --> B["Profile"]
+-[1453]-    B --> C["Applications"]
+-[1454]-    C --> D["RFcomm"]
+-[1455]-    C --> E["..."]
+-[1456]-    C --> F["Service discovery"]
+-[1457]-    B --> G["L2CAP"]
+-[1458]-    G --> H["Link manager"]
+-[1459]-    H --> I["Link control (Baseband)"]
+-[1460]-    I --> J["Radio"]
+-[1461]-    style A fill:#f9f,stroke:#333
+-[1462]-    style B fill:#ccf,stroke:#333
+-[1463]-    style C fill:#cfc,stroke:#333
+-[1464]-    style D fill:#fcc,stroke:#333
+-[1465]-    style E fill:#cff,stroke:#333
+-[1466]-    style F fill:#ffc,stroke:#333
+-[1467]-    style G fill:#fcc,stroke:#333
+-[1468]-    style H fill:#cff,stroke:#333
+-[1469]-    style I fill:#ffc,stroke:#333
+-[1470]-    style J fill:#fcc,stroke:#333
+-[1471]-```
+-[1472]-</details>
+-[1474]-Figure 4-31. The Bluetooth protocol architecture.
+-[1488]-# 4.5.4 The Bluetooth Radio Layer
+-[1493]-/
+-[1502]-# 4.5.5 The Bluetooth Link Layers
+-[1507]-/
+-[1511]-/
+-[1526]-# 4.5.6 The Bluetooth Frame Structure
+-[1536]-<details>
+-[1537]-<summary>text_image</summary>
+-[1539]-Bits 72 54 0-2744
+-[1540]-Access code Header Data (at 1X rate)
+-[1541]-3 4 1 1 1 8 Repeated 3 times
+-[1542]-Addr Type F A S CRC
+-[1543]-Bits 72 54 16 0-8184 2
+-[1545]-5 x 675 microsec slots
+-[1547]-</details>
+-[1557]-# 4.5.7 Bluetooth 5
+-[1563]-1. Support for Internet of Things devices.   
+-[1567]-5. Power requirements have been reduced slightly.   
+-[1569]-7. Security is slightly better.
+-[1573]-# 4.6 DOCSIS
+-[1577]-# 4.6.1 Overview
+-[1583]-# 4.6.2 Ranging
+-[1587]-# 4.6.3 Channel Bandwidth Allocation
+-[1591]-# Service Flows
+-[1595]-# The Request-Grant Process and Low-Latency DOCSIS
+-[1601]-granularity for upstream transmission, typically in 6.25
+-[1604]-/
+-[1611]-# 4.7 DATA LINK LAYER SWITCHING
+-[1619]-# 4.7.1 Uses of Bridges
+-[1639]-# 4.7.2 Learning Bridges
+-[1645]-<details>
+-[1646]-<summary>flowchart</summary>
+-[1648]-```mermaid
+-[1649]-graph TD
+-[1650]-    A["A"] --> B["B"]
+-[1651]-    B --> C["C"]
+-[1652]-    B --> D["D"]
+-[1653]-    B --> E["E"]
+-[1654]-    B --> F["F"]
+-[1655]-    B --> G["G"]
+-[1656]-    B --> B1["B1"]
+-[1657]-    B1 -->|Bridge| B1
+-[1658]-    B1 -->|Port| B1
+-[1659]-```
+-[1660]-</details>
+-[1662]-(a)
+-[1666]-<details>
+-[1667]-<summary>flowchart</summary>
+-[1669]-```mermaid
+-[1670]-graph TD
+-[1671]-    A["A"] -->|1| B1["B1"]
+-[1672]-    B["B"] -->|2| B1
+-[1673]-    B -->|3| B1
+-[1674]-    C["C"] -->|4| B1
+-[1675]-    B1 -->|4| B2["B2"]
+-[1676]-    B2 -->|1| D["D"]
+-[1677]-    B2 -->|2| H1["H1"]
+-[1678]-    B2 -->|3| H1
+-[1679]-    D --> E["E"]
+-[1680]-    H1 --> F["F"]
+-[1681]-    B1 -->|Port| B2
+-[1682]-    B2 -->|Bridge| C
+-[1683]-    D --> Hub["Hub"]
+-[1684]-    H1 --> Hub
+-[1685]-    F --> Hub
+-[1686]-```
+-[1687]-</details>
+-[1689]-(b)   
+-[1728]-<details>
+-[1729]-<summary>flowchart</summary>
+-[1731]-```mermaid
+-[1732]-graph TD
+-[1733]-    subgraph_Station_A["Station A"]
+-[1734]-        A1["Network"] --> B1["Packet"]
+-[1735]-        B1 --> C1["Eth"]
+-[1736]-        B1 --> D1["Physical"]
+-[1737]-        C1 --> E1["Eth"]
+-[1738]-        D1 --> F1["Packet"]
+-[1739]-    end
+-[1741]-    subgraph_Station_D["Station D"]
+-[1742]-        D1 --> E2["Eth"]
+-[1743]-        D1 --> F2["Eth"]
+-[1744]-        D1 --> G2["Packet"]
+-[1745]-    end
+-[1747]-    B1 --> H1["Eth"]
+-[1748]-    B1 --> I1["Packet"]
+-[1749]-    C1 --> J1["Eth"]
+-[1750]-    C1 --> K1["Packet"]
+-[1751]-    I1 --> L1["Eth"]
+-[1752]-    I1 --> M1["Packet"]
+-[1753]-    J1 --> N1["Eth"]
+-[1754]-    J1 --> O1["Packet"]
+-[1755]-    K1 --> P1["Eth"]
+-[1756]-    K1 --> Q1["Packet"]
+-[1757]-    L1 --> R1["Eth"]
+-[1758]-    L1 --> S1["Packet"]
+-[1759]-    M1 --> T1["Eth"]
+-[1760]-    M1 --> U1["Packet"]
+-[1761]-    N1 --> V1["Eth"]
+-[1762]-    N1 --> W1["Packet"]
+-[1763]-    O1 --> X1["Eth"]
+-[1764]-    O1 --> Y1["Packet"]
+-[1765]-    P1 --> Z1["Eth"]
+-[1766]-    P1 --> AA1["Packet"]
+-[1767]-    Q1 --> AB1["Eth"]
+-[1768]-    Q1 --> AC1["Packet"]
+-[1769]-    R1 --> AD1["Eth"]
+-[1770]-    R1 --> AE1["Packet"]
+-[1771]-    S1 --> AF1["Eth"]
+-[1772]-    S1 --> AG1["Packet"]
+-[1773]-    T1 --> AH1["Eth"]
+-[1774]-    T1 --> AI1["Packet"]
+-[1775]-    U1 --> AJ1["Eth"]
+-[1776]-    U1 --> AK1["Packet"]
+-[1777]-    V1 --> AL1["Eth"]
+-[1778]-    V1 --> AM1["Packet"]
+-[1779]-    W1 --> ANE1["Eth"]
+-[1780]-    W1 --> AO1["Packet"]
+-[1781]-    X1 --> AP1["Eth"]
+-[1782]-    X1 --> AQ["Packet"]
+-[1783]-    Y1 --> ARE1["Eth"]
+-[1784]-    Y1 --> AS["Packet"]
+-[1785]-    Z1 --> ATEN["Eth"]
+-[1786]-    Z1 --> AU["Packet"]
+-[1787]-    AA1 --> AVEN["Eth"]
+-[1788]-    AA1 --> AWEN["Packet"]
+-[1789]-    AB1 --> AXEN["Eth"]
+-[1790]-    AB1 --> AYEN["Packet"]
+-[1791]-    AC1 --> AZEN["Eth"]
+-[1792]-    AC1 --> BAEN["Packet"]
+-[1793]-    AD1 --> BBEN["Eth"]
+-[1794]-    AD1 --> BCEN["Packet"]
+-[1795]-    AE1 --> BDEN["Eth"]
+-[1796]-    AE1 --> BEEN["Packet"]
+-[1797]-    AFEN --> BFEN["Eth"]
+-[1798]-    AFEN --> BGEN["Packet"]
+-[1799]-    AGEN --> BHEN["Eth"]
+-[1800]-    AGEN --> BIEN["Packet"]
+-[1801]-```
+-[1802]-</details>
+-[1804]-Figure 4-34. Protocol processing at a bridge.
+-[1812]-# 4.7.3 Spanning-Tree Bridges
+-[1818]-<details>
+-[1819]-<summary>flowchart</summary>
+-[1821]-```mermaid
+-[1822]-graph TD
+-[1823]-    A["Frame F0"] --> B["B1"]
+-[1824]-    B --> C["F1"]
+-[1825]-    B --> D["F2"]
+-[1826]-    B --> E["F3"]
+-[1827]-    B --> F["B2"]
+-[1828]-    B --> G["F4"]
+-[1829]-    B --> H["Bridge"]
+-[1830]-    style B fill:#f9f,stroke:#333
+-[1831]-    style B1 fill:#ccf,stroke:#333
+-[1832]-    style B2 fill:#cfc,stroke:#333
+-[1833]-    style B1 fill:#ffc,stroke:#333
+-[1834]-    style B2 fill:#fcc,stroke:#333
+-[1835]-    style B1 fill:#cfc,stroke:#333
+-[1836]-    style B2 fill:#cfc,stroke:#333
+-[1837]-    style B1 fill:#cfc,stroke:#333
+-[1838]-    style B2 fill:#cfc,stroke:#333
+-[1839]-    style B1 fill:#cfc,stroke:#333
+-[1840]-    style B2 fill:#cfc,stroke:#333
+-[1841]-    style B1 fill:#cfc,stroke:#333
+-[1842]-    style B2 fill:#cfc,stroke:#333
+-[1843]-    style A fill:#fff,stroke:#000
+-[1844]-    style F0 fill:#fff,stroke:#000
+-[1845]-    style F1 fill:#fff,stroke:#000
+-[1846]-    style F2 fill:#fff,stroke:#000
+-[1847]-    style F3 fill:#fff,stroke:#000
+-[1848]-    style F4 fill:#fff,stroke:#000
+-[1849]-    note right of B Bridge: Redundant links
+-[1850]-```
+-[1851]-</details>
+-[1853]-Figure 4-35. Bridges with two parallel links.
+-[1858]-/
+-[1862]-/
+-[1863]-and
+-[1866]-/
+-[1867]-.
+-[1872]-/
+-[1876]-/
+-[1880]-/
+-[1881]-and
+-[1884]-/
+-[1895]-<details>
+-[1896]-<summary>flowchart</summary>
+-[1898]-```mermaid
+-[1899]-graph TD
+-[1900]-    A["Root bridge"] --> B1["B1"]
+-[1901]-    B1 --> C1["B3"]
+-[1902]-    C1 --> D1["B5"]
+-[1903]-    D1 --> E["B4"]
+-[1904]-    E --> F["B2"]
+-[1905]-    F --> G1["B1"]
+-[1906]-    C3 -.-> D3["B3"]
+-[1907]-    D3 -.-> E
+-[1908]-    style C3 stroke-dasharray: 5 5
+-[1909]-    style D3 stroke-dasharray: 5 5
+-[1911]-    note right of D3: Bridge
+-[1912]-    note right of E: Bridge
+-[1913]-    note right of C4
+-[1914]-    note right of D4
+-[1915]-    note right of E
+-[1916]-    note right of F
+-[1917]-    note right of G4
+-[1918]-    note right of G5
+-[1919]-    note right of G6
+-[1920]-    note right of G7
+-[1921]-    note right of G8
+-[1922]-    note right of G9
+-[1923]-    note right of G10
+-[1924]-    note right of G11
+-[1925]-    note right of G12
+-[1926]-    note right of G13
+-[1927]-    note right of G14
+-[1928]-    note right of G15
+-[1929]-    note right of G16
+-[1930]-    note right of G17
+-[1931]-    note right of G18
+-[1932]-    note right of G19
+-[1933]-    note right of G20
+-[1934]-    note right of G21
+-[1935]-    note right of G22
+-[1936]-    note right of G23
+-[1937]-    note right of G24
+-[1938]-    note right of G25
+-[1939]-    note right of G26
+-[1940]-    note right of G27
+-[1941]-    note right of G28
+-[1942]-    note right of G29
+-[1943]-    note right of G30
+-[1944]-    note right of G31
+-[1945]-    note right of G32
+-[1946]-    note right of G33
+-[1947]-    note right of G34
+-[1948]-    note right of G35
+-[1949]-    note right of G36
+-[1950]-    note right of G37
+-[1951]-    note right of G38
+-[1952]-    note right of G39
+-[1953]-    note right of G40
+-[1954]-    note right of G41
+-[1955]-    note right of G42
+-[1956]-    note right of G43
+-[1957]-    note right of G44
+-[1958]-    note right of G45
+-[1959]-    note right of G46
+-[1960]-    note right of G47
+-[1961]-    note right of G48
+-[1962]-    note right of G49
+-[1963]-    note right of G50
+-[1964]-```
+-[1965]-</details>
+-[1981]-I think that I shall never see
+-[1983]-A graph more lovely than a tree.
+-[1985]-A tree whose crucial property
+-[1987]-Is loop-free connectivity.
+-[1989]-A tree which must be sure to span.
+-[1991]-So packets can reach every LAN.
+-[1993]-First the Root must be selected
+-[1995]-By ID it is elected.
+-[1997]-Least-cost paths from Root are traced
+-[1999]-In the tree these paths are placed.
+-[2001]-A mesh is made by folks like me
+-[2003]-Then bridges find a spanning tree.
+-[2007]-# 4.7.4 Repeaters, Hubs, Bridges, Switches, Routers, and Gateways
+-[2017]-<details>
+-[2018]-<summary>flowchart</summary>
+-[2020]-```mermaid
+-[2021]-graph TD
+-[2022]-    A["Physical layer"] --> B["Data link layer"]
+-[2023]-    B --> C["Network layer"]
+-[2024]-    C --> D["Transport layer"]
+-[2025]-    D --> E["Application layer"]
+-[2027]-    subgraph Physical_layer
+-[2028]-        F["Repeater, hub"]
+-[2029]-    end
+-[2031]-    subgraph Data_link_layer
+-[2032]-        G["Bridge, switch"]
+-[2033]-    end
+-[2035]-    subgraph Network_layer
+-[2036]-        H["Router"]
+-[2037]-    end
+-[2039]-    subgraph Transport_layer
+-[2040]-        I["Transport gateway"]
+-[2041]-    end
+-[2043]-    subgraph Application_layer
+-[2044]-        J["Application gateway"]
+-[2045]-    end
+-[2046]-```
+-[2047]-</details>
+-[2049]-(a)
+-[2053]-<details>
+-[2054]-<summary>text_image</summary>
+-[2056]-Packet (supplied by network layer)
+-[2057]-Frame header	Packet header	TCP header	User data	CRC
+-[2058]-Frame (built by data link layer)
+-[2059]-</details>
+-[2061]-(b)   
+-[2088]-# 4.7.5 Virtual LANs
+-[2102]-<details>
+-[2103]-<summary>flowchart</summary>
+-[2105]-```mermaid
+-[2106]-graph TD
+-[2107]-    A["Computer Station 1"] --> B["Cable duct"]
+-[2108]-    C["Computer Station 2"] --> B
+-[2109]-    D["Computer Station 3"] --> B
+-[2110]-    E["Computer Station 4"] --> B
+-[2111]-    F["Computer Station 5"] --> B
+-[2112]-    G["Computer Station 6"] --> B
+-[2113]-    H["Computer Station 7"] --> B
+-[2114]-    I["Computer Station 8"] --> B
+-[2115]-    J["Switch Hub"] --> K["Hub"]
+-[2116]-    L["Office Tower"] --> M["Office Tower"]
+-[2117]-    N["Twisted pair to a hub"] --> O["Office Tower"]
+-[2118]-    style A fill:#f9f,stroke:#333
+-[2119]-    style C fill:#f9f,stroke:#333
+-[2120]-    style D fill:#f9f,stroke:#333
+-[2121]-    style E fill:#f9f,stroke:#333
+-[2122]-    style F fill:#f9f,stroke:#333
+-[2123]-    style G fill:#f9f,stroke:#333
+-[2124]-    style H fill:#f9f,stroke:#333
+-[2125]-    style I fill:#f9f,stroke:#333
+-[2126]-    style J fill:#f9f,stroke:#333
+-[2127]-    style K fill:#ccf,stroke:#333
+-[2128]-    style L fill:#ccf,stroke:#333
+-[2129]-    style M fill:#ccf,stroke:#333
+-[2130]-    style N fill:#ccf,stroke:#333
+-[2131]-```
+-[2132]-</details>
+-[2160]-<details>
+-[2161]-<summary>flowchart</summary>
+-[2163]-```mermaid
+-[2164]-graph TD
+-[2165]-    A["Gray station"] --> B["G"]
+-[2166]-    C["Gray port"] --> D["G"]
+-[2167]-    E["Bridge"] --> F["G"]
+-[2168]-    B --> G["B1"]
+-[2169]-    D --> G
+-[2170]-    F --> G
+-[2171]-    G --> H["GW"]
+-[2172]-    H --> I["Gray and White port"]
+-[2173]-    I --> J["W"]
+-[2174]-    J --> K["B2"]
+-[2175]-    K --> L["W"]
+-[2176]-    L --> M["Hub"]
+-[2177]-    M --> N["White port"]
+-[2178]-    N --> O["White station"]
+-[2179]-    style A fill:#f9f,stroke:#333
+-[2180]-    style C fill:#f9f,stroke:#333
+-[2181]-    style E fill:#f9f,stroke:#333
+-[2182]-    style K fill:#ccf,stroke:#333
+-[2183]-    style M fill:#ccf,stroke:#333
+-[2184]-```
+-[2185]-</details>
+-[2193]-# The IEEE 802.1Q Standard
+-[2202]-2. If not, who generates the new fields?   
+-[2215]-<details>
+-[2216]-<summary>flowchart</summary>
+-[2218]-```mermaid
+-[2219]-graph TD
+-[2220]-    A["Tagged frame"] --> B1
+-[2221]-    B1 --> B2
+-[2222]-    B2 --> B3
+-[2223]-    B3 --> B5
+-[2224]-    B5 --> B6
+-[2225]-    B6 --> B4
+-[2226]-    B4 --> B1
+-[2227]-    B4 --> B2
+-[2228]-    B4 --> B3
+-[2229]-    B3 --> B6
+-[2230]-    B6 --> B5
+-[2231]-    B5 --> B6
+-[2232]-    B4 -->|VLAN-aware host and bridge| B1
+-[2233]-    B6 -->|Legacy bridge and host| B5
+-[2234]-```
+-[2235]-</details>
+-[2253]-<details>
+-[2254]-<summary>flowchart</summary>
+-[2256]-```mermaid
+-[2257]-graph TD
+-[2258]-    A["802.3 Destination address"] --> B["802.1Q Destination address"]
+-[2259]-    B --> C["6000 Source address"]
+-[2260]-    C --> D["Tag"]
+-[2261]-    D --> E["Length"]
+-[2262]-    E --> F["Data"]
+-[2263]-    F --> G["Pad"]
+-[2264]-    G --> H["Check-sum"]
+-[2265]-    I["VLAN protocol ID (0x8100)"] --> J["Pri"]
+-[2266]-    J --> K["C FI"]
+-[2267]-    K --> L["VLAN Identifier"]
+-[2268]-```
+-[2269]-</details>
+-[2283]-# 4.8 SUMMARY
+-[2301]-# PROBLEMS
+-[2305]-(a) 90 frames/sec.   
+-[2306]-(b) 900 frames/sec.   
+-[2307]-(c) 9000 frames/sec.
+-[2315]-(b) What is the probability of exactly
+-[2318]-/
+-[2319]-collisions and then a success?
+-[2328]-/
+-[2332]-/
+-[2333]-of the signal propagation speed in vacuum)?
+-[2354]-(b) A classic 802.3 LAN?
+-[2361]-/
+-[2374]-(a) TXOP is not used?   
+-[2375]-(b) TXOP is used?   
+-[2379]-/
+-[2394]-/
+-[2400]-(a) B sends a frame to E.
+-[2402]-(b) F sends a frame to A.
+-[2404]-(c) A sends a frame to B.
+-[2406]-(d) G sends a frame to E.
+-[2408]-(e) D sends a frame to C.
+-[2410]-(f) C sends a frame to A.
+-[2416]-(a) A sends a frame to C.
+-[2418]-(b) B sends a frame to E.
+-[2420]-(c) C sends a frame to B.
+-[2422]-(d) G sends a frame to C.
+-[2424]-(e) E sends a frame to F.
+-[2426]-(f) D sends a packet to C.
+-[2432]-(a) A sends a packet to C.   
+-[2433]-(b) E sends a packet to F.   
+-[2434]-(c) F sends a packet to E.   
+-[2435]-(d) G sends a packet to E.
+-[2437]-(e) D sends a packet to A.   
+-[2438]-(f) B sends a packet to F.
+-[2450]-/
+-[2456]-/
+-[2462]-# 5
+-[2464]-# THE NETWORK LAYER
+-[2470]-# 5.1 NETWORK LAYER DESIGN ISSUES
+-[2474]-# 5.1.1 Store-and-Forward Packet Switching
+-[2480]-<details>
+-[2481]-<summary>flowchart</summary>
+-[2483]-```mermaid
+-[2484]-graph LR
+-[2485]-    Host_H1["Host H1"] --> A["A"]
+-[2486]-    Host_H1 --> B["B"]
+-[2487]-    Host_H1 --> C["C"]
+-[2488]-    Host_H1 --> D["D"]
+-[2489]-    Host_H1 --> E["E"]
+-[2490]-    Host_H1 --> F["F"]
+-[2491]-    Host_H1 --> H2["H2"]
+-[2492]-    Host_H1 --> I["Process P1"]
+-[2493]-    I --> Router["Router"]
+-[2494]-    Router --> ISP_Equipment["ISP's equipment"]
+-[2495]-    ISP Equipment --> D
+-[2496]-    ISP Equipment --> E
+-[2497]-    ISP Equipment --> F
+-[2498]-    IP2["P2"] --> H2
+-[2499]-    IP2 --> F
+-[2500]-    IP2 --> A
+-[2501]-    IP2 --> C
+-[2502]-    IP2 --> D
+-[2503]-    IP2 --> E
+-[2504]-    IP2 --> F
+-[2505]-    IP2 --> A
+-[2506]-    IP2 --> C
+-[2507]-    IP2 --> D
+-[2508]-    IP2 --> E
+-[2509]-    IP2 --> F
+-[2510]-```
+-[2511]-</details>
+-[2513]-Figure 5-1. The environment of the network layer protocols.
+-[2517]-# 5.1.2 Services Provided to the Transport Layer
+-[2537]-# 5.1.3 Implementation of Connectionless Service
+-[2545]-At
+-[2548]-/
+-[2552]-/
+-[2553]-'s table, onto the outgoing link to
+-[2556]-/
+-[2560]-/
+-[2561]-and then to
+-[2564]-/
+-[2565]-. When it gets to
+-[2568]-/
+-[2572]-/
+-[2573]-. Packets 2 and 3 follow the same route.
+-[2577]-<details>
+-[2578]-<summary>flowchart</summary>
+-[2580]-```mermaid
+-[2581]-graph TD
+-[2582]-    A["Host H1"] --> B["Router"]
+-[2583]-    B --> C["ISP's equipment"]
+-[2584]-    C --> D["IP equipment"]
+-[2585]-    D --> E["LAN"]
+-[2586]-    E --> F["Computer"]
+-[2587]-    G["Process P1"] --> B
+-[2588]-    H["H2"] --> I["Computer"]
+-[2593]-```
+-[2594]-</details>
+-[2596]-Figure 5-2. Routing within a datagram network.
+-[2602]-# 5.1.4 Implementation of Connection-Oriented Service
+-[2611]-/
+-[2612]-has established connection 1 with host
+-[2615]-/
+-[2619]-/
+-[2623]-/
+-[2624]-, it is to be sent to router
+-[2627]-/
+-[2631]-/
+-[2632]-routes the packet to
+-[2635]-/
+-[2636]-, also with connection identifier 1.
+-[2640]-<details>
+-[2641]-<summary>flowchart</summary>
+-[2643]-```mermaid
+-[2644]-graph TD
+-[2645]-    Host_H1["Host H1"] --> Process_P1["Process P1"]
+-[2646]-    Process P1 --> A["A"]
+-[2647]-    A --> B["B"]
+-[2648]-    B --> D["D"]
+-[2649]-    D --> E["E"]
+-[2650]-    E --> F["F"]
+-[2651]-    F --> LAN["P2"]
+-[2652]-    LAN --> H2["H2"]
+-[2653]-    H3["H3"] --> Process P1
+-[2654]-    A -->|4| C["C"]
+-[2655]-    A -->|3| C
+-[2656]-    B -->|2| C
+-[2657]-    D -->|1| F
+-[2658]-    E -->|1| F
+-[2659]-    F -->|LAN| H2
+-[2660]-    style Host H1 fill:#f9f,stroke:#333
+-[2661]-    style Process P1 fill:#ccf,stroke:#333
+-[2662]-    style A fill:#cfc,stroke:#333
+-[2663]-    style B fill:#fcc,stroke:#333
+-[2664]-    style D fill:#cff,stroke:#333
+-[2665]-    style E fill:#ffc,stroke:#333
+-[2666]-    style F fill:#cfc,stroke:#333
+-[2667]-    style H2 fill:#fcc,stroke:#333
+-[2668]-```
+-[2669]-</details>
+-[2671]-Figure 5-3. Routing within a virtual-circuit network.
+-[2679]-# 5.1.5 Comparison of Virtual-Circuit and Datagram Networks
+-[2685]-Figure 5-4. Comparison of datagram and virtual-circuit networks.
+-[2701]-# 5.2 ROUTING ALGORITHMS IN A SINGLE NETWORK
+-[2718]-/
+-[2719]-, between B and
+-[2722]-/
+-[2723]-, and between C and
+-[2726]-/
+-[2730]-/
+-[2731]-traffic should be shut off altogether. Unfortunately, X and
+-[2734]-/
+-[2741]-<details>
+-[2742]-<summary>flowchart</summary>
+-[2744]-```mermaid
+-[2745]-graph TD
+-[2746]-    X --> A
+-[2747]-    A --> B
+-[2748]-    B --> C
+-[2749]-    C --> X'
+-[2750]-    A --> A'
+-[2751]-    A --> A'
+-[2752]-    B --> B'
+-[2753]-    B --> B'
+-[2754]-    C --> C'
+-[2755]-    C --> C'
+-[2756]-```
+-[2757]-</details>
+-[2768]-/
+-[2773]-# 5.2.1 The Optimality Principle
+-[2780]-/
+-[2781]-and the rest of the route
+-[2784]-/
+-[2785]-. If a route better than
+-[2788]-/
+-[2792]-/
+-[2796]-/
+-[2797]-is optimal.
+-[2803]-<details>
+-[2804]-<summary>flowchart</summary>
+-[2806]-```mermaid
+-[2807]-graph TD
+-[2808]-    A --> B
+-[2809]-    A --> D
+-[2810]-    A --> G
+-[2811]-    F --> H
+-[2812]-    F --> L
+-[2813]-    K --> M
+-[2814]-    K --> L
+-[2815]-    D --> E
+-[2816]-    D --> I
+-[2817]-    G --> H
+-[2818]-    G --> L
+-[2819]-    H --> I
+-[2820]-    H --> M
+-[2821]-    E --> C
+-[2822]-    E --> J
+-[2823]-    I --> N
+-[2824]-    I --> O
+-[2825]-    M --> O
+-[2826]-    M --> N
+-[2827]-    O --> N
+-[2828]-```
+-[2829]-</details>
+-[2831]-(a)
+-[2835]-<details>
+-[2836]-<summary>flowchart</summary>
+-[2838]-```mermaid
+-[2839]-graph TD
+-[2840]-    A --> B
+-[2841]-    A --> D
+-[2842]-    A --> F
+-[2843]-    A --> K
+-[2844]-    D --> G
+-[2845]-    D --> H
+-[2846]-    D --> L
+-[2847]-    E --> C
+-[2848]-    E --> J
+-[2849]-    I --> N
+-[2850]-    J --> O
+-[2851]-    K --> M
+-[2852]-    L --> M
+-[2853]-    M --> O
+-[2854]-```
+-[2855]-</details>
+-[2857]-(b)   
+-[2864]-# 5.2.2 Shortest Path Algorithm
+-[2874]-<details>
+-[2875]-<summary>flowchart</summary>
+-[2877]-```mermaid
+-[2878]-graph TD
+-[2879]-    A["Node A"] -->|2| B["Node B"]
+-[2880]-    A -->|6| G["Node G"]
+-[2881]-    B -->|2| E["Node E"]
+-[2882]-    B -->|7| C["Node C"]
+-[2883]-    E -->|1| G
+-[2884]-    E -->|2| F["Node F"]
+-[2885]-    F -->|3| C
+-[2886]-    F -->|2| H["Node H"]
+-[2887]-    H -->|2| D["Node D"]
+-[2888]-    H -->|4| G
+-[2889]-    C -->|3| D
+-[2890]-    style A fill:#000,stroke:#000,color:#fff
+-[2891]-    style B fill:#000,stroke:#000,color:#fff
+-[2892]-    style E fill:#000,stroke:#000,color:#fff
+-[2893]-    style F fill:#000,stroke:#000,color:#fff
+-[2894]-    style G fill:#000,stroke:#000,color:#fff
+-[2895]-    style H fill:#000,stroke:#000,color:#fff
+-[2896]-    style D fill:#000,stroke:#000,color:#fff
+-[2897]-```
+-[2898]-</details>
+-[2902]-<details>
+-[2903]-<summary>flowchart</summary>
+-[2905]-```mermaid
+-[2906]-graph TD
+-[2907]-    A["•"] --> B["B (2, A)"]
+-[2908]-    B --> C["C (∞, -)"]
+-[2909]-    B --> E["E (∞, -)"]
+-[2910]-    E --> F["F (∞, -)"]
+-[2911]-    F --> D["D (∞, -)"]
+-[2912]-    E --> G["G (6, A)"]
+-[2913]-    G --> H["H (∞, -)"]
+-[2914]-    H --> D
+-[2915]-    style A fill:#000,stroke:#000
+-[2916]-    style B fill:#000,stroke:#000
+-[2917]-    style C fill:#000,stroke:#000
+-[2918]-    style D fill:#000,stroke:#000
+-[2919]-    style E fill:#000,stroke:#000
+-[2920]-    style F fill:#000,stroke:#000
+-[2921]-    style G fill:#000,stroke:#000
+-[2922]-    style H fill:#000,stroke:#000
+-[2923]-```
+-[2924]-</details>
+-[2928]-<details>
+-[2929]-<summary>flowchart</summary>
+-[2931]-```mermaid
+-[2932]-graph TD
+-[2933]-    A["A"] --> B["B (2, A)"]
+-[2934]-    B --> E["E (4, B)"]
+-[2935]-    E --> F["F (∞, -)"]
+-[2936]-    F --> H["H (∞, -)"]
+-[2937]-    H --> D["D (∞, -)"]
+-[2938]-    D --> C["C (9, B)"]
+-[2939]-    C --> B
+-[2940]-    G["G (6, A)"] --> E
+-[2941]-    style A fill:#fff,stroke:#000
+-[2942]-    style B fill:#fff,stroke:#000
+-[2943]-    style E fill:#fff,stroke:#000
+-[2944]-    style F fill:#fff,stroke:#000
+-[2945]-    style G fill:#fff,stroke:#000
+-[2946]-    style H fill:#fff,stroke:#000
+-[2947]-    style C fill:#fff,stroke:#000
+-[2948]-    style D fill:#fff,stroke:#000
+-[2949]-    style E fill:#fff,stroke:#000
+-[2950]-    style F fill:#fff,stroke:#000
+-[2951]-    style G fill:#fff,stroke:#000
+-[2952]-    style H fill:#fff,stroke:#000
+-[2953]-```
+-[2954]-</details>
+-[2958]-<details>
+-[2959]-<summary>flowchart</summary>
+-[2961]-```mermaid
+-[2962]-graph TD
+-[2963]-    A --> B["2, A"]
+-[2964]-    A --> G["5, E"]
+-[2965]-    B --> E["4, B"]
+-[2966]-    E --> F["6, E"]
+-[2967]-    F --> H["∞, -"]
+-[2968]-    C["9, B"] --> D["∞, 1"]
+-[2969]-    D --> H
+-[2970]-    G --> H
+-[2971]-    style A fill:#000,stroke:#000
+-[2972]-    style B fill:#fff,stroke:#000
+-[2973]-    style C fill:#fff,stroke:#000
+-[2974]-    style D fill:#fff,stroke:#000
+-[2975]-    style E fill:#fff,stroke:#000
+-[2976]-    style F fill:#fff,stroke:#000
+-[2977]-    style G fill:#fff,stroke:#000
+-[2978]-    style H fill:#fff,stroke:#000
+-[2979]-```
+-[2980]-</details>
+-[2984]-<details>
+-[2985]-<summary>flowchart</summary>
+-[2987]-```mermaid
+-[2988]-graph TD
+-[2989]-    A --> B["2, A"]
+-[2990]-    B --> C["9, B"]
+-[2991]-    A --> G["5, E"]
+-[2992]-    G --> H["9, G"]
+-[2993]-    B --> E["4, B"]
+-[2994]-    E --> F["6, E"]
+-[2995]-    F --> D["∞,-"]
+-[2996]-    C --> D
+-[2997]-    H --> D
+-[2998]-    style A fill:#000,stroke:#000
+-[2999]-    style G fill:#000,stroke:#000
+-[3000]-    style B fill:#000,stroke:#000
+-[3001]-    style E fill:#000,stroke:#000
+-[3002]-    style F fill:#000,stroke:#000
+-[3003]-    style H fill:#000,stroke:#000
+-[3004]-    linkStyle 0 stroke:#000,stroke-width:2px
+-[3005]-    linkStyle 1 stroke:#000,stroke-width:2px
+-[3006]-    linkStyle 2 stroke:#000,stroke-width:2px
+-[3007]-    linkStyle 3 stroke:#000,stroke-width:2px
+-[3008]-    linkStyle 4 stroke:#000,stroke-width:2px
+-[3009]-    linkStyle 5 stroke:#000,stroke-width:2px
+-[3010]-    linkStyle 6 stroke:#000,stroke-width:2px
+-[3011]-    linkStyle 7 stroke:#000,stroke-width:2px
+-[3012]-    linkStyle 8 stroke:#000,stroke-width:2px
+-[3013]-    linkStyle 9 stroke:#000,stroke-width:2px
+-[3014]-    linkStyle 10 stroke:#000,stroke-width:2px
+-[3015]-```
+-[3016]-</details>
+-[3020]-<details>
+-[3021]-<summary>flowchart</summary>
+-[3023]-```mermaid
+-[3024]-graph TD
+-[3025]-    A --> B["2, A"]
+-[3026]-    B --> E["4, B"]
+-[3027]-    E --> F["6, E"]
+-[3028]-    F --> D["∞, -"]
+-[3029]-    D --> H["8, F"]
+-[3030]-    H --> H
+-[3031]-    G["5, E"] --> F
+-[3032]-    C["9, B"] --> D
+-[3033]-    style A fill:#000,stroke:#000
+-[3034]-    style B fill:#000,stroke:#000
+-[3035]-    style C fill:#000,stroke:#000
+-[3036]-    style D fill:#000,stroke:#000
+-[3037]-    style E fill:#000,stroke:#000
+-[3038]-    style F fill:#000,stroke:#000
+-[3039]-    style G fill:#000,stroke:#000
+-[3040]-    style H fill:#000,stroke:#000
+-[3041]-```
+-[3042]-</details>
+-[3057]-/
+-[3058]-to
+-[3061]-/
+-[3062]-. We start out by marking node
+-[3065]-/
+-[3069]-/
+-[3073]-/
+-[3077]-/
+-[3078]-to
+-[3081]-/
+-[3100]-# 5.2.3 Flooding
+-[3110]-```c
+-[3111]-#define MAX_NODES 1024    /* maximum number of nodes */
+-[3115]-void shortest_path(int s, int t, int path[])
+-[3116]-{ struct state {
+-[3117]-    int predecessor;    /* previous node */
+-[3119]-    enum {permanent, tentative} label;    /* label state */
+-[3120]-} state[MAX_NODES];
+-[3122]-    int i, k, min;
+-[3123]-    struct state *p;
+-[3126]-    p->predecessor = -1;
+-[3127]-    p->length = INFINITY;
+-[3128]-    p->label = tentative;
+-[3129]-}
+-[3130]-    state[t].length = 0; state[t].label = permanent;
+-[3132]-    do {
+-[3134]-    if (dist[k][i] != 0 && state[i].label == tentative) {
+-[3135]-    if (state[k].length + dist[k][i] < state[i].length) {
+-[3136]-    state[i].predecessor = k;
+-[3137]-    state[i].length = state[k].length + dist[k][i];
+-[3138]-    }
+-[3139]-    }
+-[3142]-    k = 0; min = INFINITY;
+-[3143]-    for (i = 0; i < n; i++)
+-[3144]-    if (state[i].label == tentative && state[i].length < min) {
+-[3145]-    min = state[i].length;
+-[3146]-    k = i;
+-[3147]-    }
+-[3148]-    state[k].label = permanent;
+-[3149]-} while (k != s);
+-[3151]-/* Copy the path into the output array. */
+-[3152]-i = 0; k = s;
+-[3154]-} 
+-[3155]-```  
+-[3158]-full list below
+-[3161]-/
+-[3162]-is not needed, since
+-[3165]-/
+-[3166]-effectively summarizes it.
+-[3174]-# 5.2.4 Distance Vector Routing
+-[3191]-/
+-[3195]-/
+-[3205]-# The Count-to-Infinity Problem
+-[3213]-<details>
+-[3214]-<summary>line</summary>
+-[3216]-| Stage | Value |
+-[3217]-|---|---|
+-[3218]-| A | 1 |
+-[3219]-| B | 2 |
+-[3220]-| C | 3 |
+-[3221]-| D | 4 |
+-[3222]-| E | 5 |
+-[3223]-| Initially | 6 |
+-[3224]-(a)
+-[3225]-</details>
+-[3229]-<details>
+-[3230]-<summary>line</summary>
+-[3232]-| Time Point | Value |
+-[3233]-| :--- | :--- |
+-[3234]-| A | 1 |
+-[3235]-| B | 2 |
+-[3236]-| C | 3 |
+-[3237]-| D | 4 |
+-[3238]-| E | Initially |
+-[3239]-| 1 | 3 |
+-[3240]-| 2 | 2 |
+-[3241]-| 3 | 3 |
+-[3242]-| 4 | 4 |
+-[3243]-| 5 | 4 |
+-[3244]-| 6 | 5 |
+-[3245]-| 7 | 6 |
+-[3246]-| 8 | 7 |
+-[3247]-| 9 | 8 |
+-[3248]-| 10 | After 1 exchange |
+-[3249]-| 11 | After 2 exchanges |
+-[3250]-| 12 | After 3 exchanges |
+-[3251]-| 13 | After 4 exchanges |
+-[3252]-| 14 | After 5 exchanges |
+-[3253]-| 15 | After 6 exchanges |
+-[3254]-| . | . |
+-[3255]-| . | . |
+-[3256]-(b)
+-[3257]-</details>
+-[3259]-Figure 5-10. The count-to-infinity problem.
+-[3265]-hops, respectively. Suddenly, either
+-[3268]-/
+-[3269]-goes down or the link between
+-[3272]-/
+-[3273]-and
+-[3276]-/
+-[3277]-is cut (which is effectively the same thing from
+-[3280]-/
+-[3281]-'s point of view).
+-[3291]-# 5.2.5 Link State Routing
+-[3297]-1. Discover its neighbors and learn their network addresses.   
+-[3301]-5. Compute the shortest path to every other router.
+-[3305]-# Learning about the Neighbors
+-[3313]-<details>
+-[3314]-<summary>flowchart</summary>
+-[3316]-```mermaid
+-[3317]-graph TD
+-[3318]-    A["A"] --> B["B"]
+-[3319]-    B --> C["C"]
+-[3320]-    C --> D["D"]
+-[3321]-    D --> E["E"]
+-[3322]-    E --> F["F"]
+-[3323]-    F --> G["G"]
+-[3324]-    G --> H["H"]
+-[3325]-    H --> I["I"]
+-[3326]-    I --> J["Router"]
+-[3327]-    style A fill:#fff,stroke:#000
+-[3328]-    style B fill:#fff,stroke:#000
+-[3329]-    style C fill:#fff,stroke:#000
+-[3330]-    style D fill:#fff,stroke:#000
+-[3331]-    style E fill:#fff,stroke:#000
+-[3332]-    style F fill:#fff,stroke:#000
+-[3333]-    style G fill:#fff,stroke:#000
+-[3334]-    style H fill:#fff,stroke:#000
+-[3335]-    style I fill:#fff,stroke:#000
+-[3336]-    subgraph LAN
+-[3337]-        A
+-[3338]-        B
+-[3339]-        C
+-[3340]-        D
+-[3341]-        E
+-[3342]-        F
+-[3343]-        G
+-[3344]-        H
+-[3345]-    end
+-[3346]-    subgraph (a)
+-[3347]-        H
+-[3348]-        I
+-[3349]-        F
+-[3350]-        G
+-[3351]-        D
+-[3352]-        E
+-[3353]-        B
+-[3354]-    end
+-[3355]-```
+-[3356]-</details>
+-[3360]-<details>
+-[3361]-<summary>flowchart</summary>
+-[3363]-```mermaid
+-[3364]-graph TD
+-[3365]-    B --> A
+-[3366]-    A --> C
+-[3367]-    C --> N
+-[3368]-    D --> E
+-[3369]-    E --> G
+-[3370]-    G --> H
+-[3371]-    H --> I
+-[3372]-    I --> F
+-[3373]-    F --> N
+-[3374]-    style A fill:#000,stroke:#000
+-[3375]-    style C fill:#000,stroke:#000
+-[3376]-    style N fill:#000,stroke:#000
+-[3377]-    style D fill:#000,stroke:#000
+-[3378]-    style E fill:#000,stroke:#000
+-[3379]-    style G fill:#000,stroke:#000
+-[3380]-    style H fill:#000,stroke:#000
+-[3381]-    style I fill:#000,stroke:#000
+-[3382]-```
+-[3383]-</details>
+-[3389]-# Setting Link Costs
+-[3395]-# Building Link State Packets
+-[3401]-<details>
+-[3402]-<summary>flowchart</summary>
+-[3404]-```mermaid
+-[3405]-graph TD
+-[3406]-    A -->|4| B
+-[3407]-    A -->|5| E
+-[3408]-    B -->|2| C
+-[3409]-    B -->|3| D
+-[3410]-    C -->|6| E
+-[3411]-    C -->|7| F
+-[3412]-    E -->|8| F
+-[3413]-    E -->|1| A
+-[3414]-    F -->|2| B
+-[3415]-```
+-[3416]-</details>
+-[3418]-(a)
+-[3422]-<details>
+-[3423]-<summary>text_image</summary>
+-[3425]-Link State Packets
+-[3426]-A B C D E F
+-[3427]-Seq. Seq. Seq. Seq. Seq.
+-[3428]-Age Age Age Age
+-[3431]-F 6 E 1 F 8 E 8
+-[3432]-</details>
+-[3434]-(b)   
+-[3439]-# Distributing the Link State Packets
+-[3467]-# Computing the New Routes
+-[3481]-# 5.2.6 Hierarchical Routing within a Network
+-[3492]-/
+-[3496]-/
+-[3500]-/
+-[3504]-Figure 5-14. Hierarchical routing.
+-[3509]-/
+-[3510]-to
+-[3513]-/
+-[3514]-is via region 2,
+-[3521]-/
+-[3522]-, requiring a total of e
+-[3525]-/
+-[3528]-# 5.2.7 Broadcast Routing
+-[3544]-<details>
+-[3545]-<summary>text_image</summary>
+-[3547]-A
+-[3548]-B
+-[3549]-C
+-[3550]-D
+-[3551]-E
+-[3552]-F
+-[3553]-G
+-[3554]-H
+-[3555]-I
+-[3556]-J
+-[3557]-L
+-[3558]-N
+-[3559]-K
+-[3560]-M
+-[3561]-O
+-[3562]-</details>
+-[3564]-(a)
+-[3568]-<details>
+-[3569]-<summary>flowchart</summary>
+-[3571]-```mermaid
+-[3572]-graph TD
+-[3573]-    A --> E
+-[3574]-    A --> I
+-[3575]-    B --> C
+-[3576]-    B --> D
+-[3577]-    C --> F
+-[3578]-    D --> G
+-[3579]-    E --> H
+-[3580]-    F --> I
+-[3581]-    G --> J
+-[3582]-    H --> K
+-[3583]-    I --> L
+-[3584]-    J --> M
+-[3585]-    K --> M
+-[3586]-    L --> N
+-[3587]-    M --> N
+-[3588]-```
+-[3589]-</details>
+-[3591]-(b)
+-[3595]-<details>
+-[3596]-<summary>flowchart</summary>
+-[3598]-```mermaid
+-[3599]-graph TD
+-[3600]-    I --> F
+-[3601]-    I --> H
+-[3602]-    I --> J
+-[3603]-    I --> N
+-[3604]-    F --> A
+-[3605]-    F --> D
+-[3606]-    H --> E
+-[3607]-    H --> K
+-[3608]-    J --> G
+-[3609]-    J --> O
+-[3610]-    N --> M
+-[3611]-    N --> O
+-[3612]-    E --> H
+-[3613]-    C --> B
+-[3614]-    G --> L
+-[3615]-    D --> H
+-[3616]-    O --> N
+-[3617]-    M --> K
+-[3618]-    K --> L
+-[3619]-    L --> B
+-[3620]-```
+-[3621]-</details>
+-[3623]-(c)   
+-[3634]-# 5.2.8 Multicast Routing
+-[3650]-<details>
+-[3651]-<summary>text_image</summary>
+-[3653]-1,2
+-[3654]-1,2
+-[3655]-2
+-[3656]-2
+-[3657]-1
+-[3658]-2
+-[3659]-1
+-[3660]-</details>
+-[3662]-(a)
+-[3666]-<details>
+-[3667]-<summary>flowchart</summary>
+-[3669]-```mermaid
+-[3670]-graph TD
+-[3671]-    A["1,2"] --> B["1,2"]
+-[3672]-    A --> C["1,2"]
+-[3673]-    B --> D["2"]
+-[3674]-    C --> E["2"]
+-[3675]-    D --> F["1"]
+-[3676]-    E --> G["2"]
+-[3677]-    F --> H["1"]
+-[3678]-    G --> I["2"]
+-[3679]-```
+-[3680]-</details>
+-[3682]-(b)
+-[3686]-<details>
+-[3687]-<summary>flowchart</summary>
+-[3689]-```mermaid
+-[3690]-graph TD
+-[3691]-    A["1"] --> B["1"]
+-[3692]-    B --> C["1"]
+-[3693]-    C --> D["1"]
+-[3694]-    D --> E["1"]
+-[3695]-    E --> F["1"]
+-[3696]-    F --> G["1"]
+-[3697]-    G --> H["1"]
+-[3698]-    H --> I["1"]
+-[3699]-    I --> J["1"]
+-[3700]-    J --> K["1"]
+-[3701]-    K --> L["1"]
+-[3702]-    L --> M["1"]
+-[3703]-    M --> N["1"]
+-[3704]-    N --> O["1"]
+-[3705]-    O --> P["1"]
+-[3706]-    P --> Q["1"]
+-[3707]-    Q --> R["1"]
+-[3708]-    R --> S["1"]
+-[3709]-    S --> T["1"]
+-[3710]-    T --> U["1"]
+-[3711]-    U --> V["1"]
+-[3712]-    V --> W["1"]
+-[3713]-    W --> X["1"]
+-[3714]-    X --> Y["1"]
+-[3715]-    Y --> Z["1"]
+-[3716]-```
+-[3717]-</details>
+-[3719]-(c)
+-[3723]-<details>
+-[3724]-<summary>flowchart</summary>
+-[3726]-```mermaid
+-[3727]-graph TD
+-[3728]-    A["1"] --> B["2"]
+-[3729]-    A --> C["2"]
+-[3730]-    C --> D["3"]
+-[3731]-    D --> E["2"]
+-[3732]-    E --> F["2"]
+-[3733]-```
+-[3734]-</details>
+-[3736]-(d)   
+-[3748]-/
+-[3749]-groups, each with an average of
+-[3752]-/
+-[3753]-nodes. At each router and for each group
+-[3756]-/
+-[3760]-/
+-[3769]-<details>
+-[3770]-<summary>flowchart</summary>
+-[3772]-```mermaid
+-[3773]-graph TD
+-[3774]-    A["1"] --> B["1"]
+-[3775]-    B --> C["1"]
+-[3776]-    C --> D["Core"]
+-[3777]-    D --> E["1"]
+-[3778]-    E --> F["1"]
+-[3779]-```
+-[3780]-</details>
+-[3782]-(a)
+-[3786]-<details>
+-[3787]-<summary>flowchart</summary>
+-[3789]-```mermaid
+-[3790]-graph TD
+-[3791]-    Core -->|1| Sender1["Sender"]
+-[3792]-    Core -->|1| Sender2["Sender"]
+-[3793]-    Core -->|1| Sender3["Sender"]
+-[3794]-    Core -->|1| Sender4["Sender"]
+-[3795]-    Core -->|1| Sender5["Sender"]
+-[3796]-    Core -->|1| Sender6["Sender"]
+-[3797]-    Core -->|1| Sender7["Sender"]
+-[3798]-    Core -->|1| Sender8["Sender"]
+-[3799]-    Core -->|1| Sender9["Sender"]
+-[3800]-    Core -->|1| Sender10["Sender"]
+-[3801]-```
+-[3802]-</details>
+-[3804]-(b)   
+-[3809]-# 5.2.9 Anycast Routing
+-[3819]-<details>
+-[3820]-<summary>flowchart</summary>
+-[3822]-```mermaid
+-[3823]-graph TD
+-[3824]-    A["1"] --> B["1"]
+-[3825]-    B --> C["1"]
+-[3826]-    C --> D["1"]
+-[3827]-    D --> E["1"]
+-[3828]-    E --> F["1"]
+-[3829]-    F --> G["1"]
+-[3830]-    G --> H["1"]
+-[3831]-    H --> I["1"]
+-[3832]-    I --> J["1"]
+-[3833]-    J --> K["1"]
+-[3834]-    K --> L["1"]
+-[3835]-    L --> M["1"]
+-[3836]-    M --> N["1"]
+-[3837]-    N --> O["1"]
+-[3838]-    O --> P["1"]
+-[3839]-    P --> Q["1"]
+-[3840]-    Q --> R["1"]
+-[3841]-    R --> S["1"]
+-[3842]-    S --> T["1"]
+-[3843]-    T --> U["1"]
+-[3844]-    U --> V["1"]
+-[3845]-    V --> W["1"]
+-[3846]-    W --> X["1"]
+-[3847]-    X --> Y["1"]
+-[3848]-    Y --> Z["1"]
+-[3849]-    Z --> A
+-[3850]-```
+-[3851]-</details>
+-[3853]-(a)
+-[3857]-<details>
+-[3858]-<summary>flowchart</summary>
+-[3860]-```mermaid
+-[3861]-graph TD
+-[3862]-    A["•"] --> B["•"]
+-[3863]-    B --> C["•"]
+-[3864]-    C --> D["•"]
+-[3865]-    D --> E["•"]
+-[3866]-    E --> F["•"]
+-[3867]-    F --> G["•"]
+-[3868]-    G --> H["•"]
+-[3869]-    H --> I["•"]
+-[3870]-    I --> J["•"]
+-[3871]-    J --> K["•"]
+-[3872]-    K --> L["•"]
+-[3873]-    L --> M["•"]
+-[3874]-    M --> N["•"]
+-[3875]-    N --> O["•"]
+-[3876]-    O --> P["•"]
+-[3877]-    P --> Q["•"]
+-[3878]-    Q --> R["•"]
+-[3879]-    R --> S["•"]
+-[3880]-    S --> T["•"]
+-[3881]-    T --> U["•"]
+-[3882]-    U --> V["•"]
+-[3883]-    V --> W["•"]
+-[3884]-    W --> X["•"]
+-[3885]-    X --> Y["•"]
+-[3886]-    Y --> Z["•"]
+-[3887]-    Z --> A
+-[3888]-    style A fill:#000,stroke:#000,color:#fff
+-[3889]-    style B fill:#000,stroke:#000,color:#fff
+-[3890]-    style C fill:#000,stroke:#000,color:#fff
+-[3891]-    style D fill:#000,stroke:#000,color:#fff
+-[3892]-    style E fill:#000,stroke:#000,color:#fff
+-[3893]-    style F fill:#000,stroke:#000,color:#fff
+-[3894]-    style G fill:#000,stroke:#000,color:#fff
+-[3895]-    style H fill:#000,stroke:#000,color:#fff
+-[3896]-    style I fill:#000,stroke:#000,color:#fff
+-[3897]-    style J fill:#000,stroke:#000,color:#fff
+-[3898]-    style K fill:#000,stroke:#000,color:#fff
+-[3899]-    style L fill:#000,stroke:#000,color:#fff
+-[3900]-    style M fill:#000,stroke:#000,color:#fff
+-[3901]-    style N fill:#000,stroke:#000,color:#fff
+-[3902]-    style O fill:#000,stroke:#000,color:#fff
+-[3903]-    style P fill:#000,stroke:#000,color:#fff
+-[3904]-    style Q fill:#000,stroke:#000,color:#fff
+-[3905]-    style R fill:#000,stroke:#000,color:#fff
+-[3906]-    style S fill:#000,stroke:#000,color:#fff
+-[3907]-    style T fill:#000,stroke:#000,color:#fff
+-[3908]-    style U fill:#000,stroke:#000,color:#fff
+-[3909]-    style V fill:#000,stroke:#000,color:#fff
+-[3910]-    style W fill:#000,stroke:#000,color:#fff
+-[3911]-```
+-[3912]-</details>
+-[3914]-(b)   
+-[3919]-# 5.3 TRAFFIC MANAGEMENT AT THE NETWORK LAYER
+-[3923]-# 5.3.1 The Need for Traffic Management: Congestion
+-[3933]-<details>
+-[3934]-<summary>line</summary>
+-[3936]-| Offered load (packet/sec) | Goodput (packets/sec) |
+-[3937]-| ------------------------- | --------------------- |
+-[3938]-| 0                         | 0                     |
+-[3939]-| Onset of congestion       | Peak                  |
+-[3940]-| Ideal                     | Maximum               |
+-[3941]-| Desirable response       | Minimum               |
+-[3942]-| Congestion collapse      | Minimum               |
+-[3943]-</details>
+-[3965]-# 5.3.2 Approaches to Traffic Management
+-[3971]-<details>
+-[3972]-<summary>flowchart</summary>
+-[3974]-```mermaid
+-[3975]-graph LR
+-[3976]-    A["Network provisioning"] --> B["Traffic-aware routing"]
+-[3977]-    B --> C["Admission control"]
+-[3978]-    C --> D["Traffic throttling"]
+-[3979]-    D --> E["Load shedding"]
+-[3980]-    style A fill:#f9f,stroke:#333
+-[3981]-    style E fill:#f9f,stroke:#333
+-[3982]-    subgraph "Slower (Preventative)"
+-[3983]-        A
+-[3984]-        B
+-[3985]-        C
+-[3986]-        D
+-[3987]-        E
+-[3988]-    end
+-[3989]-    subgraph "Faster (Reactive)"
+-[3990]-        E
+-[3991]-    end
+-[3992]-```
+-[3993]-</details>
+-[4010]-/
+-[4015]-# Traffic-Aware Routing
+-[4027]-<details>
+-[4028]-<summary>text_image</summary>
+-[4030]-West
+-[4031]-East
+-[4032]-A
+-[4033]-B
+-[4034]-C
+-[4035]-D
+-[4036]-E
+-[4037]-F
+-[4038]-G
+-[4039]-H
+-[4040]-I
+-[4041]-J
+-[4042]-</details>
+-[4050]-# Admission Control
+-[4066]-<details>
+-[4067]-<summary>flowchart</summary>
+-[4069]-```mermaid
+-[4070]-graph TD
+-[4071]-    A["Node A"] --> B["Node B"]
+-[4072]-    A --> C["Node C"]
+-[4073]-    A --> D["Node D"]
+-[4074]-    A --> E["Node E"]
+-[4075]-    A --> F["Node F"]
+-[4076]-    A --> G["Node G"]
+-[4077]-    A --> H["Node H"]
+-[4078]-    B --> I["Node I"]
+-[4079]-    B --> J["Node J"]
+-[4080]-    B --> K["Node K"]
+-[4081]-    B --> L["Node L"]
+-[4082]-    B --> M["Node M"]
+-[4083]-    B --> N["Node N"]
+-[4084]-    B --> O["Node O"]
+-[4085]-    B --> P["Node P"]
+-[4086]-    C --> Q["Node Q"]
+-[4087]-    C --> R["Node R"]
+-[4088]-    C --> S["Node S"]
+-[4089]-    C --> T["Node T"]
+-[4090]-    C --> U["Node U"]
+-[4091]-    C --> V["Node V"]
+-[4092]-    C --> W["Node W"]
+-[4093]-    C --> X["Node X"]
+-[4094]-    D --> Y["Node Y"]
+-[4095]-    D --> Z["Node Z"]
+-[4096]-    D --> AA["Node AA"]
+-[4097]-    D --> AB["Node AB"]
+-[4098]-    D --> AC["Node AC"]
+-[4099]-    E --> AD["Node D"]
+-[4100]-    E --> AE["Node E"]
+-[4101]-    E --> AF["Node F"]
+-[4102]-    E --> AG["Node G"]
+-[4103]-    E --> AH["Node H"]
+-[4104]-    F --> AI["Node I"]
+-[4105]-    F --> AJ["Node J"]
+-[4106]-    F --> AK["Node K"]
+-[4107]-    F --> AL["Node L"]
+-[4108]-    F --> AM["Node M"]
+-[4109]-    G --> AN["Node N"]
+-[4110]-    G --> AO["Node O"]
+-[4111]-```
+-[4112]-</details>
+-[4114]-(a)
+-[4118]-<details>
+-[4119]-<summary>flowchart</summary>
+-[4121]-```mermaid
+-[4122]-graph TD
+-[4123]-    A["Node A"] --> B["Node B"]
+-[4124]-    A --> C["Node C"]
+-[4125]-    A --> D["Node D"]
+-[4126]-    A --> E["Node E"]
+-[4127]-    A --> F["Node F"]
+-[4128]-    A --> G["Node G"]
+-[4129]-    A --> H["Node H"]
+-[4130]-    A --> I["Node I"]
+-[4131]-    A --> J["Node J"]
+-[4132]-    A --> K["Node K"]
+-[4133]-    A --> L["Node L"]
+-[4134]-    A --> M["Node M"]
+-[4135]-    A --> N["Node N"]
+-[4136]-    A --> O["Node O"]
+-[4137]-    A --> P["Node P"]
+-[4138]-    A --> Q["Node Q"]
+-[4139]-    A --> R["Node R"]
+-[4140]-    A --> S["Node S"]
+-[4141]-    A --> T["Node T"]
+-[4142]-    A --> U["Node U"]
+-[4143]-    A --> V["Node V"]
+-[4144]-    A --> W["Node W"]
+-[4145]-    A --> X["Node X"]
+-[4146]-    A --> Y["Node Y"]
+-[4147]-    A --> Z["Node Z"]
+-[4148]-    A --> AA["Node AA"]
+-[4149]-    A --> AB["Node AB"]
+-[4150]-    A --> AC["Node AC"]
+-[4151]-    A --> AD["Node AD"]
+-[4152]-    A --> AE["Node AE"]
+-[4153]-    A --> AF["Node AF"]
+-[4154]-    A --> AG["Node AG"]
+-[4155]-    A --> AH["Node AH"]
+-[4156]-```
+-[4157]-</details>
+-[4159]-(b)   
+-[4164]-# Load Shedding
+-[4178]-# Traffic Shaping
+-[4183]-/
+-[4200]-<details>
+-[4201]-<summary>flowchart</summary>
+-[4203]-```mermaid
+-[4204]-graph TD
+-[4205]-    A["Host"] --> B["Packets"]
+-[4206]-    B --> C["Check bucket here"]
+-[4207]-    C --> D["Network"]
+-[4208]-```
+-[4209]-</details>
+-[4211]-(a)
+-[4215]-<details>
+-[4216]-<summary>text_image</summary>
+-[4218]-Put in water
+-[4219]-B
+-[4220]-Rate R
+-[4221]-</details>
+-[4223]-(b)
+-[4227]-<details>
+-[4228]-<summary>text_image</summary>
+-[4230]-Rate
+-[4231]-R
+-[4232]-Take out
+-[4233]-water/tokens
+-[4234]-B
+-[4235]-</details>
+-[4237]-(c)   
+-[4250]-<details>
+-[4251]-<summary>bar</summary>
+-[4253]-| Rate (Mbps) | Value |
+-[4254]-| :--- | :--- |
+-[4255]-| 125 | 125 |
+-[4256]-| 250 | 250 |
+-[4257]-</details>
+-[4259]-(a)
+-[4263]-<details>
+-[4264]-<summary>line</summary>
+-[4266]-| Point | Bucket (KB) |
+-[4267]-|-------|-------------|
+-[4268]-| 1     | 16000       |
+-[4269]-| 2     | 0           |
+-[4270]-| 3     | 16000       |
+-[4271]-| 4     | 16000       |
+-[4272]-| 5     | 16000       |
+-[4273]-| 6     | 16000       |
+-[4274]-| 7     | 16000       |
+-[4275]-| 8     | 16000       |
+-[4276]-| 9     | 16000       |
+-[4277]-| 10    | 16000       |
+-[4278]-</details>
+-[4280]-(d)
+-[4284]-<details>
+-[4285]-<summary>bar</summary>
+-[4287]-| Category | Value     |
+-[4288]-| -------- | --------- |
+-[4289]-| With R   | 25 MB/s   |
+-[4290]-| B        | 9600 KB   |
+-[4291]-</details>
+-[4293]-(b)
+-[4297]-<details>
+-[4298]-<summary>line</summary>
+-[4300]-| Time | Value |
+-[4301]-|------|-------|
+-[4302]-| Start | 9600  |
+-[4303]-| Mid  | Low   |
+-[4304]-| End  | High  |
+-[4305]-</details>
+-[4307]-(e)
+-[4311]-<details>
+-[4312]-<summary>text_image</summary>
+-[4314]-With R = 25 MB/s, B = 0
+-[4315]-Time (msec) 1000
+-[4316]-</details>
+-[4318]-(c)
+-[4322]-<details>
+-[4323]-<summary>text_image</summary>
+-[4325]-Bucket always empty
+-[4326]-0
+-[4327]-Time (msec) 1000
+-[4328]-</details>
+-[4330]-(f)   
+-[4340]-/
+-[4341]-, of 200 Mbps and a capacity,
+-[4344]-/
+-[4354]-/
+-[4355]-units at every clock tick of
+-[4358]-/
+-[4368]-/
+-[4372]-/
+-[4373]-sec., the maximum output rate
+-[4376]-/
+-[4377]-bytes/sec, the token bucket capacity
+-[4380]-/
+-[4381]-bytes, and the token arrival rate
+-[4384]-/
+-[4388]-/
+-[4392]-/
+-[4393]-seconds is
+-[4396]-/
+-[4397]-. Hence, we have
+-[4401]-We can solve this equation to get
+-[4404]-/
+-[4405]-. For our parameters of
+-[4408]-/
+-[4409]-KB,
+-[4412]-/
+-[4413]-MB/sec, and
+-[4416]-/
+-[4423]-# Active Queue Management
+-[4435]-where the constant
+-[4438]-/
+-[4443]-# Random Early Detection
+-[4453]-# Choke Packets
+-[4461]-# Explicit Congestion Notification
+-[4469]-<details>
+-[4470]-<summary>flowchart</summary>
+-[4472]-```mermaid
+-[4473]-graph LR
+-[4474]-    A["Host"] --> B["Packet"]
+-[4475]-    B --> C["Congestion signal"]
+-[4476]-    C --> D["Congested router"]
+-[4477]-    D --> E["Marked packet"]
+-[4478]-    E --> F["Host"]
+-[4479]-```
+-[4480]-</details>
+-[4482]-Figure 5-25. Explicit congestion notification
+-[4484]-# Hop-by-Hop Backpressure
+-[4491]-/
+-[4492]-,
+-[4495]-/
+-[4496]-is required to reduce the flow to
+-[4499]-/
+-[4500]-. Doing so will require
+-[4503]-/
+-[4507]-/
+-[4511]-/
+-[4512]-, which tells
+-[4515]-/
+-[4516]-to reduce the flow to
+-[4519]-/
+-[4520]-. This action puts a greater demand on
+-[4523]-/
+-[4524]-'s buffers but gives
+-[4527]-/
+-[4528]-immediate relief. Finally, the choke packet reaches
+-[4531]-/
+-[4532]-and the flow genuinely slows down.
+-[4536]-# 5.4 QUALITY OF SERVICE AND APPLICATION QOE
+-[4540]-# 5.4.1 Application QoS Requirements
+-[4553]-Figure 5-27. Stringency of applications' quality-of-service requirements.
+-[4567]-1. Constant bit rate (e.g., telephony).   
+-[4568]-2. Real-time variable bit rate (e.g., compressed videoconferencing).   
+-[4570]-4. Available bit rate (e.g., file transfer).
+-[4574]-# 5.4.2 Overprovisioning
+-[4582]-1. What applications need from the network.   
+-[4585]-4. Whether the network can safely accept more traffic.
+-[4589]-# 5.4.3 Packet Scheduling
+-[4595]-1. Bandwidth.   
+-[4596]-2. Buffer space.   
+-[4597]-3. CPU cycles.
+-[4605]-# First-In First-Out (FIFO) Scheduling
+-[4611]-# Fair Queueing
+-[4619]-<details>
+-[4620]-<summary>flowchart</summary>
+-[4622]-```mermaid
+-[4623]-graph TD
+-[4624]-    A["Input queues"] --> B["Round-robin service"]
+-[4625]-    B --> C["Output line"]
+-[4626]-    style A fill:#f9f,stroke:#333
+-[4627]-    style B fill:#ccf,stroke:#333
+-[4628]-    style C fill:#cfc,stroke:#333
+-[4629]-```
+-[4630]-</details>
+-[4632]-Figure 5-28. Round-robin fair queueing.
+-[4640]-<details>
+-[4641]-<summary>flowchart</summary>
+-[4643]-```mermaid
+-[4644]-graph TD
+-[4645]-    A["Arrives late"] --> B["F"]
+-[4646]-    B --> C["A"]
+-[4647]-    D["H"] --> E["D"]
+-[4648]-    E --> F["B"]
+-[4649]-    G["G"] --> H["E"]
+-[4650]-    H --> I["C"]
+-[4651]-    J["Arrives after D but goes first"] --> K["F"]
+-[4652]-    K --> L["A"]
+-[4653]-    M["Input queues"] --> N["2X"]
+-[4654]-    N --> O["Fair queueing"]
+-[4655]-    O --> P["Weight is 2"]
+-[4656]-```
+-[4657]-</details>
+-[4659]-(a)
+-[4663]-(b)   
+-[4670]-# Weighted Fair Queueing
+-[4676]-where
+-[4679]-/
+-[4680]-is the arrival time,
+-[4683]-/
+-[4684]-is the finish time, and
+-[4687]-/
+-[4688]-is the length of packet
+-[4691]-/
+-[4697]-/
+-[4701]-/
+-[4710]-# Putting it Together
+-[4730]-Figure 5-30. An example flow specification.
+-[4743]-/
+-[4747]-/
+-[4752]-where
+-[4755]-/
+-[4756]-is the CPU utilization. The first factor,
+-[4759]-/
+-[4763]-/
+-[4764]-packets/sec and
+-[4767]-/
+-[4768]-packets/sec, then
+-[4771]-/
+-[4775]-/
+-[4776]-instead of
+-[4779]-/
+-[4783]-/
+-[4787]-/
+-[4788]-of delay.
+-[4793]-/
+-[4798]-<details>
+-[4799]-<summary>flowchart</summary>
+-[4801]-```mermaid
+-[4802]-graph LR
+-[4803]-    A["(R, B) Traffic source"] --> B["Router"]
+-[4805]-    B --> D["Weighted fair queue"]
+-[4806]-    B --> E["Capacity C"]
+-[4807]-    B --> F["Wi"]
+-[4808]-    B --> G["Wi"]
+-[4809]-```
+-[4810]-</details>
+-[4822]-# 5.4.4 Integrated Services
+-[4828]-# RSVP—The Resource reServation Protocol
+-[4840]-<details>
+-[4841]-<summary>flowchart</summary>
+-[4843]-```mermaid
+-[4844]-graph TD
+-[4845]-    1["Sender"] --> A["A"]
+-[4846]-    1 --> B["B"]
+-[4847]-    2["Sender"] --> C["C"]
+-[4848]-    2 --> D["D"]
+-[4849]-    2 --> E["E"]
+-[4850]-    2 --> F["F"]
+-[4851]-    3["Send"] --> J["J"]
+-[4852]-    4["Send"] --> K["K"]
+-[4853]-    5["Send"] --> L["L"]
+-[4854]-    6["Send"] --> H["H"]
+-[4855]-    7["Send"] --> I["I"]
+-[4856]-    8["Send"] --> J["J"]
+-[4857]-    9["Send"] --> K["K"]
+-[4858]-    10["Send"] --> L["L"]
+-[4859]-    11["Send"] --> H["H"]
+-[4860]-    12["Send"] --> I["I"]
+-[4861]-    13["Send"] --> J["J"]
+-[4862]-    14["Send"] --> K["K"]
+-[4863]-    15["Send"] --> L["L"]
+-[4864]-    16["Send"] --> H["H"]
+-[4865]-    17["Send"] --> I["I"]
+-[4866]-    18["Send"] --> J["J"]
+-[4867]-    19["Send"] --> K["K"]
+-[4868]-    20["Send"] --> L["L"]
+-[4869]-    21["Send"] --> H["H"]
+-[4870]-    22["Send"] --> I["I"]
+-[4871]-    23["Send"] --> J["J"]
+-[4872]-    24["Send"] --> K["K"]
+-[4873]-    25["Send"] --> L["L"]
+-[4874]-    26["Send"] --> H["H"]
+-[4875]-    27["Send"] --> I["I"]
+-[4876]-    28["Send"] --> J["J"]
+-[4877]-    29["Send"] --> K["K"]
+-[4878]-    30["Send"] --> L["L"]
+-[4879]-    31["Send"] --> H["H"]
+-[4880]-    32["Send"] --> I["I"]
+-[4881]-    33["Send"] --> J["J"]
+-[4882]-    34["Send"] --> K["K"]
+-[4883]-    35["Send"] --> L["L"]
+-[4884]-    36["Send"] --> H["H"]
+-[4885]-    37["Send"] --> I["I"]
+-[4886]-    38["Send"] --> J["J"]
+-[4887]-    39["Send"] --> K["K"]
+-[4888]-```
+-[4889]-</details>
+-[4891]-(a)
+-[4895]-<details>
+-[4896]-<summary>flowchart</summary>
+-[4898]-```mermaid
+-[4899]-graph TD
+-[4900]-    A["1"] --> B["A"]
+-[4901]-    B --> E["E"]
+-[4902]-    E --> H["H"]
+-[4903]-    H --> J["J"]
+-[4904]-    H --> K["K"]
+-[4905]-    H --> L["L"]
+-[4906]-    J --> 3["3"]
+-[4907]-    K --> 4["4"]
+-[4908]-    L --> 5["5"]
+-[4909]-    B --> B
+-[4910]-    C["2"] --> F["F"]
+-[4911]-    D["D"] --> E
+-[4912]-    G["G"] --> H
+-[4913]-    I["I"] --> H
+-[4914]-    style A fill:#f9f,stroke:#333
+-[4915]-    style B fill:#ccf,stroke:#333
+-[4916]-    style C fill:#cfc,stroke:#333
+-[4917]-    style D fill:#cfc,stroke:#333
+-[4918]-    style E fill:#fcc,stroke:#333
+-[4919]-    style F fill:#fcc,stroke:#333
+-[4920]-    style G fill:#fcc,stroke:#333
+-[4921]-    style H fill:#fcc,stroke:#333
+-[4922]-    style J fill:#cff,stroke:#333
+-[4923]-    style K fill:#cff,stroke:#333
+-[4924]-    style L fill:#cff,stroke:#333
+-[4925]-```
+-[4926]-</details>
+-[4928]-(b)
+-[4932]-<details>
+-[4933]-<summary>flowchart</summary>
+-[4935]-```mermaid
+-[4936]-graph TD
+-[4937]-    1 --> A
+-[4938]-    2 --> C
+-[4939]-    A --> E
+-[4940]-    B --> E
+-[4941]-    C --> E
+-[4942]-    D --> E
+-[4943]-    E --> H
+-[4944]-    F --> H
+-[4945]-    G --> H
+-[4946]-    H --> J
+-[4947]-    H --> K
+-[4948]-    H --> L
+-[4949]-    J --> 3
+-[4950]-    K --> 4
+-[4951]-    L --> 5
+-[4952]-```
+-[4953]-</details>
+-[4955]-(c)   
+-[4966]-<details>
+-[4967]-<summary>flowchart</summary>
+-[4969]-```mermaid
+-[4970]-graph TD
+-[4971]-    A["1"] --> B["B"]
+-[4972]-    B --> C["C"]
+-[4973]-    D["D"] --> E["E"]
+-[4974]-    E --> F["F"]
+-[4975]-    G["G"] --> H["H"]
+-[4976]-    H --> I["I"]
+-[4977]-    J["J"] --> K["K"]
+-[4978]-    K --> L["L"]
+-[4979]-    style A fill:#f9f,stroke:#333
+-[4980]-    style B fill:#ccf,stroke:#333
+-[4981]-    style C fill:#cfc,stroke:#333
+-[4982]-    style D fill:#fff,stroke:#333
+-[4983]-    style E fill:#fff,stroke:#333
+-[4984]-    style F fill:#fff,stroke:#333
+-[4985]-    style G fill:#fff,stroke:#333
+-[4986]-    style H fill:#fff,stroke:#333
+-[4987]-    style I fill:#fff,stroke:#333
+-[4988]-    note right of H Bandwidth reserved for source 1
+-[4989]-```
+-[4990]-</details>
+-[4992]-(a)
+-[4996]-<details>
+-[4997]-<summary>flowchart</summary>
+-[4999]-```mermaid
+-[5000]-graph TD
+-[5001]-    A["Node A"] --> B["Node B"]
+-[5002]-    B --> C["Node C"]
+-[5003]-    C --> D["Node D"]
+-[5004]-    D --> E["Node E"]
+-[5005]-    E --> F["Node F"]
+-[5006]-    F --> G["Node G"]
+-[5007]-    G --> H["Node H"]
+-[5008]-    H --> I["Node I"]
+-[5009]-    I --> J["Node J"]
+-[5010]-    J --> K["Node K"]
+-[5011]-    K --> L["Node L"]
+-[5012]-    L --> M["Node M"]
+-[5013]-    M --> N["Node N"]
+-[5014]-    N --> O["Node O"]
+-[5015]-    O --> P["Node P"]
+-[5016]-    P --> Q["Node Q"]
+-[5017]-    Q --> R["Node R"]
+-[5018]-    R --> S["Node S"]
+-[5019]-    S --> T["Node T"]
+-[5020]-    T --> U["Node U"]
+-[5021]-    U --> V["Node V"]
+-[5022]-    V --> W["Node W"]
+-[5023]-    W --> X["Node X"]
+-[5024]-    X --> Y["Node Y"]
+-[5025]-    Y --> Z["Node Z"]
+-[5026]-```
+-[5027]-</details>
+-[5029]-(b)
+-[5033]-<details>
+-[5034]-<summary>flowchart</summary>
+-[5036]-```mermaid
+-[5037]-graph TD
+-[5038]-    1 --> A
+-[5039]-    2 --> C
+-[5040]-    A --> E
+-[5041]-    E --> H
+-[5042]-    H --> K
+-[5043]-    K --> L
+-[5044]-    L --> 4
+-[5045]-    4 --> 3
+-[5046]-    3 --> J
+-[5047]-    J --> G
+-[5048]-    G --> D
+-[5049]-    D --> B
+-[5050]-    B --> C
+-[5051]-    C --> F
+-[5052]-    F --> I
+-[5053]-    I --> 5
+-[5054]-```
+-[5055]-</details>
+-[5057]-(c)   
+-[5068]-# 5.4.5 Differentiated Services
+-[5082]-# Expedited Forwarding
+-[5092]-<details>
+-[5093]-<summary>flowchart</summary>
+-[5095]-```mermaid
+-[5096]-graph LR
+-[5097]-    A["Expedited packets"] --> B["Regular packets"]
+-[5098]-    B --> C["Particles distributed within a cylindrical structure"]
+-[5099]-```
+-[5100]-</details>
+-[5102]-Figure 5-34. Expedited packets experience a traffic-free network.
+-[5106]-# Assured Forwarding
+-[5118]-<details>
+-[5119]-<summary>flowchart</summary>
+-[5121]-```mermaid
+-[5122]-graph LR
+-[5123]-    A["Packet source"] --> B["Classifier"]
+-[5124]-    B --> C["Policer"]
+-[5125]-    C --> D["Twelve priority/drop classes"]
+-[5126]-    D --> E["Router"]
+-[5127]-    E --> F["Weighted fair queues"]
+-[5128]-    G["Packets with DiffServ mark"] --> E
+-[5129]-    H["Gold"] --> E
+-[5130]-    I["Silver"] --> E
+-[5131]-    J["Bronze"] --> E
+-[5132]-```
+-[5133]-</details>
+-[5135]-Figure 5-35. A possible implementation of assured forwarding.
+-[5139]-# 5.5 INTERNETWORKING
+-[5143]-# 5.5.1 Internetworks: An Overview
+-[5154]-/
+-[5161]-# 5.5.2 How Networks Differ
+-[5177]-# 5.5.3 Connecting Heterogeneous Networks

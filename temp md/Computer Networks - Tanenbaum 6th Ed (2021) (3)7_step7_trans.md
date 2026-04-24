@@ -1,0 +1,269 @@
+-[1]- CROVELLA, M., và KRISHNAMURTHY, B.: Đo lường Internet, New York: John Wiley & Sons, 2006.
+-[2]- Truy cập ngày 17 tháng 1 năm 2014. ^ CUEVAS, R., KRYCZKA, M., GINZALEZ, R., CUEVAS, A., and AZCORRZ, A.: "Torrent-Guard: Stopping Scam and Malware Distribution in the BitTorrent Ecosystem," Computer Networks, vol. 59, pp. 77-90, 2014.
+-[3]- Truy cập ngày 27 tháng 10 năm 2012. ^ DAEMEN, J., and RIJMEN, V.: The Design of Rijndael, Berlin: Springer-Verlag, 2002.
+-[4]- DAGON, D., ANTONAKAKIS, M., VIXIE, P., JINMEI, T., và LEE, W.: "Increased DNS Forgery Resistance Through 0x20-bit Encoding," Proceedings of the 15th ACM Conf. on Computer and Commun. Security, ACM, pp. 211-222, 2008.
+-[5]- DALAL, Y., và METCLFE, R.: "Reverse Path Forwarding of Broadcast Packets," Commun. of the ACM, vol. 21, pp. 1040-1048, Dec. 1978.
+-[6]- DAN, K., KITAGAWA, N., SAKURABA, S., và YAMAI, N.: "Phương pháp phát hiện miền Sam bằng cách sử dụng dữ liệu DNS hoạt động và nhật ký tiếp nhận E-Mail," Proc. 43rd Computer Softw. và Appl. Conf., IEEE, trang 896-899, 2019.
+-[7]- DAVIE, B., và FARREL, A.: MPLS: Bước tiếp theo, San Francisco: Morgan Kaufmann, 2008.
+-[8]- DAVIE, B., và REKHTER, Y.: MPLS Technology and Applications, San Francisco: Morgan Kaufmann, 2000.
+-[9]- DAVIES, J.: Understanding IPv6, 2nd ed., Redmond, WA: Microsoft Press, 2008.
+-[10]- DAVIS, J.: Công nghệ Wi-Fi: Tiến bộ và Ứng dụng, New York: NY Research Press, 2018.
+-[11]- DAY, J.D.: "Mô hình tham chiếu OSI (không) được sửa đổi," Computer Commun. Rev., vol. 25, pp. 39-55, tháng 10 năm 1995.
+-[12]- Ngày, J.D., và ZIMMERMANN, H.: "Mô hình tham chiếu OSI," Proc. of the IEEE, tập 71, trang 1334-1340, tháng 12 năm 1983.
+-[13]- De MARCO, G., và KOWALSKI, D.: "Phân giải tranh luận trong kênh truy cập đa phương tiện không đồng bộ", J. của Khoa học máy tính lý thuyết, tập 689, trang 1-13, tháng 8 năm 2017.
+-[14]- DEAN, J., và GHEMAWAT, S.: "MapReduce: a Flexible Data Processing Tool," Commun. of the ACM, vol. 53, pp. 72-77, tháng 1 năm 2008.
+-[15]- DEERING, S.E.: "SIP: Simple Internet Protocol," Tạp chí Mạng IEEE, tập 7, trang 16-28, tháng 5/6 năm 1993.
+-[16]- DEERING, S.E., và CHERITON, D.: "Định tuyến đa điểm trong Mạng Datagram và mạng LAN mở rộng," ACM Trans. trên Hệ thống Máy tính, tập 8, trang 85-110, tháng 5 năm 1990.
+-[17]- DEMERS, A., KESHAV, S. và SHENKER, S.: "Phân tích và mô phỏng thuật toán xếp hàng công bằng" Internetwork: Nghiên cứu và Trải nghiệm, tập 1, trang 3-26, tháng 9 năm 1990.
+-[18]- DENNING, D.E., and SACCO, G.M.: "Timestamps in Key Distribution Protocols," Commun. of the ACM, vol. 24, pp. 533-536, Aug. 1981.
+-[19]- DIFFIE, W., and HELLMAN, M.E.: "Exhaustive Cryptanalysis of the NBS Data Encryption Standard," IEEE Computer, vol. 10, pp. 74-84, tháng 6 năm 1977.
+-[21]- DIFFIE, W., và HELLMAN, M.E.: "Những hướng đi mới trong mật mã học," IEEE Trans. on Information Theory, tập IT-2, trang 644-654, tháng 11 năm 1976.
+-[22]- DIJKSTRA, E.W.: "Một ghi chú về hai vấn đề trong liên kết với đồ thị," Numer. Math., tập 1, trang 269-271, tháng 10 năm 1959.
+-[23]- DIZDAREVIC, J., CARPIO, D., JUKAN, A., và MASIP-BRUIN, X.: "Một cuộc khảo sát về các giao thức truyền thông cho Internet vạn vật và những thách thức liên quan của sương mù và tích hợp điện toán đám mây," Khảo sát điện toán ACM, tập 51, Art. 116, tháng 1 năm 2019.
+-[24]- DONAHOO, M., và CALVERT, K.: TCP/IP Sockets in C, 2nd ed., San Francisco: Morgan Kaufmann, 2009.
+-[25]- DONAHOO, M., and CALVERT, K.: TCP/IP Sockets in Java, 2nd ed., San Francisco: Morgan Kaufmann, 2008.
+-[26]- DORFMAN, R.: "Phát hiện các thành viên khiếm khuyết của một dân số lớn," Annals Math. Statistics, tập 14, trang 436-440, 1943.
+-[27]- DU, W.: Computer & Internet Security: A Hands-on Approach, tái bản lần 2.", Seattle: Amazon, 2019.
+-[28]- DUTCHER, B.: The NAT Handbook, New York: John Wiley & Sons, 2001.
+-[29]- EL GAMAL, T.: "Một hệ thống mật mã chính công cộng và một sơ đồ chữ ký dựa trên các lô-ga-rít rời rạc," IEEE Trans. on Information Theory, tập IT-1, trang 469-472, tháng 7 năm 1985.
+-[30]- ESPOSITO, V.: Cryptography for Beginners: a Useful Support for Understanding, Seattle: Amazon Digital Services, 2018.
+-[31]- Truy cập ngày 27 tháng 10 năm 2007. ^ FALL, K.: "A Delay-Tolerant Network Architecture for Challenged Internets," Proc. SIGCOMM 2003 Conf., ACM, pp. 27-34, Aug. 2003.
+-[32]- FAWAZ, K., và SHIN, K.G.: "Bảo mật và Riêng tư trong Internet Vạn vật," IEEE Computer, tập 52, trang 40-49, tháng 4 năm 2019.
+-[33]- FEAMSTER, N., BALAKRISHNAN, H., REXFORD, J., SHAIKH, A., và VAN DER MERWE, J.: "The Case for Separating Routing from Routers," Proc. SIGCOMM Workshop on Future Directions in Network Architecture, ACM, pp. 5-12, 2004.
+-[34]- FEAMSTER, N., và LIVINGOOD, J.: "Đo lường tốc độ Internet: Những thách thức hiện tại và khuyến nghị trong tương lai," Commun. of the ACM, ACM, 2020.
+-[35]- FEAMSTER, N., REXFORD, J. và ZEGURA, E.: "Con đường đến SDN", ACM Queue, tập 11, trang 20, tháng 12 năm 2013.
+-[36]- FENNER, B., HANDLEY, M., HOLBROOK, H., và KOUVELAS, I.: "Protocol Independent Multicast-Sparse Mode (PIM-SM)," RFC 4601, tháng 8 năm 2006.
+-[37]- Truy cập ngày 27 tháng 10 năm 2010. ^ FERGUSON, N., SCHNEIER, B., and KOHNO, T.: Cryptography Engineering: Design Principles and Practical Applications, New York: John Wiley & Sons, 2010.
+-[38]- FLETCHER, J.: "Một kiểm tra số học cho truyền dẫn nối tiếp," IEEE Trans. on Commun., vol. COM-0, pp. 247-252, tháng 1 năm 1982.
+-[39]- Truy cập ngày 27 tháng 10 năm 2012. ^ FLOYD, S., HANDLEY, M., PADHYE, J., and WIDMER, J.: "Equation-Based Congestion Control for Unicast Applications," Proc. SIGCOMM 2000 ^ Conf., ACM, pp. 43-56, Aug. 2000.
+-[41]- Truy cập ngày 27 tháng 10 năm 2012. ^ FLOYD, S., and JACOBSON, V.: "Random Early Detection for Congestion Avoidance," IEEE/ACM Trans. on Networking, vol. 1, pp. 397-413, Aug. 1993.
+-[42]- FLUHRER, S., MANTIN, I., và SHAMIR, A.: "Sự yếu kém trong Thuật toán lập lịch khóa của RC4," Proc. Eighth Ann. Workshop on Selected Areas in Cryptography, Springer-Verlag LNCS 2259, tr. 1-24, 2001.
+-[43]- Truy cập ngày 27 tháng 10 năm 2017. ^ FONTUGNE, R., ABRY, P., FUKUDA, K., VEITCH, D., BORGNAT, P., and WENDT, H.: "Scaling in Internet Traffic: A 14 Year and 3 Day Longitudinal Study, With Multiscale Analysis and Random Projections," IEEE/ACM Trans. on Networking, vol. 25, pp
+-[44]- FORD, B.: "Structured Streams: A New Transport Abstraction," Proc. SIGCOMM 2007 Conf., ACM, pp. 361-372, 2007.
+-[45]- ( 19 )
+-[46]- FORD, W., và BAUM, MS: Secure Electronic Commerce, Upper Saddle River, NJ: Prentice Hall, 2000.
+-[47]- FORNEY, G.D.: "Thuật toán Viterbi," Proc. của IEEE, tập 61, trang 268-278, tháng 3 năm 1973.
+-[48]- FOSTER, N., HARRISON, R., FREEDMAN, M., MONSANTO, C., REXFORD, J., STORY, A., and WALKER, D.: "Frenetic: A Network Programming Language," Thông báo Sigplan ACM, tập 46, trang 279-291, tháng 9 năm 2011.
+-[49]- FRANCIS, P.: "Một kiến trúc gần thời gian để triển khai Pip," Tạp chí Mạng IEEE, tập 7, trang 30-37, tháng 5/tháng 6 năm 1993.
+-[50]- FRASER, A.G.: "Về một hệ thống vận chuyển dữ liệu phổ quát," IEEE J. về các khu vực được chọn trong Commun., tập 5, trang 803-816, tháng 11 năm 1983.
+-[51]- Truy cập ngày 27 tháng 10 năm 2012. ^ FRIDRICH, J.: Steganography in Digital Media: Principles, Algorithms, and Applications, Cambridge: Cambridge University Press, 2009.
+-[52]- FULLER, V., và LI, T.: "Định tuyến liên miền không cổ điển (CIDR): Kế hoạch tập hợp và phân bổ địa chỉ Internet," RFC 4632, tháng 8 năm 2006.
+-[53]- GALLAGHER, R.G.: "Một thuật toán định tuyến trễ tối thiểu bằng cách tính toán phân tán," IEEE Trans. trên Commun., tập COM-5, trang 73-85, tháng 1 năm 1977.
+-[54]- GALLAGHER, R.G.: "Các mã kiểm tra tính chẵn lẻ mật độ thấp," IRE Trans. on Information Theory, tập 8, trang 21-28, tháng 1 năm 1962.
+-[55]- GARCIA-LUNA-ACEVES, J.: "Carrier-Sense Multiple Access with Collision Avoidance and Detection," Proc. 20th Int 'l Conf. on Modelling, Analysis, and Simulation of Wireless and Mobile Systems, ACM, trang 53-61, tháng 11 năm 2017.
+-[56]- GETTYS, J.: "Bufferbloat: Dark Buffers in the Internet," IEEE Internet Computing, IEEE, trang 96, 2011.
+-[57]- GILDER, G.: "Luật và di sản của Metcalfe," Forbes ASAP, ngày 13 tháng 9 năm 1993.
+-[58]- Truy cập ngày 27 tháng 10 năm 2017. ^ GORALSKI, W.: The Illustrated Network: How TCP/IP Works in a Modern Network, 2nd ed., San Francisco: Morgan Kaufmann, 2017.
+-[60]- Truy cập ngày 27 tháng 10 năm 2012. ^ GRAYSON, M., SHATZKAMER, K., and WAINER, S.: IP Design for Mobile Networks, Indianapolis, IN: Cisco Press, 2009.
+-[61]- Truy cập ngày 27 tháng 10 năm 2013. ^ GROBE, K., and EISELT, M.: Wavelength Division Multiplexing: A Practical Engineering Guide, New York: John Wiley & Sons, 2013.
+-[62]- GROBE, K., và ELBERS, J.: "PON ở tuổi vị thành niên: Từ TDMA đến WDM-PON," IEEE Commun. Magazine, tập 46, trang 26-34, tháng 1 năm 2008.
+-[63]- GROSS, G., KAYCEE, M., LIN, A., MALIS, A., và Stefan, J.: "PPP Over AAL5," RFC 2364, tháng 7 năm 1998.
+-[64]- GUPTA, A., HARRISON, R., CANINI, M., FEAMSTER, N., REXFORD, J., và WILLINGER, W.: "Sonata: Query-driven Streaming Network Telemetry," Proc. SIGCOMM 2018 Conf., ACM, trang 357-371, 2018.
+-[65]- HA, S., RHEE, I., and LISONG, X.: "CUBIC: A New TCP-Friendly High-Speed TCP Variant," SIGOPS Oper. Syst. Rev., vol. 42, pp. 64-74, tháng 6 năm 2008.
+-[66]- HALLBERG, G: Chất lượng dịch vụ trong mạng gói hiện đại, Seattle: Amazon, 2019.
+-[67]- HALPERIN, D., HEYDT-BENJAMIN, T., RANSFORD, B., CLARK, S., DEFEND, B., MORGAN, W., FU, K., KOHNO, T., và MAISEL, W.: "Pacemakers and Implantable Cardiac Defibrillators: Software Radio Attacks and Zero-Power Defenses," IEE
+-[68]- HALPERIN, D., HU, W., SHETH, A., và WETHERALL, D.: "802.11 with Multiple Antennas for Dummies," Computer Commun. Rev., vol. 40, pp. 19-25, tháng 1 năm 2010.
+-[69]- HAMMING, RW: "Error Analysis and Error Correcting Codes," Bell System Tech. J., vol. 29, pp. 147-160, tháng 4 năm 1950.
+-[70]- HARTE, L: Giới thiệu về Truyền hình cáp (Catv): Hệ thống, Dịch vụ, Hoạt động và Công nghệ, Morrisville, NC: Khám pháNet Publishing, 2017.
+-[71]- HARTE, L, BROMLEY, B và DAVIS, M.: Giới thiệu về CDMA, Fayetteville, NC: Hỗ trợ toàn cầu Phoenix, 2012.
+-[72]- Truy cập ngày 27 tháng 10 năm 2011. ^ HARTE, L., KELLOGG, S., DREHER, R., and SCHAFFNIT, T.: The Comprehensive Guide to Wireless Technology, Fuquay-Varina, NC: APDG Publishing, 2000.
+-[74]- HAWLEY, G.T.: "Những quan điểm lịch sử về vòng lặp điện thoại Hoa Kỳ," IEEE Commun. Magazine, tập 29, trang 24-28, tháng 3 năm 1991.
+-[75]- HEGARTY, MT và KEANE, AJ: Steganography, Thế giới của Truyền thông bí mật, Amazon CreateSpace, 2018.
+-[76]- HELD, G.: A Practical Guide to Content Delivery Networks, xuất bản lần thứ hai, Boca Raton, FL: CRC Press, 2010.
+-[77]- HEUSSE, M., ROUSSEAU, F., BERGER-SABBATEL, G., DUDA, A.: "Performance Anomaly of 802.11b," Proc. INFOCOM Conf., IEEE, pp. 836-843, 2003.
+-[78]- HIERTZ, G., DENTENEER, D., STIBOR, L., ZANG, Y., COSTA, X., và WALKE, B.: "Vũ trụ IEEE 802.11," IEEE Commun. Magazine, vol. 48, pp. 62-70, tháng 1 năm 2010.
+-[80]- Truy cập ngày 27 tháng 10 năm 2012. ^ HOE, J.: "Improving the Start-up Behavior of a Congestion Control Scheme for TCP," Proc. SIGCOMM '96 Conf., ACM, pp. 270-280, 1996.
+-[81]- Truy cập ngày 27 tháng 10 năm 2007. ^ HU, Y., and LI, V.O.K.: "Satellite-Based Internet: A Tutorial," IEEE Commun. Magazine, vol. 30, pp. 154-162, Mar. 2001.
+-[82]- HUANG, T.Y., JOHARI, R., MCKEOWN, N., TRUNNELL, M. và WATSON, M.: "Một cách tiếp cận dựa trên bộ đệm để Thích ứng tỷ lệ: Bằng chứng từ dịch vụ truyền video lớn", Proc. SIGCOMM 2014 Conf., ACM, trang 187-198, 2014.
+-[83]- HUI, R.: Giới thiệu về Truyền thông sợi-tĩnh mạch, London: Báo chí học thuật, 2020.
+-[84]- HUITEMA, C.: Routing in the Internet, xuất bản lần thứ 2, Upper Saddle River, NJ: Prentice Hall, 1999.
+-[85]- HULL, B., BYCHKOVSKY, V., CHEN, K., GORACZKO, M., MIU, A., SHIH, E., ZHANG, Y., BALAKRISHNAN, H., và MADDEN, S.: "CarTel: Một hệ thống tính toán cảm biến di động phân tán," Proc. Sensys 2006 Conf., A
+-[87]- IRMER, T.: "Thông tin viễn thông sắp tới: Thách thức của tiêu chuẩn hoá toàn cầu," IEEE Commun. Magazine, tập 32, trang 20-28, tháng 1 năm 1994.
+-[88]- JACOBSON, V.: "Nhập TCP/IP Headers cho liên kết nối tiếp tốc độ thấp," RFC 1144, tháng 2 năm 1990.
+-[89]- JACOBSON, V.: "Tránh và kiểm soát lời đề nghị," Proc. SIGCOMM '88 Conf., ACM, trang 314-329, 1988.
+-[90]- JUANG, P., OKI, H., WANG, Y., MARTONOSI, M., PEH, L., và RUBENSTEIN, D.: "Máy tính hiệu quả năng lượng cho theo dõi động vật hoang dã: Thiết kế cân nhắc và trải nghiệm ban đầu với ZebraNet," SIGOPS Oper. Syst. Rev., vol. 36, trang 96-107, tháng 10 năm 200
+-[91]- KAMOUN, F., và KLEINROCK, L.: "Đánh giá hiệu suất mềm của định tuyến phân cấp cho các mạng lớn," Computer Networks, tập 3, trang 337-353, tháng 11 năm 1979.
+-[92]- KARAGIANNIS, V., VENITO, A., COELHO, R., BORKOWSKI, M và FOHLER, G.: "Edge Computing with Peer to Peer Interactions: Use Cases and Impact," Proc. Workshop on Fog Computing and the IoT, ACM, pp. 46-50, tháng 4 năm 2019.
+-[93]- Truy cập ngày 27 tháng 10 năm 2012. ^ KARN, P.: "MACA ?? A New Channel Access Protocol for Packet Radio," ARRL/CRRL Amateur Radio Ninth Computer Networking Conf., pp. 134-140, 1990.
+-[94]- KARN, P.và PARTRIDGE, C.: "Nâng cao ước tính thời gian vòng trong các giao thức vận tải đáng tin cậy," ACM SIGCOMM Computer Commun. Review, ACM, trang 2-7, 1987.
+-[95]- KASIM, A.: Delivering Carrier Ethernet: Extending Ethernet Beyond the LAN, New York: McGraw-Hill, 2008.
+-[96]- KATABI, D., HANDLEY, M., và ROHRS, C.: "Kiểm soát thông tin cho các mạng sản phẩm có băng thông cao," Proc. SIGCOMM 2002 Conf., ACM, trang 89-102, 2002.
+-[97]- KATZ, D., và FORD, PS: "TUBA: Thay thế IP bằng CLNP," Tạp chí Mạng IEEE, tập 7, trang 38-47, tháng 5/tháng 6 năm 1993.
+-[98]- KAUFMAN, C., PERLMAN, R., và SPECINER, M.: An ninh mạng, Upper Saddle River, NJ: Prentice Hall, 2002.
+-[100]- KENT, C., và MOGUL, J.: "Phân cực được coi là có hại," Proc. SIGCOMM '87 Conf., ACM, trang 390-401, 1987.
+-[101]- KHANNA, A.và ZINKY, J.: "Mã số định tuyến ARPANET đã sửa đổi," Proc. SIGCOMM '89 Conf., ACM, trang 45-56, 1989.
+-[102]- KIM, H., REICH, J., GUPTA, A., SHAHBAZ, M., FEAMSTER, N.và CLARK, R.: "Kinetic: Verifiable Dynamic Network Control," 12th USENIX Sym. on Networked Systems Design and Implementation, ACM, pp. 59-72, 2015.
+-[103]- KINNEAR, E., McMANUS, P., và WOOD, C: "DNS hoạt động trên HTTPS," IETF Network Working Group Internet Draft, 2019.
+-[104]- KLEINROCK, L.: "Quy tắc quyền lực và các quy tắc xác định khác của Thumb đối với các vấn đề xác suất trong truyền thông máy tính," Proc. Int 'l Conf. on Commun., tr. 43.1.1-- 43.1.10, 1979.
+-[105]- KLEINROCK, L., và TOBAGI, F.: "Kỹ thuật truy cập ngẫu nhiên cho truyền dữ liệu qua các kênh vô tuyến được chuyển gói," Proc. Nat. Computer Conf., tr. 187-201, 1975.
+-[106]- KOHLER, E., HANDLEY, H., và FLOYD, S.: "Thiết kế DCCP: Kiểm soát tắc nghẽn mà không đáng tin cậy," Proc. SIGCOMM 2006 Conf., ACM, trang 27-38, 2006.
+-[107]- KOOPMAN, P.: "32-Bit Cyclic Cyclic redundancy Codes for Internet Applications, " Proc. Intl. Conf. on Reliable Systems and Networks., IEEE, tr. 459-472, 2002.
+-[108]- KRAFT, J và WASHINGTON, L.: An Introduction to Number Theory with Cryptography, ấn bản 2, London: Chapman and Hall, 2018.
+-[109]- KUMAR, R.: Tất cả về Steganography and Detection of Stegano Images, Riga, Latvia: Lap Lambert Academic Publishing, 2018.
+-[110]- Truy cập ngày 27 tháng 10 năm 2016. ^ KUROSE, J., and ROSS, K: Computer Networking: A Top-Down Approach, 7th ed. Upper Saddle River, NJ: Pearson, 2016.
+-[111]- KUSZYK, A., và HAMMOUDEH, M.: "Các lựa chọn tạm thời cho thiết kế bộ xử lý truyền thống trong kỷ nguyên hậu Moore," Proc. Second Int 'l Conf. on Future Networks and Distributed Systems, ACM, Art. 46, 2018.
+-[112]- LABOVITZ, C., AHUJA, A., BOSE, A., và JAHANIAN, F.: "Delayed Internet Routing Convergence," IEEE/ACM Trans. on Networking, tập 9, trang 293-306, tháng 6 năm 2001.
+-[113]- LAINO, J.: The Telecom Handbook, New York: CMP Books, 2017.
+-[114]- LAM, C.K.M., và TAN, B.C.Y.: "Internet Đang Thay Đổi Ngành Công Nghiệp Âm Nhạc," Commun. of the ACM, vol. 44, pp. 62-66, Aug. 2001.
+-[115]- LAMPARTER, O., FANG, L., BISCHOFF, J.-C., REITMANN, M., SCHWENDENER, R., ZASOWSKI, T.: "Multi-Gigabit over Copper Access Networks: Architectural Evolution and Techno-Economic Analysis," IEEE Commun. Magazine, vol. 57, pp 22-27, Aug. 2019.
+-[116]- LE FEUVRE, J., CONCOLATO, C., BOUZAKARIA, N., and NGUYEN, V.: "MPEG-DASH for Low Latency and Hybrid Streaming Services," Proc. 23rd Int 'l conf. on Multimedia, ACM, trang 751-752, tháng 6 năm 2015.
+-[118]- LEMON, J.: "Hỏi SYN tràn các cuộc tấn công DOS với bộ nhớ tạm SYN," Proc. BSDCon Conf., USENIX, trang 88-98, 2002.
+-[120]- LI, B., WANG, Z., LIU, J., và ZHU, W.: "Hai thập kỷ truyền video Internet: Một cái nhìn hồi tưởng," ACM Trans. on Multimedia Computing, tập 9, Art. 33, tháng 10 năm 2013.
+-[121]- LI, M., AGRAWAL, D., GANESAN, D., và VENKATARAMANI, A.: "Những mạng bị khóa: Một Paradigm mới cho giao thông không dây," Proc. NSDI 2009 Conf., USENIX, trang 423-436, 2009.
+-[122]- LI, Z., LEVIN, D., SPRING, N., và BHATTACHARJEE, B: "Internet Anycast: Performance, Problems, and Potential," Proc. SIGCOMM 2018 Conf., tr. 59-73, tháng 8 năm 2018.
+-[123]- LIN, S., và COSTELLO, D.: Error Control Coding, xuất bản lần thứ hai, Upper Saddle River, NJ: Pearson Education, 2004.
+-[124]- LUBACZ, J., MAZURCZYK, W., và SZCZYPIORSKI, K.: "Phó giám đốc IP," IEEE Spectrum, trang 42-47, tháng 2 năm 2010.
+-[125]- McKEOWN, N., ANDERSON, T., BALAKRISHNAN, H., PARULKAR, G., PETERSON, L., REXFORD, J., SHENKER, S.và TURNER, J.: "OpenFlow: Enabling Innovation in Campus Networks," Computer Commun. Review, vol. 38, pp. 69-74,
+-[126]- MACEDONIA, MR: "Chia sẻ tệp phân tán," IEEE Computer, tập 33, trang 99-101, 2000.
+-[127]- MALIS, A., và SIMPSON, W.: "PPP over SONET/SDH," RFC 2615, tháng 6 năm 1999.
+-[128]- MANGLA, T., HALEPOVIC, E., AMMAR, M. và ZEGURA, E.: "eMIMIC: Ước tính các số liệu QoE video dựa trên HTTP từ lưu lượng mạng bị mã hoá," Liên đoàn phân tích và đo lường lưu lượng mạng, IEEE, trang 1-8, 2018.
+-[129]- MASSEY, J.L.: "Shift-Register Synthesis and BCH Decoding," IEEE Trans. on Information Theory, vol. IT-5, pp. 122-127, tháng 1 năm 1969.
+-[130]- MATSUI, M.: "Phương pháp phân tích mật mã tuyến tính cho mật mã DES," Advances in Cryptology ?? Eurocrypt 1993 Proceedings, Springer-Verlag LNCS 765, pp. 386-397, 1994.
+-[131]- MAZIERES, D., và KAASHOEK, M.F.: "The Design, Implementation, and Operation of an Email Pseudonym Server," Proc. Fifth Conf. on Computer and Commun. Security, ACM, pp. 27-36, 1998.
+-[132]- Truy cập ngày 27 tháng 10 năm 2017. ^ McCULLOUGH, B.: How the Internet Happened: From Netscape to the iPhone, New York: Liveright, 2018.
+-[133]- MENASCHE, D.S., ROCHA, D.A., ANTONIO, A., LI, B., TOWSLEY, D.và VENKATARAMANI, A.: "Content Availability and Bundling in Swarming Systems," IEEE/ACM Trans. on Networking, IEEE, trang 580-593, 2013.
+-[134]- MENEZES, A.J., và VANSTONE, S.A.: "Các đường cong elliptic Cryptosystems và cách thực hiện của chúng," Tạp chí Cryptology, tập 6, trang 209-224, 1993.
+-[135]- MERKLE, R.C., và HELLMAN, M.: "Hiding and Signatures in Trapdoor Knapsacks," IEEE Trans. on Information Theory, tập IT-4, trang 525-530, tháng 9 năm 1978.
+-[137]- METCALFE, R.M.: "Luật của Metcalfe sau 40 năm Ethernet," IEEE Computer, tập 46, trang 26-31, 2013.
+-[138]- METCALFE, R.M.: "Thiết kế giao diện máy tính/mạng: Những bài học từ Arpanet và Ethernet," IEEE J. về các khu vực được chọn trong Commun., tập 11, trang 173-179, tháng 2 năm 1993.
+-[139]- METCALFE, R.M., and BOGGS, D.R.: "Ethernet: Chuyển gói phân tán cho mạng máy tính cục bộ," Commun. of the ACM, vol. 19, pp. 395-404, tháng 7 năm 1976.
+-[140]- METZ, C: "Kết nối mạng ISP," IEEE Internet Computing, tập 5, trang 74-80, tháng 3-tháng 11 năm 2001.
+-[141]- Truy cập ngày 27 tháng 10 năm 2012. ^ MISHRA, P.P., KANAKIA, H., and TRIPATHI, S.: "On Hop by Hop Rate-Based Congestion Control," IEEE/ACM Trans. on Networking, vol. 4, pp. 224-239, tháng 4 năm 1996.
+-[142]- MITRA, J., và NAYAK, T.: "Reconfigurable Very High Throughput Low Latency VLSI (FPGA Design Architecture of CRC 32," Integration, tập 56, trang 1-14, tháng 1 năm 2017.
+-[143]- MOGUL, J.: "Hiệu suất mạng IP", trong Internet System Handbook, DC Lynch và MY Rose (chủ biên), Boston: Addison-Wesley, trang 575-575, 1993.
+-[144]- MOGUL, J., và DEERING, S.: "Path MTU Discovery," RFC 1191, tháng 11 năm 1990.
+-[145]- MOGUL, J., và MINSHALL, G.: "Suy nghĩ về thuật toán Nagle," Comput. Commun. Rev., vol. 31, pp. 6-20, tháng 1 năm 2001.
+-[146]- MOY, J.: "Multicast Routing Extensions for OSPF," Commun. of the ACM, vol. 37, pp. 61-66, Aug. 1994.
+-[147]- MUYCO, SD và HERNANDEZ, AA: "Thuật toán băm bit quan trọng cuối cho xác thực hình ảnh kỹ thuật số Watermarking," Proc. Fifth Int 'l Conf. on Computing and Art. Intell, ACM, trang 150-154, 2019.
+-[148]- NAGLE, J.: "Về các bộ chuyển gói tin với lưu trữ vô hạn," IEEE Trans. trên Commun., tập COM-5, trang 435-438, tháng 4 năm 1987.
+-[149]- NAGLE, J.: "Kiểm soát thông tin trong các mạng Internet TCP/IP," Computer Commun. Rev., vol. 14, pp. 11-17, tháng 10 năm 1984.
+-[150]- Truy cập ngày 27 tháng 10 năm 2012. ^ NAUGHTON, J.: A Brief History of the Future, Woodstock, NY: Overlook Press, 2000.
+-[151]- NEEDHAM, R.M., và SCHROEDER, M.D.: "Authentication Revisited," Operating Systems Rev., tập 21, trang 7, tháng 1 năm 1987.
+-[152]- NEEDHAM, R.M., và SCHROEDER, M.D.: "Sử dụng mã hoá để xác thực trong các mạng máy tính lớn," Commun. of the ACM, tập 21, trang 993-999, tháng 12 năm 1978.
+-[153]- NELAKUDITI, S., và ZHANG, Z.-L.: "Một phương pháp tiếp cận tỷ lệ thích nghi cục bộ đối với định tuyến QoS," IEEE Commun. Magazine, tập 40, trang 66-71, tháng 6 năm 2002.
+-[154]- NIST: "Thuật toán băm bảo mật", Tiêu chuẩn xử lý thông tin liên bang của Chính phủ Hoa Kỳ 180, 1993.
+-[155]- Truy cập ngày 27 tháng 10 năm 2011. ^ NORTON, W.B.: The Internet Peering Playbook: Connecting to the Core of the Internet, DrPeering Press, 2011.
+-[156]- NUCCI, A., và PAPAGIANNAKI, D.: Thiết kế, Đo lường và Quản lý Mạng IP Quy mô lớn, Cambridge: Cambridge University Press, 2008.
+-[158]- Truy cập ngày 17 tháng 1 năm 2012. ^ NUGENT, R., MUNAKANA, R., CHIN, A., COELHO, R., and PUIG-SUARI, J.: "The CubeSat: The PicoSatellite Standard for Research and Education," Proc. SPACE 2008 Conf., AIAA, 2008.
+-[159]- Truy cập ngày 27 tháng 10 năm 2012. ^ OLEJNIK, L., CASTELLUCIA, C., and DIAZ, C.: "The leaked Battery," Data Privacy Management and Security Assurance Springer, pp. 254-263.
+-[160]- ORAN, D.: "OSI IS-IS Intra-domain Routing Protocol," RFC 1142, tháng 2 năm 1990.
+-[161]- OSTERHAGE, W.: Wireless Network Security, tái bản lần 2, Boca Raton, FL: CRC Press, 2018.
+-[162]- OTWAY, D., và REES, O.: "Hiệu quả và kịp thời xác thực lẫn nhau," Operating Systems Rev., tr. 8-10, tháng 1 năm 1987.
+-[163]- PADHYE, J., FIROIU, V., TOWSLEY, D., và KUROSE, J.: "Mô hình hóa thông lượng TCP: Một mô hình đơn giản và sự xác nhận thực nghiệm của nó," Proc. SIGCOMM '98 Conf., ACM, trang 303-314, 1998.
+-[164]- PALMER, M., KRUGER, T., CHANDRASEKARAN, N., và FELDMANN, A.: "The QUIC Fix for Optimal Video Streaming," Proc. Workshop on Evolution, Performance, and Interoperability of QUIC, ACM, pp. 43-49, Dec. 2018.
+-[165]- Truy cập ngày 27 tháng 10 năm 2007. ^ PARAMESWARAN, M., SUSARLA, A., and WHINSTON, A.B.: "P2P Networking: An Information-Sharing Alternative," IEEE Computer, vol. 34, pp. 31-38, July 2001.
+-[166]- PAREKH, A., và GALLAGHER, R.: "Một phương pháp chia sẻ bộ xử lý tổng quát để kiểm soát lưu lượng trong các mạng dịch vụ tích hợp: Trường hợp nhiều nút," IEEE/ACM Trans. on Networking, tập 2, trang 137-150, tháng 4 năm 1994.
+-[167]- PAREKH, A., và GALLAGHER, R.: "Một phương pháp chia sẻ bộ xử lý tổng quát để kiểm soát lưu lượng trong các mạng dịch vụ tích hợp: Trường hợp một nút," IEEE/ACM Trans. on Networking, tập 1, trang 344-357, tháng 6 năm 1993.
+-[168]- Truy cập ngày 27 tháng 10 năm 2012. ^ PARTRIDGE, C., HUGHES, J., and STONE, J.: "Performance of Checksums and CRCs over Real Data," Proc. SIGCOMM '95 Conf., ACM, pp. 68-76, 1995.
+-[169]- PARTRIDGE, C., MENDEZ, T., và MILLIKEN, W.: "Dịch vụ bất kỳcasting chủ nhà," RFC 1546, tháng 11 năm 1993.
+-[170]- PATIL, P., BUBANE, V., và PANDHARE, N.: Audio Steganography, Riga, Latvia: Lap Lambert Academic Publishing, 2019.
+-[171]- PAXSON, V., và FLOYD, S.: "Lưu lượng vùng rộng: Sự thất bại của mô hình Poisson," IEEE/ACM Trans. on Networking, tập 3, trang 226-244, tháng 6 năm 1995.
+-[172]- Truy cập ngày 27 tháng 10 năm 2015. ^ PEARSON, E.: Fiber Optic Communications For Beginners: The Basics, Fiber Optic Assoc., 2015.
+-[173]- Truy cập ngày 27 tháng 10 năm 2011. ^ PERKINS, C.E.: RTP: Audio and Video for the Internet, Boston: Addison-Wesley, 2003.
+-[174]- PERKINS, CE: "Hỗ trợ di động IP cho IPv4," RFC 3344, tháng 8 năm 2002.
+-[176]- PERKINS, CE: Nguyên tắc và Thực tiễn Thiết kế IP Di động, Upper Saddle River, NJ: Prentice Hall, 1998.
+-[178]- PERKINS, C.E., và ROYER, E.: "The Ad Hoc On-Demand Distance-Vector Protocol," trong Ad Hoc Networking, biên tập bởi C. Perkins, Boston: Addison-Wesley, 2001.
+-[180]- PERLMAN, R.: Network Layer Protocols with Byzantine Robustness, Ph.D. thesis, M.I.T., 1988.
+-[181]- PERLMAN, R.: "Một thuật toán tính toán phân tán của Spanning Tree trong mạng LAN mở rộng," Proc. SIGCOMM '85 Conf., ACM, trang 44-53, 1985.
+-[182]- PERLMAN, R., và KAUFMAN, C.: "Key Exchange in IPsec," IEEE Internet Computing, tập 4, trang 50-56, tháng 11-12 năm 2000.
+-[183]- Truy cập ngày 27 tháng 10 năm 2012. ^ PERROS, H.G.: Connection-Oriented Networks: SONET/SDH, ATM, MPLS and Optical Networks, New York: John Wiley & Sons, 2005.
+-[184]- PETERSON, L., ANDERSON, T., KATTI, S., McKEOWN, N. PARULKAR, G., REXFORD, J., SATYANARAYANAN, M., SUNAY, O. và VAHDAT, A.: "Democratizing the Network Edge," Computer Commun. Review, tập 49, trang 31
+-[185]- PETERSON, W.W., và BROWN, D.T.: "Cyclic Codes for Error Detection," Proc. IRE, tập 49, trang 228-235, tháng 1 năm 1961.
+-[186]- PIATEK, M., ISDAL, T., ANDERSON, T., KRISHNAMURTHY, A., và VENKATARAMANI, V.: "Các động cơ có xây dựng bền vững trong BitTorrent?," Proc. NSDI 2007 Conf., USENIX, trang 1-14, 2007.
+-[187]- PIATEK, M., KOHNO, T., và KRISHNAMURTHY, A.: "Các thách thức và hướng dẫn để giám sát mạng chia sẻ tệp P2P-hoặc tại sao máy in của tôi nhận được thông báo gỡ xuống DMCA," Hội thảo thứ ba về các chủ đề nóng về bảo mật, USENIX, tháng 7 năm 2008.
+-[188]- POSTEL, J.: "Internet Control Message Protocols," RFC 792, tháng 9 năm 1981.
+-[189]- Truy cập ngày 27 tháng 10 năm 2017. ^ PYLES, J., CARRELL, J.L., and TITTEL, E.: Guide to TCP/IP: IPv6 and IPv4, 5th ed., Boston: Cengage Learning, 2017.
+-[190]- Truy cập ngày 27 tháng 10 năm 2017. ^ QUINLAN, J., and SREENAN, C.: "Multi-profile Ultra High Definition (UHD) AVC and HEVC 4K DASH Datasets," Proc. Ninth Multimedia Systems Conf., ACM, pp. 375-380, June 2018.
+-[191]- RABIN, J., và McCATHIENEVILE, C.: "Thực tiễn tốt nhất trên web di động 1.0", W3C Recommendation, tháng 7 năm 2008.
+-[192]- RAMACHANDRAN, A., DAS SARMA, A., FEAMSTER, N.: "Bit Store: Giải pháp tương thích khuyến khích cho các tải xuống bị chặn trong BitTorrent," Proc. Joint Workshop on Econ. Networked Syst. and Incentive-Based Computing, 2007.
+-[193]- RAMACHANDRAN, S., GRYYA, T., DAPENA, K., và THOMAS, P.: "Sự thật về Internet nhanh hơn: Nó không đáng để làm," Tạp chí Phố Wall, trang A1, 2019.
+-[194]- Truy cập ngày 17 tháng 1 năm 2012. ^ RAMAKRISHNAN, K.K., FLOYD, S., and BLACK, D.: "The Addition of Explicit Congestion Notification (ECN) to IP," RFC 3168, Sept. 2001.
+-[195]- Truy cập ngày 27 tháng 10 năm 2012. ^ RAMAKRISHNAN, K.K., and JAIN, R.: "A Binary Feedback Scheme for Congestion Avoidance in Computer Networks with a Connectionless Network Layer," Proc. SIGCOMM '88 Conf., ACM, pp. 303-313, 1988.
+-[197]- Truy cập ngày 27 tháng 10 năm 2017. ^ RIBEZZO, G., SAMELA, G., PALMISANO, V., DE CICCO, L., and MASCOLO, S.: "A DASH Video Streaming for Immersive Contents," Proc. Ninth Multimedia Systems Conf., ACM, pp. 525-528, June 2018.
+-[198]- RIVEST, R.L.: "Thuật toán phân tích thông điệp MD5," RFC 1320, tháng 4 năm 1992.
+-[199]- RIVEST, R.L., SHAMIR, A., và ADLEMAN, L.: "Về một phương pháp để có được chữ ký số và hệ thống mật mã khóa công cộng," Commun. của ACM, tập 21, trang 120-126, tháng 2 năm 1978.
+-[200]- ROBERTS, LG: "Extensions of Packet Communication Technology to a Hand Held Personal Terminal," Proc. Spring Joint Computer Conf., AFIPS, tr. 295-298, 1972.
+-[201]- ROBERTS, LG: "Multiple Computer Networks and Intercomputer Communication," Proc. First Symp. on Operating Systems Prin., ACM, trang 3.1-3.6, 1967.
+-[202]- ROSE, MT: The Simple Book, Upper Saddle River, NJ: Prentice Hall, 1994.
+-[203]- ROSE, MT: The Internet Message, Upper Saddle River, NJ: Prentice Hall, 1993.
+-[204]- RUIZ-SANCHEZ, M.A., BIER SACK, E.W., và DABBOUS, W.: "Survey and Taxonomy of IP Address Lookup Algorithms," Tạp chí Mạng IEEE, tập 15, trang 8-23, Mar.-Apr. 2001.
+-[205]- SALTZER, J.H., REED, D.P., và CLARK, D.D.: "Tư lẽ từ cuối đến cuối trong thiết kế hệ thống," ACM Trans. trên hệ thống máy tính, tập 2, trang 277-288, tháng 11 năm 1984.
+-[206]- SANTOS, FR, DA COSTA CORDEIRO, WL, GASPARY, LP, và BARCELLOS, MP: "Funnel: Cho nghẹt Polluters trong Cộng đồng Chia sẻ Tệp BitTorrent," IEEE Trans. trên Quản lý Mạng và Dịch vụ, tập 8, trang 310-321, tháng 4 năm 2011.
+-[207]- SAROIU, S., GUMMADI, K., and GRIBBLE, S.: "Measuring and Analyzing the Characteristics of Napster & Gnutella Hosts," Multim. Syst., vol. 9, pp. 170-184, Aug. 2003.
+-[208]- SCHMITT, P., EDMUNDSON, A., MANKIN, A. và FEAMSTER, N.: "DNS kích động: Bảo mật thực tế cho truy vấn DNS", Proc. trên Privacy Enhancing Technologies, trang 228-244, 2019.
+-[209]- Schneider, B.: Secrets and Lies, New York: John Wiley & Sons, 2004.
+-[210]- SCHNORR, C.P.: "Thế hệ chữ ký hiệu quả cho thẻ thông minh", Tạp chí Cryptology, tập 4, trang 161-174, 1991.
+-[211]- SCHWARTZ, M., và ABRAMSON, N.: "The AlohaNet: Surfing for Wireless Data," IEEE Commun. Magazine, vol. 47, pp. 21-25, Dec. 2009.
+-[212]- SENN, J.A.: "Sự xuất hiện của thương mại điện tử," IEEE Computer, tập 33, trang 148-150, tháng 12 năm 2000.
+-[213]- Truy cập ngày 27 tháng 10 năm 2015. ^ SEVERANCE, C.R.: Introduction to Networking: How the Internet Works, Amazon CreateSpace, 2015.
+-[214]- ( 27) Tạp chí Fortune, một tạp chí viết về các dòng chảy IP dài ngày. '
+-[215]- SHALUNOV, S., và CARLSON, R.: "Detecting Duplex Mismatch on Ethernet," thụ động và chủ động Network Measurement, Springer-Verlag LNCS 3431, tr. 3135-3148, 2005.
+-[217]- SHANNON, C.: "Một lý thuyết toán học về truyền thông," Bell System Tech. J., tập 27, trang 379-423, tháng 7 năm 1948; và trang 623-656, tháng 10 năm 1948.
+-[218]- SHREEDHAR, M., và VARGHESE, G.: "Efficient Fair Queueing Using Deficiency Round Robin," Proc. SIGCOMM '95 Conf., ACM, trang 231-243, 1995.
+-[219]- Truy cập ngày 27 tháng 10 năm 2007. ^ SIGANOS, G., FALOUTSOS, M., FALOUTSOS, P., and FALOUTSOS, C.: "Power Laws and the AS-level Internet Topology," IEEE/ACM Trans. on Networking, vol. 11, pp. 514-524, Aug. 2003.
+-[220]- SIMPSON, W.: Video Over IP, tái bản lần 2, Burlington, MA: Focal Press, 2008.
+-[221]- SIMPSON, W.: "Giao thức điểm-điểm (PPP)," RFC 1661, tháng 7 năm 1994a.
+-[222]- SIMPSON, W.: "PPP in HDLC-like Framing," RFC 1662, tháng 7 năm 1994b.
+-[223]- SIU, K., và JAIN, R.: "Tổng quan ngắn gọn về ATM: Các lớp giao thức, mô phỏng LAN và giao thông," Computer Commun. Review, tập 25, trang 6-20, tháng 4 năm 1995.
+-[224]- SKOUDIS, E., và LISTON, T.: Counter Hack Reloaded, xuất bản lần thứ 2, Upper Saddle River, NJ: Prentice Hall, 2006.
+-[225]- SMITH, D.K., và ALEXANDER, R.C.: Fumbling the Future, New York: William Morrow, 1988.
+-[226]- Truy cập ngày 27 tháng 10 năm 2012. ^ SOOD, K: Kerberos Authentication Protocol: Cryptography and Network Security, Riga, Latvia: Lap Lambert Academic Publishing, 2012.
+-[227]- Truy cập ngày 17 tháng 1 năm 2017. ^ SOTIROV, A., STEVENS, M., APPELBAUM, J., LENSTRA, A., MOLNAR, D., OSVIK, D., and DE WEGER, B.: "MD5 Considered Harmful Today," Proc. 25th Chaos Commun. Congress, Verlag Art d 'Ameublement, 200
+-[228]- ( 18 )
+-[229]- SPURGEON, C., and ZIMMERMAN, A.: Ethernet: The Definitive Guide, 2nd ed. ", Sebastapol, CA: O 'Reilly, 2014.
+-[230]- STALLINGS, W.: Data and Computer Commun., 10th ed., Upper Saddle River, NJ: Pearson Education, 2013.
+-[231]- Truy cập ngày 27 tháng 10 năm 2016. ^ STAPLETON, J., and EPSTEIN, W.C.: Security without Obscurity: A Guide to PKI Operations, Boca Raton, FL: CRC Press, 2016.
+-[232]- Truy cập ngày 27 tháng 10 năm 2011. ^ STEVENS, W.R.: TCP/IP Illustrated: The Protocols, Boston: Addison Wesley, 1994.
+-[233]- Truy cập ngày 27 tháng 10 năm 2012. ^ STEVENS, W.R., FENNER, B., and RUDOFF, A.M.: UNIX Network Programming: The Sockets Network API, Boston: Addison-Wesley, 2004.
+-[234]- STOCKMAN, G.-J., và COOMANS, W.: "Fiber to the Tap: Pushing Coaxial Cable Networks to Their Limits," IEEE Commun. Magazine, vol. 57, pp. 34-39, Aug. 2019.
+-[235]- STUBBLEFIELD, A., IOANNIDIS, J., và RUBIN, AD: "Sử dụng Fluhrer, Mantiin, và Shamir Attack để phá vỡ WEP," Proc. Network and Distributed Systems Security Symp., ISOC, trang 1-11, 2002.
+-[236]- STUTTARD, D.và PINTO, M.: The Web Application Hacker's Handbook, New York: John Wiley & Sons, 2007.
+-[238]- Truy cập ngày 27 tháng 10 năm 2012. ^ SU, S.: The UMTS Air Interface in RF Engineering, New York: McGraw-Hill, 2007.
+-[239]- SUN, S., MKWAWA, IH, JAMMEH, E., và IFEACHOR, E.: Hướng dẫn về Giọng nói và Video qua IP: Đối với Mạng cố định và di động, Berlin: Springer, 2015.
+-[240]- SUNDARESAN, S., De DONATO, W., FEAMSTER, N., TEIXEIRA, R., CRAWFORD, S. và PESCAPE, A.: "Hiệu suất Internet băng rộng: Một cái nhìn từ Gateway," Proc. SIGCOMM 2011 Conf., ACM, trang 134-145, 2011.
+-[241]- SUNSHINE, CA, và DALAL, YK: "Quản lý kết nối trong giao thức vận tải," Computer Networks, tập 2, trang 454-473, 1978.
+-[242]- SWAMI, R., DAVE, M., và RANGA, V.: "Các cơ chế phòng thủ DDoS dựa trên mạng được xác định bằng phần mềm," Khảo sát tính toán ACM, tập 52, Art. 28, tháng 4 năm 2019.
+-[243]- TAN, K., SONG, J., ZHANG, Q., và SRIDHARN, M.: "Một cách tiếp cận TCP phức hợp cho mạng cao tốc và đường dài," Proc. INFOCOM Conf., IEEE, trang 1-12, 2006.
+-[244]- TANENBAUM, AS, và BOS, H.: Modern Operating Systems, ấn bản thứ 4, Upper Saddle River, NJ: Prentice Hall, 2015.
+-[245]- TOMLINSON, R.S.: "Chọn các số liên tiếp," Proc. SIGCOMM/SIGOPS Interprocess Commun. Workshop, ACM, trang 11-23, 1975.
+-[246]- TUCHMAN, W.: "Hellman Presents No Shortcut Solutions to DES," IEEE Spectrum, tập 16, trang 40-41, tháng 7 năm 1979.
+-[247]- TURNER, J.S.: "Những hướng đi mới trong truyền thông (hoặc con đường nào đến thời đại thông tin)," IEEE Commun. Magazine, tập 24, trang 8-15, tháng 10 năm 1986.
+-[248]- VANHOEF, M., và PIESSENS, F: "Các cuộc tấn công lắp ráp chính: Buộc không tái sử dụng trong WPA2," Proc. 2017 SIGSAC Conf. on Computer and Commun. Security, ACM, trang 1313-1328, 2017
+-[250]- VARGHESE, G., và LAUCK, T.: "Bộ bánh xe thời gian bị chớp và phân cấp: Cấu trúc dữ liệu để thực hiện hiệu quả cơ chế hẹn giờ," Proc. 11th Symp. on Operating Systems Prin., ACM, trang 25-38, 1987.
+-[252]- Truy cập ngày 27 tháng 10 năm 2012. VITERBI, A.: CDMA: Principles of Spread Spectrum Communication, Upper Saddle River, NJ: Prentice Hall, 1995.
+-[253]- WAITZMAN, D., PARTRIDGE, C., và DEERING, S.: "Giao thức định tuyến đa đường vector khoảng cách," RFC 1075, tháng 11 năm 1988.
+-[254]- WALDMAN, M., RUBIN, A.D., và CRANOR, LF: "Publius: A Robust, Tamper-Evident, Censorship-Resistant Web Publishing System," Proc. Ninth USENIX Security Symp., USENIX, pp. 59-72, 2000.
+-[255]- Truy cập ngày 27 tháng 10 năm 2013. ^ WALTERS, R: Spread Spectrum: Hedy Lamarr and the Mobile Phone, Kindle, 2013.
+-[256]- WANG, B., và REN, F.: "Nâng cao tính bền vững của DASH Chống lại sự bất định của mạng," 2019 Int 'l Conf. on Multimedia and Expo, IEEE, trang 448-753, tháng 7 năm 2019.
+-[258]- WANG, Z., và CROWCROFT, J.: "SEAL Detects Cell Misordering," Tạp chí Mạng IEEE, tập 6, trang 8-9, tháng 7 năm 1992.
+-[259]- WARNEKE, B., LAST, M., LIEBOWITZ, B., và PISTER, K.S.J.: "Smart Dust: Communicating with a Cubic Millimeter Computer," IEEE Computer, vol. 34, pp. 44-51, tháng 1 năm 2001.
+-[260]- WEI, D., CHENG, J., LOW, S., và HEGDE, S.: "FAST TCP: Động lực, Kiến trúc, Thuật toán, Hiệu suất," IEEE/ACM Trans. on Networking, tập 14, trang 1246-1259, tháng 12 năm 2006.
+-[261]- WEISER, M.: "Máy tính cho thế kỷ 21," Scientific American, tập 265, trang 94-104, tháng 9 năm 1991.
+-[262]- WITTENBURG, N.: Understanding Voice Over IP Technology, Clifton Park, NY: Delmar Cengage Learning, 2009.
+-[263]- WOOD, L., IVANCIC, W., EDDY, W., STEWART, D., NORTHAM, J., JACKSON, C., và DA SILVA CURIEL, A.: "Sử dụng Giao thức Bundle Mạng chịu trễ từ Không gian," Proc. 59th Int 'l Astronautical Congress, Int' l Astronautical Federation, pp. 3123-3133,
+-[264]- WU, T.: "Tính trung lập của mạng, phân biệt đối xử băng thông rộng," Tạp chí Telecom. và Luật công nghệ cao, tập 2, trang 141-179, 2003.
+-[265]- WYLIE, J., BIGRIGG, M.W., STRUNK, J.D., GANGER, G.R., KILICCOTE, H., và KHOSLA, P.K.: "Hệ thống lưu trữ thông tin có thể chịu đựng được," IEEE Computer, tập 33, trang 61-68, tháng 8 năm 2000.
+-[266]- YE, Y., LI, T., ADJEROH, D., và ITENGAR, S, S.: "Một cuộc khảo sát về phát hiện phần mềm độc hại bằng cách sử dụng kỹ thuật khai thác dữ liệu," Khảo sát tính toán ACM, tập 50, Art. 41, tháng 6 năm 2017.
+-[267]- YU, T., HARTMAN, S., and RAEBURN, K.: "The Perils of Unauthenticated Encryption: Kerberos Version 4," Proc. NDSS Symposium, Internet Society, tháng 2 năm 2004.
+-[268]- YUVAL, G.: "Làm thế nào để lừa Rabin," Cryptologia, tập 3, trang 187-190, tháng 7 năm 1979.
+-[269]- ZHANG, Y., BRESLAU, L., PAXSON, V., và SHENKER, S.: "Về đặc điểm và nguồn gốc của tốc độ dòng chảy Internet," Proc. SIGCOMM 2002 Conf., ACM, trang 309-322, 2002.
+-[270]- ZHANG, Y., YUAN, X.và TZENG, N.F.: "Máy hút mật ong giả: Hướng tới máy hút rác hiệu quả và rộng rãi." Proc. 49th Int 'l Conf. trên các hệ thống và mạng đáng tin cậy, IEEE, trang 435-446, 2019.
+-[271]- Truy cập ngày 27 tháng 10 năm 2010. ^ ZIMMERMANN, P.R.: The Official PGP User's Guide, Cambridge, MA: M.I.T. Press, 1995a.
+-[272]- ZIPF, G.K.: Human Behavior and the Principle of Least Effort: An Introduction to Human Ecology, Boston: Addison-Wesley, 1949.
+-[273]- ZIV, J., và LEMPEL, Z.: "Một thuật toán phổ quát cho nén dữ liệu tuần tự," IEEE Trans. on Information Theory, vol. IT-3, pp. 337-343, tháng 5 năm 1977.
+-[1467]- Tấn công từ chối dịch vụ, 77, 437, 733, 7387-738, 745, 755
+-[4067]- Xếp hàng đợi, 153, 269, 367, 394, 395, 403, 416-417, 602
+-[5356]- Cuốn sách bán chạy nhất thế giới này kết hợp những phát triển mới nhất trong các hệ điều hành. Cuốn sách bắt đầu với các chương về các nguyên tắc, bao gồm các quy trình, quản lý bộ nhớ, hệ thống file, I/O, v. v. Sau đó, nó bao gồm ảo hóa, hệ thống bộ xử lý đa năng và bảo mật. Tiếp theo là hai nghiên cứu tình huống-UNIX/Linux và Windows. Kinh nghiệm thiết kế ba hệ điều hành (Amoeba, Globe và MINIX) của Tanenbaum cho ông
+-[5362]- Máy tính có thể được cấu trúc theo một hệ thống phân cấp từ phần cứng đến hệ điều hành. Cuốn sách này sẽ đề cập đến tất cả các cấp độ, bắt đầu từ cách thức hoạt động của bóng bán dẫn và kết thúc bằng thiết kế hệ điều hành. Tuy nhiên, không cần phải có kinh nghiệm trước đó về phần cứng hoặc phần mềm để theo dõi cuốn sách này, vì tất cả các chủ đề đều được bao hàm và giải thích bằng những thuật ngữ đơn giản ngay từ đầu. Các ví dụ được sử dụng xuyên suốt cuốn sách là Intel x86 và ARM.
+-[5366]- Andrew S. Tanenbaum có bằng S.B. từ M.I.T.và bằng tiến sĩ từ Đại học California tại Berkeley. Ông hiện là Giáo sư danh dự về Khoa học Máy tính tại Đại học Vrije, nơi ông dạy về hệ điều hành, mạng và các chủ đề liên quan trong hơn 40 năm. Nghiên cứu của ông về các hệ điều hành có độ tin cậy cao mặc dù ông cũng làm việc về trình biên dịch, hệ thống phân tán, bảo mật và các chủ đề khác trong những năm qua. Những dự án nghiên cứu này đã dẫn đến hơn 20
+-[5368]- Giáo sư Tanenbaum cũng là đồng tác giả của năm cuốn sách hiện đã xuất bản trong 24 phiên bản.Các cuốn sách đã được dịch sang 21 ngôn ngữ, bao gồm tiếng Basque, tiếng Trung, tiếng Pháp, tiếng Đức, tiếng Nhật, tiếng Hàn, tiếng Rumani, tiếng Serbia, tiếng Tây Ban Nha và tiếng Thái, và được sử dụng tại các trường đại học trên toàn thế giới.
+-[5370]- Ông cũng là tác giả củaMINIX, một bản saoUNIXban đầu được dự định sử dụng trong các phòng thí nghiệm lập trình của sinh viên.Đó là nguồn cảm hứng trực tiếp cho Linux và nền tảng mà Linux được phát triển ban đầu.
+-[5372]- Tanenbaum là thành viên của ACM, thành viên của IEEE và là thành viên của Viện Hàn lâm Khoa học và Nghệ thuật Hoàng gia Hà Lan. Ông đã giành được nhiều giải thưởng khoa học từ ACM, IEEE và USENIX, được liệt kê trên trang Wikipedia của mình. Ông cũng có hai bằng tiến sĩ danh dự. Trang chủ của ông là www.cs.vu.nl/\~ast.
+-[5374]- Nick Feamster là giáo sư khoa học máy tính Neubauer và Giám đốc Trung tâm dữ liệu và máy tính (CDAC) tại Đại học Chicago.Nghiên cứu của ông tập trung vào nhiều khía cạnh của mạng máy tính và các hệ thống mạng, với trọng tâm là hoạt động mạng, an ninh mạng và kiểm duyệt Internet, và các ứng dụng của học máy cho mạng máy tính.
+-[5376]- Ông nhận bằng tiến sĩ khoa học máy tính từ MIT năm 2005, và bằng SB và M. Eng. về Kỹ thuật điện và Khoa học máy tính từ MIT năm 2000 và 2001. Ông là một nhân viên giai đoạn đầu tại Looksmart (trở thành dịch vụ thư mục cho AltaVista), nơi ông viết trình thu thập web đầu tiên của công ty. Tại Damballa, ông đã giúp thiết kế thuật toán phát hiện botnet đầu tiên của công ty.
+-[5378]- Giáo sư Feamster là thành viên của ACM. Ông đã nhận được Giải thưởng Sự nghiệp Ban đầu của Tổng thống dành cho các nhà khoa học và kỹ sư (PECASE) vì những đóng góp của mình đối với các phương pháp tiếp cận dựa trên dữ liệu đối với an ninh mạng. Công trình ban đầu của ông về Nền tảng Điều khiển Định tuyến đã giành được Giải thưởng Kiểm tra Thời gian USENIX vì ảnh hưởng của nó đối với mạng được xác định bằng phần mềm. Ông đã tạo ra khóa học trực tuyến đầu tiên về chủ đề này. Ông
+-[5380]- Feamster là một vận động viên chạy đường dài, đã hoàn thành 20 cuộc đua marathon, bao gồm Boston, New York và Chicago.
+-[5382]- David J. Wetherall làm việc tại Google. Ông từng là Phó Giáo sư Khoa học Máy tính và Kỹ thuật tại Đại học Washington ở Seattle, đồng thời là cố vấn cho Intel Labs ở Seattle. Ông đến từ Úc, nơi ông nhận bằng cử nhân kỹ thuật điện từ Đại học Tây Úc và bằng Tiến sĩ khoa học máy tính từ M.I.T.
+-[5384]- Tiến sĩ Wetherall đã làm việc trong lĩnh vực mạng trong hai thập kỷ qua.Nghiên cứu của ông tập trung vào các hệ thống mạng, đặc biệt là mạng không dây và điện toán di động, thiết kế giao thức Internet và đo lường mạng.
+-[5386]- Ông đã nhận được giải thưởng Thử nghiệm thời gian ACM SIGCOMM cho nghiên cứu tiên phong trong mạng hoạt động, một kiến trúc giới thiệu nhanh chóng các dịch vụ mạng mới. Ông đã nhận được giải thưởng William Bennett của IEEE vì những đột phá trong lập bản đồ Internet. Nghiên cứu của ông đã được công nhận với giải thưởng CAREER NSF năm 2002 và ông trở thành thành viên Sloan năm 2004.
+-[5388]- Wetherall tham gia vào cộng đồng nghiên cứu mạng. Ông đã đồng chủ trì các uỷ ban chương trình của SIGCOMM, NSDI và MobiSys, đồng sáng lập các hội thảo ACM HotNets. Ông đã phục vụ trong nhiều uỷ ban chương trình cho các hội nghị mạng, và là biên tập viên của ACM Computer Communication Review.

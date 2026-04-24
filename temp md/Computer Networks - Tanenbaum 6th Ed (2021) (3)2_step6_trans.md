@@ -1,0 +1,1920 @@
+-[1]-Tăng lượng thông tin được gửi từ
+-[4]-/
+-[5]-bit/giây để
+-[8]-/
+-[12]-/
+-[16]-/
+-[20]-/
+-[26]-/
+-[34]-/
+-[35]-, thì
+-[38]-/
+-[43]-0.20v Điều này xảy ra sau vì mỗi
+-[46]-/
+-[50]-/
+-[51]-. Ngoài ra, lưu ý rằng
+-[54]-/
+-[55]-.
+-[65]-(a)
+-[69]-(c)   
+-[72]-<chi tiết>
+-[73]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[76]-</details>
+-[78]-(b)
+-[92]-(d)
+-[105]-/
+-[106]-, và tính toán
+-[115]-/
+-[116]-thông qua
+-[119]-/
+-[127]-/
+-[128]-stations, mã Walsh có thể cung cấp
+-[131]-/
+-[132]-chuỗi chip trực giao
+-[134]-có chiều dài
+-[137]-/
+-[142]-# Ghép kênh phân chia bước sóng
+-[147]-Hình 2-23. Ghép kênh phân chia bước sóng.
+-[163]-# 2.5 MẠNG ĐIỆN THOẠI CÔNG CỘNG
+-[171]-# 2.5.1 Cấu trúc của hệ thống điện thoại
+-[176]-/
+-[180]-/
+-[187]-<chi tiết>
+-[188]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[191]-</details>
+-[193]-(a)
+-[197]-<chi tiết>
+-[198]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[201]-</details>
+-[203]-(b)
+-[207]-<chi tiết>
+-[208]-<summary>sơ đồ</summary>
+-[210]-```nàng tiên cá
+-[211]-đồ thị TD
+-[212]- A["Nút"] --> B["Nút"]
+-[213]- B --> C["Nút"]
+-[214]- C --> D["Nút"]
+-[215]- D --> E["Nút"]
+-[216]- E --> F["Nút"]
+-[217]- F --> G["Nút"]
+-[218]- G --> H["Nút"]
+-[219]- H --> I["Node"]
+-[220]- Tôi --> J["Nút"]
+-[221]- J --> K["Nút"]
+-[222]- K --> L["Nút"]
+-[223]- L --> M["Nút"]
+-[224]- M --> N["Nút"]
+-[225]- N --> O["Nút"]
+-[226]- O --> P["Nút"]
+-[227]- P --> Q["Nút"]
+-[228]- Q --> R["Nút"]
+-[229]- R --> S["Nút"]
+-[230]- S --> T["Nút"]
+-[231]- T --> U["Nút"]
+-[232]- U --> V["Nút"]
+-[233]- V --> W["Nút"]
+-[234]- W --> X["Nút"]
+-[235]- X --> Y["Nút"]
+-[236]- Y --> Z["Nút"]
+-[237]-```
+-[238]-</details>
+-[240]-(c)   
+-[252]-/
+-[269]-<chi tiết>
+-[270]-<tóm tắt>sơ đồ</tóm tắt>
+-[272]-```nàng tiên cá
+-[273]-đồ thị LR
+-[274]- A["Điện thoại"] --> B["Kết thúc văn phòng"]
+-[275]- B --> C["Văn phòng thu phí"]
+-[276]- C --> D["Các văn phòng chuyển mạch trung gian"]
+-[277]- D --> E["Văn phòng thu phí"]
+-[278]- E --> F["Kết thúc văn phòng"]
+-[279]- F --> G["Điện thoại"]
+-[280]- B --> H["Vòng lặp cục bộ"]
+-[281]- B --> I["Trục nối thu phí"]
+-[282]- C --> J["Đường dây liên lạc có băng thông rất cao"]
+-[283]- E --> K["Trống thu phí kết nối"]
+-[284]- F --> L["Vòng lặp cục bộ"]
+-[285]-```
+-[286]-</details>
+-[306]-# Modem điện thoại
+-[316]-<chi tiết>
+-[317]-<tóm tắt>sơ đồ</tóm tắt>
+-[319]-```nàng tiên cá
+-[320]-đồ thị TD
+-[321]- A["Máy tính"] --> B["Modem"]
+-[322]- B --> C["Vòng lặp cục bộ (analog)"]
+-[323]- C --> D["Codec"]
+-[324]- D --> E["Đường trục (kỹ thuật số, cáp quang)"]
+-[325]- E --> F["Dòng kỹ thuật số"]
+-[326]- F --> G["ISP 2"]
+-[327]- E --> H["Dòng Analog"]
+-[328]- H --> I["Modem"]
+-[329]- Tôi --> J["ISP 1"]
+-[330]- D --> K["Kết thúc văn phòng"]
+-[331]- K --> L["Codec"]
+-[332]- L --> M["Modem"]
+-[333]-```
+-[334]-</details>
+-[350]-Hình 2-27. Một số tiêu chuẩn modem và tốc độ bit của chúng
+-[364]-# Đường dây thuê bao kỹ thuật số (DSL)
+-[380]-<chi tiết>
+-[381]-<tóm tắt>dòng</tóm tắt>
+-[383]-| Mét | Mb/giây |
+-[384]-| :--- | :--- |
+-[385]-| 0 | 51 |
+-[386]-| 1000 | 26 |
+-[387]-| 1500 | 13 |
+-[388]-| 2700 | 8 |
+-[389]-| 3700 | 6 |
+-[390]-| 5000 | 2 |
+-[391]-| 5500 | 1 |
+-[392]-</details>
+-[406]-<chi tiết>
+-[407]-<tóm tắt>dòng</tóm tắt>
+-[409]-| Tần số | Quyền lực |
+-[410]-| --------- | ----- |
+-[411]-| 0 | 0 |
+-[412]-| 25 | 256 |
+-[413]-| 1100 kHz | 0 |
+-[414]-</details>
+-[416]-Hình 2-29. Hoạt động của ADSL sử dụng điều chế đa âm rời rạc.
+-[432]-<chi tiết>
+-[433]-<summary>sơ đồ</summary>
+-[435]-```nàng tiên cá
+-[436]-đồ thị TD
+-[437]- A["Công tắc giọng nói"] --> B["Codec"]
+-[438]- B --> C["Bộ chia"]
+-[439]- C --> D["DSLAM"]
+-[440]- D --> E["Tới ISP"]
+-[441]- F["Văn phòng cuối công ty điện thoại"] --> G["Đường dây điện thoại"]
+-[442]- G --> H["NID"]
+-[443]- H --> I["modem ADSL"]
+-[444]- Tôi --> J["Ethernet"]
+-[445]- J --> K["Máy tính"]
+-[446]- L["Cơ sở khách hàng"] --> M["Điện thoại"]
+-[447]- M --> N["Bộ chia"]
+-[448]- N --> O["modem ADSL"]
+-[449]- O --> P["Ethernet"]
+-[450]- P --> Q["Máy tính"]
+-[451]-```
+-[452]-</details>
+-[454]-Hình 2-30. Cấu hình thiết bị ADSL điển hình.
+-[464]-# Fiber To The X (FTTX)
+-[478]-<chi tiết>
+-[479]-<tóm tắt>sơ đồ</tóm tắt>
+-[481]-```nàng tiên cá
+-[482]-đồ thị TD
+-[483]- A["Phần còn lại của mạng"] --> B["End office"]
+-[484]- B --> C["→ λ_down"]
+-[485]- B --> D["← λ_up"]
+-[486]- C --> E["Sợi"]
+-[487]- D --> E
+-[488]- E --> F["Bộ chia/kết hợp quang"]
+-[489]- F --> G["λ_down"]
+-[490]- F --> H["← λ_up"]
+-[491]- G --> I["Đầu Ra 1"]
+-[492]- H --> J["Đầu ra 2"]
+-[493]- Tôi --> K["Đầu Ra 3"]
+-[494]- J --> L["Đầu ra 4"]
+-[495]-```
+-[496]-</details>
+-[506]-# 2.5.3 Đường trục và ghép kênh
+-[512]-# Số hóa tín hiệu giọng nói
+-[519]-/
+-[525]-/
+-[529]-/
+-[530]-, hoặc 64 kbps.
+-[535]-/
+-[540]-# T-Carrier: Ghép kênh tín hiệu số trên mạng điện thoại
+-[545]-/
+-[550]-Một khung bao gồm
+-[553]-/
+-[557]-/
+-[562]-<chi tiết>
+-[563]-<tóm tắt>thanh</tóm tắt>
+-[565]-| Kênh | Loại bit | Giá trị |
+-[566]-|----------|------------------------------|-------|
+-[568]-| 1 | Kênh 1 | 0 |
+-[569]-| 1 | Kênh 2 | 1 |
+-[570]-| 1 | Kênh 2 | 0 |
+-[571]-| 1 | Kênh 3 | 1 |
+-[572]-| 1 | Kênh 3 | 0 |
+-[573]-| 1 | Kênh 4 | 1 |
+-[575]-| 3 | Kênh 3 | 0 |
+-[576]-| 3 | Kênh 4 | 1 |
+-[577]-| 4 | Kênh 4 | 1 |
+-[579]-| 24 | Kênh 24 | 1 |
+-[581]-</details>
+-[583]-Hình 2-32. Sóng mang T1 (1,544 Mbps).
+-[594]-/
+-[603]-<chi tiết>
+-[604]-<tóm tắt>sơ đồ</tóm tắt>
+-[606]-```nàng tiên cá
+-[607]-đồ thị LR
+-[608]- A["4 T1 phát vào"] --> B["4:1"]
+-[609]- C["1 T2 phát ra"] --> B
+-[610]- B --> D["6:5 4 3 2 1 0"]
+-[611]- E["7 T2 phát vào"] --> F["7:1"]
+-[612]- G["6 T3 phát trực tiếp"] --> H["6:1"]
+-[613]- H --> I["274.176 Mbps"]
+-[614]- kiểu A điền:#f9f,đột quỵ:#333
+-[615]- kiểu C điền:#f9f,đột quỵ:#333
+-[616]- kiểu E điền:#f9f,đột quỵ:#333
+-[617]- kiểu G tô:#f9f,đột quỵ:#333
+-[618]- kiểu B điền:#ccf,đột quỵ:#333
+-[619]- kiểu F điền:#ccf,đột quỵ:#333
+-[620]- kiểu H điền:#ccf,đột quỵ:#333
+-[621]- kiểu tôi điền:#ccf,đột quỵ:#333
+-[622]-```
+-[623]-</details>
+-[625]-Hình 2-33. Ghép kênh T1 vào các sóng mang cao hơn.
+-[631]-# Mạng quang ghép kênh: SONET/SDH
+-[639]-Thiết kế SONET có bốn mục tiêu chính:
+-[649]-/
+-[655]-/
+-[661]-/
+-[668]-<chi tiết>
+-[669]-<tóm tắt>bar_stacked</tóm tắt>
+-[705]-</details>
+-[707]-Hình 2-34. Hai khung SONET giáp lưng.
+-[711]-87 cột cuối cùng của mỗi khung giữ
+-[714]-/
+-[723]-Hình 2-35. Tốc độ ghép kênh SONET và SDH.
+-[727]-# 2.5.4 Chuyển đổi
+-[735]-# Chuyển mạch
+-[747]-<chi tiết>
+-[748]-<tóm tắt>sơ đồ</tóm tắt>
+-[750]-```nàng tiên cá
+-[751]-đồ thị TD
+-[752]- đồ thị con (a)
+-[753]- A["Máy tính"] --> B["Chuyển văn phòng"]
+-[755]- B --> E["Chuyển văn phòng"]
+-[756]- D --> F["Chuyển văn phòng"]
+-[757]- kết thúc
+-[758]- đồ thị con (b)
+-[759]- G["Máy tính"] --> H["Chuyển văn phòng"]
+-[761]- H --> K["Chuyển văn phòng"]
+-[762]- J --> L["Chuyển văn phòng"]
+-[763]- K --> M["Chuyển văn phòng"]
+-[764]- L --> N["Chuyển văn phòng"]
+-[765]- M --> O["Chuyển văn phòng"]
+-[766]- N --> P["Chuyển văn phòng"]
+-[767]- O --> Q["Chuyển văn phòng"]
+-[768]- P --> R["Chuyển văn phòng"]
+-[769]- kết thúc
+-[770]- kiểu (a) điền:#f9f,đột quỵ:#333
+-[771]- kiểu (b) điền:#ccf,đột quỵ:#333
+-[772]-```
+-[773]-</details>
+-[775]-Hình 2-36. (a) Chuyển mạch. (b) Chuyển mạch gói.
+-[781]-# Chuyển gói
+-[808]-Hình 2-38. So sánh mạng chuyển mạch kênh và mạng chuyển mạch gói.
+-[810]-# 2.6 MẠNG DI ĐỘNG
+-[816]-# 2.6.1 Các khái niệm phổ biến: Ô, Chuyển giao, Phân trang
+-[824]-<chi tiết>
+-[825]-<summary>text_image</summary>
+-[827]-B
+-[828]-G C
+-[829]-A D
+-[830]-F E
+-[831]-B
+-[832]-G C
+-[833]-A D
+-[834]-E E
+-[835]-</details>
+-[837]-(a)
+-[841]-<chi tiết>
+-[842]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[845]-</details>
+-[847]-(b)   
+-[862]-# 2.6.2 Công nghệ thế hệ thứ nhất (1G): Thoại Analog
+-[876]-# Quản lý cuộc gọi
+-[888]-# 2.6.3 Công nghệ thế hệ thứ hai (2G): Giọng nói kỹ thuật số
+-[896]-# 2.6.4 GSM: Hệ thống thông tin di động toàn cầu
+-[906]-<chi tiết>
+-[907]-<tóm tắt>sơ đồ</tóm tắt>
+-[909]-```nàng tiên cá
+-[910]-đồ thị TD
+-[911]- A["Giao diện không khí"] --> B["BSC"]
+-[912]- C["Thẻ SIM"] --> D["BSC"]
+-[913]- E["Thiết bị cầm tay"] --> F["BSC"]
+-[914]- G["Tháp di động và trạm gốc"] --> H["BSC"]
+-[915]- I["HLR"] --> J["MSC"]
+-[916]- K["VLR"] --> L["PSTN"]
+-[917]- B --> J
+-[918]- D --> J
+-[919]- F --> J
+-[920]- H --> J
+-[921]- J --> L
+-[922]-```
+-[923]-</details>
+-[925]-Hình 2-40. Kiến trúc mạng di động GSM.
+-[936]-/
+-[944]-/
+-[945]-(bao gồm một
+-[948]-/
+-[951]-Một khung dữ liệu được truyền trong 547
+-[954]-/
+-[959]-<chi tiết>
+-[960]-<tóm tắt>khác</tóm tắt>
+-[963]-| --------------- | -------------- | -------------- |
+-[964]-| 959,8 MHz | 124 | - |
+-[965]-| 935,4 MHz | 2 | - |
+-[966]-| 935,2 MHz | 1 | - |
+-[967]-| 914,8 MHz | - | 124 |
+-[968]-| 890,4 MHz | - | 2 |
+-[969]-| 890,2 MHz | - | 1 |
+-[970]-</details>
+-[978]-<chi tiết>
+-[979]-<tóm tắt>khác</tóm tắt>
+-[1009]-</details>
+-[1011]-Hình 2-42. Một phần của cấu trúc khung GSM.
+-[1025]-# 2.6.5 Công nghệ thế hệ thứ ba (3G): Dữ liệu và thoại kỹ thuật số
+-[1033]-1. Truyền giọng nói chất lượng cao.   
+-[1034]-2. Nhắn tin (thay thế email, fax, SMS, trò chuyện, v.v.).   
+-[1035]-3. Đa phương tiện (phát nhạc, xem video, phim, truyền hình, v.v.).   
+-[1074]-<chi tiết>
+-[1075]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1077]-(a)
+-[1078]-...
+-[1079]-(b)
+-[1080]-...
+-[1081]-(c)
+-[1082]-</details>
+-[1086]-# 2.6.6 Công nghệ thế hệ thứ tư (4G): Chuyển mạch gói
+-[1107]-# 2.6.7 Công nghệ thế hệ thứ năm (5G)
+-[1123]-# 2.7 MẠNG CÁP
+-[1133]-<chi tiết>
+-[1134]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1136]-Ăng-ten thu tín hiệu ở xa
+-[1137]-Đầu cuối
+-[1138]-Nhấn
+-[1139]-Cáp đồng trục
+-[1140]-Thả cáp
+-[1141]-</details>
+-[1143]-Hình 2-44. Một hệ thống truyền hình cáp đầu tiên.
+-[1149]-# 2.7.2 Truy cập Internet băng thông rộng qua cáp: Mạng HFC
+-[1157]-<chi tiết>
+-[1158]-<tóm tắt>sơ đồ</tóm tắt>
+-[1160]-```nàng tiên cá
+-[1161]-đồ thị TD
+-[1162]- A["Head-end"] --> B["Switch"]
+-[1163]- A --> C["Đường trục cáp quang băng thông cao"]
+-[1164]- C --> D["Nút sợi quang"]
+-[1165]- D --> E["Cáp đồng trục"]
+-[1166]- A --> F["Sợi"]
+-[1167]- F --> G["Nhấn"]
+-[1168]- A --> H["Nhà"]
+-[1169]- H --> I["Cáp đồng trục"]
+-[1170]-```
+-[1171]-</details>
+-[1173]-(a)
+-[1177]-<chi tiết>
+-[1178]-<tóm tắt>sơ đồ</tóm tắt>
+-[1180]-```nàng tiên cá
+-[1181]-đồ thị TD
+-[1182]- A["Văn phòng thu phí"] --> B["Đường trục cáp quang băng thông cao"]
+-[1183]- B --> C["Sợi"]
+-[1184]- C --> D["Kết thúc văn phòng"]
+-[1185]- D --> E["Cặp xoắn đồng"]
+-[1186]- E --> F["Vòng lặp cục bộ"]
+-[1187]- F --> G["Nhà"]
+-[1188]- kiểu A điền:#f9f,đột quỵ:#333
+-[1189]- kiểu B điền:#f9f,đột quỵ:#333
+-[1190]- kiểu C điền:#ccf,đột quỵ:#333
+-[1191]- kiểu D điền:#cfc,đột quỵ:#333
+-[1192]- kiểu E điền:#fcc,đột quỵ:#333
+-[1193]- kiểu F điền:#fcf,đột quỵ:#333
+-[1194]- kiểu G điền:#cff,đột quỵ:#333
+-[1195]-```
+-[1196]-</details>
+-[1198]-(b)   
+-[1211]-<chi tiết>
+-[1212]-<tóm tắt>bar_stacked</tóm tắt>
+-[1218]-</details>
+-[1226]-# 2.7.3 TÀI LIỆU
+-[1262]-<chi tiết>
+-[1263]-<tóm tắt>sơ đồ</tóm tắt>
+-[1265]-```nàng tiên cá
+-[1266]-đồ thị LR
+-[1267]- ISP -->|Fiber| Đầu cuối
+-[1270]- Đầu cuối --> Modem
+-[1271]-```
+-[1272]-</details>
+-[1276]-# 2.8 VỆ TINH TRUYỀN THÔNG
+-[1289]-/
+-[1293]-/
+-[1297]-/
+-[1302]-# 2.8.1 Vệ tinh địa tĩnh
+-[1312]-<chi tiết>
+-[1313]-<tóm tắt>thanh</tóm tắt>
+-[1316]-|---|---|---|---|
+-[1317]-| 35.000 | ĐỊA LÝ | 270 | 3 |
+-[1319]-| 10.000 | MEO | 35-85 | 10 |
+-[1322]-</details>
+-[1338]-Hình 2-49. Các băng tần vệ tinh chính
+-[1352]-<chi tiết>
+-[1353]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1355]-Truyền thông
+-[1356]-vệ tinh
+-[1357]-1
+-[1358]-2
+-[1359]-3
+-[1360]-4
+-[1361]-Hub
+-[1362]-VSAT
+-[1363]-</details>
+-[1365]-Hình 2-50. VSAT sử dụng hub.
+-[1374]-/
+-[1378]-/
+-[1385]-# 2.8.2 Vệ tinh quỹ đạo Trái đất trung bình
+-[1389]-# 2.8.3 Vệ tinh quỹ đạo Trái đất thấp
+-[1400]-/
+-[1413]-<chi tiết>
+-[1414]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1416]-Mỗi vệ tinh có
+-[1417]-bốn người hàng xóm
+-[1418]-</details>
+-[1424]-<chi tiết>
+-[1425]-<tóm tắt>sơ đồ</tóm tắt>
+-[1427]-```nàng tiên cá
+-[1428]-đồ thị TD
+-[1429]- A["Vệ tinh chuyển mạch trong không gian"] --> B["Vệ tinh ống cong"]
+-[1430]- B --> C["Chuyển mạch trên mặt đất"]
+-[1431]- C --> D["Vệ tinh có các vệ tinh quay quanh"]
+-[1432]- D --> E["Thế giới với Trái đất"]
+-[1433]- kiểu A điền:#f9f,đột quỵ:#333
+-[1434]- kiểu B điền:#ccf,đột quỵ:#333
+-[1435]- kiểu C điền:#cfc,đột quỵ:#333
+-[1436]- kiểu D điền:#fcc,đột quỵ:#333
+-[1437]-```
+-[1438]-</details>
+-[1447]-/
+-[1452]-# 2.9 SO SÁNH CÁC MẠNG TRUY CẬP KHÁC NHAU
+-[1456]-# 2.9.1 Mạng truy cập mặt đất: Cáp, cáp quang và ADSL
+-[1476]-# 2.9.2 Vệ tinh so với mạng mặt đất
+-[1496]-# 2.10 CHÍNH SÁCH TẠI LỚP VẬT LÝ
+-[1500]-# 2.10.1 Phân bổ phổ
+-[1513]-/
+-[1524]-<chi tiết>
+-[1525]-<tóm tắt>thanh</tóm tắt>
+-[1528]-|-------------|-----------------|-------------------|
+-[1529]-| Ban nhạc ISM | 26 | 100 |
+-[1530]-| Ban nhạc ISM | 83,5 | 255 |
+-[1531]-| Ban nhạc U-NII | 5,25 | 100 |
+-[1532]-| Ban nhạc U-NII | 5,35 | 100 |
+-[1533]-| Ban nhạc U-NII | 5,47 | 100 |
+-[1534]-| Ban nhạc U-NII | 5.725 | 100 |
+-[1535]-| Ban nhạc U-NII | 5.825 | 100 |
+-[1536]-</details>
+-[1548]-# 2.10.2 Mạng di động
+-[1564]-# 2.10.3 Mạng điện thoại
+-[1578]-<chi tiết>
+-[1579]-<tóm tắt>sơ đồ</tóm tắt>
+-[1581]-```nàng tiên cá
+-[1582]-đồ thị TD
+-[1583]- subgraph_LATA_1["Tới vòng lặp cục bộ"]
+-[1584]- A1["1"] --> B1["2"]
+-[1585]- A2["1"] --> B2["2"]
+-[1586]- A3["1"] --> B3["2"]
+-[1587]- A4["1"] --> B4["2"]
+-[1588]- A5["1"] --> B5["2"]
+-[1589]- A6["1"] --> B6["2"]
+-[1590]- A7["1"] --> B7["2"]
+-[1591]- A8["1"] --> B8["2"]
+-[1592]- A9["1"] --> B9["2"]
+-[1593]- A10["1"] --> B10["2"]
+-[1594]- A11["1"] --> B11["2"]
+-[1595]- A12["1"] --> B12["2"]
+-[1596]- A13["1"] --> B13["2"]
+-[1597]- A14["1"] --> B14["2"]
+-[1598]- A15["1"] --> B15["2"]
+-[1599]- A16["1"] --> B16["2"]
+-[1600]- A17["1"] --> B17["2"]
+-[1601]- A18["1"] --> B18["2"]
+-[1602]- A19["1"] --> B19["2"]
+-[1603]- A20["1"] --> B20["2"]
+-[1604]- A21["1"] --> B21["2"]
+-[1605]- A22["1"] --> B22["2"]
+-[1606]- A23["1"] --> B23["2"]
+-[1607]- A24["1"] --> B24["2"]
+-[1608]- A25["1"] --> B25["2"]
+-[1609]- A26["1"] --> B26["2"]
+-[1610]- A27["1"] --> B27["2"]
+-[1611]- A28["1"] --> B28["2"]
+-[1612]- A29["1"] --> B29["2"]
+-[1613]- A30["1"] --> B30["2"]
+-[1614]- A31["1"] --> B31["2"]
+-[1615]- A32["1"] --> B32["2"]
+-[1616]- A33["1"] --> B33["2"]
+-[1617]- A34["1"] --> B34["2"]
+-[1618]- A35["1"] --> B35["2"]
+-[1619]- A36["1"] --> B36["2"]
+-[1620]- A37["1"] --> B37["2"]
+-[1621]- A38["1"] --> B38["2"]
+-[1622]- A39["1"] --> B39["2"]
+-[1623]- A40["1"] --> B40["2"]
+-[1624]- A41["1"] --> B41["2"]
+-[1625]- A42["1"] --> B42["2"]
+-[1626]- A43["1"] --> B43["2"]
+-[1627]- A44["1"] --> B44["2"]
+-[1628]- A45["1"] --> B45["2"]
+-[1629]- A46["1"] --> B46["2"]
+-[1630]- A47["1"] --> B47["2"]
+-[1631]- A48["1"] --> B48["2"]
+-[1632]- A49["1"] --> B49["2"]
+-[1633]- A50["1"] --> B50["2"]
+-[1634]- A51["1"] --> B51["2"]
+-[1635]- A52["1"] --> B52["2"]
+-[1636]- A53["1"] --> B53["2"]
+-[1637]- A54["1"] --> B54["2"]
+-[1638]- A55["1"] --> B55["2"]
+-[1639]- A56["1"] --> B56["2"]
+-[1640]- A57["1"] --> B57["2"]
+-[1641]- A58["1"] --> B58["2"]
+-[1642]- A59["1"] --> B59["2"]
+-[1643]- A60["1"] --> B60["2"]
+-[1644]- A61["1"] --> B61["2"]
+-[1645]- A62["1"] --> B62["2"]
+-[1646]- A63["1"] --> B63["2"]
+-[1647]- A64["1"] --> B64["2"]
+-[1648]- A65["1"] --> B65["2"]
+-[1649]- A66["1"] --> B66["2"]
+-[1650]- A67["1"] --> B67["2"]
+-[1651]- A68["1"] --> B68["2"]
+-[1652]- A69["1"] --> B69["2"]
+-[1653]- A70["1"] --> B70["2"]
+-[1654]- A71["1"] --> B71["2"]
+-[1655]- A72["1"] --> B72["2"]
+-[1656]- A73["1"] --> B73["2"]
+-[1657]- A74["1"] --> B74["2"]
+-[1658]- A75["1"] --> B75["2"]
+-[1659]- A76["1"] --> B76["2"]
+-[1660]- A77["1"] --> B77["2"]
+-[1661]- A78["1"] --> B78["2"]
+-[1662]- A79["1"] --> B79["2"]
+-[1663]- A80["Cuối văn phòng"]
+-[1664]- kết thúc
+-[1665]- subgraph_LATA_3["Văn phòng song song"]
+-[1666]- C
+-[1667]-D
+-[1668]- E
+-[1669]- F
+-[1670]- G
+-[1671]-H
+-[1672]- Tôi
+-[1673]- J
+-[1674]- K
+-[1675]- L
+-[1676]- M
+-[1677]-N
+-[1678]- O
+-[1679]- P
+-[1680]-Q
+-[1681]-R
+-[1682]- S
+-[1683]-T
+-[1684]- Bạn
+-[1685]- V
+-[1686]- W
+-[1687]- X
+-[1688]- Y
+-[1689]- Z
+-[1690]- AA
+-[1691]- AB
+-[1692]-AC
+-[1693]- AD
+-[1694]- AE
+-[1695]-AF
+-[1696]- AG
+-[1697]-À
+-[1698]- AI
+-[1699]- AJ
+-[1700]- AK
+-[1701]-AL
+-[1702]- AM
+-[1703]- AN
+-[1704]- AO
+-[1705]-AP
+-[1706]-Q
+-[1707]- AR
+-[1708]- NHƯ
+-[1709]- TẠI
+-[1710]- AU
+-[1711]- AV
+-[1712]- AW
+-[1713]- AX
+-[1714]- AZ
+-[1715]- BA
+-[1716]- BB
+-[1717]- TCN
+-[1718]- BD
+-[1719]- ĐƯỢC
+-[1720]- BF
+-[1721]- BG
+-[1722]-BH
+-[1723]- BI
+-[1724]- BJ
+-[1725]- BK
+-[1726]-BL
+-[1727]- BM
+-[1728]-BN
+-[1729]- BỘ
+-[1730]- BP
+-[1731]- BPB
+-[1732]- BPB
+-[1733]- BPB
+-[1734]- BPB
+-[1735]- BPB
+-[1736]- BPB
+-[1737]- BPB
+-[1738]- BPB
+-[1739]- BPB
+-[1740]- BPB
+-[1741]- BPB
+-[1742]- BPB
+-[1743]- BPB
+-[1744]- BPB
+-[1745]- BPB
+-[1746]- BPB
+-[1747]- kết thúc
+-[1748]-```
+-[1749]-</details>
+-[1765]-# 2.11 TÓM TẮT
+-[1781]-# VẤN ĐỀ
+-[1789]-/
+-[1796]-9. Tính hệ số Fourier cho hàm
+-[1799]-/
+-[1800]-.   
+-[1812]-/
+-[1813]-và
+-[1816]-/
+-[1819]-20. Mười tín hiệu, mỗi tín hiệu yêu cầu
+-[1822]-/
+-[1826]-/
+-[1827]-rộng.   
+-[1828]-21. Giả sử rằng
+-[1831]-/
+-[1832]-, và
+-[1835]-/
+-[1840]-/
+-[1841]-rồi
+-[1844]-/
+-[1845]-cũng bằng 0. Chứng minh điều này.   
+-[1850]-24. Máy thu CDMA có các chip sau:
+-[1853]-/
+-[1862]-/
+-[1870]-/
+-[1871]-giây?   
+-[1874]-(b) Hệ thống T1 PCM.
+-[1881]-/
+-[1886]-(a) Dịch vụ DS-1 (1,544 Mbps)?
+-[1888]-(b) Dịch vụ CEPT-1 Châu Âu (2,048 Mbps)?
+-[1890]-(c) Dịch vụ DS-2 (6,312 Mbps)?
+-[1899]-/
+-[1909]-/
+-[1917]-(a) Ethernet 10 Mbps
+-[1919]-(b) Ethernet 100 Mbps
+-[1921]-(c) Không dây 54-Mbps.
+-[1927]-/
+-[1931]-/
+-[1937]-/
+-[1938]-.   
+-[1947]-# 3
+-[1949]-# LỚP LIÊN KẾT DỮ LIỆU
+-[1957]-# 3.1 VẤN ĐỀ THIẾT KẾ LỚP LIÊN KẾT DỮ LIỆU
+-[1963]-3. Phát hiện và sửa lỗi truyền tải (Phần 3.1.3).   
+-[1970]-<chi tiết>
+-[1971]-<tóm tắt>sơ đồ</tóm tắt>
+-[1973]-```nàng tiên cá
+-[1974]-đồ thị TD
+-[1975]- A["Máy gửi"] --> B["Gói"]
+-[1976]- B --> C["Tiêu đề"]
+-[1977]- C --> D["Trường tải trọng"]
+-[1978]- D --> E["Trailer"]
+-[1979]- F["Máy nhận"] --> G["Gói"]
+-[1980]- G --> H["Tiêu đề"]
+-[1981]- H --> I["Trường tải trọng"]
+-[1982]- Tôi --> J["Trailer"]
+-[1983]- C --> K["Khung"]
+-[1984]- Tôi --> K
+-[1985]-```
+-[1986]-</details>
+-[1988]-Hình 3-1. Mối quan hệ giữa gói và khung.
+-[1992]-# 3.1.1 Dịch vụ được cung cấp cho Lớp Mạng
+-[1998]-<chi tiết>
+-[1999]-<summary>text_image</summary>
+-[2001]-Chủ nhà 1
+-[2002]-4
+-[2003]-3
+-[2004]-2
+-[2005]-1
+-[2006]-ảo
+-[2007]-đường dẫn dữ liệu
+-[2008]-Chủ nhà 2
+-[2009]-4
+-[2010]-3
+-[2011]-2
+-[2012]-1
+-[2013]-</details>
+-[2015]-(a)
+-[2019]-<chi tiết>
+-[2020]-<summary>text_image</summary>
+-[2022]-Chủ nhà 1
+-[2023]-4
+-[2024]-3
+-[2025]-2
+-[2026]-1
+-[2027]-Thực tế
+-[2028]-đường dẫn dữ liệu
+-[2029]-Chủ nhà 2
+-[2030]-4
+-[2031]-3
+-[2032]-2
+-[2033]-1
+-[2034]-</details>
+-[2036]-(b)   
+-[2037]-Hình 3-2. (a) Giao tiếp ảo. (b) Giao tiếp thực tế.
+-[2041]-1. Dịch vụ không kết nối không được thừa nhận.   
+-[2042]-2. Dịch vụ không kết nối được thừa nhận   
+-[2043]-3. Dịch vụ hướng kết nối được thừa nhận.
+-[2059]-# 3.1.2 Đóng khung
+-[2067]-1. Số byte.   
+-[2068]-2. Gắn cờ byte bằng cách nhồi byte.   
+-[2069]-3. Gắn cờ các bit bằng cách nhồi bit.   
+-[2070]-4. Vi phạm mã hóa lớp vật lý.
+-[2078]-<chi tiết>
+-[2079]-<summary>text_image</summary>
+-[2081]-Số byte
+-[2083]-Khung 1 Khung 2 Khung 3 Khung 4
+-[2084]-5 byte 5 byte 8 byte 8 byte
+-[2085]-Một byte
+-[2086]-</details>
+-[2088]-(a)
+-[2092]-<chi tiết>
+-[2093]-<summary>text_image</summary>
+-[2095]-Lỗi
+-[2097]-Frame 1 Frame 2 (Sai) Bây giờ là số byte
+-[2098]-</details>
+-[2100]-(b)   
+-[2113]-<chi tiết>
+-[2114]-<tóm tắt>sơ đồ</tóm tắt>
+-[2116]-```nàng tiên cá
+-[2117]-đồ thị TD
+-[2118]- A["Byte gốc"] --> B1["A FLAG B"]
+-[2119]- B1 --> C1["A ESC B"]
+-[2120]- C1 --> D1["A ESC B"]
+-[2121]- D1 --> E1["A ESC B"]
+-[2122]- E1 --> F1["A ESC B"]
+-[2123]- F1 --> G1["A ESC B"]
+-[2125]- H["Sau khi nhồi"] --> I1["A ESC B"]
+-[2126]- I1 --> J1["A ESC B"]
+-[2127]- J1 --> K1["E5 CỜ B"]
+-[2129]- kiểu A điền:#f9f,đột quỵ:#333
+-[2130]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[2131]-```
+-[2132]-</details>
+-[2144]-<chi tiết>
+-[2145]-<summary>text_image</summary>
+-[2149]-Các bit được nhồi
+-[2151]-</details>
+-[2163]-# 3.1.3 Kiểm soát lỗi
+-[2179]-# 3.1.4 Kiểm soát luồng
+-[2191]-# 3.2 PHÁT HIỆN VÀ SỬA LỖI
+-[2215]-# 3.2.1 Mã sửa lỗi
+-[2217]-Chúng ta sẽ kiểm tra bốn mã sửa lỗi khác nhau:
+-[2219]-1. Mã Hamming.   
+-[2220]-2. Mã chập nhị phân.   
+-[2221]-3. Mã Reed-Solomon.   
+-[2222]-4. Mã kiểm tra chẵn lẻ mật độ thấp.
+-[2229]-/
+-[2230]-). Chúng tôi sẽ mô tả điều này như một
+-[2233]-/
+-[2240]-10001001
+-[2241]-10110001
+-[2242]-00111000
+-[2248]-Trong hầu hết các ứng dụng truyền dữ liệu, tất cả
+-[2251]-/
+-[2255]-/
+-[2259]-/
+-[2260]-hoặc
+-[2263]-/
+-[2269]-/
+-[2273]-/
+-[2278]-0000000000, 0000011111, 1111100000 và 1111111111
+-[2287]-/
+-[2291]-/
+-[2292]-thông điệp pháp lý yêu cầu
+-[2295]-/
+-[2299]-/
+-[2300]-, chúng ta phải có
+-[2303]-/
+-[2304]-. sử dụng
+-[2307]-/
+-[2308]-, yêu cầu này trở thành
+-[2312]-Cho
+-[2315]-/
+-[2321]-/
+-[2322]-và
+-[2325]-/
+-[2330]-<chi tiết>
+-[2331]-<tóm tắt>sơ đồ</tóm tắt>
+-[2333]-```nàng tiên cá
+-[2334]-đồ thị TD
+-[2335]- A["Tin nhắn 1000001"] --> B["Đã gửi từ mã"]
+-[2336]- B --> C["Kiểm tra bit"]
+-[2338]- D --> E["Đã nhận được từ mã"]
+-[2339]- E --> F["Hội chứng 0 1 0 1"]
+-[2340]- F --> G["Kiểm tra kết quả"]
+-[2341]- G --> H["Lật bit 5"]
+-[2342]- H --> I["Tin nhắn 1000001"]
+-[2343]- kiểu A điền:#f9f,đột quỵ:#333
+-[2344]- kiểu tôi điền:#f9f,đột quỵ:#333
+-[2345]-```
+-[2346]-</details>
+-[2357]-/
+-[2366]-<chi tiết>
+-[2367]-<tóm tắt>sơ đồ</tóm tắt>
+-[2369]-```nàng tiên cá
+-[2370]-đồ thị LR
+-[2371]- A["Input bit"] --> B["S₁"]
+-[2372]- B --> C["S₂"]
+-[2373]- C --> D["S₃"]
+-[2374]- D --> E["S₄"]
+-[2375]- E --> F["S₅"]
+-[2376]- F --> G["S₆"]
+-[2377]- G --> H["Đầu ra bit 1"]
+-[2378]- B --> I["Σ"]
+-[2379]- C --> Tôi
+-[2380]- D --> Tôi
+-[2381]- E --> J["Σ"]
+-[2382]- F --> J
+-[2383]- G --> K["Σ"]
+-[2384]- H --> L["Đầu ra bit 2"]
+-[2385]- I --> M["Đầu ra bit 1"]
+-[2386]- J --> N["Đầu ra bit 2"]
+-[2387]- K --> O["Đầu ra bit 2"]
+-[2388]-```
+-[2389]-</details>
+-[2406]-/
+-[2407]-điểm. Ví dụ: một dòng có dạng
+-[2410]-/
+-[2416]-/
+-[2424]-/
+-[2425]--ký hiệu bit, lỗi bit đơn và lỗi
+-[2428]-/
+-[2432]-/
+-[2436]-/
+-[2440]-/
+-[2441]-lỗi có thể được sửa chữa.
+-[2451]-# 3.2.2 Mã phát hiện lỗi
+-[2459]-1. Sự ngang bằng.   
+-[2460]-2. Tổng kiểm tra.   
+-[2461]-3. Kiểm tra dự phòng theo chu kỳ (CRC).
+-[2468]-/
+-[2472]-/
+-[2481]-<chi tiết>
+-[2482]-<summary>text_image</summary>
+-[2484]-N 1001110
+-[2485]-e 1100101
+-[2486]-t 1110100
+-[2487]-w 1110111
+-[2488]-o 1101111
+-[2489]-r 1110010
+-[2490]-k 1101011
+-[2491]-↓↓↓↓↓↓↓↓
+-[2492]-↓↓↓↓↓↓↓↓
+-[2493]-1011110
+-[2494]-bit chẵn lẻ
+-[2495]-Truyền tải
+-[2496]-đặt hàng
+-[2497]-Kênh
+-[2498]-N 1001110
+-[2499]-c 1100011
+-[2500]-l 1101100
+-[2501]-w 1110111
+-[2502]-o 1101111
+-[2503]-r 1110010
+-[2504]-k 1101011
+-[2505]-↓↓↓↓↓↓↓↓
+-[2506]-↓↓↓↓↓↓↓↓
+-[2507]-Lỗi chẵn lẻ
+-[2508]-</details>
+-[2514]-Một sự bùng nổ về chiều dài
+-[2517]-/
+-[2521]-/
+-[2522]-.
+-[2531]-/
+-[2535]-/
+-[2547]-/
+-[2548]-đến
+-[2551]-/
+-[2555]-/
+-[2556]-, bit tiếp theo là hệ số của
+-[2559]-/
+-[2563]-/
+-[2564]-.
+-[2575]-/
+-[2579]-/
+-[2583]-/
+-[2587]-/
+-[2590]-Thuật toán tính CRC như sau:
+-[2592]-1. Gọi r là bậc của
+-[2595]-/
+-[2599]-/
+-[2600]-bits và tương ứng với đa thức
+-[2603]-/
+-[2604]-.   
+-[2605]-2. Chia chuỗi bit tương ứng với
+-[2608]-/
+-[2609]-vào chuỗi bit tương ứng với
+-[2612]-/
+-[2613]-, sử dụng phép chia modulo 2.   
+-[2617]-/
+-[2621]-/
+-[2622]-.
+-[2627]-/
+-[2628]-.
+-[2630]-Phải rõ ràng rằng
+-[2633]-/
+-[2634]-chia hết (modulo 2) cho
+-[2637]-/
+-[2643]-/
+-[2644]-đang đến,
+-[2647]-/
+-[2648]-đến. Mỗi 1 bit trong
+-[2651]-/
+-[2655]-/
+-[2661]-/
+-[2662]-; tức là nó tính toán
+-[2665]-/
+-[2666]-.
+-[2669]-/
+-[2673]-/
+-[2677]-/
+-[2680]-Nếu có lỗi một bit,
+-[2683]-/
+-[2687]-/
+-[2691]-/
+-[2692]-, do đó tất cả các lỗi bit đơn sẽ được phát hiện.
+-[2696]-<chi tiết>
+-[2697]-<tóm tắt>sơ đồ</tóm tắt>
+-[2699]-```nàng tiên cá
+-[2700]-đồ thị TD
+-[2703]- C --> D["Thương (vứt đi)"]
+-[2704]- D --> E["Khung có bốn số 0 được thêm vào"]
+-[2705]- E --> F["Phần dư"]
+-[2706]- F --> G["Khung có bốn số 0 được thêm vào trừ phần còn lại"]
+-[2708]- H --> I["Khung có bốn số 0 được thêm vào"]
+-[2709]-```
+-[2710]-</details>
+-[2712]-Hình 3-9. Ví dụ tính toán CRC.
+-[2714]-Nếu có hai lỗi bit đơn bị cô lập,
+-[2717]-/
+-[2721]-/
+-[2722]-. Nếu chúng ta cho rằng
+-[2725]-/
+-[2729]-/
+-[2730]-không chia
+-[2733]-/
+-[2737]-/
+-[2738]-sẽ không chia
+-[2741]-/
+-[2742]-với mọi giá trị k dưới 32.768.
+-[2747]-/
+-[2748]-chứa một số lẻ các thuật ngữ (ví dụ:
+-[2751]-/
+-[2752]-, nhưng không phải
+-[2755]-/
+-[2759]-/
+-[2763]-/
+-[2764]-một hệ số của
+-[2767]-/
+-[2773]-/
+-[2777]-/
+-[2781]-/
+-[2782]-chứa một
+-[2785]-/
+-[2786]-term, nó sẽ không có
+-[2789]-/
+-[2793]-/
+-[2794]-, số dư không bao giờ bằng 0.
+-[2796]-Nếu độ dài cụm là
+-[2799]-/
+-[2800]-, phần dư của phép chia cho
+-[2803]-/
+-[2807]-/
+-[2811]-/
+-[2812]-.
+-[2817]-/
+-[2821]-/
+-[2822]-, giả sử rằng tất cả các mẫu bit đều có khả năng như nhau.
+-[2832]-# 3.3 GIAO THỨC LIÊN KẾT DỮ LIỆU CƠ BẢN
+-[2836]-# 3.3.1 Giả định đơn giản hóa ban đầu
+-[2844]-<chi tiết>
+-[2845]-<tóm tắt>sơ đồ</tóm tắt>
+-[2847]-```nàng tiên cá
+-[2848]-đồ thị TD
+-[2849]- A["Ứng dụng"] --> B["Mạng"]
+-[2850]- B --> C["Liên kết"]
+-[2851]- C --> D["PHY"]
+-[2852]- D --> E["Cáp (trung bình)"]
+-[2853]- F["Máy tính"] --> A
+-[2854]- G["Hệ điều hành"] --> B
+-[2855]- H["Driver"] --> C
+-[2856]- I["Thẻ giao diện mạng (NIC)"] --> D
+-[2857]-```
+-[2858]-</details>
+-[2868]-# 3.3.2 Truyền và nhận cơ bản
+-[2884]-```c
+-[2886]-typedef enum {false, true} boolean;    /*kiểu boolean*/
+-[2891]-typedef cấu trúc {
+-[2894]- seq_nr ack;    /* số thứ tự */
+-[2895]- thông tin gói;    /*số xác nhận */
+-[2896]-} khung;
+-[2898]-void wait_for_event(event_type *event);
+-[2901]-void from_network_layer(gói *p);
+-[2904]-void to_network_layer(gói *p);
+-[2907]-void from_physical_layer(frame *r);
+-[2910]-void to_physical_layer(frame *s);
+-[2913]-void start_timer(seq_nr k);
+-[2916]-void stop_timer(seq_nr k);
+-[2919]-void start_ack_timer(void);
+-[2922]-void stop_ack_timer(void);
+-[2925]-void Enable_network_layer(void);
+-[2928]-void vô hiệu hóa_network_layer(void);
+-[2932]-```  
+-[2955]-# 3.3.3 Giao thức lớp liên kết đơn giản
+-[2959]-# Utopia: Không kiểm soát luồng hoặc sửa lỗi
+-[2969]-```c
+-[2971]-typedef enum {frame_arrival} event_type;
+-[2972]-#include "giao thức.h"
+-[2973]-void sender1(void)
+-[2974]-{
+-[2975]- khung s;    /* vùng đệm cho khung gửi đi */
+-[2976]- bộ đệm gói;    /* vùng đệm cho gói gửi đi */
+-[2977]- while (đúng) {
+-[2978]- from_network_layer(&buffer);    /*đi lấy gì đó để gửi*/
+-[2980]- to_physical_layer(&s);    /* gửi nó đi */
+-[2981]- }
+-[2983]- - Macbeth, V, v */
+-[2984]-}
+-[2985]-void thu1(void)
+-[2986]-{
+-[2987]- khung r;
+-[2989]- while (đúng) {
+-[2990]- wait_for_event(&event);    /* khả năng duy nhất là frame_arrival */
+-[2991]- from_physical_layer(&r);    /*đi lấy khung gửi đến */
+-[2993]- }
+-[2994]-} 
+-[2995]-```  
+-[2996]-Hình 3-12. Một giao thức đơn giản không tưởng.
+-[3002]-# Thêm Kiểm soát luồng: Dừng và chờ
+-[3020]-# Thêm sửa lỗi: Số thứ tự và ARQ
+-[3024]-```c
+-[3026]-typedef enum {frame_arrival} event_type;
+-[3027]-#include "giao thức.h"
+-[3028]-void sender2(void)
+-[3029]-{
+-[3030]- khung s;    /* vùng đệm cho khung gửi đi */
+-[3031]- bộ đệm gói;    /* vùng đệm cho gói gửi đi */
+-[3032]- sự kiện loại sự kiện;    /* frame_arrival là khả năng duy nhất */
+-[3033]- while (đúng) {
+-[3034]- from_network_layer(&buffer);    /*đi lấy gì đó để gửi*/
+-[3036]- to_physical_layer(&s);    /*tạm biệt khung hình nhỏ*/
+-[3038]- }
+-[3039]-}
+-[3040]-void thu2(void)
+-[3041]-{
+-[3042]- khung r, s;    /* bộ đệm cho khung hình */
+-[3043]- sự kiện loại sự kiện;    /* frame_arrival là khả năng duy nhất */
+-[3044]- while (đúng) {
+-[3045]- wait_for_event(&event);    /* khả năng duy nhất là frame_arrival */
+-[3046]- from_physical_layer(&r);    /*đi lấy khung gửi đến */
+-[3049]- }
+-[3050]-} 
+-[3051]-```  
+-[3052]-Hình 3-13. Một giao thức dừng và chờ đơn giản.
+-[3064]-Xem xét tình huống sau:
+-[3078]-/
+-[3082]-/
+-[3083]-.
+-[3088]-/
+-[3094]-/
+-[3111]-# 3.4 NÂNG CAO HIỆU QUẢ
+-[3115]-# 3.4.1 Mục tiêu: Truyền hai chiều, Nhiều khung hình trong chuyến bay
+-[3119]-# Truyền hai chiều: Cõng
+-[3127]-```c
+-[3130]-typedef enum {frame_arrival, cksum_err, timeout} event_type;
+-[3131]-#include "giao thức.h"
+-[3133]-void sender3(void)
+-[3134]-{
+-[3136]- khung s;    /* biến cào */
+-[3137]- bộ đệm gói;    /* vùng đệm cho gói gửi đi */
+-[3139]- sự kiện loại sự kiện;
+-[3141]- next_frame_to_send = 0;    /*khởi tạo số thứ tự gửi đi */
+-[3142]- from_network_layer(&buffer);    /*lấy gói tin đầu tiên*/
+-[3144]- while (đúng) {
+-[3147]- to_physical_layer(&s);    /* gửi nó đi */
+-[3149]- wait_for_event(&event);    /* frame_arrival, cksum_err, hết thời gian chờ */
+-[3151]- if (sự kiện == frame_arrival) {
+-[3152]- from_physical_layer(&s);    /* nhận được sự thừa nhận */
+-[3153]- if (s.ack == next_frame_to_send) {
+-[3154]- stop_timer(s.ack);    /*tắt bộ hẹn giờ*/
+-[3155]- from_network_layer(&buffer);    /* lấy cái tiếp theo để gửi */
+-[3156]- inc(next_frame_to_send);    /* đảo ngược next_frame_to_send */
+-[3158]- }
+-[3159]- }
+-[3160]-}
+-[3162]-void thu3(void)
+-[3163]-{
+-[3164]- seq_nr frame_expected;
+-[3165]- khung r, s;
+-[3166]- sự kiện loại sự kiện;
+-[3168]- frame_expected = 0;
+-[3169]- while (đúng) {
+-[3170]- wait_for_event(&event);    /* khả năng: frame_arrival, cksum_err */
+-[3172]- from_physical_layer(&r);    /*đi lấy frame mới đến */
+-[3177]- }
+-[3179]- to_physical_layer(&s);    /* gửi xác nhận */
+-[3181]- }
+-[3182]-} 
+-[3183]-```  
+-[3184]-Hình 3-14. Một xác nhận tích cực với giao thức truyền lại.
+-[3190]-# Cửa sổ trượt
+-[3195]-/
+-[3206]-Người gửi   
+-[3209]-<chi tiết>
+-[3210]-<summary>text_image</summary>
+-[3212]-7 0
+-[3213]-6 1
+-[3214]-5 2
+-[3215]-4 3
+-[3216]-</details>
+-[3220]-<chi tiết>
+-[3221]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3223]-| Giá trị |
+-[3224]-|---|
+-[3225]-| 0 |
+-[3226]-| 1 |
+-[3227]-| 2 |
+-[3228]-| 3 |
+-[3229]-| 4 |
+-[3230]-| 5 |
+-[3231]-| 6 |
+-[3232]-| 7 |
+-[3233]-</details>
+-[3237]-<chi tiết>
+-[3238]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3240]-| Giá trị |
+-[3241]-|---|
+-[3242]-| 0 |
+-[3243]-| 1 |
+-[3244]-| 2 |
+-[3245]-| 3 |
+-[3246]-| 4 |
+-[3247]-| 5 |
+-[3248]-| 6 |
+-[3249]-| 7 |
+-[3250]-</details>
+-[3254]-<chi tiết>
+-[3255]-<summary>text_image</summary>
+-[3257]-7
+-[3258]-0
+-[3259]-6
+-[3260]-1
+-[3261]-5
+-[3262]-2
+-[3263]-4
+-[3264]-3
+-[3265]-</details>
+-[3267]-Bộ thu   
+-[3270]-<chi tiết>
+-[3271]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3273]-| Giá trị |
+-[3274]-|---|
+-[3275]-| 0 |
+-[3276]-| 1 |
+-[3277]-| 2 |
+-[3278]-| 3 |
+-[3279]-| 4 |
+-[3280]-| 5 |
+-[3281]-| 6 |
+-[3282]-| 7 |
+-[3283]-</details>
+-[3285]-(a)
+-[3289]-<chi tiết>
+-[3290]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3292]-| Giá trị |
+-[3293]-|---|
+-[3294]-| 0 |
+-[3295]-| 1 |
+-[3296]-| 2 |
+-[3297]-| 3 |
+-[3298]-| 4 |
+-[3299]-| 5 |
+-[3300]-| 6 |
+-[3301]-| 7 |
+-[3302]-</details>
+-[3304]-(b)
+-[3308]-<chi tiết>
+-[3309]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3311]-| Giá trị |
+-[3312]-|---|
+-[3313]-| 0 |
+-[3314]-| 1 |
+-[3315]-| 2 |
+-[3316]-| 3 |
+-[3317]-| 4 |
+-[3318]-| 5 |
+-[3319]-| 6 |
+-[3320]-| 7 |
+-[3321]-</details>
+-[3323]-(c)
+-[3327]-<chi tiết>
+-[3328]-<tóm tắt>chiếc bánh</tóm tắt>
+-[3330]-| Giá trị |
+-[3331]-|---|
+-[3332]-| 0 |
+-[3333]-| 1 |
+-[3334]-| 2 |
+-[3335]-| 3 |
+-[3336]-| 4 |
+-[3337]-| 5 |
+-[3338]-| 6 |
+-[3339]-| 7 |
+-[3340]-</details>
+-[3342]-(d)   
+-[3348]-/
+-[3349]-, người gửi cần
+-[3352]-/
+-[3361]-# 3.4.2 Ví dụ về giao thức cửa sổ trượt, song công hoàn toàn
+-[3365]-# Cửa sổ trượt một bit
+-[3377]-```c
+-[3378]-/* Giao thức 4 (Cửa sổ trượt) là hai chiều. */
+-[3380]-typedef enum {frame_arrival, cksum_err, timeout} event_type;
+-[3381]-#include "giao thức.h"
+-[3382]-void giao thức4 (void)
+-[3383]-{
+-[3384]- seq_nr next_frame_to_send;    /* Chỉ 0 hoặc 1 */
+-[3385]- seq_nr frame_expected;    /* Chỉ 0 hoặc 1 */
+-[3386]- khung r, s;    /* các biến cào */
+-[3387]- bộ đệm gói;    /*gói hiện tại đang được gửi */
+-[3388]- sự kiện loại sự kiện;
+-[3390]- frame_expected = 0;    /* khung hình dự kiến tiếp theo */
+-[3394]- s.ack = 1 - frame_expected;    /*cõng ACK */
+-[3395]- to_physical_layer(&s);    /*truyền khung hình*/
+-[3396]- start_timer(s.seq);    /*bắt đầu chạy bộ đếm thời gian */
+-[3397]- while (đúng) {
+-[3398]- wait_for_event(&event);    /* frame_arrival, cksum_err hoặc hết thời gian chờ */
+-[3399]- if (sự kiện == frame_arrival) {
+-[3400]- from_physical_layer(&r);    /* một khung hình đã đến nơi không bị hư hại */
+-[3401]- if (r.seq == frame_expected) {
+-[3402]- to_network_layer(&r.info);    /*đi lấy nó đi*/
+-[3403]- inc(frame_expected);    /* xử lý luồng khung gửi đến */
+-[3404]- }
+-[3405]- if (r.ack == next_frame_to_send) {
+-[3406]- stop_timer(r.ack);    /*chuyển gói tin tới lớp mạng */
+-[3407]- from_network_layer(&buffer);    /* đảo ngược số thứ tự dự kiến tiếp theo */
+-[3408]- inc(next_frame_to_send);    /* xử lý luồng khung gửi đi */
+-[3409]- }
+-[3410]- }
+-[3411]- s.info = bộ đệm;    /*tắt bộ hẹn giờ*/
+-[3414]- to_physical_layer(&s);    /*truyền một khung hình*/
+-[3415]- start_timer(s.seq);    /*bắt đầu chạy bộ đếm thời gian */
+-[3416]- }
+-[3417]-} 
+-[3418]-```  
+-[3419]-Hình 3-16. Giao thức cửa sổ trượt 1 bit.
+-[3428]-/
+-[3429]-đang đợi
+-[3432]-/
+-[3439]-<chi tiết>
+-[3440]-<tóm tắt>sơ đồ</tóm tắt>
+-[3442]-```nàng tiên cá
+-[3443]-đồ thị TD
+-[3448]- B1 --> C1["A gửi (0, 1, A0)"]
+-[3449]- B2 --> C2["A được (0, 1, B0)*"]
+-[3450]- B3 --> C3["A được (0, 0, B1)"]
+-[3451]- B4 --> C4["A nhận được (1, 0, B1)*"]
+-[3452]- C1 --> D1["B gửi (0, 1, B0)"]
+-[3453]- C2 --> D2["B gửi (0, 1, A0)*"]
+-[3454]- C3 --> D3["B gửi (0, 0, B0)"]
+-[3455]- C4 --> D4["B được (0, 0, A0)"]
+-[3459]- D1 --> E1["A gửi (0, 1, A0)"]
+-[3460]- D2 --> E2["B được (0, 1, A0)*"]
+-[3461]- D3 --> E3["B gửi (0, 0, B0)"]
+-[3462]- D4 --> E4["B được (0, 0, A0)"]
+-[3463]- D5 --> E5["B gửi (1, 0, B1)"]
+-[3464]- E1 --> F1["A gửi (0, 0, A0)"]
+-[3465]- E2 --> F2["B được (0, 0, A0)"]
+-[3466]- E3 --> F3["A được (0, 0, B0)"]
+-[3467]- E4 --> F4["B nhận được (1, 0, A1)*"]
+-[3468]- E5 --> F5["B gửi (1, 1, B1)"]
+-[3469]- F1 --> G1["A nhận được (1, 0, B1)*"]
+-[3470]- F2 --> G2["A được (1, 1, A1)"]
+-[3471]- F3 --> G3["B được (1, 1, A1)"]
+-[3472]- F4 --> G4["B gửi (0, 1, B2)"]
+-[3473]-```
+-[3474]-</details>
+-[3478]-# Quay lại-N
+-[3489]-/
+-[3495]-/
+-[3499]-/
+-[3516]-<chi tiết>
+-[3517]-<tóm tắt>sơ đồ</tóm tắt>
+-[3519]-```nàng tiên cá
+-[3520]-đồ thị TD
+-[3521]- A["0"] --> B["1"]
+-[3522]- B --> C["2"]
+-[3523]- C --> D["3"]
+-[3524]- D --> E["4"]
+-[3525]- E --> F["5"]
+-[3526]- F --> G["6"]
+-[3527]- G --> H["7"]
+-[3528]- H --> I["8"]
+-[3529]- Tôi --> J["2"]
+-[3530]- J --> K["3"]
+-[3531]- K --> L["4"]
+-[3532]- L --> M["5"]
+-[3533]- M --> N["6"]
+-[3534]- N --> O["7"]
+-[3535]- O --> P["8"]
+-[3536]- P --> Q["9"]
+-[3538]- đồ thị con Thời gian
+-[3539]- R["0"] --> S["1"]
+-[3540]- S --> T["E"]
+-[3541]- T --> U["D"]
+-[3542]- U --> V["D"]
+-[3543]- V --> W["D"]
+-[3544]- W --> X["D"]
+-[3545]- X --> Y["2"]
+-[3546]- Y --> Z["3"]
+-[3547]- Z --> AA["4"]
+-[3548]- AA --> AB["5"]
+-[3549]- AB --> AC["6"]
+-[3550]- AC --> AD["7"]
+-[3551]- AD --> AE["8"]
+-[3552]- kết thúc
+-[3554]- Lỗi đồ thị con
+-[3555]- AF["Error"] --> AG["Khung bị loại bỏ bởi lớp liên kết dữ liệu"]
+-[3556]- kết thúc
+-[3558]- Khoảng thời gian chờ của đồ thị con
+-[3559]- AH["Khoảng thời gian chờ"] --> AI
+-[3560]- kết thúc
+-[3562]- kiểu A điền:#f9f,đột quỵ:#333
+-[3563]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[3564]- kiểu C điền:#f9f,đột quỵ:#333
+-[3565]- tô màu kiểu D:#f9f,đột quỵ:#333
+-[3566]- tô màu kiểu E:#f9f,đột quỵ:#333
+-[3567]- tô màu kiểu F:#f9f,đột quỵ:#333
+-[3568]- kiểu G tô màu:#f9f,đột quỵ:#333
+-[3569]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[3570]- kiểu tôi điền:#f9f,đột quỵ:#333
+-[3571]- kiểu J điền:#f9f,đột quỵ:#333
+-[3572]- kiểu K điền:#f9f,đột quỵ:#333
+-[3573]- tô màu kiểu L:#f9f,đột quỵ:#333
+-[3574]- kiểu M điền:#f9f,đột quỵ:#333
+-[3575]- kiểu N tô:#f9f,đột quỵ:#333
+-[3576]- kiểu O điền:#f9f,đột quỵ:#333
+-[3577]- kiểu P điền:#f9f,đột quỵ:#333
+-[3578]- kiểu Q điền:#f9f,đột quỵ:#333
+-[3579]- đồ thị con Thời gian
+-[3580]-R
+-[3581]- S
+-[3582]-T
+-[3583]- Bạn
+-[3584]-V
+-[3585]- W
+-[3586]- X
+-[3587]- Y
+-[3588]- Z
+-[3589]- AA
+-[3590]-AB
+-[3591]-AC
+-[3592]- QUẢNG CÁO
+-[3593]- AE
+-[3594]- AF
+-[3595]-À
+-[3596]- kết thúc
+-[3598]- Lỗi đồ thị con
+-[3599]- AI
+-[3600]- AJ
+-[3601]- AK
+-[3602]-AL
+-[3603]- AM
+-[3604]- AN
+-[3605]- AO
+-[3606]- AP
+-[3607]-Q
+-[3608]- AR
+-[3609]- NHƯ
+-[3610]- TẠI
+-[3611]- Úc
+-[3612]-AV
+-[3613]- AW
+-[3614]-AX
+-[3615]- AY
+-[3616]- AZ
+-[3617]- BA
+-[3618]- BB
+-[3619]- TCN
+-[3620]- BD
+-[3621]- ĐƯỢC
+-[3622]- BF
+-[3623]- BG
+-[3624]-BH
+-[3625]- BI
+-[3626]- BJ
+-[3627]- BK
+-[3628]-BL
+-[3629]- BM
+-[3630]-BN
+-[3631]- BÔ
+-[3632]- BP
+-[3633]- BPB
+-[3634]- BPB
+-[3635]- BPB
+-[3636]- BPB
+-[3637]- kết thúc
+-[3639]- lưu ý bên phải A: Khoảng thời gian chờ
+-[3640]-```
+-[3641]-</details>
+-[3645]-<chi tiết>
+-[3646]-<tóm tắt>sơ đồ</tóm tắt>
+-[3648]-```nàng tiên cá
+-[3649]-đồ thị TD
+-[3650]- A["0"] --> B["1"]
+-[3651]- B --> C["2"]
+-[3652]- C --> D["3"]
+-[3653]- D --> E["4"]
+-[3654]- E --> F["5"]
+-[3655]- F --> G["6"]
+-[3656]- G --> H["7"]
+-[3657]- H --> I["8"]
+-[3658]- Tôi --> J["9"]
+-[3659]- J --> K["10"]
+-[3660]- K --> L["11"]
+-[3661]- L --> M["12"]
+-[3662]- M --> N["13"]
+-[3663]- N --> O["14"]
+-[3665]- A -->|Ack 0| P["0"]
+-[3666]- B -->|Ack 1| Hỏi["1"]
+-[3667]- C -->|Nak 2| R["E"]
+-[3668]- D -->|Ack 5| S["2"]
+-[3669]- E -->|Ack 6| T["3"]
+-[3670]- F -->|Ack 7| Bạn["4"]
+-[3671]- G -->|Ack 8| V["5"]
+-[3672]- H -->|Ack 9| W["6"]
+-[3673]- Tôi -->|Ack 10| X["7"]
+-[3674]- J -->|Ack 11| Y["8"]
+-[3675]- K -->|Ack 12| Z["9"]
+-[3676]- L -->|Ack 13| AA["10"]
+-[3677]- M -->|Ack 14| AB["11"]
+-[3678]- N -->|Ack 15| AC["12"]
+-[3679]- O -->|Ack 16| QUẢNG CÁO["13"]
+-[3681]- kiểu A điền:#fff,đột quỵ:#000
+-[3682]- kiểu B điền:#fff,đột quỵ:#000
+-[3683]- kiểu C điền:#fff,đột quỵ:#000
+-[3684]- kiểu D điền:#fff,đột quỵ:#000
+-[3685]- kiểu E điền:#fff,đột quỵ:#000
+-[3686]- kiểu F điền:#fff,đột quỵ:#000
+-[3687]- kiểu G điền:#fff,đột quỵ:#000
+-[3688]- kiểu H điền:#fff,đột quỵ:#000
+-[3689]- kiểu tôi điền:#fff,đột quỵ:#000
+-[3690]- kiểu J điền:#fff,đột quỵ:#000
+-[3691]- kiểu K điền:#fff,đột quỵ:#000
+-[3692]- tô màu kiểu L:#fff,đột quỵ:#000
+-[3693]- kiểu M điền:#fff,đột quỵ:#000
+-[3694]- kiểu N điền:#fff,đột quỵ:#000
+-[3695]- kiểu O điền:#fff,đột quỵ:#000
+-[3696]- kiểu P điền:#fff,đột quỵ:#000
+-[3697]- kiểu Q điền:#fff,đột quỵ:#000
+-[3698]- kiểu R điền:#fff,đột quỵ:#000
+-[3699]- kiểu S điền:#fff,đột quỵ:#000
+-[3700]- kiểu T điền:#fff,đột quỵ:#000
+-[3701]- kiểu chữ U điền:#fff,đột quỵ:#000
+-[3702]- tô màu kiểu V:#fff,đột quỵ:#000
+-[3703]- kiểu W điền:#fff,đột quỵ:#000
+-[3704]- kiểu X điền:#fff,đột quỵ:#000
+-[3705]- kiểu Y điền:#fff,đột quỵ:#000
+-[3706]- kiểu Z điền:#fff,đột quỵ:#000
+-[3707]- kiểu điền AA:#fff,đột quỵ:#000
+-[3708]- kiểu tô màu AB:#fff,đột quỵ:#000
+-[3709]-```
+-[3710]-</details>
+-[3720]-# Lặp lại có chọn lọc
+-[3734]-#define MAX\_SEQ 7
+-[3736]-typedef enum {frame\_arrival, cksum\_err, hết thời gian, mạng\_layer\_ready} sự kiện\_type;
+-[3738]-#include "giao thức.h"
+-[3740]-```lisp
+-[3741]-static boolean giữa(seq_nr a, seq_nr b, seq_nr c)
+-[3742]-{
+-[3745]- return(true);
+-[3746]- khác 
+-[3747]- trả lại (sai);
+-[3748]-}
+-[3750]-static void send_data(seq_nr frame_nr, seq_nr frame_expected, bộ đệm gói[])
+-[3751]-{
+-[3752]- /* Xây dựng và gửi khung dữ liệu. */
+-[3753]- khung s;    /* biến cào */
+-[3754]- s.info = buffer[frame_nr];    /* chèn gói tin vào khung */
+-[3757]- to_physical_layer(&s);    /*truyền khung hình*/
+-[3758]- start_timer(frame_nr);    /*bắt đầu chạy bộ đếm thời gian */
+-[3759]-} 
+-[3760]-```
+-[3762]-```c
+-[3763]-void giao thức5(void)
+-[3764]-{
+-[3766]- seq_nr ack_expected; /* frame cũ nhất chưa được thừa nhận */
+-[3768]- khung r; /* biến cào */
+-[3772]- sự kiện loại sự kiện;
+-[3773]- Enable_network_layer(); /* cho phép các sự kiện network_layer_ready */
+-[3774]- ack_expected = 0; /* gói tin tiếp theo dự kiến sẽ gửi đến */
+-[3775]- next_frame_to_send = 0; /* khung hình tiếp theo sẽ xuất hiện */
+-[3778]- while (đúng) {
+-[3779]- wait_for_event(&event); /* bốn khả năng: xem event_type ở trên */ 
+-[3780]-```
+-[3782]-```c
+-[3783]-switch(sự kiện) {
+-[3785]- /* Chấp nhận, lưu và truyền khung mới. */
+-[3786]- from_network_layer(&buffer[next_frame_to_send]); /*lấy gói tin mới*/
+-[3788]- send_data(next_frame_to_send, frame_expected, buffer); /*truyền khung hình*/
+-[3789]- inc(next_frame_to_send);    /* nâng cao cạnh cửa sổ phía trên của người gửi */
+-[3790]- nghỉ;
+-[3792]- from_physical_layer(&r);    /*lấy frame từ lớp vật lý*/
+-[3793]- if (r.seq == frame_expected) {
+-[3794]- /* Các khung chỉ được chấp nhận theo thứ tự. */
+-[3795]- to_network_layer(&r.info);    /*chuyển gói tin tới lớp mạng */
+-[3796]- inc(frame_expected);    /* tiến tới cạnh dưới của cửa sổ bộ thu */
+-[3797]- }
+-[3799]- while (giữa(ack_expected, r.ack, next_frame_to_send)) {
+-[3800]- /* Xử lý ack cõng. */
+-[3802]- stop_timer(ack_expected);    /* frame đến nơi còn nguyên vẹn; dừng hẹn giờ */
+-[3803]- inc(ack_expected);    /*cửa sổ người gửi hợp đồng */
+-[3804]- }
+-[3805]- phá vỡ;
+-[3806]- case cksum_err: break;    /*bỏ qua các khung hình xấu */
+-[3807]- hết thời gian chờ trường hợp: /* rắc rối; truyền lại tất cả các khung hình còn sót lại */
+-[3808]- next_frame_to_send = ack_expected;    /* bắt đầu truyền lại ở đây */
+-[3809]- for (i = 1; i <= nbuffered; i++) {
+-[3810]- send_data(next_frame_to_send, frame_expected, buffer); /*gửi lại khung*/
+-[3811]- inc(next_frame_to_send);    /*chuẩn bị gửi tin tiếp theo*/
+-[3812]- }
+-[3813]-}
+-[3814]-if (được đệm < MAX_SEQ)
+-[3815]- Enable_network_layer();
+-[3816]-khác
+-[3817]- vô hiệu hóa_network_layer();
+-[3818]-} 
+-[3819]-```  
+-[3820]-Hình 3-19. Giao thức cửa sổ trượt sử dụng go-back-n.
+-[3826]-1. Người gửi gửi các khung từ 0 đến 7.   
+-[3843]-<chi tiết>
+-[3844]-<tóm tắt>sơ đồ</tóm tắt>
+-[3846]-```nàng tiên cá
+-[3847]-đồ thị TD
+-[3848]- A["10:00:00.000"] --> B["5 1"]
+-[3849]- B --> C["8 2"]
+-[3850]- C --> D["6 3"]
+-[3851]- D --> E["Tick to go"]
+-[3852]- F["Con trỏ tới thời gian chờ tiếp theo"] --> B
+-[3853]- G["Khung hình đang được tính giờ"] --> C
+-[3854]- H["Thời gian thực"] --> A
+-[3855]-```
+-[3856]-</details>
+-[3858]-(a)
+-[3862]-<chi tiết>
+-[3863]-<tóm tắt>sơ đồ</tóm tắt>
+-[3865]-```nàng tiên cá
+-[3866]-đồ thị TD
+-[3867]- A["10:00:00.005"] --> B["8"]
+-[3868]- B --> C["2"]
+-[3869]- C --> D["6"]
+-[3870]- D --> E["3"]
+-[3871]-```
+-[3872]-</details>
+-[3874]-(b)   
+-[3883]-```c
+-[3886]-#define NR_BUFS ((MAX_SEQ + 1)/2)
+-[3888]-typedef enum {frame_arrival, cksum_err, timeout, network_layer_ready, ack_timeout} event_type;
+-[3889]-#include "giao thức.h"
+-[3894]-static boolean giữa(seq_nr a, seq_nr b, seq_nr c)
+-[3895]-{
+-[3898]-}
+-[3901]-{
+-[3903]-frame s;    /* biến cào */
+-[3905]-if (fk == data) s.info = buffer(frame_nr % NR_BUFS);
+-[3907]-s.ack = (frame_expected + MAX_SEQ) % (MAX_SEQ + 1);
+-[3909]-to_physical_layer(&s);    /*truyền khung hình*/
+-[3910]-if (fk == data) start_timer(frame_nr % NR_BUFS);
+-[3911]-stop_ack_timer();    /* không cần khung ack riêng */
+-[3912]-}
+-[3913]-void giao thức6(void)
+-[3914]-{
+-[3915]-seq_nr ack_expected;    /*cạnh dưới cửa sổ người gửi */
+-[3917]-seq_nr frame_expected;    /*cạnh dưới cửa sổ nhận */
+-[3919]-int i;    /* lập chỉ mục vào vùng đệm */
+-[3920]-frame r;    /* biến cào */
+-[3921]-packet out_buf[NR_BUFS];    /* vùng đệm cho luồng gửi đi */
+-[3922]-gói in_buf[NR_BUFS];    /* vùng đệm cho luồng vào */
+-[3923]-boolean đã đến[NR_BUFS];    /* bản đồ bit gửi đến */
+-[3925]-event_type sự kiện;
+-[3926]-enable_network_layer();    /*khởi tạo */
+-[3930]-frame_expected = 0;
+-[3931]-too_far = NR_BUFS;
+-[3934]-while (đúng) {
+-[3935]-wait_for_event(&event);    /* năm khả năng: xem event_type ở trên */ 
+-[3936]-```
+-[3938]-```c
+-[3939]-switch(sự kiện) {
+-[3942]- from_network_layer(&out_buf[next_frame_to_send % NR_BUFS]); /*lấy gói tin mới*/
+-[3943]- send_frame(data, next_frame_to_send, frame_expected, out_buf); /*truyền khung hình*/
+-[3944]- inc(next_frame_to_send);    /* nâng cao cạnh cửa sổ phía trên */
+-[3945]- nghỉ;
+-[3948]- from_physical_layer(&r);    /* lấy frame đến từ lớp vật lý */
+-[3949]- if (r.kind == data) {
+-[3950]- /* Một khung không bị hư hại đã đến. */
+-[3951]- if ((r.seq != frame_expected) && no_nak)
+-[3952]- send_frame(nak, 0, frame_expected, out_buf); khác start_ack_timer();
+-[3953]- if (between(frame_expected,r.seq,too_far) && (arrived[r.seq%NR_BUFS]==false)) {
+-[3954]- /* Các khung có thể được chấp nhận theo bất kỳ thứ tự nào. */
+-[3957]- while (đã đến[frame_expected % NR_BUFS]) {
+-[3958]- /* Truyền khung và cửa sổ nâng cao. */
+-[3959]- to_network_layer(&in_buf[frame_expected % NR_BUFS]);
+-[3960]- no_nak = true;
+-[3961]- đã đến[frame_expected % NR_BUFS] = false;
+-[3962]- inc(frame_expected);    /* tiến tới cạnh dưới của cửa sổ bộ thu */
+-[3963]- inc(too_far);    /* nâng cao cạnh trên của cửa sổ người nhận */
+-[3965]- }
+-[3966]- }
+-[3967]- }
+-[3968]- if((r.kind==nak) && between(ack_expected,(r.ack+1)% (MAX_SEQ+1),next_frame_to_send))
+-[3969]- send_frame(data, (r.ack+1) % (MAX_SEQ + 1), frame_expected, out_buf);
+-[3970]- while (giữa(ack_expected, r.ack, next_frame_to_send)) {
+-[3972]- stop_timer(ack_expected % NR_BUFS);    /* khung đến còn nguyên vẹn */
+-[3973]- inc(ack_expected);    /* nâng cao cạnh dưới cửa sổ người gửi */
+-[3974]- }
+-[3975]- nghỉ;
+-[3977]- trường hợp cksum_err:
+-[3979]- nghỉ;
+-[3981]- trường hợp hết thời gian chờ:
+-[3982]- send_frame(data,old_frame, frame_expected, out_buf); /*chúng tôi đã hết thời gian chờ*/
+-[3983]- nghỉ;
+-[3985]- trường hợp ack_timeout:
+-[3986]- send_frame(ack,0,frame_expected, out_buf);    /* bộ đếm thời gian xác nhận đã hết hạn; gửi xác nhận */
+-[3987]-}
+-[3989]-if (nbuffered < NR_BUFS) allow_network_layer(); nếu không thì vô hiệu hóa_network_layer();
+-[3990]-} 
+-[3991]-```  
+-[3992]-Hình 3-21. Một giao thức cửa sổ trượt sử dụng lặp lại có chọn lọc.
+-[3998]-<chi tiết>
+-[3999]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[4003]-(a) (b) (c) (d)
+-[4004]-</details>
+-[4019]-/
+-[4020]-.
+-[4025]-/
+-[4035]-/
+-[4039]-/
+-[4056]-# 3.5 GIAO THỨC LIÊN KẾT DỮ LIỆU TRONG THỰC HÀNH
+-[4064]-# 3.5.1 Gói qua SONET
+-[4069]-/
+-[4076]-<chi tiết>
+-[4077]-<tóm tắt>sơ đồ</tóm tắt>
+-[4079]-```nàng tiên cá
+-[4080]-đồ thị TD
+-[4081]- A["Bộ định tuyến"] --> B["IP"]
+-[4082]- B --> C["PPP"]
+-[4083]- C --> D["SONET"]
+-[4084]- D --> E["Sợi quang"]
+-[4085]- E --> F["IP"]
+-[4086]- F --> G["PPP"]
+-[4087]- G --> H["SONET"]
+-[4088]-```
+-[4089]-</details>
+-[4091]-(a)
+-[4095]-<chi tiết>
+-[4096]-<tóm tắt>sơ đồ</tóm tắt>
+-[4098]-```nàng tiên cá
+-[4099]-đồ thị TD
+-[4100]- A["Gói IP"] --> B["Khung PPP"]
+-[4101]- B --> C["tải trọng SONET"]
+-[4102]- B --> D["tải trọng SONET"]
+-[4103]-```
+-[4104]-</details>
+-[4106]-(b)   
+-[4128]-<chi tiết>
+-[4129]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[4132]-Flag Cờ kiểm tra tải trọng giao thức kiểm soát địa chỉ
+-[4133]-01111110 11111111 00000011
+-[4134]-01111110
+-[4135]-</details>
+-[4159]-<chi tiết>
+-[4160]-<tóm tắt>sơ đồ</tóm tắt>
+-[4162]-```nàng tiên cá
+-[4163]-đồ thị TD
+-[4164]- A["THÀNH LẬP"] -->|Thất bại| B["XÁC THỰC"]
+-[4165]- B --> C["MẠNG"]
+-[4166]- C --> D["OPEN"]
+-[4167]- D --> E["TERMINATE"]
+-[4168]- E --> F["CHẾT"]
+-[4169]- F --> G["Nhà cung cấp dịch vụ bị rơi"]
+-[4170]- G --> A
+-[4171]- H["Hai bên đồng ý phương án"] --> B
+-[4172]- I["Xác thực thành công"] --> B
+-[4173]- J["Cấu hình NCP"] --> D
+-[4174]- K["Xong"] --> E
+-[4175]- L["Đã phát hiện sóng mang"] --> A
+-[4176]-```
+-[4177]-</details>
+-[4187]-# 3.5.2 ADSL (Vòng thuê bao kỹ thuật số không đối xứng)
+-[4197]-<chi tiết>
+-[4198]-<tóm tắt>sơ đồ</tóm tắt>
+-[4200]-```nàng tiên cá
+-[4201]-đồ thị LR
+-[4202]- PC["PC"] -->|Ethernet| Khách hàng["'Nhà của khách hàng'"]
+-[4203]- Khách hàng --> IP1["IP"]
+-[4204]- IP1 -->|modem DSL| IP2["IP"]
+-[4205]- IP2 -->|Liên kết| DSLAM["DSLAM (có bộ định tuyến)"]
+-[4206]- IP1 --> Ethernet["Ethernet"]
+-[4207]- IP2 --> AAL5["AAL5"]
+-[4208]- IP2 --> ATM["ATM"]
+-[4209]- IP2 --> ADSL["ADSL"]
+-[4210]- IP1 --> Trang phục["PPP"]
+-[4211]- IP2 --> Trang phục2["PPP"]
+-[4212]- IP1 --> Trang phục3["Vòng lặp cục bộ"]
+-[4213]- IP2 --> Trang phục4["Vòng lặp cục bộ"]
+-[4214]- IP1 --> Trang phục5["Vòng lặp cục bộ"]
+-[4215]- style Khách hàng điền:#f9f,đột quỵ:#333
+-[4216]- kiểu ISP điền:#bbf,đột quỵ:#333
+-[4217]-```
+-[4218]-</details>
+-[4220]-Hình 3-26. Ngăn xếp giao thức ADSL.
+-[4238]-<chi tiết>
+-[4239]-<summary>text_image</summary>
+-[4242]-Giao thức PPP Tải trọng PPP Pad Độ dài không sử dụng CRC
+-[4243]-AAL5 tải trọng AAL5 trailer
+-[4244]-</details>
+-[4246]-Hình 3-27. Khung AAL5 mang dữ liệu PPP.
+-[4254]-# 3.5.3 Đặc tả giao diện dịch vụ dữ liệu qua cáp (DOCSIS)
+-[4272]-<chi tiết>
+-[4273]-<summary>text_image</summary>
+-[4275]-V Resv PDU
+-[4276]-Ptr
+-[4277]-Kết thúc
+-[4278]-PDU 0xFF trước đó Bắt đầu
+-[4279]-PDU tiếp theo
+-[4280]-CW tiêu đề Tải trọng BCH chẵn lẻ LDPC chẵn lẻ S
+-[4281]-Byte 2 1-1777 21 21 0-2
+-[4282]-</details>
+-[4284]-Hình 3-28. DOCSIS Khung ánh xạ từ mã.
+-[4288]-# 3.6 TÓM TẮT
+-[4302]-# VẤN ĐỀ
+-[4308]-A: 01000111
+-[4310]-B: 11100011
+-[4312]-CỜ: 01111110
+-[4314]-ESC: 11100000
+-[4318]-(a) Số byte.   
+-[4319]-(b) Gắn cờ byte bằng cách nhồi byte.   
+-[4320]-(c) Bắt đầu và kết thúc các byte cờ bằng cách nhồi bit.
+-[4324]-4. Chi phí tối đa trong thuật toán nhồi byte là bao nhiêu?
+-[4349]-/
+-[4350]-hàng của
+-[4353]-/
+-[4364]-20. Số dư thu được khi chia
+-[4367]-/
+-[4368]-bởi đa thức sinh
+-[4371]-/
+-[4372]-?
+-[4377]-/
+-[4382]-(a) Đã xảy ra lỗi một bit.
+-[4384]-(b) Có hai lỗi bit riêng biệt.   
+-[4385]-(c) Có 18 lỗi bit bị cô lập.   
+-[4386]-(d) Có 47 lỗi bit bị cô lập.   
+-[4387]-(e) Đã xảy ra lỗi nổ dài 24 bit.   
+-[4388]-(f) Đã xảy ra lỗi nổ dài 35 bit.
+-[4394]-/
+-[4395]-?   
+-[4400]-/
+-[4401]-, số thứ tự phải là bao nhiêu bit?   
+-[4406]-/
+-[4407]-thay vì điều kiện
+-[4410]-/
+-[4417]-/
+-[4421]-/
+-[4422]-và tốc độ ánh sáng là
+-[4425]-/
+-[4426]-.   
+-[4430]-/
+-[4435]-35. Trong giao thức 6, MAX\_SEQ =
+-[4438]-/
+-[4442]-(a) Dừng và chờ?   
+-[4443]-(b) Giao thức 5?   
+-[4444]-(c) Giao thức 6?
+-[4450]-/
+-[4456]-/
+-[4464]-/
+-[4469]-generator <file | người xác minh
+-[4473]-generator <file | thay đổi arg | người xác minh
+-[4475]-bạn sẽ nhận được thông báo lỗi.
+-[4477]-# 4
+-[4479]-# LỚP PHỤ KIỂM SOÁT TRUY CẬP TRUNG BÌNH
+-[4491]-# 4.1 VẤN ĐỀ PHÂN PHỐI KÊNH
+-[4497]-# 4.1.1 Phân bổ kênh tĩnh
+-[4510]-/
+-[4514]-/
+-[4518]-/
+-[4519]-C khung hình/giây. Một kết quả lý thuyết xếp hàng tiêu chuẩn là
+-[4528]-/
+-[4529]-, là 10.000 bit và tốc độ đến khung hình,
+-[4532]-/
+-[4533]-, là 5000 khung hình/giây thì T = 200
+-[4536]-/
+-[4540]-/
+-[4546]-/
+-[4547]-. Tính lại T, ta được
+-[4556]-/
+-[4557]-giây đến 2 mili giây.
+-[4561]-# 4.1.2 Giả định về phân bổ kênh động
+-[4568]-/
+-[4569]-là
+-[4572]-/
+-[4573]-, ở đâu
+-[4576]-/
+-[4599]-# 4.2 GIAO THỨC TRUY CẬP NHIỀU
+-[4603]-# 4.2.1 ALOHA
+-[4611]-# ALOHA thuần khiết
+-[4623]-<chi tiết>
+-[4624]-<tóm tắt>sơ đồ</tóm tắt>
+-[4626]-```nàng tiên cá
+-[4627]-đồ thị TD
+-[4628]- A["A"] -->|Va chạm| B["B"]
+-[4629]- B -->|Thời gian → Va chạm| C["C"]
+-[4630]- C --> D["D"]
+-[4631]- D --> E["E"]
+-[4632]- E --> F["End"]
+-[4633]- kiểu A điền:#fff,đột quỵ:#000
+-[4634]- kiểu B điền:#ccc,đột quỵ:#000
+-[4635]- kiểu C điền:#fff,đột quỵ:#000
+-[4636]- kiểu D điền:#fff,đột quỵ:#000
+-[4637]- kiểu E điền:#fff,đột quỵ:#000
+-[4638]- kiểu F điền:#fff,đột quỵ:#000
+-[4639]-```
+-[4640]-</details>
+-[4653]-/
+-[4654]-. Ở mức tải thấp (tức là,
+-[4657]-/
+-[4661]-/
+-[4665]-/
+-[4666]-, của quá trình truyền tải thành công—tức là,
+-[4669]-/
+-[4670]-, ở đâu
+-[4673]-/
+-[4679]-/
+-[4680]-và
+-[4683]-/
+-[4687]-/
+-[4688]-và
+-[4691]-/
+-[4692]-sẽ chạm vào phần cuối của khung được tô bóng.
+-[4696]-<chi tiết>
+-[4697]-<tóm tắt>sơ đồ</tóm tắt>
+-[4699]-```nàng tiên cá
+-[4700]-đồ thị TD
+-[4702]- B --> C["t0+ 2t"]
+-[4703]- C --> D["t0+ 3t"]
+-[4704]- kiểu A điền:#fff,đột quỵ:#000
+-[4705]- kiểu B điền:#ccc,đột quỵ:#000
+-[4706]- kiểu C điền:#fff,đột quỵ:#000
+-[4707]- kiểu D điền:#fff,đột quỵ:#000
+-[4708]- note1["Dễ bị tổn thương"] --> A
+-[4710]-```
+-[4711]-</details>
+-[4713]-Hình 4-2. Thời kỳ dễ bị tổn thương đối với khung bóng mờ.
+-[4719]-vì vậy xác suất không có khung hình nào chỉ là
+-[4722]-/
+-[4726]-/
+-[4727]-. sử dụng
+-[4730]-/
+-[4731]-, chúng tôi nhận được
+-[4739]-<chi tiết>
+-[4740]-<tóm tắt>dòng</tóm tắt>
+-[4743]-| ---------------------------- | ------------------------ | ---------------------- |
+-[4744]-| 0,0 | 0,0 | 0,0 |
+-[4745]-| 0,5 | 0,35 | 0,18 |
+-[4746]-| 1.0 | 0,37 | 0,15 |
+-[4747]-| 1,5 | 0,34 | 0,10 |
+-[4748]-| 2.0 | 0,28 | 0,05 |
+-[4749]-| 2,5 | 0,22 | 0,02 |
+-[4750]-| 3.0 | 0,15 | 0,01 |
+-[4751]-</details>
+-[4753]-Hình 4-3. Thông lượng so với lưu lượng truy cập được cung cấp cho hệ thống ALOHA.
+-[4755]-# ALOHA có rãnh
+-[4762]-/
+-[4763]-, dẫn đến
+-[4770]-/
+-[4774]-/
+-[4787]-# 4.2.2 Giao thức đa truy cập của Carrier Sense
+-[4793]-# CSMA liên tục và không liên tục

@@ -1,0 +1,1920 @@
+-[1]-Increasing the amount of information to be sent from
+-[4]-/
+-[5]-bits/sec to
+-[8]-/
+-[12]-/
+-[16]-/
+-[20]-/
+-[26]-/
+-[34]-/
+-[35]-, then
+-[38]-/
+-[43]-0.20v This follows because each of the
+-[46]-/
+-[50]-/
+-[51]-. Also, note that
+-[54]-/
+-[55]-.
+-[65]-(a)
+-[69]-(c)   
+-[72]-<details>
+-[73]-<summary>natural_image</summary>
+-[76]-</details>
+-[78]-(b)
+-[92]-(d)
+-[105]-/
+-[106]-, and computes
+-[115]-/
+-[116]-through
+-[119]-/
+-[127]-/
+-[128]-stations, Walsh codes can provide
+-[131]-/
+-[132]-orthogonal chip sequences
+-[134]-of length
+-[137]-/
+-[142]-# Wavelength Division Multiplexing
+-[147]-Figure 2-23. Wavelength division multiplexing.
+-[163]-# 2.5 THE PUBLIC SWITCHED TELEPHONE NETWORK
+-[171]-# 2.5.1 Structure of the Telephone System
+-[176]-/
+-[180]-/
+-[187]-<details>
+-[188]-<summary>natural_image</summary>
+-[191]-</details>
+-[193]-(a)
+-[197]-<details>
+-[198]-<summary>natural_image</summary>
+-[201]-</details>
+-[203]-(b)
+-[207]-<details>
+-[208]-<summary>flowchart</summary>
+-[210]-```mermaid
+-[211]-graph TD
+-[212]-    A["Node"] --> B["Node"]
+-[213]-    B --> C["Node"]
+-[214]-    C --> D["Node"]
+-[215]-    D --> E["Node"]
+-[216]-    E --> F["Node"]
+-[217]-    F --> G["Node"]
+-[218]-    G --> H["Node"]
+-[219]-    H --> I["Node"]
+-[220]-    I --> J["Node"]
+-[221]-    J --> K["Node"]
+-[222]-    K --> L["Node"]
+-[223]-    L --> M["Node"]
+-[224]-    M --> N["Node"]
+-[225]-    N --> O["Node"]
+-[226]-    O --> P["Node"]
+-[227]-    P --> Q["Node"]
+-[228]-    Q --> R["Node"]
+-[229]-    R --> S["Node"]
+-[230]-    S --> T["Node"]
+-[231]-    T --> U["Node"]
+-[232]-    U --> V["Node"]
+-[233]-    V --> W["Node"]
+-[234]-    W --> X["Node"]
+-[235]-    X --> Y["Node"]
+-[236]-    Y --> Z["Node"]
+-[237]-```
+-[238]-</details>
+-[240]-(c)   
+-[252]-/
+-[269]-<details>
+-[270]-<summary>flowchart</summary>
+-[272]-```mermaid
+-[273]-graph LR
+-[274]-    A["Telephone"] --> B["End office"]
+-[275]-    B --> C["Toll office"]
+-[276]-    C --> D["Intermediate switching office(s)"]
+-[277]-    D --> E["Toll office"]
+-[278]-    E --> F["End office"]
+-[279]-    F --> G["Telephone"]
+-[280]-    B --> H["Local loop"]
+-[281]-    B --> I["Toll connecting trunk"]
+-[282]-    C --> J["Very high bandwidth intertoll trunks"]
+-[283]-    E --> K["Toll connecting trunk"]
+-[284]-    F --> L["Local loop"]
+-[285]-```
+-[286]-</details>
+-[306]-# Telephone Modems
+-[316]-<details>
+-[317]-<summary>flowchart</summary>
+-[319]-```mermaid
+-[320]-graph TD
+-[321]-    A["Computer"] --> B["Modem"]
+-[322]-    B --> C["Local loop (analog)"]
+-[323]-    C --> D["Codec"]
+-[324]-    D --> E["Trunk (digital, fiber)"]
+-[325]-    E --> F["Digital line"]
+-[326]-    F --> G["ISP 2"]
+-[327]-    E --> H["Analog line"]
+-[328]-    H --> I["Modem"]
+-[329]-    I --> J["ISP 1"]
+-[330]-    D --> K["End office"]
+-[331]-    K --> L["Codec"]
+-[332]-    L --> M["Modem"]
+-[333]-```
+-[334]-</details>
+-[350]-Figure 2-27. Some modem standards and their bit rate.
+-[364]-# Digital Subscriber Lines (DSL)
+-[380]-<details>
+-[381]-<summary>line</summary>
+-[383]-| Meters | Mbps |
+-[384]-| :--- | :--- |
+-[385]-| 0 | 51 |
+-[386]-| 1000 | 26 |
+-[387]-| 1500 | 13 |
+-[388]-| 2700 | 8 |
+-[389]-| 3700 | 6 |
+-[390]-| 5000 | 2 |
+-[391]-| 5500 | 1 |
+-[392]-</details>
+-[406]-<details>
+-[407]-<summary>line</summary>
+-[409]-| Frequency | Power |
+-[410]-| --------- | ----- |
+-[411]-| 0         | 0     |
+-[412]-| 25        | 256   |
+-[413]-| 1100 kHz  | 0     |
+-[414]-</details>
+-[416]-Figure 2-29. Operation of ADSL using discrete multitone modulation.
+-[432]-<details>
+-[433]-<summary>flowchart</summary>
+-[435]-```mermaid
+-[436]-graph TD
+-[437]-    A["Voice switch"] --> B["Codec"]
+-[438]-    B --> C["Splitter"]
+-[439]-    C --> D["DSLAM"]
+-[440]-    D --> E["To ISP"]
+-[441]-    F["Telephone company end office"] --> G["Telephone line"]
+-[442]-    G --> H["NID"]
+-[443]-    H --> I["ADSL modem"]
+-[444]-    I --> J["Ethernet"]
+-[445]-    J --> K["Computer"]
+-[446]-    L["Customer premises"] --> M["Telephone"]
+-[447]-    M --> N["Splitter"]
+-[448]-    N --> O["ADSL modem"]
+-[449]-    O --> P["Ethernet"]
+-[450]-    P --> Q["Computer"]
+-[451]-```
+-[452]-</details>
+-[454]-Figure 2-30. A typical ADSL equipment configuration.
+-[464]-# Fiber To The X (FTTX)
+-[478]-<details>
+-[479]-<summary>flowchart</summary>
+-[481]-```mermaid
+-[482]-graph TD
+-[483]-    A["Rest of network"] --> B["End office"]
+-[484]-    B --> C["→ λ_down"]
+-[485]-    B --> D["← λ_up"]
+-[486]-    C --> E["Fiber"]
+-[487]-    D --> E
+-[488]-    E --> F["Optical splitter/combiner"]
+-[489]-    F --> G["λ_down"]
+-[490]-    F --> H["← λ_up"]
+-[491]-    G --> I["Output 1"]
+-[492]-    H --> J["Output 2"]
+-[493]-    I --> K["Output 3"]
+-[494]-    J --> L["Output 4"]
+-[495]-```
+-[496]-</details>
+-[506]-# 2.5.3 Trunks and Multiplexing
+-[512]-# Digitizing Voice Signals
+-[519]-/
+-[525]-/
+-[529]-/
+-[530]-, or 64 kbps.
+-[535]-/
+-[540]-# T-Carrier: Multiplexing Digital Signals on the Phone Network
+-[545]-/
+-[550]-A frame consists of
+-[553]-/
+-[557]-/
+-[562]-<details>
+-[563]-<summary>bar</summary>
+-[565]-| Channel | Bit Type                     | Value |
+-[566]-|---------|------------------------------|-------|
+-[568]-| 1       | Channel 1                    | 0     |
+-[569]-| 1       | Channel 2                    | 1     |
+-[570]-| 1       | Channel 2                    | 0     |
+-[571]-| 1       | Channel 3                    | 1     |
+-[572]-| 1       | Channel 3                    | 0     |
+-[573]-| 1       | Channel 4                    | 1     |
+-[575]-| 3       | Channel 3                    | 0     |
+-[576]-| 3       | Channel 4                    | 1     |
+-[577]-| 4       | Channel 4                    | 1     |
+-[579]-| 24      | Channel 24                    | 1     |
+-[581]-</details>
+-[583]-Figure 2-32. The T1 carrier (1.544 Mbps).
+-[594]-/
+-[603]-<details>
+-[604]-<summary>flowchart</summary>
+-[606]-```mermaid
+-[607]-graph LR
+-[608]-    A["4 T1 streams in"] --> B["4:1"]
+-[609]-    C["1 T2 stream out"] --> B
+-[610]-    B --> D["6:5 4 3 2 1 0"]
+-[611]-    E["7 T2 streams in"] --> F["7:1"]
+-[612]-    G["6 T3 streams in"] --> H["6:1"]
+-[613]-    H --> I["274.176 Mbps"]
+-[614]-    style A fill:#f9f,stroke:#333
+-[615]-    style C fill:#f9f,stroke:#333
+-[616]-    style E fill:#f9f,stroke:#333
+-[617]-    style G fill:#f9f,stroke:#333
+-[618]-    style B fill:#ccf,stroke:#333
+-[619]-    style F fill:#ccf,stroke:#333
+-[620]-    style H fill:#ccf,stroke:#333
+-[621]-    style I fill:#ccf,stroke:#333
+-[622]-```
+-[623]-</details>
+-[625]-Figure 2-33. Multiplexing T1 streams into higher carriers.
+-[631]-# Multiplexing Optical Networks: SONET/SDH
+-[639]-The SONET design had four major goals:
+-[649]-/
+-[655]-/
+-[661]-/
+-[668]-<details>
+-[669]-<summary>bar_stacked</summary>
+-[705]-</details>
+-[707]-Figure 2-34. Two back-to-back SONET frames.
+-[711]-The final 87 columns of each frame hold
+-[714]-/
+-[723]-Figure 2-35. SONET and SDH multiplex rates.
+-[727]-# 2.5.4 Switching
+-[735]-# Circuit Switching
+-[747]-<details>
+-[748]-<summary>flowchart</summary>
+-[750]-```mermaid
+-[751]-graph TD
+-[752]-    subgraph (a)
+-[753]-        A["Computer"] --> B["Switch office"]
+-[755]-        B --> E["Switch office"]
+-[756]-        D --> F["Switch office"]
+-[757]-    end
+-[758]-    subgraph (b)
+-[759]-        G["Computer"] --> H["Switch office"]
+-[761]-        H --> K["Switch office"]
+-[762]-        J --> L["Switch office"]
+-[763]-        K --> M["Switch office"]
+-[764]-        L --> N["Switch office"]
+-[765]-        M --> O["Switch office"]
+-[766]-        N --> P["Switch office"]
+-[767]-        O --> Q["Switch office"]
+-[768]-        P --> R["Switch office"]
+-[769]-    end
+-[770]-    style (a) fill:#f9f,stroke:#333
+-[771]-    style (b) fill:#ccf,stroke:#333
+-[772]-```
+-[773]-</details>
+-[775]-Figure 2-36. (a) Circuit switching. (b) Packet switching.
+-[781]-# Packet Switching
+-[808]-Figure 2-38. A comparison of circuit-switched and packet-switched networks.
+-[810]-# 2.6 CELLULAR NETWORKS
+-[816]-# 2.6.1 Common Concepts: Cells, Handoff, Paging
+-[824]-<details>
+-[825]-<summary>text_image</summary>
+-[827]-B
+-[828]-G     C
+-[829]-A     D
+-[830]-F     E
+-[831]-B
+-[832]-G     C
+-[833]-A     D
+-[834]-E     E
+-[835]-</details>
+-[837]-(a)
+-[841]-<details>
+-[842]-<summary>natural_image</summary>
+-[845]-</details>
+-[847]-(b)   
+-[862]-# 2.6.2 First-Generation (1G) Technology: Analog Voice
+-[876]-# Call Management
+-[888]-# 2.6.3 Second-Generation (2G) Technology: Digital Voice
+-[896]-# 2.6.4 GSM: The Global System for Mobile Communications
+-[906]-<details>
+-[907]-<summary>flowchart</summary>
+-[909]-```mermaid
+-[910]-graph TD
+-[911]-    A["Air interface"] --> B["BSC"]
+-[912]-    C["SIM card"] --> D["BSC"]
+-[913]-    E["Handset"] --> F["BSC"]
+-[914]-    G["Cell tower and base station"] --> H["BSC"]
+-[915]-    I["HLR"] --> J["MSC"]
+-[916]-    K["VLR"] --> L["PSTN"]
+-[917]-    B --> J
+-[918]-    D --> J
+-[919]-    F --> J
+-[920]-    H --> J
+-[921]-    J --> L
+-[922]-```
+-[923]-</details>
+-[925]-Figure 2-40. GSM mobile network architecture.
+-[936]-/
+-[944]-/
+-[945]-(including a
+-[948]-/
+-[951]-A data frame is transmitted in 547
+-[954]-/
+-[959]-<details>
+-[960]-<summary>other</summary>
+-[963]-| --------------- | -------------- | -------------- |
+-[964]-| 959.8 MHz       | 124            | -              |
+-[965]-| 935.4 MHz       | 2              | -              |
+-[966]-| 935.2 MHz       | 1              | -              |
+-[967]-| 914.8 MHz       | -              | 124            |
+-[968]-| 890.4 MHz       | -              | 2              |
+-[969]-| 890.2 MHz       | -              | 1              |
+-[970]-</details>
+-[978]-<details>
+-[979]-<summary>other</summary>
+-[1009]-</details>
+-[1011]-Figure 2-42. A portion of the GSM framing structure.
+-[1025]-# 2.6.5 Third-Generation (3G) Technology: Digital Voice and Data
+-[1033]-1. High-quality voice transmission.   
+-[1034]-2. Messaging (replacing email, fax, SMS, chat, etc.).   
+-[1035]-3. Multimedia (playing music, viewing videos, films, television, etc.).   
+-[1074]-<details>
+-[1075]-<summary>text_image</summary>
+-[1077]-(a)
+-[1078]-...
+-[1079]-(b)
+-[1080]-...
+-[1081]-(c)
+-[1082]-</details>
+-[1086]-# 2.6.6 Fourth-Generation (4G) Technology: Packet Switching
+-[1107]-# 2.6.7 Fifth-Generation (5G) Technology
+-[1123]-# 2.7 CABLE NETWORKS
+-[1133]-<details>
+-[1134]-<summary>text_image</summary>
+-[1136]-Antenna for picking up distant signals
+-[1137]-Headend
+-[1138]-Tap
+-[1139]-Coaxial cable
+-[1140]-Drop cable
+-[1141]-</details>
+-[1143]-Figure 2-44. An early cable television system.
+-[1149]-# 2.7.2 Broadband Internet Access Over Cable: HFC Networks
+-[1157]-<details>
+-[1158]-<summary>flowchart</summary>
+-[1160]-```mermaid
+-[1161]-graph TD
+-[1162]-    A["Head-end"] --> B["Switch"]
+-[1163]-    A --> C["High-bandwidth fiber trunk"]
+-[1164]-    C --> D["Fiber node"]
+-[1165]-    D --> E["Coaxial cable"]
+-[1166]-    A --> F["Fiber"]
+-[1167]-    F --> G["Tap"]
+-[1168]-    A --> H["House"]
+-[1169]-    H --> I["Coaxial cable"]
+-[1170]-```
+-[1171]-</details>
+-[1173]-(a)
+-[1177]-<details>
+-[1178]-<summary>flowchart</summary>
+-[1180]-```mermaid
+-[1181]-graph TD
+-[1182]-    A["Toll office"] --> B["High-bandwidth fiber trunk"]
+-[1183]-    B --> C["Fiber"]
+-[1184]-    C --> D["End office"]
+-[1185]-    D --> E["Copper twisted pair"]
+-[1186]-    E --> F["Local loop"]
+-[1187]-    F --> G["House"]
+-[1188]-    style A fill:#f9f,stroke:#333
+-[1189]-    style B fill:#f9f,stroke:#333
+-[1190]-    style C fill:#ccf,stroke:#333
+-[1191]-    style D fill:#cfc,stroke:#333
+-[1192]-    style E fill:#fcc,stroke:#333
+-[1193]-    style F fill:#fcf,stroke:#333
+-[1194]-    style G fill:#cff,stroke:#333
+-[1195]-```
+-[1196]-</details>
+-[1198]-(b)   
+-[1211]-<details>
+-[1212]-<summary>bar_stacked</summary>
+-[1218]-</details>
+-[1226]-# 2.7.3 DOCSIS
+-[1262]-<details>
+-[1263]-<summary>flowchart</summary>
+-[1265]-```mermaid
+-[1266]-graph LR
+-[1267]-    ISP -->|Fiber| Head-end
+-[1270]-    Head-end --> Modem
+-[1271]-```
+-[1272]-</details>
+-[1276]-# 2.8 COMMUNICATION SATELLITES
+-[1289]-/
+-[1293]-/
+-[1297]-/
+-[1302]-# 2.8.1 Geostationary Satellites
+-[1312]-<details>
+-[1313]-<summary>bar</summary>
+-[1316]-|---|---|---|---|
+-[1317]-| 35,000 | GEO | 270 | 3 |
+-[1319]-| 10,000 | MEO | 35-85 | 10 |
+-[1322]-</details>
+-[1338]-Figure 2-49. The principal satellite bands.
+-[1352]-<details>
+-[1353]-<summary>text_image</summary>
+-[1355]-Communication
+-[1356]-satellite
+-[1357]-1
+-[1358]-2
+-[1359]-3
+-[1360]-4
+-[1361]-Hub
+-[1362]-VSAT
+-[1363]-</details>
+-[1365]-Figure 2-50. VSATs using a hub.
+-[1374]-/
+-[1378]-/
+-[1385]-# 2.8.2 Medium-Earth Orbit Satellites
+-[1389]-# 2.8.3 Low-Earth Orbit Satellites
+-[1400]-/
+-[1413]-<details>
+-[1414]-<summary>text_image</summary>
+-[1416]-Each satellite has
+-[1417]-four neighbors
+-[1418]-</details>
+-[1424]-<details>
+-[1425]-<summary>flowchart</summary>
+-[1427]-```mermaid
+-[1428]-graph TD
+-[1429]-    A["Satellite switches in space"] --> B["Bent-pipe satellite"]
+-[1430]-    B --> C["Switching on the ground"]
+-[1431]-    C --> D["Satellite with orbiting satellites"]
+-[1432]-    D --> E["World with Earth"]
+-[1433]-    style A fill:#f9f,stroke:#333
+-[1434]-    style B fill:#ccf,stroke:#333
+-[1435]-    style C fill:#cfc,stroke:#333
+-[1436]-    style D fill:#fcc,stroke:#333
+-[1437]-```
+-[1438]-</details>
+-[1447]-/
+-[1452]-# 2.9 COMPARING DIFFERENT ACCESS NETWORKS
+-[1456]-# 2.9.1 Terrestrial Access Networks: Cable, Fiber, and ADSL
+-[1476]-# 2.9.2 Satellites Versus Terrestrial Networks
+-[1496]-# 2.10 POLICY AT THE PHYSICAL LAYER
+-[1500]-# 2.10.1 Spectrum Allocation
+-[1513]-/
+-[1524]-<details>
+-[1525]-<summary>bar</summary>
+-[1528]-|-----------|-----------------|------------------|
+-[1529]-| ISM band  | 26              | 100               |
+-[1530]-| ISM band  | 83.5            | 255               |
+-[1531]-| U-NII band | 5.25            | 100               |
+-[1532]-| U-NII band | 5.35            | 100               |
+-[1533]-| U-NII band | 5.47            | 100               |
+-[1534]-| U-NII band | 5.725           | 100               |
+-[1535]-| U-NII band | 5.825           | 100               |
+-[1536]-</details>
+-[1548]-# 2.10.2 The Cellular Network
+-[1564]-# 2.10.3 The Telephone Network
+-[1578]-<details>
+-[1579]-<summary>flowchart</summary>
+-[1581]-```mermaid
+-[1582]-graph TD
+-[1583]-    subgraph_LATA_1["To local loops"]
+-[1584]-        A1["1"] --> B1["2"]
+-[1585]-        A2["1"] --> B2["2"]
+-[1586]-        A3["1"] --> B3["2"]
+-[1587]-        A4["1"] --> B4["2"]
+-[1588]-        A5["1"] --> B5["2"]
+-[1589]-        A6["1"] --> B6["2"]
+-[1590]-        A7["1"] --> B7["2"]
+-[1591]-        A8["1"] --> B8["2"]
+-[1592]-        A9["1"] --> B9["2"]
+-[1593]-        A10["1"] --> B10["2"]
+-[1594]-        A11["1"] --> B11["2"]
+-[1595]-        A12["1"] --> B12["2"]
+-[1596]-        A13["1"] --> B13["2"]
+-[1597]-        A14["1"] --> B14["2"]
+-[1598]-        A15["1"] --> B15["2"]
+-[1599]-        A16["1"] --> B16["2"]
+-[1600]-        A17["1"] --> B17["2"]
+-[1601]-        A18["1"] --> B18["2"]
+-[1602]-        A19["1"] --> B19["2"]
+-[1603]-        A20["1"] --> B20["2"]
+-[1604]-        A21["1"] --> B21["2"]
+-[1605]-        A22["1"] --> B22["2"]
+-[1606]-        A23["1"] --> B23["2"]
+-[1607]-        A24["1"] --> B24["2"]
+-[1608]-        A25["1"] --> B25["2"]
+-[1609]-        A26["1"] --> B26["2"]
+-[1610]-        A27["1"] --> B27["2"]
+-[1611]-        A28["1"] --> B28["2"]
+-[1612]-        A29["1"] --> B29["2"]
+-[1613]-        A30["1"] --> B30["2"]
+-[1614]-        A31["1"] --> B31["2"]
+-[1615]-        A32["1"] --> B32["2"]
+-[1616]-        A33["1"] --> B33["2"]
+-[1617]-        A34["1"] --> B34["2"]
+-[1618]-        A35["1"] --> B35["2"]
+-[1619]-        A36["1"] --> B36["2"]
+-[1620]-        A37["1"] --> B37["2"]
+-[1621]-        A38["1"] --> B38["2"]
+-[1622]-        A39["1"] --> B39["2"]
+-[1623]-        A40["1"] --> B40["2"]
+-[1624]-        A41["1"] --> B41["2"]
+-[1625]-        A42["1"] --> B42["2"]
+-[1626]-        A43["1"] --> B43["2"]
+-[1627]-        A44["1"] --> B44["2"]
+-[1628]-        A45["1"] --> B45["2"]
+-[1629]-        A46["1"] --> B46["2"]
+-[1630]-        A47["1"] --> B47["2"]
+-[1631]-        A48["1"] --> B48["2"]
+-[1632]-        A49["1"] --> B49["2"]
+-[1633]-        A50["1"] --> B50["2"]
+-[1634]-        A51["1"] --> B51["2"]
+-[1635]-        A52["1"] --> B52["2"]
+-[1636]-        A53["1"] --> B53["2"]
+-[1637]-        A54["1"] --> B54["2"]
+-[1638]-        A55["1"] --> B55["2"]
+-[1639]-        A56["1"] --> B56["2"]
+-[1640]-        A57["1"] --> B57["2"]
+-[1641]-        A58["1"] --> B58["2"]
+-[1642]-        A59["1"] --> B59["2"]
+-[1643]-        A60["1"] --> B60["2"]
+-[1644]-        A61["1"] --> B61["2"]
+-[1645]-        A62["1"] --> B62["2"]
+-[1646]-        A63["1"] --> B63["2"]
+-[1647]-        A64["1"] --> B64["2"]
+-[1648]-        A65["1"] --> B65["2"]
+-[1649]-        A66["1"] --> B66["2"]
+-[1650]-        A67["1"] --> B67["2"]
+-[1651]-        A68["1"] --> B68["2"]
+-[1652]-        A69["1"] --> B69["2"]
+-[1653]-        A70["1"] --> B70["2"]
+-[1654]-        A71["1"] --> B71["2"]
+-[1655]-        A72["1"] --> B72["2"]
+-[1656]-        A73["1"] --> B73["2"]
+-[1657]-        A74["1"] --> B74["2"]
+-[1658]-        A75["1"] --> B75["2"]
+-[1659]-        A76["1"] --> B76["2"]
+-[1660]-        A77["1"] --> B77["2"]
+-[1661]-        A78["1"] --> B78["2"]
+-[1662]-        A79["1"] --> B79["2"]
+-[1663]-        A80["End office"]
+-[1664]-    end
+-[1665]-    subgraph_LATA_3["Tandem office"]
+-[1666]-            C
+-[1667]-            D
+-[1668]-            E
+-[1669]-            F
+-[1670]-            G
+-[1671]-            H
+-[1672]-            I
+-[1673]-            J
+-[1674]-            K
+-[1675]-            L
+-[1676]-            M
+-[1677]-            N
+-[1678]-            O
+-[1679]-            P
+-[1680]-            Q
+-[1681]-            R
+-[1682]-            S
+-[1683]-            T
+-[1684]-            U
+-[1685]-            V
+-[1686]-            W
+-[1687]-            X
+-[1688]-            Y
+-[1689]-            Z
+-[1690]-            AA
+-[1691]-            AB
+-[1692]-            AC
+-[1693]-            AD
+-[1694]-            AE
+-[1695]-            AF
+-[1696]-            AG
+-[1697]-            AH
+-[1698]-            AI
+-[1699]-            AJ
+-[1700]-            AK
+-[1701]-            AL
+-[1702]-            AM
+-[1703]-            AN
+-[1704]-            AO
+-[1705]-            AP
+-[1706]-            AQ
+-[1707]-            AR
+-[1708]-            AS
+-[1709]-            AT
+-[1710]-            AU
+-[1711]-            AV
+-[1712]-            AW
+-[1713]-            AX
+-[1714]-            AZ
+-[1715]-            BA
+-[1716]-            BB
+-[1717]-            BC
+-[1718]-            BD
+-[1719]-            BE
+-[1720]-            BF
+-[1721]-            BG
+-[1722]-            BH
+-[1723]-            BI
+-[1724]-            BJ
+-[1725]-            BK
+-[1726]-            BL
+-[1727]-            BM
+-[1728]-            BN
+-[1729]-            BO
+-[1730]-            BP
+-[1731]-            BPB
+-[1732]-            BPB
+-[1733]-            BPB
+-[1734]-            BPB
+-[1735]-            BPB
+-[1736]-            BPB
+-[1737]-            BPB
+-[1738]-            BPB
+-[1739]-            BPB
+-[1740]-            BPB
+-[1741]-            BPB
+-[1742]-            BPB
+-[1743]-            BPB
+-[1744]-            BPB
+-[1745]-            BPB
+-[1746]-            BPB
+-[1747]-    end
+-[1748]-```
+-[1749]-</details>
+-[1765]-# 2.11 SUMMARY
+-[1781]-# PROBLEMS
+-[1789]-/
+-[1796]-9. Compute the Fourier coefficients for the function
+-[1799]-/
+-[1800]-.   
+-[1812]-/
+-[1813]-and
+-[1816]-/
+-[1819]-20. Ten signals, each requiring
+-[1822]-/
+-[1826]-/
+-[1827]-wide.   
+-[1828]-21. Suppose that
+-[1831]-/
+-[1832]-, and
+-[1835]-/
+-[1840]-/
+-[1841]-then
+-[1844]-/
+-[1845]-is also 0. Prove this.   
+-[1850]-24. A CDMA receiver gets the following chips:
+-[1853]-/
+-[1862]-/
+-[1870]-/
+-[1871]-sec?   
+-[1874]-(b) The T1 PCM system.
+-[1881]-/
+-[1886]-(a) A DS-1 service (1.544 Mbps)?
+-[1888]-(b) European CEPT-1 service (2.048 Mbps)?
+-[1890]-(c) A DS-2 service (6.312 Mbps)?
+-[1899]-/
+-[1909]-/
+-[1917]-(a) 10-Mbps Ethernet
+-[1919]-(b) 100-Mbps Ethernet
+-[1921]-(c) 54-Mbps Wireless.
+-[1927]-/
+-[1931]-/
+-[1937]-/
+-[1938]-.   
+-[1947]-# 3
+-[1949]-# THE DATA LINK LAYER
+-[1957]-# 3.1 DATA LINK LAYER DESIGN ISSUES
+-[1963]-3. Detecting and correcting transmission errors (Sec. 3.1.3).   
+-[1970]-<details>
+-[1971]-<summary>flowchart</summary>
+-[1973]-```mermaid
+-[1974]-graph TD
+-[1975]-    A["Sending machine"] --> B["Packet"]
+-[1976]-    B --> C["Header"]
+-[1977]-    C --> D["Payload field"]
+-[1978]-    D --> E["Trailer"]
+-[1979]-    F["Receiving machine"] --> G["Packet"]
+-[1980]-    G --> H["Header"]
+-[1981]-    H --> I["Payload field"]
+-[1982]-    I --> J["Trailer"]
+-[1983]-    C --> K["Frame"]
+-[1984]-    I --> K
+-[1985]-```
+-[1986]-</details>
+-[1988]-Figure 3-1. Relationship between packets and frames.
+-[1992]-# 3.1.1 Services Provided to the Network Layer
+-[1998]-<details>
+-[1999]-<summary>text_image</summary>
+-[2001]-Host 1
+-[2002]-4
+-[2003]-3
+-[2004]-2
+-[2005]-1
+-[2006]-Virtual
+-[2007]-data path
+-[2008]-Host 2
+-[2009]-4
+-[2010]-3
+-[2011]-2
+-[2012]-1
+-[2013]-</details>
+-[2015]-(a)
+-[2019]-<details>
+-[2020]-<summary>text_image</summary>
+-[2022]-Host 1
+-[2023]-4
+-[2024]-3
+-[2025]-2
+-[2026]-1
+-[2027]-Actual
+-[2028]-data path
+-[2029]-Host 2
+-[2030]-4
+-[2031]-3
+-[2032]-2
+-[2033]-1
+-[2034]-</details>
+-[2036]-(b)   
+-[2037]-Figure 3-2. (a) Virtual communication. (b) Actual communication.
+-[2041]-1. Unacknowledged connectionless service.   
+-[2042]-2. Acknowledged connectionless service.   
+-[2043]-3. Acknowledged connection-oriented service.
+-[2059]-# 3.1.2 Framing
+-[2067]-1. Byte count.   
+-[2068]-2. Flag bytes with byte stuffing.   
+-[2069]-3. Flag bits with bit stuffing.   
+-[2070]-4. Physical layer coding violations.
+-[2078]-<details>
+-[2079]-<summary>text_image</summary>
+-[2081]-Byte count
+-[2083]-Frame 1 Frame 2 Frame 3 Frame 4
+-[2084]-5 bytes 5 bytes 8 bytes 8 bytes
+-[2085]-One byte
+-[2086]-</details>
+-[2088]-(a)
+-[2092]-<details>
+-[2093]-<summary>text_image</summary>
+-[2095]-Error
+-[2097]-Frame 1 Frame 2 (Wrong) Now a byte count
+-[2098]-</details>
+-[2100]-(b)   
+-[2113]-<details>
+-[2114]-<summary>flowchart</summary>
+-[2116]-```mermaid
+-[2117]-graph TD
+-[2118]-    A["Original bytes"] --> B1["A FLAG B"]
+-[2119]-    B1 --> C1["A ESC B"]
+-[2120]-    C1 --> D1["A ESC B"]
+-[2121]-    D1 --> E1["A ESC B"]
+-[2122]-    E1 --> F1["A ESC B"]
+-[2123]-    F1 --> G1["A ESC B"]
+-[2125]-    H["After stuffing"] --> I1["A ESC B"]
+-[2126]-    I1 --> J1["A ESC B"]
+-[2127]-    J1 --> K1["E5 FLAG B"]
+-[2129]-    style A fill:#f9f,stroke:#333
+-[2130]-    style H fill:#f9f,stroke:#333
+-[2131]-```
+-[2132]-</details>
+-[2144]-<details>
+-[2145]-<summary>text_image</summary>
+-[2149]-Stuffed bits
+-[2151]-</details>
+-[2163]-# 3.1.3 Error Control
+-[2179]-# 3.1.4 Flow Control
+-[2191]-# 3.2 ERROR DETECTION AND CORRECTION
+-[2215]-# 3.2.1 Error-Correcting Codes
+-[2217]-We will examine four different error-correcting codes:
+-[2219]-1. Hamming codes.   
+-[2220]-2. Binary convolutional codes.   
+-[2221]-3. Reed-Solomon codes.   
+-[2222]-4. Low-Density Parity Check codes.
+-[2229]-/
+-[2230]-). We will describe this as an
+-[2233]-/
+-[2240]-10001001
+-[2241]-10110001
+-[2242]-00111000
+-[2248]-In most data transmission applications, all
+-[2251]-/
+-[2255]-/
+-[2259]-/
+-[2260]-or
+-[2263]-/
+-[2269]-/
+-[2273]-/
+-[2278]-0000000000, 0000011111, 1111100000, and 1111111111
+-[2287]-/
+-[2291]-/
+-[2292]-legal messages requires
+-[2295]-/
+-[2299]-/
+-[2300]-, we must have
+-[2303]-/
+-[2304]-. Using
+-[2307]-/
+-[2308]-, this requirement becomes
+-[2312]-Given
+-[2315]-/
+-[2321]-/
+-[2322]-and
+-[2325]-/
+-[2330]-<details>
+-[2331]-<summary>flowchart</summary>
+-[2333]-```mermaid
+-[2334]-graph TD
+-[2335]-    A["Message 1000001"] --> B["Sent codeword"]
+-[2336]-    B --> C["Check bits"]
+-[2338]-    D --> E["Received codeword"]
+-[2339]-    E --> F["Syndrome 0 1 0 1"]
+-[2340]-    F --> G["Check results"]
+-[2341]-    G --> H["Flip bit 5"]
+-[2342]-    H --> I["Message 1000001"]
+-[2343]-    style A fill:#f9f,stroke:#333
+-[2344]-    style I fill:#f9f,stroke:#333
+-[2345]-```
+-[2346]-</details>
+-[2357]-/
+-[2366]-<details>
+-[2367]-<summary>flowchart</summary>
+-[2369]-```mermaid
+-[2370]-graph LR
+-[2371]-    A["Input bit"] --> B["S₁"]
+-[2372]-    B --> C["S₂"]
+-[2373]-    C --> D["S₃"]
+-[2374]-    D --> E["S₄"]
+-[2375]-    E --> F["S₅"]
+-[2376]-    F --> G["S₆"]
+-[2377]-    G --> H["Output bit 1"]
+-[2378]-    B --> I["Σ"]
+-[2379]-    C --> I
+-[2380]-    D --> I
+-[2381]-    E --> J["Σ"]
+-[2382]-    F --> J
+-[2383]-    G --> K["Σ"]
+-[2384]-    H --> L["Output bit 2"]
+-[2385]-    I --> M["Output bit 1"]
+-[2386]-    J --> N["Output bit 2"]
+-[2387]-    K --> O["Output bit 2"]
+-[2388]-```
+-[2389]-</details>
+-[2406]-/
+-[2407]-points. For example, a line having the form
+-[2410]-/
+-[2416]-/
+-[2424]-/
+-[2425]--bit symbols, a single-bit error and an
+-[2428]-/
+-[2432]-/
+-[2436]-/
+-[2440]-/
+-[2441]-errors can be corrected.
+-[2451]-# 3.2.2 Error-Detecting Codes
+-[2459]-1. Parity.   
+-[2460]-2. Checksums.   
+-[2461]-3. Cyclic Redundancy Checks (CRCs).
+-[2468]-/
+-[2472]-/
+-[2481]-<details>
+-[2482]-<summary>text_image</summary>
+-[2484]-N 1001110
+-[2485]-e 1100101
+-[2486]-t 1110100
+-[2487]-w 1110111
+-[2488]-o 1101111
+-[2489]-r 1110010
+-[2490]-k 1101011
+-[2491]-↓↓↓↓↓↓↓↓
+-[2492]-↓↓↓↓↓↓↓↓
+-[2493]-1011110
+-[2494]-Parity bits
+-[2495]-Transmit
+-[2496]-order
+-[2497]-Channel
+-[2498]-N 1001110
+-[2499]-c 1100011
+-[2500]-l 1101100
+-[2501]-w 1110111
+-[2502]-o 1101111
+-[2503]-r 1110010
+-[2504]-k 1101011
+-[2505]-↓↓↓↓↓↓↓↓
+-[2506]-↓↓↓↓↓↓↓↓
+-[2507]-Parity errors
+-[2508]-</details>
+-[2514]-A burst of length
+-[2517]-/
+-[2521]-/
+-[2522]-.
+-[2531]-/
+-[2535]-/
+-[2547]-/
+-[2548]-to
+-[2551]-/
+-[2555]-/
+-[2556]-, the next bit is the coefficient of
+-[2559]-/
+-[2563]-/
+-[2564]-.
+-[2575]-/
+-[2579]-/
+-[2583]-/
+-[2587]-/
+-[2590]-The algorithm for computing the CRC is as follows:
+-[2592]-1. Let r be the degree of
+-[2595]-/
+-[2599]-/
+-[2600]-bits and corresponds to the polynomial
+-[2603]-/
+-[2604]-.   
+-[2605]-2. Divide the bit string corresponding to
+-[2608]-/
+-[2609]-into the bit string corresponding to
+-[2612]-/
+-[2613]-, using modulo 2 division.   
+-[2617]-/
+-[2621]-/
+-[2622]-.
+-[2627]-/
+-[2628]-.
+-[2630]-It should be clear that
+-[2633]-/
+-[2634]-is divisible (modulo 2) by
+-[2637]-/
+-[2643]-/
+-[2644]-arriving,
+-[2647]-/
+-[2648]-arrives. Each 1 bit in
+-[2651]-/
+-[2655]-/
+-[2661]-/
+-[2662]-; that is, it computes
+-[2665]-/
+-[2666]-.
+-[2669]-/
+-[2673]-/
+-[2677]-/
+-[2680]-If there has been a single-bit error,
+-[2683]-/
+-[2687]-/
+-[2691]-/
+-[2692]-, so all single-bit errors will be detected.
+-[2696]-<details>
+-[2697]-<summary>flowchart</summary>
+-[2699]-```mermaid
+-[2700]-graph TD
+-[2703]-    C --> D["Quotient (thrown away)"]
+-[2704]-    D --> E["Frame with four zeros appended"]
+-[2705]-    E --> F["Remainder"]
+-[2706]-    F --> G["Frame with four zeros appended minus remainder"]
+-[2708]-    H --> I["Frame with four zeros appended"]
+-[2709]-```
+-[2710]-</details>
+-[2712]-Figure 3-9. Example calculation of the CRC.
+-[2714]-If there have been two isolated single-bit errors,
+-[2717]-/
+-[2721]-/
+-[2722]-. If we assume that
+-[2725]-/
+-[2729]-/
+-[2730]-does not divide
+-[2733]-/
+-[2737]-/
+-[2738]-will not divide
+-[2741]-/
+-[2742]-for any value of k below 32,768.
+-[2747]-/
+-[2748]-contains an odd number of terms (e.g.,
+-[2751]-/
+-[2752]-, but not
+-[2755]-/
+-[2759]-/
+-[2763]-/
+-[2764]-a factor of
+-[2767]-/
+-[2773]-/
+-[2777]-/
+-[2781]-/
+-[2782]-contains an
+-[2785]-/
+-[2786]-term, it will not have
+-[2789]-/
+-[2793]-/
+-[2794]-, the remainder can never be zero.
+-[2796]-If the burst length is
+-[2799]-/
+-[2800]-, the remainder of the division by
+-[2803]-/
+-[2807]-/
+-[2811]-/
+-[2812]-.
+-[2817]-/
+-[2821]-/
+-[2822]-, assuming that all bit patterns are equally likely.
+-[2832]-# 3.3 ELEMENTARY DATA LINK PROTOCOLS
+-[2836]-# 3.3.1 Initial Simplifying Assumptions
+-[2844]-<details>
+-[2845]-<summary>flowchart</summary>
+-[2847]-```mermaid
+-[2848]-graph TD
+-[2849]-    A["Application"] --> B["Network"]
+-[2850]-    B --> C["Link"]
+-[2851]-    C --> D["PHY"]
+-[2852]-    D --> E["Cable (medium)"]
+-[2853]-    F["Computer"] --> A
+-[2854]-    G["Operating system"] --> B
+-[2855]-    H["Driver"] --> C
+-[2856]-    I["Network Interface Card (NIC)"] --> D
+-[2857]-```
+-[2858]-</details>
+-[2868]-# 3.3.2 Basic Transmission and Receipt
+-[2884]-```c
+-[2886]-typedef enum {false, true} boolean;    /* boolean type */
+-[2891]-typedef struct {
+-[2894]-    seq_nr ack;    /* sequence number */
+-[2895]-    packet info;    /* acknowledgement number */
+-[2896]-} frame;
+-[2898]-void wait_for_event(event_type *event);
+-[2901]-void from_network_layer(packet *p);
+-[2904]-void to_network_layer(packet *p);
+-[2907]-void from_physical_layer(frame *r);
+-[2910]-void to_physical_layer(frame *s);
+-[2913]-void start_timer(seq_nr k);
+-[2916]-void stop_timer(seq_nr k);
+-[2919]-void start_ack_timer(void);
+-[2922]-void stop_ack_timer(void);
+-[2925]-void enable_network_layer(void);
+-[2928]-void disable_network_layer(void);
+-[2932]-```  
+-[2955]-# 3.3.3 Simplex Link-Layer Protocols
+-[2959]-# Utopia: No Flow Control or Error Correction
+-[2969]-```c
+-[2971]-typedef enum {frame_arrival} event_type;
+-[2972]-#include "protocol.h"
+-[2973]-void sender1(void)
+-[2974]-{
+-[2975]-    frame s;    /* buffer for an outbound frame */
+-[2976]-    packet buffer;    /* buffer for an outbound packet */
+-[2977]-    while (true) {
+-[2978]-    from_network_layer(&buffer);    /* go get something to send */
+-[2980]-    to_physical_layer(&s);    /* send it on its way */
+-[2981]-    }
+-[2983]-    - Macbeth, V, v */
+-[2984]-}
+-[2985]-void receiver1(void)
+-[2986]-{
+-[2987]-    frame r;
+-[2989]-    while (true) {
+-[2990]-    wait_for_event(&event);    /* only possibility is frame_arrival */
+-[2991]-    from_physical_layer(&r);    /* go get the inbound frame */
+-[2993]-    }
+-[2994]-} 
+-[2995]-```  
+-[2996]-Figure 3-12. A utopian simplex protocol.
+-[3002]-# Adding Flow Control: Stop-and-Wait
+-[3020]-# Adding Error Correction: Sequence Numbers and ARQ
+-[3024]-```c
+-[3026]-typedef enum {frame_arrival} event_type;
+-[3027]-#include "protocol.h"
+-[3028]-void sender2(void)
+-[3029]-{
+-[3030]-    frame s;    /* buffer for an outbound frame */
+-[3031]-    packet buffer;    /* buffer for an outbound packet */
+-[3032]-    event_type event;    /* frame_arrival is the only possibility */
+-[3033]-    while (true) {
+-[3034]-    from_network_layer(&buffer);    /* go get something to send */
+-[3036]-    to_physical_layer(&s);    /* bye-bye little frame */
+-[3038]-    }
+-[3039]-}
+-[3040]-void receiver2(void)
+-[3041]-{
+-[3042]-    frame r, s;    /* buffers for frames */
+-[3043]-    event_type event;    /* frame_arrival is the only possibility */
+-[3044]-    while (true) {
+-[3045]-    wait_for_event(&event);    /* only possibility is frame_arrival */
+-[3046]-    from_physical_layer(&r);    /* go get the inbound frame */
+-[3049]-    }
+-[3050]-} 
+-[3051]-```  
+-[3052]-Figure 3-13. A simplex stop-and-wait protocol.
+-[3064]-Consider the following scenario:
+-[3078]-/
+-[3082]-/
+-[3083]-.
+-[3088]-/
+-[3094]-/
+-[3111]-# 3.4 IMPROVING EFFICIENCY
+-[3115]-# 3.4.1 Goal: Bidirectional Transmission, Multiple Frames in Flight
+-[3119]-# Bidirectional Transmission: Piggybacking
+-[3127]-```c
+-[3130]-typedef enum {frame_arrival, cksum_err, timeout} event_type;
+-[3131]-#include "protocol.h"
+-[3133]-void sender3(void)
+-[3134]-{
+-[3136]-    frame s;    /* scratch variable */
+-[3137]-    packet buffer;    /* buffer for an outbound packet */
+-[3139]-    event_type event;
+-[3141]-    next_frame_to_send = 0;    /* initialize outbound sequence numbers */
+-[3142]-    from_network_layer(&buffer);    /* fetch first packet */
+-[3144]-    while (true) {
+-[3147]-    to_physical_layer(&s);    /* send it on its way */
+-[3149]-    wait_for_event(&event);    /* frame_arrival, cksum_err, timeout */
+-[3151]-    if (event == frame_arrival) {
+-[3152]-    from_physical_layer(&s);    /* get the acknowledgement */
+-[3153]-    if (s.ack == next_frame_to_send) {
+-[3154]-    stop_timer(s.ack);    /* turn the timer off */
+-[3155]-    from_network_layer(&buffer);    /* get the next one to send */
+-[3156]-    inc(next_frame_to_send);    /* invert next_frame_to_send */
+-[3158]-    }
+-[3159]-    }
+-[3160]-}
+-[3162]-void receiver3(void)
+-[3163]-{
+-[3164]-    seq_nr frame_expected;
+-[3165]-    frame r, s;
+-[3166]-    event_type event;
+-[3168]-    frame_expected = 0;
+-[3169]-    while (true) {
+-[3170]-    wait_for_event(&event);    /* possibilities: frame_arrival, cksum_err */
+-[3172]-    from_physical_layer(&r);    /* go get the newly arrived frame */
+-[3177]-    }
+-[3179]-    to_physical_layer(&s);    /* send acknowledgement */
+-[3181]-    }
+-[3182]-} 
+-[3183]-```  
+-[3184]-Figure 3-14. A positive acknowledgement with retransmission protocol.
+-[3190]-# Sliding Windows
+-[3195]-/
+-[3206]-Sender   
+-[3209]-<details>
+-[3210]-<summary>text_image</summary>
+-[3212]-7 0
+-[3213]-6 1
+-[3214]-5 2
+-[3215]-4 3
+-[3216]-</details>
+-[3220]-<details>
+-[3221]-<summary>pie</summary>
+-[3223]-| Value |
+-[3224]-|---|
+-[3225]-| 0 |
+-[3226]-| 1 |
+-[3227]-| 2 |
+-[3228]-| 3 |
+-[3229]-| 4 |
+-[3230]-| 5 |
+-[3231]-| 6 |
+-[3232]-| 7 |
+-[3233]-</details>
+-[3237]-<details>
+-[3238]-<summary>pie</summary>
+-[3240]-| Value |
+-[3241]-|---|
+-[3242]-| 0 |
+-[3243]-| 1 |
+-[3244]-| 2 |
+-[3245]-| 3 |
+-[3246]-| 4 |
+-[3247]-| 5 |
+-[3248]-| 6 |
+-[3249]-| 7 |
+-[3250]-</details>
+-[3254]-<details>
+-[3255]-<summary>text_image</summary>
+-[3257]-7
+-[3258]-0
+-[3259]-6
+-[3260]-1
+-[3261]-5
+-[3262]-2
+-[3263]-4
+-[3264]-3
+-[3265]-</details>
+-[3267]-Receiver   
+-[3270]-<details>
+-[3271]-<summary>pie</summary>
+-[3273]-| Value |
+-[3274]-|---|
+-[3275]-| 0 |
+-[3276]-| 1 |
+-[3277]-| 2 |
+-[3278]-| 3 |
+-[3279]-| 4 |
+-[3280]-| 5 |
+-[3281]-| 6 |
+-[3282]-| 7 |
+-[3283]-</details>
+-[3285]-(a)
+-[3289]-<details>
+-[3290]-<summary>pie</summary>
+-[3292]-| Value |
+-[3293]-|---|
+-[3294]-| 0 |
+-[3295]-| 1 |
+-[3296]-| 2 |
+-[3297]-| 3 |
+-[3298]-| 4 |
+-[3299]-| 5 |
+-[3300]-| 6 |
+-[3301]-| 7 |
+-[3302]-</details>
+-[3304]-(b)
+-[3308]-<details>
+-[3309]-<summary>pie</summary>
+-[3311]-| Value |
+-[3312]-|---|
+-[3313]-| 0 |
+-[3314]-| 1 |
+-[3315]-| 2 |
+-[3316]-| 3 |
+-[3317]-| 4 |
+-[3318]-| 5 |
+-[3319]-| 6 |
+-[3320]-| 7 |
+-[3321]-</details>
+-[3323]-(c)
+-[3327]-<details>
+-[3328]-<summary>pie</summary>
+-[3330]-| Value |
+-[3331]-|---|
+-[3332]-| 0 |
+-[3333]-| 1 |
+-[3334]-| 2 |
+-[3335]-| 3 |
+-[3336]-| 4 |
+-[3337]-| 5 |
+-[3338]-| 6 |
+-[3339]-| 7 |
+-[3340]-</details>
+-[3342]-(d)   
+-[3348]-/
+-[3349]-, the sender needs
+-[3352]-/
+-[3361]-# 3.4.2 Examples of Full-Duplex, Sliding Window Protocols
+-[3365]-# One-Bit Sliding Window
+-[3377]-```c
+-[3378]-/* Protocol 4 (Sliding window) is bidirectional. */
+-[3380]-typedef enum {frame_arrival, cksum_err, timeout} event_type;
+-[3381]-#include "protocol.h"
+-[3382]-void protocol4 (void)
+-[3383]-{
+-[3384]-    seq_nr next_frame_to_send;    /* 0 or 1 only */
+-[3385]-    seq_nr frame_expected;    /* 0 or 1 only */
+-[3386]-    frame r, s;    /* scratch variables */
+-[3387]-    packet buffer;    /* current packet being sent */
+-[3388]-    event_type event;
+-[3390]-    frame_expected = 0;    /* frame expected next */
+-[3394]-    s.ack = 1 - frame_expected;    /* piggybacked ack */
+-[3395]-    to_physical_layer(&s);    /* transmit the frame */
+-[3396]-    start_timer(s.seq);    /* start the timer running */
+-[3397]-    while (true) {
+-[3398]-    wait_for_event(&event);    /* frame_arrival, cksum_err, or timeout */
+-[3399]-    if (event == frame_arrival) {
+-[3400]-    from_physical_layer(&r);    /* a frame has arrived undamaged */
+-[3401]-    if (r.seq == frame_expected) {
+-[3402]-    to_network_layer(&r.info);    /* go get it */
+-[3403]-    inc(frame_expected);    /* handle inbound frame stream */
+-[3404]-    }
+-[3405]-    if (r.ack == next_frame_to_send) {
+-[3406]-    stop_timer(r.ack);    /* pass packet to network layer */
+-[3407]-    from_network_layer(&buffer);    /* invert seq number expected next */
+-[3408]-    inc(next_frame_to_send);    /* handle outbound frame stream */
+-[3409]-    }
+-[3410]-    }
+-[3411]-    s.info = buffer;    /* turn the timer off */
+-[3414]-    to_physical_layer(&s);    /* transmit a frame */
+-[3415]-    start_timer(s.seq);    /* start the timer running */
+-[3416]-    }
+-[3417]-} 
+-[3418]-```  
+-[3419]-Figure 3-16. A 1-bit sliding window protocol.
+-[3428]-/
+-[3429]-waits for
+-[3432]-/
+-[3439]-<details>
+-[3440]-<summary>flowchart</summary>
+-[3442]-```mermaid
+-[3443]-graph TD
+-[3448]-    B1 --> C1["A sends (0, 1, A0)"]
+-[3449]-    B2 --> C2["A gets (0, 1, B0)*"]
+-[3450]-    B3 --> C3["A gets (0, 0, B1)"]
+-[3451]-    B4 --> C4["A gets (1, 0, B1)*"]
+-[3452]-    C1 --> D1["B sends (0, 1, B0)"]
+-[3453]-    C2 --> D2["B sends (0, 1, A0)*"]
+-[3454]-    C3 --> D3["B sends (0, 0, B0)"]
+-[3455]-    C4 --> D4["B gets (0, 0, A0)"]
+-[3459]-    D1 --> E1["A sends (0, 1, A0)"]
+-[3460]-    D2 --> E2["B gets (0, 1, A0)*"]
+-[3461]-    D3 --> E3["B sends (0, 0, B0)"]
+-[3462]-    D4 --> E4["B gets (0, 0, A0)"]
+-[3463]-    D5 --> E5["B sends (1, 0, B1)"]
+-[3464]-    E1 --> F1["A sends (0, 0, A0)"]
+-[3465]-    E2 --> F2["B gets (0, 0, A0)"]
+-[3466]-    E3 --> F3["A gets (0, 0, B0)"]
+-[3467]-    E4 --> F4["B gets (1, 0, A1)*"]
+-[3468]-    E5 --> F5["B sends (1, 1, B1)"]
+-[3469]-    F1 --> G1["A gets (1, 0, B1)*"]
+-[3470]-    F2 --> G2["A gets (1, 1, A1)"]
+-[3471]-    F3 --> G3["B gets (1, 1, A1)"]
+-[3472]-    F4 --> G4["B sends (0, 1, B2)"]
+-[3473]-```
+-[3474]-</details>
+-[3478]-# Go-Back-N
+-[3489]-/
+-[3495]-/
+-[3499]-/
+-[3516]-<details>
+-[3517]-<summary>flowchart</summary>
+-[3519]-```mermaid
+-[3520]-graph TD
+-[3521]-    A["0"] --> B["1"]
+-[3522]-    B --> C["2"]
+-[3523]-    C --> D["3"]
+-[3524]-    D --> E["4"]
+-[3525]-    E --> F["5"]
+-[3526]-    F --> G["6"]
+-[3527]-    G --> H["7"]
+-[3528]-    H --> I["8"]
+-[3529]-    I --> J["2"]
+-[3530]-    J --> K["3"]
+-[3531]-    K --> L["4"]
+-[3532]-    L --> M["5"]
+-[3533]-    M --> N["6"]
+-[3534]-    N --> O["7"]
+-[3535]-    O --> P["8"]
+-[3536]-    P --> Q["9"]
+-[3538]-    subgraph Time
+-[3539]-        R["0"] --> S["1"]
+-[3540]-        S --> T["E"]
+-[3541]-        T --> U["D"]
+-[3542]-        U --> V["D"]
+-[3543]-        V --> W["D"]
+-[3544]-        W --> X["D"]
+-[3545]-        X --> Y["2"]
+-[3546]-        Y --> Z["3"]
+-[3547]-        Z --> AA["4"]
+-[3548]-        AA --> AB["5"]
+-[3549]-        AB --> AC["6"]
+-[3550]-        AC --> AD["7"]
+-[3551]-        AD --> AE["8"]
+-[3552]-    end
+-[3554]-    subgraph Error
+-[3555]-        AF["Error"] --> AG["Frames discarded by data link layer"]
+-[3556]-    end
+-[3558]-    subgraph Timeout interval
+-[3559]-        AH["Timeout interval"] --> AI
+-[3560]-    end
+-[3562]-    style A fill:#f9f,stroke:#333
+-[3563]-    style B fill:#f9f,stroke:#333
+-[3564]-    style C fill:#f9f,stroke:#333
+-[3565]-    style D fill:#f9f,stroke:#333
+-[3566]-    style E fill:#f9f,stroke:#333
+-[3567]-    style F fill:#f9f,stroke:#333
+-[3568]-    style G fill:#f9f,stroke:#333
+-[3569]-    style H fill:#f9f,stroke:#333
+-[3570]-    style I fill:#f9f,stroke:#333
+-[3571]-    style J fill:#f9f,stroke:#333
+-[3572]-    style K fill:#f9f,stroke:#333
+-[3573]-    style L fill:#f9f,stroke:#333
+-[3574]-    style M fill:#f9f,stroke:#333
+-[3575]-    style N fill:#f9f,stroke:#333
+-[3576]-    style O fill:#f9f,stroke:#333
+-[3577]-    style P fill:#f9f,stroke:#333
+-[3578]-    style Q fill:#f9f,stroke:#333
+-[3579]-    subgraph Time
+-[3580]-        R
+-[3581]-        S
+-[3582]-        T
+-[3583]-        U
+-[3584]-        V
+-[3585]-        W
+-[3586]-        X
+-[3587]-        Y
+-[3588]-        Z
+-[3589]-        AA
+-[3590]-        AB
+-[3591]-        AC
+-[3592]-        AD
+-[3593]-        AE
+-[3594]-        AF
+-[3595]-        AH
+-[3596]-    end
+-[3598]-    subgraph Error
+-[3599]-        AI
+-[3600]-        AJ
+-[3601]-        AK
+-[3602]-        AL
+-[3603]-        AM
+-[3604]-        AN
+-[3605]-        AO
+-[3606]-        AP
+-[3607]-        AQ
+-[3608]-        AR
+-[3609]-        AS
+-[3610]-        AT
+-[3611]-        AU
+-[3612]-        AV
+-[3613]-        AW
+-[3614]-        AX
+-[3615]-        AY
+-[3616]-        AZ
+-[3617]-        BA
+-[3618]-        BB
+-[3619]-        BC
+-[3620]-        BD
+-[3621]-        BE
+-[3622]-        BF
+-[3623]-        BG
+-[3624]-        BH
+-[3625]-        BI
+-[3626]-        BJ
+-[3627]-        BK
+-[3628]-        BL
+-[3629]-        BM
+-[3630]-        BN
+-[3631]-        BO
+-[3632]-        BP
+-[3633]-        BPB
+-[3634]-        BPB
+-[3635]-        BPB
+-[3636]-        BPB
+-[3637]-    end
+-[3639]-    note right of A: Timeout interval
+-[3640]-```
+-[3641]-</details>
+-[3645]-<details>
+-[3646]-<summary>flowchart</summary>
+-[3648]-```mermaid
+-[3649]-graph TD
+-[3650]-    A["0"] --> B["1"]
+-[3651]-    B --> C["2"]
+-[3652]-    C --> D["3"]
+-[3653]-    D --> E["4"]
+-[3654]-    E --> F["5"]
+-[3655]-    F --> G["6"]
+-[3656]-    G --> H["7"]
+-[3657]-    H --> I["8"]
+-[3658]-    I --> J["9"]
+-[3659]-    J --> K["10"]
+-[3660]-    K --> L["11"]
+-[3661]-    L --> M["12"]
+-[3662]-    M --> N["13"]
+-[3663]-    N --> O["14"]
+-[3665]-    A -->|Ack 0| P["0"]
+-[3666]-    B -->|Ack 1| Q["1"]
+-[3667]-    C -->|Nak 2| R["E"]
+-[3668]-    D -->|Ack 5| S["2"]
+-[3669]-    E -->|Ack 6| T["3"]
+-[3670]-    F -->|Ack 7| U["4"]
+-[3671]-    G -->|Ack 8| V["5"]
+-[3672]-    H -->|Ack 9| W["6"]
+-[3673]-    I -->|Ack 10| X["7"]
+-[3674]-    J -->|Ack 11| Y["8"]
+-[3675]-    K -->|Ack 12| Z["9"]
+-[3676]-    L -->|Ack 13| AA["10"]
+-[3677]-    M -->|Ack 14| AB["11"]
+-[3678]-    N -->|Ack 15| AC["12"]
+-[3679]-    O -->|Ack 16| AD["13"]
+-[3681]-    style A fill:#fff,stroke:#000
+-[3682]-    style B fill:#fff,stroke:#000
+-[3683]-    style C fill:#fff,stroke:#000
+-[3684]-    style D fill:#fff,stroke:#000
+-[3685]-    style E fill:#fff,stroke:#000
+-[3686]-    style F fill:#fff,stroke:#000
+-[3687]-    style G fill:#fff,stroke:#000
+-[3688]-    style H fill:#fff,stroke:#000
+-[3689]-    style I fill:#fff,stroke:#000
+-[3690]-    style J fill:#fff,stroke:#000
+-[3691]-    style K fill:#fff,stroke:#000
+-[3692]-    style L fill:#fff,stroke:#000
+-[3693]-    style M fill:#fff,stroke:#000
+-[3694]-    style N fill:#fff,stroke:#000
+-[3695]-    style O fill:#fff,stroke:#000
+-[3696]-    style P fill:#fff,stroke:#000
+-[3697]-    style Q fill:#fff,stroke:#000
+-[3698]-    style R fill:#fff,stroke:#000
+-[3699]-    style S fill:#fff,stroke:#000
+-[3700]-    style T fill:#fff,stroke:#000
+-[3701]-    style U fill:#fff,stroke:#000
+-[3702]-    style V fill:#fff,stroke:#000
+-[3703]-    style W fill:#fff,stroke:#000
+-[3704]-    style X fill:#fff,stroke:#000
+-[3705]-    style Y fill:#fff,stroke:#000
+-[3706]-    style Z fill:#fff,stroke:#000
+-[3707]-    style AA fill:#fff,stroke:#000
+-[3708]-    style AB fill:#fff,stroke:#000
+-[3709]-```
+-[3710]-</details>
+-[3720]-# Selective Repeat
+-[3734]-#define MAX\_SEQ 7
+-[3736]-typedef enum {frame\_arrival, cksum\_err, timeout, network\_layer\_ready} event\_type;
+-[3738]-#include "protocol.h"
+-[3740]-```lisp
+-[3741]-static boolean between(seq_nr a, seq_nr b, seq_nr c)
+-[3742]-{
+-[3745]-    return(true);
+-[3746]-    else 
+-[3747]-    return(false);
+-[3748]-}
+-[3750]-static void send_data(seq_nr frame_nr, seq_nr frame_expected, packet buffer[])
+-[3751]-{
+-[3752]-    /* Construct and send a data frame. */
+-[3753]-    frame s;    /* scratch variable */
+-[3754]-    s.info = buffer[frame_nr];    /* insert packet into frame */
+-[3757]-    to_physical_layer(&s);    /* transmit the frame */
+-[3758]-    start_timer(frame_nr);    /* start the timer running */
+-[3759]-} 
+-[3760]-```
+-[3762]-```c
+-[3763]-void protocol5(void)
+-[3764]-{
+-[3766]-    seq_nr ack_expected; /* oldest frame as yet unacknowledged */
+-[3768]-    frame r; /* scratch variable */
+-[3772]-    event_type event;
+-[3773]-    enable_network_layer(); /* allow network_layer_ready events */
+-[3774]-    ack_expected = 0; /* next ack expected inbound */
+-[3775]-    next_frame_to_send = 0; /* next frame going out */
+-[3778]-    while (true) {
+-[3779]-    wait_for_event(&event); /* four possibilities: see event_type above */ 
+-[3780]-```
+-[3782]-```c
+-[3783]-switch(event) {
+-[3785]-    /* Accept, save, and transmit a new frame. */
+-[3786]-    from_network_layer(&buffer[next_frame_to_send]); /* fetch new packet */
+-[3788]-    send_data(next_frame_to_send, frame_expected, buffer); /* transmit the frame */
+-[3789]-    inc(next_frame_to_send);    /* advance sender's upper window edge */
+-[3790]-    break;
+-[3792]-    from_physical_layer(&r);    /* get incoming frame from physical layer */
+-[3793]-    if (r.seq == frame_expected) {
+-[3794]-    /* Frames are accepted only in order. */
+-[3795]-    to_network_layer(&r.info);    /* pass packet to network layer */
+-[3796]-    inc(frame_expected);    /* advance lower edge of receiver's window */
+-[3797]-    }
+-[3799]-    while (between(ack_expected, r.ack, next_frame_to_send)) {
+-[3800]-    /* Handle piggybacked ack. */
+-[3802]-    stop_timer(ack_expected);    /* frame arrived intact; stop timer */
+-[3803]-    inc(ack_expected);    /* contract sender's window */
+-[3804]-    }
+-[3805]-    break;
+-[3806]-    case cksum_err: break;    /* just ignore bad frames */
+-[3807]-    case timeout:    /* trouble; retransmit all outstanding frames */
+-[3808]-    next_frame_to_send = ack_expected;    /* start retransmitting here */
+-[3809]-    for (i = 1; i <= nbuffered; i++) {
+-[3810]-    send_data(next_frame_to_send, frame_expected, buffer); /* resend frame */
+-[3811]-    inc(next_frame_to_send);    /* prepare to send the next one */
+-[3812]-    }
+-[3813]-}
+-[3814]-if (nbuffered < MAX_SEQ)
+-[3815]-    enable_network_layer();
+-[3816]-else
+-[3817]-    disable_network_layer();
+-[3818]-} 
+-[3819]-```  
+-[3820]-Figure 3-19. A sliding window protocol using go-back-n.
+-[3826]-1. The sender sends frames 0 through 7.   
+-[3843]-<details>
+-[3844]-<summary>flowchart</summary>
+-[3846]-```mermaid
+-[3847]-graph TD
+-[3848]-    A["10:00:00.000"] --> B["5 1"]
+-[3849]-    B --> C["8 2"]
+-[3850]-    C --> D["6 3"]
+-[3851]-    D --> E["Ticks to go"]
+-[3852]-    F["Pointer to next timeout"] --> B
+-[3853]-    G["Frame being timed"] --> C
+-[3854]-    H["Real time"] --> A
+-[3855]-```
+-[3856]-</details>
+-[3858]-(a)
+-[3862]-<details>
+-[3863]-<summary>flowchart</summary>
+-[3865]-```mermaid
+-[3866]-graph TD
+-[3867]-    A["10:00:00.005"] --> B["8"]
+-[3868]-    B --> C["2"]
+-[3869]-    C --> D["6"]
+-[3870]-    D --> E["3"]
+-[3871]-```
+-[3872]-</details>
+-[3874]-(b)   
+-[3883]-```c
+-[3886]-#define NR_BUFS ((MAX_SEQ + 1)/2)
+-[3888]-typedef enum {frame_arrival, cksum_err, timeout, network_layer_ready, ack_timeout} event_type;
+-[3889]-#include "protocol.h"
+-[3894]-static boolean between(seq_nr a, seq_nr b, seq_nr c)
+-[3895]-{
+-[3898]-}
+-[3901]-{
+-[3903]-frame s;    /* scratch variable */
+-[3905]-if (fk == data) s.info = buffer(frame_nr % NR_BUFS);
+-[3907]-s.ack = (frame_expected + MAX_SEQ) % (MAX_SEQ + 1);
+-[3909]-to_physical_layer(&s);    /* transmit the frame */
+-[3910]-if (fk == data) start_timer(frame_nr % NR_BUFS);
+-[3911]-stop_ack_timer();    /* no need for separate ack frame */
+-[3912]-}
+-[3913]-void protocol6(void)
+-[3914]-{
+-[3915]-seq_nr ack_expected;    /* lower edge of sender's window */
+-[3917]-seq_nr frame_expected;    /* lower edge of receiver's window */
+-[3919]-int i;    /* index into buffer pool */
+-[3920]-frame r;    /* scratch variable */
+-[3921]-packet out_buf[NR_BUFS];    /* buffers for the outbound stream */
+-[3922]-packet in_buf[NR_BUFS];    /* buffers for the inbound stream */
+-[3923]-boolean arrived[NR_BUFS];    /* inbound bit map */
+-[3925]-event_type event;
+-[3926]-enable_network_layer();    /* initialize */
+-[3930]-frame_expected = 0;
+-[3931]-too_far = NR_BUFS;
+-[3934]-while (true) {
+-[3935]-wait_for_event(&event);    /* five possibilities: see event_type above */ 
+-[3936]-```
+-[3938]-```c
+-[3939]-switch(event) {
+-[3942]-    from_network_layer(&out_buf[next_frame_to_send % NR_BUFS]); /* fetch new packet */
+-[3943]-    send_frame(data, next_frame_to_send, frame_expected, out_buf); /* transmit the frame */
+-[3944]-    inc(next_frame_to_send);    /* advance upper window edge */
+-[3945]-    break;
+-[3948]-    from_physical_layer(&r);    /* fetch incoming frame from physical layer */
+-[3949]-    if (r.kind == data) {
+-[3950]-    /* An undamaged frame has arrived. */
+-[3951]-    if ((r.seq != frame_expected) && no_nak)
+-[3952]-    send_frame(nak, 0, frame_expected, out_buf); else start_ack_timer();
+-[3953]-    if (between(frame_expected,r.seq,too_far) && (arrived[r.seq%NR_BUFS]==false)) {
+-[3954]-    /* Frames may be accepted in any order. */
+-[3957]-    while (arrived[frame_expected % NR_BUFS]) {
+-[3958]-    /* Pass frames and advance window. */
+-[3959]-    to_network_layer(&in_buf[frame_expected % NR_BUFS]);
+-[3960]-    no_nak = true;
+-[3961]-    arrived[frame_expected % NR_BUFS] = false;
+-[3962]-    inc(frame_expected);    /* advance lower edge of receiver's window */
+-[3963]-    inc(too_far);    /* advance upper edge of receiver's window */
+-[3965]-    }
+-[3966]-    }
+-[3967]-    }
+-[3968]-    if((r.kind==nak) && between(ack_expected,(r.ack+1)% (MAX_SEQ+1),next_frame_to_send))
+-[3969]-    send_frame(data, (r.ack+1) % (MAX_SEQ + 1), frame_expected, out_buf);
+-[3970]-    while (between(ack_expected, r.ack, next_frame_to_send)) {
+-[3972]-    stop_timer(ack_expected % NR_BUFS);    /* frame arrived intact */
+-[3973]-    inc(ack_expected);    /* advance lower edge of sender's window */
+-[3974]-    }
+-[3975]-    break;
+-[3977]-    case cksum_err:
+-[3979]-    break;
+-[3981]-    case timeout:
+-[3982]-    send_frame(data, oldest_frame, frame_expected, out_buf); /* we timed out */
+-[3983]-    break;
+-[3985]-    case ack_timeout:
+-[3986]-    send_frame(ack,0,frame_expected, out_buf);    /* ack timer expired; send ack */
+-[3987]-}
+-[3989]-if (nbuffered < NR_BUFS) enable_network_layer(); else disable_network_layer();
+-[3990]-} 
+-[3991]-```  
+-[3992]-Figure 3-21. A sliding window protocol using selective repeat.
+-[3998]-<details>
+-[3999]-<summary>text_image</summary>
+-[4003]-(a) (b) (c) (d)
+-[4004]-</details>
+-[4019]-/
+-[4020]-.
+-[4025]-/
+-[4035]-/
+-[4039]-/
+-[4056]-# 3.5 DATA LINK PROTOCOLS IN PRACTICE
+-[4064]-# 3.5.1 Packet over SONET
+-[4069]-/
+-[4076]-<details>
+-[4077]-<summary>flowchart</summary>
+-[4079]-```mermaid
+-[4080]-graph TD
+-[4081]-    A["Router"] --> B["IP"]
+-[4082]-    B --> C["PPP"]
+-[4083]-    C --> D["SONET"]
+-[4084]-    D --> E["Optical fiber"]
+-[4085]-    E --> F["IP"]
+-[4086]-    F --> G["PPP"]
+-[4087]-    G --> H["SONET"]
+-[4088]-```
+-[4089]-</details>
+-[4091]-(a)
+-[4095]-<details>
+-[4096]-<summary>flowchart</summary>
+-[4098]-```mermaid
+-[4099]-graph TD
+-[4100]-    A["IP packet"] --> B["PPP frame"]
+-[4101]-    B --> C["SONET payload"]
+-[4102]-    B --> D["SONET payload"]
+-[4103]-```
+-[4104]-</details>
+-[4106]-(b)   
+-[4128]-<details>
+-[4129]-<summary>text_image</summary>
+-[4132]-Flag Address Control Protocol Payload Checksum Flag
+-[4133]-01111110 11111111 00000011
+-[4134]-01111110
+-[4135]-</details>
+-[4159]-<details>
+-[4160]-<summary>flowchart</summary>
+-[4162]-```mermaid
+-[4163]-graph TD
+-[4164]-    A["ESTABLISH"] -->|Failed| B["AUTHENTICATE"]
+-[4165]-    B --> C["NETWORK"]
+-[4166]-    C --> D["OPEN"]
+-[4167]-    D --> E["TERMINATE"]
+-[4168]-    E --> F["DEAD"]
+-[4169]-    F --> G["Carrier dropped"]
+-[4170]-    G --> A
+-[4171]-    H["Both sides agree on options"] --> B
+-[4172]-    I["Authentication successful"] --> B
+-[4173]-    J["NCP configuration"] --> D
+-[4174]-    K["Done"] --> E
+-[4175]-    L["Carrier detected"] --> A
+-[4176]-```
+-[4177]-</details>
+-[4187]-# 3.5.2 ADSL (Asymmetric Digital Subscriber Loop)
+-[4197]-<details>
+-[4198]-<summary>flowchart</summary>
+-[4200]-```mermaid
+-[4201]-graph LR
+-[4202]-    PC["PC"] -->|Ethernet| Customer["'Customer's home'"]
+-[4203]-    Customer --> IP1["IP"]
+-[4204]-    IP1 -->|DSL modem| IP2["IP"]
+-[4205]-    IP2 -->|Link| DSLAM["DSLAM (with router)"]
+-[4206]-    IP1 --> Ethernet["Ethernet"]
+-[4207]-    IP2 --> AAL5["AAL5"]
+-[4208]-    IP2 --> ATM["ATM"]
+-[4209]-    IP2 --> ADSL["ADSL"]
+-[4210]-    IP1 --> Apparel["PPP"]
+-[4211]-    IP2 --> Apparel2["PPP"]
+-[4212]-    IP1 --> Apparel3["Local loop"]
+-[4213]-    IP2 --> Apparel4["Local loop"]
+-[4214]-    IP1 --> Apparel5["Local loop"]
+-[4215]-    style Customer fill:#f9f,stroke:#333
+-[4216]-    style ISP fill:#bbf,stroke:#333
+-[4217]-```
+-[4218]-</details>
+-[4220]-Figure 3-26. ADSL protocol stacks.
+-[4238]-<details>
+-[4239]-<summary>text_image</summary>
+-[4242]-PPP protocol PPP payload Pad Unused Length CRC
+-[4243]-AAL5 payload AAL5 trailer
+-[4244]-</details>
+-[4246]-Figure 3-27. AAL5 frame carrying PPP data.
+-[4254]-# 3.5.3 Data Over Cable Service Interface Specification (DOCSIS)
+-[4272]-<details>
+-[4273]-<summary>text_image</summary>
+-[4275]-V Resv PDU
+-[4276]-Ptr
+-[4277]-End of
+-[4278]-previous PDU 0xFF Start of
+-[4279]-Next PDU
+-[4280]-CW header Payload BCH parity LDPC parity S
+-[4281]-Bytes 2 1-1777 21 21 0-2
+-[4282]-</details>
+-[4284]-Figure 3-28. DOCSIS Frame to codeword mapping.
+-[4288]-# 3.6 SUMMARY
+-[4302]-# PROBLEMS
+-[4308]-A: 01000111
+-[4310]-B: 11100011
+-[4312]-FLAG: 01111110
+-[4314]-ESC: 11100000
+-[4318]-(a) Byte count.   
+-[4319]-(b) Flag bytes with byte stuffing.   
+-[4320]-(c) Starting and ending flag bytes with bit stuffing.
+-[4324]-4. What is the maximum overhead in byte-stuffing algorithm?
+-[4349]-/
+-[4350]-rows of
+-[4353]-/
+-[4364]-20. What is the remainder obtained by dividing
+-[4367]-/
+-[4368]-by the generator polynomial
+-[4371]-/
+-[4372]-?
+-[4377]-/
+-[4382]-(a) There was a single-bit error.
+-[4384]-(b) There were two isolated bit errors.   
+-[4385]-(c) There were 18 isolated bit errors.   
+-[4386]-(d) There were 47 isolated bit errors.   
+-[4387]-(e) There was a 24-bit long burst error.   
+-[4388]-(f) There was a 35-bit long burst error.
+-[4394]-/
+-[4395]-?   
+-[4400]-/
+-[4401]-, how many bits should the sequence numbers be?   
+-[4406]-/
+-[4407]-instead of the condition
+-[4410]-/
+-[4417]-/
+-[4421]-/
+-[4422]-and the speed of light is
+-[4425]-/
+-[4426]-.   
+-[4430]-/
+-[4435]-35. In protocol 6, MAX\_SEQ =
+-[4438]-/
+-[4442]-(a) Stop-and-wait?   
+-[4443]-(b) Protocol 5?   
+-[4444]-(c) Protocol 6?
+-[4450]-/
+-[4456]-/
+-[4464]-/
+-[4469]-generator <file | verifier
+-[4473]-generator <file | alter arg | verifier
+-[4475]-you should get the error message.
+-[4477]-# 4
+-[4479]-# THE MEDIUM ACCESS CONTROL SUBLAYER
+-[4491]-# 4.1 THE CHANNEL ALLOCATION PROBLEM
+-[4497]-# 4.1.1 Static Channel Allocation
+-[4510]-/
+-[4514]-/
+-[4518]-/
+-[4519]-C frames/sec. A standard queueing theory result is
+-[4528]-/
+-[4529]-, is 10,000 bits, and the frame arrival rate,
+-[4532]-/
+-[4533]-, is 5000 frames/sec, then T = 200
+-[4536]-/
+-[4540]-/
+-[4546]-/
+-[4547]-. Recomputing T, we get
+-[4556]-/
+-[4557]-sec to 2 msec.
+-[4561]-# 4.1.2 Assumptions for Dynamic Channel Allocation
+-[4568]-/
+-[4569]-is
+-[4572]-/
+-[4573]-, where
+-[4576]-/
+-[4599]-# 4.2 MULTIPLE ACCESS PROTOCOLS
+-[4603]-# 4.2.1 ALOHA
+-[4611]-# Pure ALOHA
+-[4623]-<details>
+-[4624]-<summary>flowchart</summary>
+-[4626]-```mermaid
+-[4627]-graph TD
+-[4628]-    A["A"] -->|Collision| B["B"]
+-[4629]-    B -->|Time → Collision| C["C"]
+-[4630]-    C --> D["D"]
+-[4631]-    D --> E["E"]
+-[4632]-    E --> F["End"]
+-[4633]-    style A fill:#fff,stroke:#000
+-[4634]-    style B fill:#ccc,stroke:#000
+-[4635]-    style C fill:#fff,stroke:#000
+-[4636]-    style D fill:#fff,stroke:#000
+-[4637]-    style E fill:#fff,stroke:#000
+-[4638]-    style F fill:#fff,stroke:#000
+-[4639]-```
+-[4640]-</details>
+-[4653]-/
+-[4654]-. At low load (i.e.,
+-[4657]-/
+-[4661]-/
+-[4665]-/
+-[4666]-, of a transmission succeeding—that is,
+-[4669]-/
+-[4670]-, where
+-[4673]-/
+-[4679]-/
+-[4680]-and
+-[4683]-/
+-[4687]-/
+-[4688]-and
+-[4691]-/
+-[4692]-will bump into the end of the shaded frame.
+-[4696]-<details>
+-[4697]-<summary>flowchart</summary>
+-[4699]-```mermaid
+-[4700]-graph TD
+-[4702]-    B --> C["t0+ 2t"]
+-[4703]-    C --> D["t0+ 3t"]
+-[4704]-    style A fill:#fff,stroke:#000
+-[4705]-    style B fill:#ccc,stroke:#000
+-[4706]-    style C fill:#fff,stroke:#000
+-[4707]-    style D fill:#fff,stroke:#000
+-[4708]-    note1["Vulnerable"] --> A
+-[4710]-```
+-[4711]-</details>
+-[4713]-Figure 4-2. Vulnerable period for the shaded frame.
+-[4719]-so the probability of zero frames is just
+-[4722]-/
+-[4726]-/
+-[4727]-. Using
+-[4730]-/
+-[4731]-, we get
+-[4739]-<details>
+-[4740]-<summary>line</summary>
+-[4743]-| ---------------------------- | ------------------------ | ---------------------- |
+-[4744]-| 0.0                          | 0.0                      | 0.0                    |
+-[4745]-| 0.5                          | 0.35                     | 0.18                   |
+-[4746]-| 1.0                          | 0.37                     | 0.15                   |
+-[4747]-| 1.5                          | 0.34                     | 0.10                   |
+-[4748]-| 2.0                          | 0.28                     | 0.05                   |
+-[4749]-| 2.5                          | 0.22                     | 0.02                   |
+-[4750]-| 3.0                          | 0.15                     | 0.01                   |
+-[4751]-</details>
+-[4753]-Figure 4-3. Throughput versus offered traffic for ALOHA systems.
+-[4755]-# Slotted ALOHA
+-[4762]-/
+-[4763]-, which leads to
+-[4770]-/
+-[4774]-/
+-[4787]-# 4.2.2 Carrier Sense Multiple Access Protocols
+-[4793]-# Persistent and Nonpersistent CSMA

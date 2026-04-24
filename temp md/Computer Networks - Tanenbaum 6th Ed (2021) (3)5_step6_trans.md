@@ -1,0 +1,1590 @@
+-[21]-<chi tiết>
+-[22]-<summary>sơ đồ</summary>
+-[24]-```nàng tiên cá
+-[25]-đồ thị LR
+-[29]- D --> A
+-[30]- kiểu A điền:#f9f,đột quỵ:#333
+-[31]- kiểu B điền:#ccf,đột quỵ:#333
+-[32]- kiểu C điền:#cfc,đột quỵ:#333
+-[33]- kiểu D điền:#fcc,đột quỵ:#333
+-[34]-```
+-[35]-</details>
+-[55]-<chi tiết>
+-[56]-<summary>sơ đồ</summary>
+-[58]-```nàng tiên cá
+-[59]-đồ thị TD
+-[60]- A["Người gửi TCP"] --|cwnd = 1| B["Bộ thu TCP"]
+-[85]-```
+-[86]-</details>
+-[93]-/
+-[97]-/
+-[113]-/
+-[124]-<chi tiết>
+-[125]-<tóm tắt>sơ đồ</tóm tắt>
+-[127]-```nàng tiên cá
+-[128]-đồ thị TD
+-[129]- A["Người gửi TCP"] --> B["CÁC NHẬN"]
+-[130]- B --> C["cwnd = 1"]
+-[131]- B --> D["cwnd = 2"]
+-[132]- B --> E["cwnd = 3"]
+-[133]- B --> F["cwnd = 4"]
+-[134]- B --> G["cwnd = 5"]
+-[135]- H["Bộ thu TCP"] --> I["Dữ liệu"]
+-[136]- I --> J["1 RTT, 1 gói"]
+-[137]- I --> K["1 RTT, 2 gói"]
+-[138]- I --> L["1 RTT, 3 gói"]
+-[139]- I --> M["1 RTT, 4 gói"]
+-[140]- I --> N["1 RTT, 4 gói (ống đầy)"]
+-[141]-```
+-[142]-</details>
+-[158]-<chi tiết>
+-[159]-<tóm tắt>dòng</tóm tắt>
+-[162]-| ------------------------- | ---------------------------------- |
+-[163]-| 0 | 0 |
+-[164]-| 2 | 2 |
+-[165]-| 4 | 8 |
+-[166]-| 6 | 32 |
+-[167]-| 8 | 34 |
+-[168]-| 10 | 36 |
+-[169]-| 12 | 37 |
+-[170]-| 14 | 39 |
+-[171]-| 16 | 0 |
+-[172]-| 18 | 8 |
+-[173]-| 20 | 20 |
+-[174]-| 22 | 22 |
+-[175]-| 24 | 24 |
+-[176]-</details>
+-[194]-<chi tiết>
+-[195]-<tóm tắt>dòng</tóm tắt>
+-[198]-| ------------------------- | ---------------------------------- |
+-[199]-| 0 | 0 |
+-[200]-| 4 | 15 |
+-[201]-| 8 | 32 |
+-[202]-| 12 | 38 |
+-[203]-| 16 | 20 |
+-[204]-| 32 | 36 |
+-[205]-| 36 | 17 |
+-[206]-| 48 | 28 |
+-[207]-</details>
+-[221]-<chi tiết>
+-[222]-<summary>sơ đồ</summary>
+-[224]-```nàng tiên cá
+-[225]-đồ thị LR
+-[226]- A["Sender"] -->|Truyền lại 2 và 5!| B["Mất gói tin"]
+-[227]- B --> C["Người nhận"]
+-[228]- gói con 1
+-[230]- kết thúc
+-[231]- sơ đồ con Packet2
+-[232]- J["ACK: 1"] --> K["ACK: 1"]
+-[233]- L["SACK: 3"] --> M["ACK: 1"]
+-[234]- N["SACK: 3-4"] --> O["ACK: 1"]
+-[235]- P["SACK: 6, 3-4"] --> Q["ACK: 1"]
+-[236]- kết thúc
+-[237]-```
+-[238]-</details>
+-[240]-Hình 6-48. Sự thừa nhận có chọn lọc
+-[256]-# 6.5.11 TCP CUBIC
+-[266]-<chi tiết>
+-[267]-<tóm tắt>dòng</tóm tắt>
+-[270]-| --------------------------------- | ----------------- |
+-[271]-| 0 | 0 |
+-[272]-| 1 | Thấp |
+-[273]-| 2 | Trung bình |
+-[274]-| 3 | Cao |
+-[275]-| 4 | Cao |
+-[276]-| 5 | Cao |
+-[277]-| 6 | Cao |
+-[278]-| 7 | Cao |
+-[279]-| 8 | Cao |
+-[280]-| 9 | Cao |
+-[281]-| 10 | Cao |
+-[282]-| 11 | Cao |
+-[283]-| 12 | Cao |
+-[284]-| 13 | Cao |
+-[285]-| 14 | Cao |
+-[286]-| 15 | Cao |
+-[287]-| 16 | Cao |
+-[288]-| 17 | Cao |
+-[289]-| 18 | Cao |
+-[290]-| 19 | Cao |
+-[291]-| 20 | Cao |
+-[292]-| 21 | Cao |
+-[293]-| 22 | Cao |
+-[294]-| 23 | Cao |
+-[295]-| 24 | Cao |
+-[296]-| 25 | Cao |
+-[297]-| 26 | Cao |
+-[298]-| 27 | Cao |
+-[299]-| 28 | Cao |
+-[300]-| 29 | Cao |
+-[301]-| 30 | Cao |
+-[302]-| 31 | Cao |
+-[303]-| 32 | Cao |
+-[304]-| 33 | Cao |
+-[305]-| 34 | Cao |
+-[306]-| 35 | Cao |
+-[307]-| 36 | Cao |
+-[308]-| 37 | Cao |
+-[309]-| 38 | Cao |
+-[310]-| 39 | Cao |
+-[311]-| 40 | Cao |
+-[312]-| 41 | Cao |
+-[313]-| 42 | Cao |
+-[314]-| 43 | Cao |
+-[315]-| 44 | Cao |
+-[316]-| 45 | Cao |
+-[317]-| 46 | Cao |
+-[318]-| 47 | Cao |
+-[319]-| 48 | Cao |
+-[320]-| 49 | Cao |
+-[321]-| 50 | Cao |
+-[322]-| 51 | Cao |
+-[323]-| 52 | Cao |
+-[324]-| 53 | Cao |
+-[325]-| 54 | Cao |
+-[326]-| 55 | Cao |
+-[327]-| 56 | Cao |
+-[328]-| 57 | Cao |
+-[329]-| 58 | Cao |
+-[330]-| 59 | Cao |
+-[331]-| 60 | Cao |
+-[332]-| 61 | Cao |
+-[333]-| 62 | Cao |
+-[334]-| 63 | Cao |
+-[335]-| 64 | Cao |
+-[336]-| 65 | Cao |
+-[337]-| 66 | Cao |
+-[338]-| 67 | Cao |
+-[339]-| 68 | Cao |
+-[340]-| 69 | Cao |
+-[341]-| 70 | Cao |
+-[342]-| 71 | Cao |
+-[343]-| 72 | Cao |
+-[344]-| 73 | Cao |
+-[345]-| 74 | Cao |
+-[346]-| 75 | Cao |
+-[347]-| 76 | Cao |
+-[348]-| 77 | Cao |
+-[349]-| 78 | Cao |
+-[350]-| 79 | Cao |
+-[351]-| 80 | Cao |
+-[352]-| 81 | Cao |
+-[353]-| 82 | Cao |
+-[354]-| 83 | Cao |
+-[355]-| 84 | Cao |
+-[356]-| 85 | Cao |
+-[357]-| 86 | Cao |
+-[358]-| 87 | Cao |
+-[359]-| 88 | Cao |
+-[360]-| 89 | Cao |
+-[361]-| 90 | Cao |
+-[362]-| 91 | Cao |
+-[363]-| 92 | Cao |
+-[364]-| 93 | Cao |
+-[365]-| 94 | Cao |
+-[366]-| 95 | Cao |
+-[367]-| 96 | Cao |
+-[368]-| 97 | Cao |
+-[369]-| 98 | Cao |
+-[370]-| 99 | Cao |
+-[371]-| 100 | Cao |
+-[372]-</details>
+-[374]-Hình 6-49. Sự phát triển của cửa sổ tắc nghẽn TCP CUBIC.
+-[378]-# 6.6 GIAO THỨC VẬN CHUYỂN VÀ KIỂM SOÁT TUYỆT VỜI
+-[382]-# 6.6.1 QUIC: Kết nối Internet UDP nhanh
+-[392]-# 6.6.2 BBR: Kiểm soát tắc nghẽn dựa trên băng thông cổ chai
+-[405]-Hình 6-50. Điểm vận hành BBR.
+-[413]-# 6.6.3 Tương lai của TCP
+-[419]-# 6.7 VẤN ĐỀ HIỆU SUẤT
+-[429]-1. Vấn đề về hiệu suất.   
+-[430]-2. Đo lường hiệu suất mạng.   
+-[431]-3. Đo thông lượng mạng truy cập.   
+-[432]-4. Đo lường chất lượng trải nghiệm.   
+-[433]-5. Thiết kế máy chủ cho mạng nhanh.   
+-[434]-6. Xử lý phân đoạn nhanh.   
+-[435]-7. Nén tiêu đề.   
+-[436]-8. Các giao thức cho các mạng “dài béo”.
+-[440]-# 6.7.1 Sự cố về hiệu suất trong Mạng máy tính
+-[458]-# 6.7.2 Đo hiệu suất mạng
+-[464]-# 6.7.3 Đo thông lượng mạng truy cập
+-[476]-# 6.7.4 Đo lường chất lượng trải nghiệm
+-[486]-# 6.7.5 Thiết kế máy chủ cho mạng nhanh
+-[494]-# Tốc độ máy chủ quan trọng hơn tốc độ mạng
+-[499]-/
+-[504]-# Giảm số lượng gói để giảm chi phí
+-[512]-# Giảm thiểu việc chạm vào dữ liệu
+-[519]-/
+-[524]-# Giảm thiểu chuyển đổi ngữ cảnh
+-[534]-<chi tiết>
+-[535]-<tóm tắt>sơ đồ</tóm tắt>
+-[537]-```nàng tiên cá
+-[538]-đồ thị TD
+-[540]- B --> C["Quản lý mạng"]
+-[541]- C --> D((2))
+-[542]- D --> E["Quy trình nhận"]
+-[543]- E --> F((3))
+-[544]- F --> G["(4)"]
+-[545]- kiểu A điền:#f9f,đột quỵ:#333
+-[546]- kiểu B điền:#ccf,đột quỵ:#333
+-[547]- kiểu C điền:#ccf,đột quỵ:#333
+-[548]- kiểu D điền:#ccf,đột quỵ:#333
+-[549]- kiểu E điền:#ccf,đột quỵ:#333
+-[550]- kiểu F điền:#ccf,đột quỵ:#333
+-[551]- kiểu G điền:#ccf,đột quỵ:#333
+-[552]-```
+-[553]-</details>
+-[557]-# Tránh tắc nghẽn tốt hơn là phục hồi sau đó
+-[561]-# Tránh hết thời gian chờ
+-[567]-# 6.7.6 Xử lý phân đoạn nhanh
+-[581]-<chi tiết>
+-[582]-<summary>sơ đồ</summary>
+-[584]-```nàng tiên cá
+-[585]-đồ thị TD
+-[586]- A["S"] --> B["Đang kiểm tra"]
+-[587]- B --> C["Bẫy vào kernel để gửi phân đoạn"]
+-[588]- C --> D["["]]
+-[589]- D --> E["["]]
+-[590]- E --> F["["]]
+-[591]- F --> G["["]]
+-[592]- G --> H["["]]
+-[593]- H --> I["["]]
+-[594]- Tôi --> J["["]]
+-[595]- J --> K["["]]
+-[596]- K --> L["["]]
+-[597]- L --> M["["]]
+-[598]- M --> N["["]]
+-[599]- N --> O["["]]
+-[600]- O --> P["["]]
+-[601]- P --> Q["["]]
+-[602]- Q --> R["["]]
+-[603]- R --> S["["]]
+-[604]- S --> T["["]]
+-[605]- T --> U["["]]
+-[606]- U --> V["["]]
+-[607]- V --> W["["]]
+-[608]- W --> X["["]]
+-[609]- X --> Y["["]]
+-[610]- Y --> Z["["]]
+-[611]- Z --> AA["["]]
+-[612]- AA --> AB["["]]
+-[613]- AB --> AC["["]]
+-[614]- AC --> AD["["]]
+-[615]- AD --> AE["["]]
+-[616]- AE --> AF["["]]
+-[617]- AF --> AG["["]]
+-[618]- AG --> AH["["]]
+-[619]- AH --> AI["["]]
+-[620]- AI --> AJ["["]]
+-[621]- AJ --> AK["["]]
+-[622]- AK --> AL["["]]
+-[623]- AL --> AM["["]]
+-[624]- AM --> AN["["]]
+-[625]- AN --> AO["["]]
+-[626]- AO --> AP["["]]
+-[627]- AP --> AQ["["]]
+-[628]- AQ --> AR["["]]
+-[629]- AR --> NHƯ["["]]
+-[630]- NHƯ --> TẠI["["]]
+-[631]- AT --> AU["["]]
+-[632]- AU --> AV["["]]
+-[633]- AV --> AW["["]]
+-[634]- AW --> AX["["]]
+-[635]- AX --> AY["["]]
+-[636]-```
+-[637]-</details>
+-[645]-<chi tiết>
+-[646]-<tóm tắt>sơ đồ</tóm tắt>
+-[648]-```nàng tiên cá
+-[649]-đồ thị TD
+-[650]- A["Cổng nguồn"] --> B["Cổng đích"]
+-[651]- C["Số thứ tự"] --> D["Số xác nhận"]
+-[652]- E["Len"] --> F["Unused"]
+-[653]- F --> G["Tổng kiểm tra"]
+-[654]- G --> H["Kích thước cửa sổ"]
+-[655]- G --> I["Con trỏ khẩn cấp"]
+-[656]-```
+-[657]-</details>
+-[659]-(a)
+-[663]-<chi tiết>
+-[664]-<tóm tắt>sơ đồ</tóm tắt>
+-[666]-```nàng tiên cá
+-[667]-đồ thị TD
+-[668]- A["VER."] --> B["IHL"]
+-[669]- B --> C["Diff.Serv."]
+-[670]- C --> D["Tổng chiều dài"]
+-[671]- E["Identification"] --> F["Fragment offset"]
+-[672]- G["TTL"] --> H["Giao thức"]
+-[673]- H --> I["Tổng kiểm tra tiêu đề"]
+-[674]- J["Địa chỉ nguồn"] --> K["Địa chỉ đích"]
+-[675]-```
+-[676]-</details>
+-[678]-(b)   
+-[690]-/
+-[702]-/
+-[706]-/
+-[707]-.
+-[713]-<chi tiết>
+-[714]-<summary>text_image</summary>
+-[716]-Khe cắm
+-[717]-0
+-[718]-1 0
+-[719]-2 0
+-[720]-3 0
+-[721]-4 0
+-[722]-5 0
+-[723]-6 0
+-[724]-7
+-[725]-8 0
+-[726]-9 0
+-[727]-10 0
+-[728]-11 0
+-[729]-12 0
+-[730]-13 0
+-[731]-14
+-[732]-15 0
+-[733]-Con trỏ tới danh sách các bộ định thời cho T+12
+-[734]-Thời điểm hiện tại, T
+-[735]-Con trỏ tới danh sách các bộ định thời cho T+3
+-[736]-Con trỏ tới danh sách các bộ định thời cho T+10
+-[737]-</details>
+-[739]-Hình 6-54. Một bánh xe thời gian.
+-[741]-# 6.7.7 Nén tiêu đề
+-[764]-/
+-[771]-# 6.7.8 Giao thức cho mạng dài
+-[778]-/
+-[782]-/
+-[790]-/
+-[799]-/
+-[800]-giây. (c) Sau 20 mili giây. (d) Sau 40 mili giây.
+-[809]-/
+-[810]-hiệu quả: nó chỉ
+-[813]-/
+-[814]-công suất của đường ống.
+-[825]-/
+-[830]-<chi tiết>
+-[831]-<tóm tắt>dòng</tóm tắt>
+-[833]-| Tốc độ dữ liệu (bps) | Thời gian truyền file |
+-[834]-| --------------- | ------------------ |
+-[835]-| 1000 | 1000 giây |
+-[836]-| 10000 | 100 giây |
+-[837]-| 100000 | 10 giây |
+-[838]-| 1000000 | 1 giây |
+-[839]-| 10000000 | 100 mili giây |
+-[840]-| 100000000 | 10 mili giây |
+-[841]-| 1000000000 | 1 mili giây |
+-[842]-| 10000000000 | 1 mili giây |
+-[843]-| 100000000000 | 1 mili giây |
+-[844]-| 1000000000000 | 1 mili giây |
+-[845]-| 10000000000000 | 1 mili giây |
+-[846]-| 100000000000000 | 1 mili giây |
+-[847]-| 1000000000000000| 1 mili giây |
+-[848]-| 10000000000000000| 1 mili giây |
+-[849]-| 10000000000000000| 1 mili giây |
+-[850]-| 1000000000000000 | 1 mili giây |
+-[851]-| 10 |
+-[852]-</details>
+-[864]-Thiết kế cho tốc độ, không phải để tối ưu hóa băng thông.
+-[882]-# 6.8 TÓM TẮT
+-[900]-# VẤN ĐỀ
+-[910]-(a) trong trường hợp xấu nhất?   
+-[911]-(b) khi dữ liệu tiêu thụ 240 số thứ tự/phút?
+-[913]-9. Các tình huống sau đây sẽ ảnh hưởng đến Hình 6-10(b) như thế nào?
+-[916]-(b) Tăng thời gian tồn tại tối đa của gói.   
+-[917]-(c) Tốc độ đồng hồ tăng.
+-[921]-10. Tại sao thời gian tồn tại của gói tối đa,
+-[924]-/
+-[928]-13. Hãy tưởng tượng một cách khái quát
+-[931]-/
+-[934]-15. Trong Hình 6-20, giả sử rằng một luồng mới
+-[937]-/
+-[938]-được thêm vào để lấy đường dẫn từ
+-[941]-/
+-[942]-đến
+-[945]-/
+-[946]-đến
+-[949]-/
+-[954]-/
+-[955]-đi qua
+-[958]-/
+-[959]-,
+-[962]-/
+-[963]-, và
+-[966]-/
+-[967]-,
+-[970]-/
+-[971]-đi qua
+-[974]-/
+-[975]-,
+-[978]-/
+-[979]-, và
+-[982]-/
+-[983]-,
+-[986]-/
+-[987]-đi qua
+-[990]-/
+-[991]-,
+-[994]-/
+-[995]-, và
+-[998]-/
+-[999]-, và
+-[1002]-/
+-[1003]-đi qua
+-[1006]-/
+-[1007]-,
+-[1010]-/
+-[1011]-, và
+-[1014]-/
+-[1015]-. Phân bổ băng thông tối đa tối thiểu là gì?   
+-[1027]-25. Hãy xem xét hai mạng,
+-[1030]-/
+-[1031]-và
+-[1034]-/
+-[1038]-/
+-[1039]-và một đích đến
+-[1042]-/
+-[1043]-. trong
+-[1046]-/
+-[1050]-/
+-[1051]-,
+-[1054]-/
+-[1063]-/
+-[1067]-/
+-[1083]-/
+-[1084]-.   
+-[1109]-# 7
+-[1111]-# LỚP ỨNG DỤNG
+-[1117]-# 7.1 HỆ THỐNG TÊN MIỀN (DNS)
+-[1125]-# 7.1.1 Lịch sử và Tổng quan
+-[1133]-# 7.1.2 Quá trình tra cứu DNS
+-[1155]-# 7.1.3 Không gian tên DNS và hệ thống phân cấp
+-[1163]-<chi tiết>
+-[1164]-<tóm tắt>sơ đồ</tóm tắt>
+-[1166]-```nàng tiên cá
+-[1167]-đồ thị TD
+-[1168]- A["Generic"] --> B["aero"]
+-[1169]- A --> C["com"]
+-[1170]- A --> D["edu"]
+-[1171]- A --> E["gov"]
+-[1172]- A --> F["bảo tàng"]
+-[1173]- A --> G["org"]
+-[1174]- A --> H["net"]
+-[1175]- A --> I["au"]
+-[1176]- A --> J["jp"]
+-[1177]- A --> K["uk"]
+-[1178]- A --> L["chúng tôi"]
+-[1179]- A --> M["nl"]
+-[1180]- N["Quốc gia"] --> O["cisco"]
+-[1181]- N --> P["uchicago"]
+-[1182]- N --> Q["acm ieee"]
+-[1183]- N --> R["edu ac co"]
+-[1184]- N --> S["uwa keio nec"]
+-[1185]- N --> T["cs csl"]
+-[1186]- N --> U["vu oce"]
+-[1187]- N --> V["luật cs"]
+-[1188]- N --> W["vui vẻ"]
+-[1189]- B --> X["eng"]
+-[1190]- C --> Y["cs eng"]
+-[1191]- D --> Z["tiếng ồn"]
+-[1192]- E --> AA["jack jill"]
+-[1193]- F --> AB["ieee"]
+-[1194]- G --> AC["jill"]
+-[1195]- H --> AD["edu"]
+-[1196]- Tôi --> AE["ac"]
+-[1197]- J --> AF["co"]
+-[1198]- K --> AG["uwa"]
+-[1199]- L --> AH["keio"]
+-[1200]- M --> AI["ncs"]
+-[1201]-```
+-[1202]-</details>
+-[1222]-<chi tiết>
+-[1223]-<tóm tắt>sơ đồ</tóm tắt>
+-[1225]-```nàng tiên cá
+-[1226]-đồ thị TD
+-[1227]- A["Đăng ký tên miền"] --> B["Nhà đăng ký"]
+-[1228]- B --> C["XÁC MINH"]
+-[1229]- C --> D["ICANN"]
+-[1230]- kiểu A điền:#f9f,đột quỵ:#333
+-[1231]- kiểu B điền:#ccf,đột quỵ:#333
+-[1232]- kiểu C điền:#cfc,đột quỵ:#333
+-[1233]- kiểu D điền:#fcc,đột quỵ:#333
+-[1234]-```
+-[1235]-</details>
+-[1237]-Hình 7-3. Mối quan hệ giữa cơ quan đăng ký và người đăng ký.
+-[1253]-1. cs.chicago.edu (Đại học Chicago, Hoa Kỳ).   
+-[1254]-2. cs.vu.nl (Vrije Universiteit, Hà Lan).   
+-[1255]-3. ee.uwa.edu.au (Đại học Tây Úc).
+-[1261]-# 7.1.4 Truy vấn và phản hồi DNS
+-[1265]-# Truy vấn DNS
+-[1273]-# Tiện ích mở rộng và cải tiến cho truy vấn DNS
+-[1287]-# Bản ghi tài nguyên và phản hồi DNS
+-[1293]-# Tên miền\_name Thời gian\_to\_live Giá trị loại lớp
+-[1307]-Hình 7-4. Các loại bản ghi tài nguyên DNS chính.
+-[1311]-# Các loại bản ghi phổ biến
+-[1315]-Một loại bản ghi quan trọng là
+-[1318]-/
+-[1325]-www.cs.uchicago.edu 120 IN CNAME hnd.cs.uchicago.edu
+-[1339]-# Bản ghi DNSSEC
+-[1349]-# Vùng DNS
+-[1373]-<chi tiết>
+-[1374]-<tóm tắt>sơ đồ</tóm tắt>
+-[1376]-```nàng tiên cá
+-[1377]-đồ thị TD
+-[1378]- A["Generic"] --> B["aero"]
+-[1379]- A --> C["com"]
+-[1380]- A --> D["edu"]
+-[1381]- A --> E["gov"]
+-[1382]- A --> F["bảo tàng"]
+-[1383]- A --> G["org"]
+-[1384]- A --> H["net"]
+-[1385]- A --> I["au"]
+-[1386]- A --> J["jp"]
+-[1387]- A --> K["uk"]
+-[1388]- A --> L["chúng tôi"]
+-[1389]- A --> M["nl"]
+-[1390]- M --> N["vu"]
+-[1391]- M --> O["oce"]
+-[1392]- N --> P["cs"]
+-[1393]- N --> Q["luật"]
+-[1394]- N --> R["flits"]
+-[1395]- N --> S["fluit"]
+-[1396]- C --> T["cisco"]
+-[1397]- C --> U["eng"]
+-[1398]- D --> V["uchicago"]
+-[1399]- D --> W["eng"]
+-[1400]- D --> X["cs"]
+-[1401]- D --> Y["tiếng ồn"]
+-[1402]- E --> Z["gov"]
+-[1403]- E --> AA["bảo tàng"]
+-[1404]- E --> AB["org"]
+-[1405]- E --> AC["net"]
+-[1406]- F --> AD["acm"]
+-[1407]- F --> AE["jack"]
+-[1408]- F --> AF["jill"]
+-[1409]- J --> AG["ieee"]
+-[1410]- J --> AH["jill"]
+-[1411]- K --> AI["edu"]
+-[1412]- K --> AJ["ac"]
+-[1413]- K --> AK["co"]
+-[1414]- K --> AL["uwa"]
+-[1415]- J --> AM["keio"]
+-[1416]- J --> AN["cs"]
+-[1417]- J --> AO["nec"]
+-[1418]- J --> AP["CSL"]
+-[1419]-```
+-[1420]-</details>
+-[1426]-# 7.1.5 Độ phân giải tên
+-[1436]-<chi tiết>
+-[1437]-<tóm tắt>sơ đồ</tóm tắt>
+-[1439]-```nàng tiên cá
+-[1440]-đồ thị TD
+-[1441]- A["filts.cs.vu.nl Người khởi tạo"] --|1: noise.cs.uchicago.edu| B["Trình phân giải cục bộ (cs.vu.nl)"]
+-[1442]- B -->|2: truy vấn| C["Máy chủ tên gốc (a.root-servers.net)"]
+-[1443]- B -->|3: edu| D["Máy chủ tên Edu (a.edu-servers.net)"]
+-[1444]- B --|4: truy vấn| E["máy chủ tên uchicago"]
+-[1445]- B -->|5: uchicago.edu| F["máy chủ tên uchicago"]
+-[1446]- B -->|6: truy vấn| G["..."]
+-[1447]- B -->|7: cs.uchicago.edu| H["máy chủ tên uchicago"]
+-[1448]- B -->|8: truy vấn| Tôi["máy chủ tên uchicago cs"]
+-[1449]- A -->|10: 128.135.24.19| B
+-[1450]- B -->|9: 128.135.24.19| H
+-[1451]-```
+-[1452]-</details>
+-[1466]-# 7.1.6 Bắt tay với DNS
+-[1470]-dig ns @a.edu-servers.net cs.uchicago.edu
+-[1478]-# 7.1.7 Quyền riêng tư DNS
+-[1494]-<chi tiết>
+-[1495]-<tóm tắt>sơ đồ</tóm tắt>
+-[1497]-```nàng tiên cá
+-[1498]-đồ thị LR
+-[1499]- A["Client"] --> B["Trình phân giải sơ khai"]
+-[1500]- B --> C["Trình phân giải lặn"]
+-[1501]- C --> D["Máy chủ có thẩm quyền ODNS (Chicago)"]
+-[1504]- kiểu A điền:#f9f,đột quỵ:#333
+-[1505]- kiểu B điền:#ccf,đột quỵ:#333
+-[1506]- kiểu C điền:#cfc,đột quỵ:#333
+-[1507]- kiểu D điền:#fcc,đột quỵ:#333
+-[1508]-```
+-[1509]-</details>
+-[1511]-Hình 7-8. DNS đáng quên.
+-[1515]-# 7.1.8 Tranh chấp tên
+-[1521]-# 7.2 THƯ ĐIỆN TỬ
+-[1533]-# 7.2.1 Kiến trúc và dịch vụ
+-[1539]-<chi tiết>
+-[1540]-<tóm tắt>sơ đồ</tóm tắt>
+-[1542]-```nàng tiên cá
+-[1543]-đồ thị LR
+-[1544]- A["Tác nhân người dùng người gửi"] --> B["Tác nhân chuyển tin nhắn"]
+-[1545]- B --> C["SMTP"]
+-[1546]- C --> D["Tác nhân chuyển tin nhắn"]
+-[1547]- D --> E["Tác nhân người dùng nhận"]
+-[1548]- F["Hộp thư"] --> C
+-[1549]- G["1: Gửi thư"] --> B
+-[1550]- H["2: Chuyển tin nhắn"] --> C
+-[1551]- I["3: Giao hàng cuối cùng"] --> D
+-[1552]-```
+-[1553]-</details>
+-[1555]-Hình 7-9. Kiến trúc của hệ thống email.
+-[1579]-<chi tiết>
+-[1580]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1582]-Ông. Daniel Dumkopf
+-[1583]-18 Ngõ Liễu
+-[1584]-White Plains, NY 10604
+-[1585]-United Gizmo
+-[1586]-180 Đường Chính
+-[1587]-Boston, MA 02120
+-[1588]-Tháng 2. Ngày 14 năm 2020
+-[1589]-Tiêu đề: Hóa đơn 1081
+-[1590]-Thưa ông Dumkopf,
+-[1591]-Máy tính của chúng tôi ghi lại
+-[1592]-chứng tỏ rằng bạn vẫn còn
+-[1593]-chưa thanh toán hóa đơn trên
+-[1596]-Trân trọng thật đấy
+-[1597]-United Gizmo
+-[1598]-(a)
+-[1599]-Phong bì
+-[1600]-Tên: Ông Daniel Dumkopf
+-[1601]-Đường: 18 Ngõ Liễu
+-[1602]-Thành Phố: Đồng Bằng Trắng
+-[1603]-Bang: NY
+-[1604]-Mã zip: 10604
+-[1605]-Ưu tiên: Khẩn cấp
+-[1606]-Mã hóa: Không có
+-[1607]-Tiêu đề
+-[1608]-Từ: United Gizmo
+-[1609]-Địa chỉ: 180 Main St.
+-[1610]-Địa điểm: Boston, MA 02120
+-[1611]-Ngày: 14/02/2020
+-[1612]-Tiêu đề: Hóa đơn 1081
+-[1613]-Thân
+-[1614]-Thưa ông Dumkopf,
+-[1615]-Máy tính của chúng tôi ghi lại
+-[1616]-chứng tỏ rằng bạn vẫn còn
+-[1617]-chưa thanh toán hóa đơn trên
+-[1620]-Trân trọng thật đấy
+-[1621]-United Gizmo
+-[1622]-(b)
+-[1623]-Phong bì
+-[1624]-Tin nhắn
+-[1625]-</details>
+-[1631]-# 7.2.2 Tác nhân người dùng
+-[1639]-<chi tiết>
+-[1640]-<tóm tắt>sơ đồ</tóm tắt>
+-[1642]-```nàng tiên cá
+-[1643]-đồ thị TD
+-[1644]- A["Thư mục Thư"] --> B["Tất cả các mục"]
+-[1645]- A --> C["Hộp thư đến"]
+-[1646]- A --> D["Mạng"]
+-[1647]- A --> E["Du lịch"]
+-[1648]- A --> F["Thư Rác"]
+-[1649]- G["Tìm kiếm"] --> H["Tìm kiếm hộp thư"]
+-[1650]- H --> I["A.Student"]
+-[1652]- I --> K["Tóm tắt tin nhắn"]
+-[1653]- L["Từ"] --> M["Chủ đề"] --> N["Đã nhận"]
+-[1654]- O["trudy"] --> P["Không phải tất cả Trudy đều khó chịu"] --> Q["Hôm nay"]
+-[1655]- R["Andy"] --> S["Tài liệu về quyền riêng tư RFID"] --> T["Hôm nay"]
+-[1656]- U["djw"] --> V["Bạn đã thấy cái này chưa?"] --> W["Ngày 4 tháng 3"]
+-[1658]- AA["guido"] --> AB["Re: Chấp nhận giấy"] --> AC["Mar 3"]
+-[1659]- AD["lazowska"] --> AE["Thêm thông tin về điều đó"] --> AF["Ngày 2 tháng 3"]
+-[1660]- AG["Olivia"] --> AH["Tôi có một ý tưởng"] --> AI["Ngày 2 tháng 3"]
+-[1661]- AJ["..."] --> AK["..."]
+-[1662]- AL["A. Sinh viên"] --> AM["Học cao học?"] --> AN["Ngày 1 tháng 3"]
+-[1663]- AO["Message"] --> AP["..."]
+-[1664]-```
+-[1665]-</details>
+-[1667]-Hình 7-11. Các thành phần điển hình của giao diện tác nhân người dùng.
+-[1687]-# 7.2.3 Định dạng tin nhắn
+-[1691]-# RFC 5322—Định dạng tin nhắn Internet
+-[1698]-/
+-[1702]-/
+-[1706]-/
+-[1732]-/
+-[1736]-/
+-[1740]-/
+-[1741]--Trái cây trong ngày: hoặc
+-[1744]-/
+-[1745]--Bệnh-trong-tuần:, là hợp pháp, mặc dù không phải lúc nào cũng sáng tỏ.
+-[1751]-# MIME—Phần mở rộng thư Internet đa năng
+-[1763]-Hình 7-14. Tiêu đề tin nhắn được thêm bởi MIME.
+-[1789]-Hình 7-15. Các kiểu nội dung MIME và các kiểu con mẫu.
+-[1793]-# 7.2.4 Chuyển tin nhắn
+-[1801]-# SMTP (Giao thức truyền thư đơn giản) và tiện ích mở rộng
+-[1819]-```txt
+-[1820]-S: 220 ee.uwa.edu.au Dịch vụ SMTP đã sẵn sàng
+-[1821]-C: HELO abcd.com
+-[1822]-S: 250 cs.uchicago.edu gửi lời chào tới ee.uwa.edu.au
+-[1823]-C: THƯ TỪ: <alice@cs.uchicago.edu>
+-[1824]-S: 250 người gửi nhé
+-[1825]-C: RCPT GỬI: <bob@ee.uwa.edu.au>
+-[1826]-S: 250 người nhận ok
+-[1827]-C: DỮ LIỆU
+-[1829]-C: Từ: alice@cs.uchicago.edu
+-[1830]-C: Tới: bob@ee.uwa.edu.au
+-[1831]-C: Phiên bản MIME: 1.0
+-[1832]-C: Message-Id: <0704760941.AA00747@ee.uwa.edu.au>
+-[1833]-C: Kiểu nội dung: nhiều phần/thay thế; ranh giới=qwertyuiopasdfghjklzxcvbnm
+-[1834]-C: Chủ đề: Trái đất quay quanh mặt trời số tích phân lần
+-[1835]-C:
+-[1837]-C:
+-[1838]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1839]-C: Loại nội dung: văn bản/html
+-[1840]-C:
+-[1841]-C: <p>Chúc mừng sinh nhật bạn
+-[1842]-C: Chúc mừng sinh nhật bạn
+-[1843]-C: Chúc mừng sinh nhật em yêu <bold> Bob </bold>
+-[1844]-C: Chúc mừng sinh nhật bạn
+-[1845]-C:
+-[1846]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1847]-C: Loại nội dung: tin nhắn/nội dung bên ngoài;
+-[1848]-C: access-type="anon-ftp";
+-[1849]-C: site="bicycle.cs.uchicago.edu";
+-[1850]-C: thư mục="pub";
+-[1851]-C: name="birthday.snd"
+-[1852]-C:
+-[1853]-C: loại nội dung: âm thanh/cơ bản
+-[1854]-C: mã hóa chuyển nội dung: base64
+-[1855]-C: --qwertyuiopasdfghjklzxcvbnm
+-[1856]-C: .
+-[1857]-S: 250 tin nhắn được chấp nhận
+-[1858]-C: BỎ
+-[1859]-S: 221 ee.uwa.edu.au đóng kết nối 
+-[1860]-```  
+-[1873]-Hình 7-17. Một số tiện ích mở rộng SMTP.
+-[1877]-telnet mail.isp.com 25
+-[1881]-Đang thử 192.30.200.66...
+-[1883]-Đã kết nối với mail.isp.com
+-[1885]-Ký tự thoát là ”]’.
+-[1891]-# GIÚP ĐỠ
+-[1895]-# Gửi thư
+-[1907]-# Chuyển giao vật lý
+-[1914]-/
+-[1918]-/
+-[1929]-# 7.2.5 Giao hàng cuối cùng
+-[1937]-# IMAP—Giao thức truy cập tin nhắn Internet
+-[1943]-Hình 7-18. Lệnh IMAP (phiên bản 4).
+-[1955]-# Thư điện tử trên web
+-[1967]-# 7.3 TRÊN WEB THẾ GIỚI
+-[1981]-# 7.3.1 Tổng quan về kiến trúc
+-[1995]-<chi tiết>
+-[1996]-<tóm tắt>sơ đồ</tóm tắt>
+-[1998]-```nàng tiên cá
+-[1999]-đồ thị TD
+-[2000]- A["Trình duyệt web"] --|Yêu cầu HTTPS| B["Đối tượng"]
+-[2001]- A -->|Phản hồi HTTPS| C["Máy chủ Web"]
+-[2002]- B --> D["Tài liệu"]
+-[2003]- C --> E["Quảng cáo, Trình theo dõi, v.v. (ví dụ: google-analytics.com)"]
+-[2004]- D -->|Cơ sở dữ liệu| B
+-[2005]- E -->|Dữ liệu| B
+-[2006]- kiểu A điền:#f9f,đột quỵ:#333
+-[2007]- kiểu B điền:#ccf,đột quỵ:#333
+-[2008]- kiểu C điền:#cfc,đột quỵ:#333
+-[2009]- kiểu D điền:#fcc,đột quỵ:#333
+-[2010]- kiểu E điền:#cff,đột quỵ:#333
+-[2011]-```
+-[2012]-</details>
+-[2026]-# Phía khách hàng
+-[2034]-1. Trang đó được gọi là gì?   
+-[2035]-2. Trang này nằm ở đâu?   
+-[2036]-3. Làm thế nào có thể truy cập trang này?
+-[2044]-https://fcc.gov/
+-[2052]-3. DNS trả lời bằng 23.1.55.196.   
+-[2073]-Hình 7-20. Sơ đồ thác nước cho fcc.gov.
+-[2083]-www.ee.uwa.edu/\~rob://www.bank.com/accp://ftp.cs.vu.nl/pub/mi
+-[2085]-Hình 7-21. Một số lược đồ URL phổ biến.
+-[2095]-# Phía máy chủ
+-[2105]-3. Lấy tập tin (từ đĩa).   
+-[2107]-5. Giải phóng kết nối TCP.
+-[2118]-/
+-[2125]-<chi tiết>
+-[2126]-<tóm tắt>sơ đồ</tóm tắt>
+-[2128]-```nàng tiên cá
+-[2129]-đồ thị LR
+-[2130]- Khách hàng -->|Yêu cầu| Máy chủ
+-[2131]- Máy chủ -->|Phản hồi| Giao diện người dùng
+-[2132]- FrontEnd --> TreatmentModule["Xử lý mô-đun (luồng)"]
+-[2133]- FrontEnd --> Máy chủ
+-[2134]- Máy chủ --> Bộ nhớ đệm["Cache"]
+-[2135]- Bộ nhớ đệm --> Đĩa["Disk"]
+-[2136]- Máy chủ --> Máy chủ
+-[2137]- Mô-đun xử lý -->|Phản hồi| Giao diện người dùng
+-[2138]- Máy chủ -->|Phản hồi| Giao diện người dùng
+-[2139]- Máy chủ -->|Phản hồi| Giao diện người dùng
+-[2140]- Máy chủ -->|Phản hồi| Giao diện người dùng
+-[2141]-```
+-[2142]-</details>
+-[2152]-# 7.3.2 Đối tượng web tĩnh
+-[2165]-/
+-[2169]-/
+-[2174]-# 7.3.3 Trang web động và ứng dụng web
+-[2188]-<chi tiết>
+-[2189]-<tóm tắt>sơ đồ</tóm tắt>
+-[2191]-```nàng tiên cá
+-[2192]-đồ thị LR
+-[2193]- A["Người dùng"] --> B["Trang web"]
+-[2194]- B --> C["Chương trình"]
+-[2195]- C --> D["DB"]
+-[2196]- D --> E["Chương trình"]
+-[2197]- E --> F["Chương trình"]
+-[2198]- F --> G["Máy chủ web"]
+-[2199]- G --> H["Cơ sở dữ liệu"]
+-[2200]- B <--> I["Trình duyệt web"]
+-[2201]- C <--> J["1"]
+-[2202]- C <--> K["3"]
+-[2203]- C <--> L["5"]
+-[2204]- C <--> M["7"]
+-[2205]- D <--> N["2"]
+-[2206]- D <--> O["6"]
+-[2207]-```
+-[2208]-</details>
+-[2210]-Hình 7-23. Các trang động.
+-[2216]-# Tạo trang web động phía máy chủ
+-[2232]-# Tạo trang web động phía máy khách
+-[2242]-<chi tiết>
+-[2243]-<tóm tắt>sơ đồ</tóm tắt>
+-[2245]-```nàng tiên cá
+-[2246]-đồ thị LR
+-[2247]- Người dùng -->|1| Trình duyệt
+-[2248]- Trình duyệt -->|2| Máy chủ
+-[2249]- Máy chủ -->|3| mô-đun PHP
+-[2250]- Mô-đun PHP --|4| người dùng
+-[2251]-```
+-[2252]-</details>
+-[2256]-<chi tiết>
+-[2257]-<tóm tắt>sơ đồ</tóm tắt>
+-[2259]-```nàng tiên cá
+-[2260]-đồ thị TD
+-[2261]- A["Người dùng"] --> B["JavaScript"]
+-[2262]- B --> C["1"]
+-[2263]- B --> D["2"]
+-[2264]- C --> E["Trình duyệt"]
+-[2265]- D --> E
+-[2266]-```
+-[2267]-</details>
+-[2276]-# 7.3.4 HTTP và HTTPS
+-[2282]-# Tổng quan
+-[2288]-# Phương thức
+-[2298]-Hình 7-25. Các phương thức yêu cầu HTTP tích hợp.
+-[2302]-GET tên tệp HTTP/1.1
+-[2324]-Hình 7-26. Các nhóm phản hồi mã trạng thái.
+-[2328]-# Tiêu đề thư
+-[2338]-Hình 7-27. Một số tiêu đề tin nhắn HTTP.
+-[2364]-# Bộ nhớ đệm
+-[2378]-<chi tiết>
+-[2379]-<tóm tắt>sơ đồ</tóm tắt>
+-[2381]-```nàng tiên cá
+-[2382]-đồ thị LR
+-[2383]- A["1: Yêu cầu"] --> B["2: Kiểm tra thời hạn sử dụng"]
+-[2384]- B --> C["3: GET có điều kiện"]
+-[2385]- C --> D["4a: Chưa sửa đổi"]
+-[2386]- D --> E["5: Phản hồi"]
+-[2387]- E --> F["6: Phản hồi"]
+-[2388]- F --> G["7: Chương trình"]
+-[2389]- G --> H["8: Phản hồi"]
+-[2390]- H --> I["9: Phản hồi"]
+-[2391]- Tôi --> J["10: Phản hồi"]
+-[2392]- J --> K["11: Phản hồi"]
+-[2393]- K --> L["12: Phản hồi"]
+-[2394]- L --> M["13: Phản hồi"]
+-[2395]- M --> N["14: Phản hồi"]
+-[2396]- N --> O["15: Phản hồi"]
+-[2397]- O --> P["16: Phản hồi"]
+-[2398]- P --> Q["17: Phản hồi"]
+-[2399]- Q --> R["18: Phản hồi"]
+-[2400]- R --> S["19: Phản hồi"]
+-[2401]- S --> T["20: Phản hồi"]
+-[2402]- T --> U["21: Phản hồi"]
+-[2403]- U --> V["22: Phản hồi"]
+-[2404]- V --> W["23: Phản hồi"]
+-[2405]- W --> X["24: Phản hồi"]
+-[2406]- X --> Y["25: Phản hồi"]
+-[2407]- Y --> Z["26: Phản hồi"]
+-[2408]- Z --> AA["27: Phản hồi"]
+-[2409]- AA --> AB["28: Phản hồi"]
+-[2410]- AB --> AC["29: Phản hồi"]
+-[2411]- AC --> AD["30: Phản hồi"]
+-[2412]- AD --> AE["31: Phản hồi"]
+-[2413]- AE --> AF["32: Phản hồi"]
+-[2414]- AF --> AG["33: Phản hồi"]
+-[2415]- AG --> AH["34: Phản hồi"]
+-[2416]- AH --> AI["35: Phản hồi"]
+-[2417]- AI --> AJ["36: Phản hồi"]
+-[2418]- AJ --> AK["37: Phản hồi"]
+-[2419]- AK --> AL["38: Phản hồi"]
+-[2420]- AL --> AM["39: Phản hồi"]
+-[2421]- AM --> AN["40: Phản hồi"]
+-[2422]- AN --> AO["41: Phản hồi"]
+-[2423]- AO --> AP["42: Phản hồi"]
+-[2424]- AP --> AQ["43: Phản hồi"]
+-[2425]- AQ --> AR["44: Phản hồi"]
+-[2426]- AR --> AS["45: Phản hồi"]
+-[2427]- NHƯ --> AT["46: Phản hồi"]
+-[2428]- AT --> AU["47: Phản hồi"]
+-[2429]- AU --> AV["48: Phản hồi"]
+-[2430]- AV --> AW["49: Phản hồi"]
+-[2431]- AW --> AX["50: Phản hồi"]
+-[2432]-```
+-[2433]-</details>
+-[2435]-Hình 7-28. Bộ nhớ đệm HTTP.
+-[2447]-# HTTP/1 và HTTP/1.1
+-[2461]-<chi tiết>
+-[2462]-<tóm tắt>sơ đồ</tóm tắt>
+-[2464]-```nàng tiên cá
+-[2465]-đồ thị TD
+-[2466]- A["Thời gian"] --> B["Thiết lập kết nối"]
+-[2467]- B --> C["Yêu cầu HTTP"]
+-[2468]- B --> D["Phản hồi HTTP"]
+-[2469]- B --> E["Thiết lập kết nối"]
+-[2470]- E --> F["Thời gian"]
+-[2471]- B --> G["Thiết lập kết nối"]
+-[2472]- G --> H["Thời gian"]
+-[2473]-```
+-[2474]-</details>
+-[2476]-(a)
+-[2480]-<chi tiết>
+-[2481]-<tóm tắt>sơ đồ</tóm tắt>
+-[2483]-```nàng tiên cá
+-[2484]-đồ thị TD
+-[2485]- A["Dòng đầu vào 1"] --> B["Vùng bóng mờ"]
+-[2486]- C["Dòng đầu vào 2"] --> B
+-[2487]- D["Dòng đầu vào 3"] --> B
+-[2488]- E["Dòng đầu vào 4"] --> B
+-[2489]- F["Dòng đầu vào 5"] --> B
+-[2490]- G["Dòng đầu vào 6"] --> B
+-[2491]- H["Dòng đầu vào 7"] --> B
+-[2492]- I["Dòng đầu vào 8"] --> B
+-[2493]- J["Dòng đầu vào 9"] --> B
+-[2494]- K["Dòng đầu vào 10"] --> B
+-[2495]- L["Dòng đầu ra 1"] --> M["Đầu ra"]
+-[2496]- N["Dòng đầu ra 2"] --> M
+-[2497]- O["Dòng đầu ra 3"] --> M
+-[2498]- P["Dòng đầu ra 4"] --> M
+-[2499]- Q["Dòng đầu ra 5"] --> M
+-[2500]- R["Dòng đầu ra 6"] --> M
+-[2501]- S["Dòng đầu ra 7"] --> M
+-[2502]- T["Dòng đầu ra 8"] --> M
+-[2503]-```
+-[2504]-</details>
+-[2506]-(b)
+-[2510]-<chi tiết>
+-[2511]-<tóm tắt>sơ đồ</tóm tắt>
+-[2513]-```nàng tiên cá
+-[2514]-đồ thị TD
+-[2515]- A["Yêu cầu theo đường dẫn"] --> B["Thiết lập kết nối"]
+-[2516]- B --> C["Đầu ra"]
+-[2517]- kiểu A điền:#f9f,đột quỵ:#333
+-[2518]- kiểu B điền:#ccf,đột quỵ:#333
+-[2519]- kiểu C điền:#cff,đột quỵ:#333
+-[2520]-```
+-[2521]-</details>
+-[2523]-(c)   
+-[2534]-# HTTP/2
+-[2541]-2. Duy trì khả năng tương thích với HTTP/1.1 nhiều nhất có thể.   
+-[2542]-3. Cải thiện hiệu suất với ghép kênh, đường ống, nén, v.v.   
+-[2553]-<chi tiết>
+-[2554]-<tóm tắt>sơ đồ</tóm tắt>
+-[2556]-```nàng tiên cá
+-[2557]-đồ thị TD
+-[2558]- A["Server"] -->|Trang yêu cầu| B["Người dùng"]
+-[2559]- B -->|Đây là trang| A
+-[2560]- Một -->|Biểu định kiểu yêu cầu| C["Người dùng"]
+-[2561]- C -->|Đây là bảng định kiểu| A
+-[2562]- A -->|Yêu cầu hình 1| D["Người dùng"]
+-[2563]- D -->|Đây là hình 1| A
+-[2564]- A -->|Yêu cầu hình 2| E["Người dùng"]
+-[2565]- E -->|Đây là hình 2| A
+-[2566]-```
+-[2567]-</details>
+-[2569]-(a)
+-[2573]-<chi tiết>
+-[2574]-<tóm tắt>sơ đồ</tóm tắt>
+-[2576]-```nàng tiên cá
+-[2577]-đồ thị TD
+-[2578]- A["Server 1"] -->|Trang yêu cầu + biểu định kiểu| B["Máy chủ 2"]
+-[2579]- B -->|Yêu cầu hình 1| C["Máy chủ 3"]
+-[2580]- C -->|Yêu cầu hình 2| D["Máy chủ 4"]
+-[2581]- D -->|Đây là hình 1| E["Máy chủ 5"]
+-[2582]- E -->|Đây là hình 2| F["Máy chủ 6"]
+-[2583]- F -->|Trang yêu cầu + biểu định kiểu| A
+-[2584]- kiểu A điền:#f9f,đột quỵ:#333
+-[2585]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[2586]- kiểu C điền:#f9f,đột quỵ:#333
+-[2587]- tô màu kiểu D:#f9f,đột quỵ:#333
+-[2588]- tô màu kiểu E:#f9f,đột quỵ:#333
+-[2589]- tô màu kiểu F:#f9f,đột quỵ:#333
+-[2590]-```
+-[2591]-</details>
+-[2593]-(b)   
+-[2604]-# HTTP/3
+-[2614]-# 7.3.5 Quyền riêng tư trên web
+-[2618]-# Cookie
+-[2637]-# Trình theo dõi của bên thứ ba
+-[2665]-# Lấy dấu vân tay của thiết bị và trình duyệt
+-[2671]-# Đồng bộ hóa cookie
+-[2675]-# 7.4 TRUYỀN ÂM THANH VÀ VIDEO
+-[2690]-/
+-[2699]-# 7.4.1 Âm thanh kỹ thuật số
+-[2703]-Dải tần của tai người dao động từ
+-[2706]-/
+-[2707]-đến
+-[2710]-/
+-[2714]-/
+-[2715]-và
+-[2718]-/
+-[2719]-được biểu thị theo quy ước bằng dB (decibel) là đại lượng
+-[2722]-/
+-[2726]-/
+-[2734]-/
+-[2738]-/
+-[2742]-/
+-[2747]-# Nén âm thanh
+-[2753]-<chi tiết>
+-[2754]-<tóm tắt>dòng</tóm tắt>
+-[2756]-| x | y |
+-[2757]-| ------- | ----- |
+-[2758]-| 0 | 0,00 |
+-[2759]-| 1/2 T | 0,95 |
+-[2760]-| T | 0,00 |
+-[2761]-</details>
+-[2765]-<chi tiết>
+-[2766]-<tóm tắt>thanh</tóm tắt>
+-[2768]-| x | y |
+-[2769]-|-------|-------|
+-[2770]-| 0 | 0 |
+-[2771]-| 1/2 | 1/2 |
+-[2772]-| T | 1/2 |
+-[2773]-| T | 0 |
+-[2774]-</details>
+-[2778]-<chi tiết>
+-[2779]-<tóm tắt>thanh</tóm tắt>
+-[2781]-| Danh mục | Giá trị |
+-[2782]-| -------- | ----- |
+-[2783]-| 1/2 | 1 |
+-[2784]-| T | 0 |
+-[2785]-</details>
+-[2805]-# 7.4.2 Video kỹ thuật số
+-[2812]-/
+-[2813]-(được gọi là 720p),
+-[2816]-/
+-[2817]-(được gọi là video 1080p hoặc HD),
+-[2820]-/
+-[2821]-(gọi là 4K) và
+-[2824]-/
+-[2825]-(gọi là 8K).
+-[2833]-# Nén video
+-[2840]-/
+-[2841]-hoặc
+-[2844]-/
+-[2845]-pixel, mỗi pixel được xử lý riêng biệt. Riêng biệt,
+-[2855]-<chi tiết>
+-[2856]-<tóm tắt>hình_ảnh tự nhiên</tóm tắt>
+-[2859]-</details>
+-[2863]-<chi tiết>
+-[2864]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[2867]-</details>
+-[2871]-<chi tiết>
+-[2872]-<tóm tắt>hình ảnh tự nhiên</tóm tắt>
+-[2875]-</details>
+-[2877]-Hình 7-32. Ba khung hình liên tiếp
+-[2882]-/
+-[2888]-/
+-[2889]-bù đắp.
+-[2903]-# 7.4.3 Truyền phát phương tiện được lưu trữ
+-[2913]-<chi tiết>
+-[2914]-<tóm tắt>sơ đồ</tóm tắt>
+-[2916]-```nàng tiên cá
+-[2917]-đồ thị LR
+-[2918]- A["Client"] --|4: Phát phương tiện| B["Trình phát đa phương tiện"]
+-[2919]- A -->|3: Lưu phương tiện| C["Trình duyệt"]
+-[2920]- C -->|1: Yêu cầu phương tiện (HTTP)| D["Máy chủ"]
+-[2921]- C -->|2: Phản hồi phương tiện (HTTP)| D
+-[2922]- D --> E["Máy chủ web"]
+-[2923]- D --> F["Đĩa"]
+-[2924]-```
+-[2925]-</details>
+-[2935]-Một media player có 5 công việc chính phải làm:
+-[2937]-1. Quản lý giao diện người dùng.   
+-[2938]-2. Xử lý lỗi đường truyền.   
+-[2939]-3. Giải nén nội dung.   
+-[2940]-4. Loại bỏ sự bồn chồn.   
+-[2941]-5. Giải mã tập tin.
+-[2961]-<chi tiết>
+-[2962]-<summary>sơ đồ</summary>
+-[2964]-```nàng tiên cá
+-[2965]-đồ thị LR
+-[2966]- đồ thị con Máy khách
+-[2967]- A["Trình phát đa phương tiện"] --> B["Bộ đệm"]
+-[2968]- B --> C["Dấu nước thấp"]
+-[2969]- B --> D["Dấu nước cao"]
+-[2970]- kết thúc
+-[2971]- Máy chủ đồ thị con
+-[2972]- E["Máy chủ đa phương tiện"] --> B
+-[2973]- kết thúc
+-[2974]- B --> A
+-[2975]-```
+-[2976]-</details>
+-[2990]-# DASH và HLS
+-[2995]-/
+-[2999]-/
+-[3009]-/
+-[3022]-<chi tiết>
+-[3023]-<summary>text_image</summary>
+-[3025]-Máy chủ
+-[3026]-Chọn phim
+-[3027]-OK Casablanca
+-[3028]-Nhận bảng kê khai
+-[3029]-Đây là bảng kê khai
+-[3030]-Đo băng thông
+-[3031]-Nó là 100 Mbps
+-[3032]-Cho tôi đoạn 0 trong 8K
+-[3033]-Đây là đoạn 0 trong 8K
+-[3034]-Đo băng thông
+-[3035]-Nó là 40 Mbps
+-[3036]-Cho em đoạn 1 4K
+-[3037]-Đây là đoạn 1 ở 4K
+-[3038]-Đo băng thông
+-[3039]-Đó là 10 Mbps
+-[3040]-Cho em đoạn 2 HD
+-[3041]-Đây là đoạn 2 ở chế độ HD
+-[3042]-Người dùng
+-[3043]-Thời gian
+-[3044]-Phim phát ở chất lượng 8K
+-[3045]-Phim phát ở 4K
+-[3046]-HD
+-[3047]-</details>
+-[3054]-/
+-[3071]-# 7.4.4 Truyền phát theo thời gian thực
+-[3083]-# Thoại qua IP
+-[3115]-#H.323
+-[3123]-<chi tiết>
+-[3124]-<tóm tắt>sơ đồ</tóm tắt>
+-[3126]-```nàng tiên cá
+-[3127]-đồ thị LR
+-[3128]- đồ thị con "Vùng"
+-[3129]- A["Máy tính"] --> B["Internet"]
+-[3130]- C["Người gác cổng"] --> B
+-[3131]- D["Terminal"] --> B
+-[3132]- B --> E["Cổng"]
+-[3133]- E --> F["Mạng điện thoại"]
+-[3134]- kết thúc
+-[3135]- sơ đồ con "Thiết bị đầu cuối"
+-[3136]- G["Máy tính"] --> H["Internet"]
+-[3137]- Tôi["Người gác cổng"] --> H
+-[3138]- J["Máy tính"] --> H
+-[3139]- K["Máy tính"] --> H
+-[3140]- L["Máy tính"] --> H
+-[3141]- M["Máy tính"] --> H
+-[3142]- N["Máy tính"] --> H
+-[3143]- O["Máy tính"] --> H
+-[3144]- P["Máy tính"] --> H
+-[3145]- Q["Máy tính"] --> H
+-[3146]- R["Máy tính"] --> H
+-[3147]- S["Máy tính"] --> H
+-[3148]- T["Máy tính"] --> H
+-[3149]- U["Máy tính"] --> H
+-[3150]- kết thúc
+-[3151]- sơ đồ con "Thiết bị đầu cuối"
+-[3152]- V["Máy tính"] --> W["Internet"]
+-[3153]- X["Người gác cổng"] --> W
+-[3154]- Y["Máy tính"] --> W
+-[3155]- Z["Máy tính"] --> W
+-[3156]- AA["Máy tính"] --> W
+-[3157]- AB["Máy tính"] --> W
+-[3158]- AC["Máy tính"] --> W
+-[3159]- AD["Máy tính"] --> W
+-[3160]- AE["Máy tính"] --> W
+-[3161]- AF["Máy tính"] --> W
+-[3162]- AG["Máy tính"] --> W
+-[3163]- AH["Máy tính"] --> W
+-[3164]- AI["Máy tính"] --> W
+-[3165]- kết thúc
+-[3166]- sơ đồ con "Thiết bị đầu cuối"
+-[3167]- AJ["Máy tính"] --> AK["Internet"]
+-[3168]- AL["Người gác cổng"] --> AK
+-[3169]- AM["Máy tính"] --> AK
+-[3170]- AN["Máy tính"] --> AK
+-[3171]- AO["Máy tính"] --> AK
+-[3172]- AP["Máy tính"] --> AK
+-[3173]- AQ["Máy tính"] --> AK
+-[3174]- AR["Máy tính"] --> AK
+-[3175]- AS["Máy tính"] --> AK
+-[3176]- AT["Máy tính"] --> AK
+-[3177]- AU["Máy tính"] --> AK
+-[3178]- AV["Máy tính"] --> AK
+-[3179]- AW["Máy tính"] --> AK
+-[3180]- AX["Máy tính"] --> AK
+-[3181]- AY["Cổng"] --> AZ["Mạng điện thoại"]
+-[3182]- kết thúc
+-[3183]-```
+-[3184]-</details>
+-[3186]-Hình 7-36. Mô hình kiến ​​trúc H.323 cho điện thoại Internet.
+-[3196]-Hình 7-37. Ngăn xếp giao thức H.323.
+-[3218]-<chi tiết>
+-[3219]-<tóm tắt>sơ đồ</tóm tắt>
+-[3221]-```nàng tiên cá
+-[3222]-đồ thị LR
+-[3223]- A["Người gọi"] --> B["Kênh báo hiệu cuộc gọi (Q.931)"]
+-[3224]- A --> C["Kênh điều khiển cuộc gọi (H.245)"]
+-[3225]- A --> D["Chuyển tiếp kênh dữ liệu (RTP)"]
+-[3226]- A --> E["Kênh dữ liệu đảo ngược (RTP)"]
+-[3227]- A --> F["Kênh điều khiển dữ liệu (RTCP)"]
+-[3228]- G["Callee"] --> B
+-[3229]- G --> C
+-[3230]- G --> D
+-[3231]- G --> E
+-[3232]- G --> F
+-[3233]-```
+-[3234]-</details>
+-[3240]-# SIP—Giao thức khởi tạo phiên
+-[3256]-Hình 7-39. các phương pháp SIP
+-[3270]-<chi tiết>
+-[3271]-<tóm tắt>sơ đồ</tóm tắt>
+-[3273]-```nàng tiên cá
+-[3274]-đồ thị TD
+-[3275]- Người gọi -->|1 MỜI 6 OK 7 ACK| Dữ liệu["9 Dữ liệu"]
+-[3276]- Dữ liệu -->|2 TÌM KIẾM 3 TRẢ LỜI| ủy nhiệm
+-[3277]- Proxy -->|4 MỜI 5 OK 8 ACK| Callee
+-[3278]- Callee --> Máy chủ định vị
+-[3279]- Máy chủ định vị --> Proxy
+-[3280]- Dữ liệu -->|9 Dữ liệu| Callee
+-[3281]-```
+-[3282]-</details>
+-[3288]-# So sánh H.323 và SIP
+-[3296]-# 7.5 GIAO HÀNG NỘI DUNG
+-[3302]-Hình 7-41. So sánh H.323 và SIP.
+-[3320]-# 7.5.1 Nội dung và lưu lượng truy cập Internet
+-[3338]-<chi tiết>
+-[3339]-<tóm tắt>dòng</tóm tắt>
+-[3341]-| Xếp hạng | Tần số tương đối |
+-[3342]-| ---- | ------------------ |
+-[3343]-| 1 | 1.0 |
+-[3344]-| 2 | 0,6 |
+-[3345]-| 3 | 0,4 |
+-[3346]-| 4 | 0,3 |
+-[3347]-| 5 | 0,25 |
+-[3348]-| 6 | 0,2 |
+-[3349]-| 7 | 0,18 |
+-[3350]-| 8 | 0,16 |
+-[3351]-| 9 | 0,15 |
+-[3352]-| 10 | 0,14 |
+-[3353]-| 11 | 0,13 |
+-[3354]-| 12 | 0,12 |
+-[3355]-| 13 | 0,11 |
+-[3356]-| 14 | 0,1 |
+-[3357]-| 15 | 0,09 |
+-[3358]-| 16 | 0,08 |
+-[3359]-| 17 | 0,07 |
+-[3360]-| 18 | 0,06 |
+-[3361]-| 19 | 0,05 |
+-[3362]-| 20 | 0,04 |
+-[3363]-</details>
+-[3365]-(a)
+-[3369]-<chi tiết>
+-[3370]-<tóm tắt>dòng</tóm tắt>
+-[3372]-| Xếp hạng | Tần số tương đối |
+-[3373]-| ---- | ------------------ |
+-[3374]-| 1 | 1.0 |
+-[3375]-| 2 | 0,5 |
+-[3376]-| 3 | 0,3 |
+-[3377]-| 4 | 0,2 |
+-[3378]-| 5 | 0,15 |
+-[3379]-| 6 | 0,1 |
+-[3380]-| 7 | 0,08 |
+-[3381]-| 8 | 0,06 |
+-[3382]-| 9 | 0,05 |
+-[3383]-| 10 | 0,04 |
+-[3384]-| 20 | 0,02 |
+-[3385]-| 30 | 0,01 |
+-[3386]-| 40 | 0,008 |
+-[3387]-| 50 | 0,006 |
+-[3388]-| 60 | 0,005 |
+-[3389]-| 70 | 0,004 |
+-[3390]-| 80 | 0,003 |
+-[3391]-| 90 | 0,002 |
+-[3392]-| 100 | 0,001 |
+-[3393]-</details>
+-[3395]-(b)   
+-[3406]-# 7.5.2 Cụm máy chủ và proxy web
+-[3412]-# Trang trại máy chủ
+-[3418]-<chi tiết>
+-[3419]-<tóm tắt>sơ đồ</tóm tắt>
+-[3421]-```nàng tiên cá
+-[3422]-đồ thị TD
+-[3423]- A["Client"] -->|Truy cập Internet| B["Giao diện người dùng"]
+-[3424]- C["Client"] -->|Truy cập Internet| B
+-[3425]- D["Client"] -->|Truy cập Internet| B
+-[3426]- B --> E["Trang trại máy chủ"]
+-[3427]- B --> F["Server"]
+-[3428]- B --> G["Server"]
+-[3429]- B --> H["Server"]
+-[3430]- B --> I["Server"]
+-[3431]- B --> J["Server"]
+-[3432]- B --> K["Server"]
+-[3433]- B --> L["Server"]
+-[3434]- B --> M["Server"]
+-[3435]- B --> N["Server"]
+-[3436]- B --> O["Server"]
+-[3437]- B --> P["Server"]
+-[3438]- B --> Q["Server"]
+-[3439]- B --> R["Server"]
+-[3440]- B --> S["Server"]
+-[3441]- B --> T["Server"]
+-[3442]- B --> U["Server"]
+-[3443]- B --> V["Server"]
+-[3444]- B --> W["Server"]
+-[3445]- B --> X["Server"]
+-[3446]- B --> Y["Server"]
+-[3447]- B --> Z["Server"]
+-[3448]- B --> AA["Server"]
+-[3449]- B --> AB["Server"]
+-[3450]- B --> AC["Server"]
+-[3451]- B --> AD["Server"]
+-[3452]- B --> AE["Server"]
+-[3453]- B --> AF["Server"]
+-[3454]- B --> AG["Server"]
+-[3455]- B --> AH["Server"]
+-[3456]- B --> AI["Server"]
+-[3457]- B --> AJ["Server"]
+-[3458]- B --> AK["Server"]
+-[3459]- B --> AL["Server"]
+-[3460]- B --> AM["Server"]
+-[3461]- B --> AN["Server"]
+-[3462]- B --> AO["Server"]
+-[3463]- B --> AP["Server"]
+-[3464]- B --> AQ["Server"]
+-[3465]- B --> AR["Server"]
+-[3466]- B --> AS["Server"]
+-[3467]- B --> AT["Server"]
+-[3468]- B --> AU["Server"]
+-[3469]- B --> AV["Server"]
+-[3470]- B --> AW["Server"]
+-[3471]- B --> AX["Server"]
+-[3472]- B --> AY["Server"]
+-[3473]- B --> AZ["Server"]
+-[3474]- B --> BA["Server"]
+-[3475]- B --> BB["Server"]
+-[3476]- B --> BC["Server"]
+-[3477]- B --> BD["Server"]
+-[3478]- B --> BE["Server"]
+-[3479]- B --> BF["Server"]
+-[3480]- B --> BG["Server"]
+-[3481]- B --> BH["Server"]
+-[3482]- B --> BI["Server"]
+-[3483]- B --> BJ["Server"]
+-[3484]- B --> BK["Server"]
+-[3485]- B --> BL["Server"]
+-[3486]- B --> BM["Server"]
+-[3487]- B --> BN["Server"]
+-[3488]- B --> BO["Server"]
+-[3489]- B --> BP["Server"]
+-[3490]- B --> BQ["Server"]
+-[3491]- B --> BR["Máy chủ"]
+-[3492]- B --> BS["Server"]
+-[3493]- B --> BT["Server"]
+-[3494]- B --> BU["Server"]
+-[3495]- B --> BV["Server"]
+-[3496]- B --> BW["Server"]
+-[3497]- B --> BX["Server"]
+-[3498]- B --> BY["Server"]
+-[3499]- B --> Z
+-[3500]- B --> AA
+-[3501]- B --> AB
+-[3502]- B --> AC
+-[3503]- B --> AD
+-[3504]- B --> AE
+-[3505]- B --> AF
+-[3506]- B --> AG
+-[3507]- B --> AH
+-[3508]- B --> AI
+-[3509]- B --> AJ
+-[3510]- B --> AK
+-[3511]- B --> AL
+-[3512]- B --> AM
+-[3513]- B --> AN
+-[3514]- B --> AO
+-[3515]- B --> AP
+-[3516]- B --> AQ
+-[3517]- B --> AR
+-[3518]- B --> NHƯ
+-[3519]- B --> AT
+-[3520]- B --> AU
+-[3521]- B --> AV
+-[3522]- B --> AW
+-[3523]-```
+-[3524]-</details>
+-[3526]-Hình 7-43. Một trang trại máy chủ.
+-[3544]-# Proxy web
+-[3562]-<chi tiết>
+-[3563]-<tóm tắt>sơ đồ</tóm tắt>
+-[3565]-```nàng tiên cá
+-[3566]-đồ thị TD
+-[3567]- A["Client 1"] -->|Bộ đệm của trình duyệt| B["Bộ đệm proxy"]
+-[3568]- C["Client 2"] -->|Bộ đệm của trình duyệt| B
+-[3569]- D["Client 3"] -->|Bộ đệm của trình duyệt| B
+-[3570]- E["Client 4"] -->|Bộ đệm của trình duyệt| B
+-[3571]- F["Khách hàng"] --> B
+-[3572]- B --> G["Tổ chức"]
+-[3573]- B --> H["Internet"]
+-[3574]- G --> I["Server 1"]
+-[3575]- G --> J["Server 2"]
+-[3576]- G --> K["Server 3"]
+-[3577]- H --> L["Server 4"]
+-[3578]-```
+-[3579]-</details>
+-[3591]-# 7.5.3 Mạng phân phối nội dung
+-[3607]-# Điền các nút bộ đệm CDN
+-[3615]-<chi tiết>
+-[3616]-<tóm tắt>sơ đồ</tóm tắt>
+-[3618]-```nàng tiên cá
+-[3619]-đồ thị TD
+-[3620]- A["Máy chủ gốc CDN"] -->|Nút CDN| B["Sydney"]
+-[3621]- A -->|Phân phối tới các nút CDN| C["Boston"]
+-[3622]- A -->|Phân phối tới các nút CDN| D["Amsterdam"]
+-[3623]- B --> E["Máy tính"]
+-[3624]- B --> F["Máy tính"]
+-[3625]- C --> G["Máy tính"]
+-[3626]- C --> H["Máy tính"]
+-[3627]- D --> I["Máy tính"]
+-[3628]- D --> J["Máy tính"]
+-[3629]- kiểu A điền:#ccc,đột quỵ:#333
+-[3630]- kiểu B điền:#ccc,đột quỵ:#333
+-[3631]- kiểu C điền:#ccc,đột quỵ:#333
+-[3632]- kiểu D điền:#ccc,đột quỵ:#333
+-[3633]- kiểu E điền:#ccc,đột quỵ:#333
+-[3634]- kiểu F điền:#ccc,đột quỵ:#333
+-[3635]- kiểu G điền:#ccc,đột quỵ:#333
+-[3636]- kiểu H điền:#ccc,đột quỵ:#333
+-[3637]- kiểu tôi điền:#ccc,đột quỵ:#333
+-[3638]- kiểu J điền:#ccc,đột quỵ:#333
+-[3639]- kiểu K điền:#ccc,đột quỵ:#333
+-[3640]-```
+-[3641]-</details>
+-[3643]-Hình 7-45. Cây phân phối CDN.
+-[3647]-# Chuyển hướng DNS và ánh xạ ứng dụng khách
+-[3659]-<chi tiết>
+-[3660]-<tóm tắt>sơ đồ</tóm tắt>
+-[3662]-```nàng tiên cá
+-[3663]-đồ thị TD
+-[3664]- A["Nút CDN Sydney"] --|1: Phân phối nội dung| B["Máy chủ gốc CDN"]
+-[3665]- B --> C["Nút CDN Amsterdam"]
+-[3666]- A -->|4: Tìm nạp trang| D["Khách hàng ở Sydney"]
+-[3667]- D -->|2: Truy vấn DNS| E["Máy chủ DNS CDN"]
+-[3668]- E -->|3: "Liên hệ Sydney"| F["Khách hàng Amsterdam"]
+-[3669]- F -->|"Liên hệ với Amsterdam"| G["Khách hàng Amsterdam"]
+-[3670]- kiểu A điền:#f9f,đột quỵ:#333
+-[3671]- kiểu B điền:#ccf,đột quỵ:#333
+-[3672]- kiểu C điền:#cfc,đột quỵ:#333
+-[3673]- kiểu D điền:#fcc,đột quỵ:#333
+-[3674]- kiểu E điền:#cff,đột quỵ:#333
+-[3675]- kiểu F điền:#ffc,đột quỵ:#333
+-[3676]- kiểu G điền:#fcc,đột quỵ:#333
+-[3677]-```
+-[3678]-</details>
+-[3692]-# 7.5.4 Mạng ngang hàng
+-[3700]-# Tổng quan
+-[3706]-# Mạng ngang hàng đầu tiên: Napster
+-[3714]-# Phân cấp thư mục: Gnutella
+-[3726]-# Xử lý việc mở rộng quy mô, khuyến khích và xác minh: BitTorrent
+-[3746]-<chi tiết>
+-[3747]-<tóm tắt>sơ đồ</tóm tắt>
+-[3749]-```nàng tiên cá
+-[3750]-đồ thị TD
+-[3751]- A["1: Lấy siêu tập tin torrent"] --> B["Torrent"]
+-[3752]- C["2: Nhận các đồng nghiệp từ trình theo dõi"] --> D["Tracker"]
+-[3753]- B --> E["Peer"]
+-[3754]- D --> E
+-[3755]- E --> F["3: Trao đổi khối với các đồng nghiệp"]
+-[3756]- F --> G["Hạt giống ngang hàng"]
+-[3757]- G --> H["Unchoked ngang hàng"]
+-[3758]- H --> I["Unchoked ngang hàng"]
+-[3759]- Tôi --> G
+-[3760]- G --> J["Nguồn nội dung"]
+-[3761]- F --> K["Unchoked ngang hàng"]
+-[3762]- K --> L["Unchoked ngang hàng"]
+-[3763]- L --> G
+-[3764]-```
+-[3765]-</details>
+-[3767]-Hình 7-47. BitTorrent.
+-[3791]-# 7.5.5 Sự phát triển của Internet
+-[3799]-3. Đường truyền (ban đầu là đường dây điện thoại thuê 56 kbps).
+-[3801]-Mỗi bộ định tuyến được kết nối với một hoặc nhiều máy tính.
+-[3807]-<chi tiết>
+-[3808]-<tóm tắt>sơ đồ</tóm tắt>
+-[3810]-```nàng tiên cá
+-[3811]-đồ thị TD
+-[3812]- A["Máy chủ"] --> B["Bộ định tuyến"]
+-[3813]- C["Server 1"] --> B
+-[3814]- D["Server 2"] --> B
+-[3815]- E["Server 3"] --> B
+-[3816]- F["Server 4"] --> B
+-[3817]- G["Server 5"] --> B
+-[3818]- H["Server 6"] --> B
+-[3819]- I["Server 7"] --> B
+-[3820]- J["Server 8"] --> B
+-[3821]- K["Server 9"] --> B
+-[3822]- L["Server 10"] --> B
+-[3823]- M["Server 11"] --> B
+-[3824]- N["Server 12"] --> B
+-[3825]- O["Server 13"] --> B
+-[3826]- P["Server 14"] --> B
+-[3827]- Q["Server 15"] --> B
+-[3828]- R["Server 16"] --> B
+-[3829]- S["Server 17"] --> B
+-[3830]- T["Server 18"] --> B
+-[3831]- U["Server 19"] --> B
+-[3832]- V["Server 20"] --> B
+-[3833]- W["Server 21"] --> B
+-[3834]- X["Server 22"] --> B
+-[3835]- Y["Server 23"] --> B
+-[3836]- Z["Server 24"] --> B
+-[3837]- AA["Server 25"] --> B
+-[3838]- AB["Server 26"] --> B
+-[3839]- AC["Server 27"] --> B
+-[3840]- AD["Server 28"] --> B
+-[3841]- AE["Server 29"] --> B
+-[3842]- AF["Server 30"] --> B
+-[3843]- AG["Server 31"] --> B
+-[3844]- AH["Server 32"] --> B
+-[3845]- AI["Server 33"] --> B
+-[3846]- AJ["Server 34"] --> B
+-[3847]- AK["Server 35"] --> B
+-[3848]- AL["Server 36"] --> B
+-[3849]- AM["Server 37"] --> B
+-[3850]- AN["Server 38"] --> B
+-[3851]- AO["Server 39"] --> B
+-[3852]- AP["Server 40"] --> B
+-[3853]- AQ["Server 41"] --> B
+-[3854]- AR["Server 42"] --> B
+-[3855]- AS["Server 43"] --> B
+-[3856]- AT["Server 44"] --> B
+-[3857]- AU["Server 45"] --> B
+-[3858]- AV["Server 46"] --> B
+-[3859]- AW["Server 47"] --> B
+-[3860]- AX["Server 48"] --> B
+-[3861]- AY["Máy chủ"] --> AZ["Bộ định tuyến"]
+-[3862]- AZ --> BA["Đường truyền"]
+-[3863]-```
+-[3864]-</details>
+-[3866]-Hình 7-48. Internet thời kỳ đầu chủ yếu liên quan đến truyền thông điểm-điểm
+-[3880]-1. Mua một sản phẩm tại một cửa hàng thương mại điện tử.   
+-[3881]-2. Lấy thư email từ nhà cung cấp email.   
+-[3882]-3. Phát hành lệnh thanh toán cho ngân hàng.   
+-[3884]-5. Cập nhật một trang Facebook.   
+-[3885]-6. Yêu cầu một tờ báo trực tuyến hiển thị một bài viết.
+-[3891]-<chi tiết>
+-[3892]-<tóm tắt>sơ đồ</tóm tắt>
+-[3894]-```nàng tiên cá
+-[3895]-đồ thị TD
+-[3896]- A["Trao đổi ngang hàng"] --> B["AT&T"]
+-[3897]- A --> C["Comcast"]
+-[3898]- A --> D["Deutsche Telekom"]
+-[3899]- A --> E["Mây và CDN"]
+-[3900]- A --> F["Đến các sàn giao dịch khác"]
+-[3901]- A --> G["Kết nối riêng"]
+-[3902]- B -.-> E
+-[3903]- C -.-> F
+-[3904]- D -.-> G
+-[3905]- E -.-> F
+-[3906]- G -.-> F
+-[3907]-```
+-[3908]-</details>
+-[3920]-# 7.6 TÓM TẮT
+-[3934]-# VẤN ĐỀ

@@ -1,0 +1,2374 @@
+-[17]-<chi tiết>
+-[18]-<tóm tắt>dòng</tóm tắt>
+-[32]-</details>
+-[36]-# CSMA với tính năng Phát hiện va chạm
+-[45]-/
+-[52]-<chi tiết>
+-[53]-<summary>sơ đồ</summary>
+-[55]-```nàng tiên cá
+-[56]-đồ thị LR
+-[57]- A["Khung"] --> B["Thời gian truyền"]
+-[58]- B --> C["Giai đoạn tranh chấp"]
+-[59]- C --> D["Khung"]
+-[60]- D --> E["Vị trí tranh chấp"]
+-[61]- E --> F["Khung"]
+-[62]- F --> G["Giai đoạn nhàn rỗi"]
+-[63]- G --> H["Khung"]
+-[64]- kiểu A điền:#f9f,đột quỵ:#333
+-[65]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[66]- note1["t₀"]
+-[67]- note2["Thời gian"]
+-[68]- note3["Giai đoạn tranh chấp"]
+-[69]-```
+-[70]-</details>
+-[77]-/
+-[85]-/
+-[86]-. Tại
+-[89]-/
+-[90]-, một trạm bắt đầu truyền. Tại
+-[93]-/
+-[97]-/
+-[101]-/
+-[102]-không nghe thấy tiếng va chạm.
+-[107]-/
+-[108]-. Trên cáp đồng trục dài 1 km,
+-[111]-/
+-[114]-# 4.2.3 Giao thức không va chạm
+-[121]-/
+-[128]-# Giao thức bản đồ bit
+-[134]-<chi tiết>
+-[135]-<tóm tắt>sơ đồ</tóm tắt>
+-[137]-```nàng tiên cá
+-[138]-đồ thị TD
+-[139]- A["8 vị trí tranh chấp"] --> B["Khung"]
+-[140]- B --> C["8 ô tranh chấp"]
+-[141]- C --> D["1"]
+-[142]- C --> E["5"]
+-[143]- D --> F["2"]
+-[144]- E --> G["7"]
+-[145]- kiểu A điền:#f9f,đột quỵ:#333
+-[146]- kiểu B điền:#ccf,đột quỵ:#333
+-[147]- kiểu C điền:#cfc,đột quỵ:#333
+-[148]- kiểu D điền:#fcc,đột quỵ:#333
+-[149]- kiểu E điền:#cff,đột quỵ:#333
+-[150]- kiểu F điền:#ffc,đột quỵ:#333
+-[151]- kiểu G điền:#cfc,đột quỵ:#333
+-[152]-```
+-[153]-</details>
+-[155]-Hình 4-6. Giao thức bản đồ bit cơ bản.
+-[170]-/
+-[171]-.
+-[176]-/
+-[180]-/
+-[183]-# Chuyển mã thông báo
+-[193]-<chi tiết>
+-[194]-<tóm tắt>sơ đồ</tóm tắt>
+-[196]-```nàng tiên cá
+-[197]-đồ thị TD
+-[198]- A["Trạm"] --> B["Mã thông báo"]
+-[199]- B --> C["Hướng truyền"]
+-[200]- C --> A
+-[201]-```
+-[202]-</details>
+-[204]-Hình 4-7. Nhẫn dấu hiệu.
+-[212]-# Đếm ngược nhị phân
+-[224]-<chi tiết>
+-[225]-<summary>text_image</summary>
+-[227]-Bit thời gian
+-[228]-0 1 2 3
+-[229]-0 0 1 0 0 -- --
+-[230]-0 1 0 0 0 -- --
+-[231]-1 0 0 1 1 0 0 --
+-[232]-1 0 1 0 1 0 1 0
+-[233]-Kết quả 1 0 1 0
+-[234]-Trạm 0010
+-[235]-và 0100 thấy cái này
+-[236]-1 và bỏ cuộc
+-[237]-Trạm 1001
+-[238]-thấy cái này 1
+-[239]-và bỏ cuộc
+-[240]-</details>
+-[244]-Hiệu suất kênh của phương pháp này là
+-[247]-/
+-[251]-/
+-[252]-bit không bị lãng phí và hiệu quả là
+-[255]-/
+-[256]-.
+-[260]-# 4.2.4 Giao thức tranh chấp giới hạn
+-[273]-/
+-[284]-<chi tiết>
+-[285]-<tóm tắt>dòng</tóm tắt>
+-[288]-| ------------------------ | ---------------------- |
+-[289]-| 0 | 1.0 |
+-[290]-| 5 | 0,4 |
+-[291]-| 10 | 0,38 |
+-[292]-| 15 | 0,37 |
+-[293]-| 20 | 0,36 |
+-[294]-| 25 | 0,35 |
+-[295]-</details>
+-[297]-Hình 4-9. Xác suất thu được đối với kênh tranh chấp đối xứng.
+-[302]-/
+-[305]-# Giao thức đi bộ trên cây thích ứng
+-[315]-<chi tiết>
+-[316]-<tóm tắt>sơ đồ</tóm tắt>
+-[318]-```nàng tiên cá
+-[319]-đồ thị TD
+-[320]- A["1"] --> B["2"]
+-[321]- A --> C["3"]
+-[322]- B --> D["4"]
+-[323]- B --> E["5"]
+-[324]- C --> F["6"]
+-[325]- C --> G["7"]
+-[326]- D --> H["A"]
+-[327]- D --> I["B"]
+-[328]- E --> J["C"]
+-[329]- E --> K["D"]
+-[330]- F --> L["E"]
+-[331]- F --> M["F"]
+-[332]- G --> N["G"]
+-[333]- G --> O["H"]
+-[334]- O --> P["Trạm"]
+-[335]-```
+-[336]-</details>
+-[338]-Hình 4-10. Cây cho tám trạm.
+-[347]-/
+-[351]-/
+-[355]-/
+-[356]-. Giải phương trình này, ta tìm được
+-[359]-/
+-[360]-.
+-[366]-# 4.2.5 Giao thức mạng LAN không dây
+-[384]-<chi tiết>
+-[385]-<tóm tắt>sơ đồ</tóm tắt>
+-[387]-```nàng tiên cá
+-[388]-đồ thị TD
+-[389]- A["A"] --> B["B"]
+-[390]- B <--> C["C"]
+-[391]- C <--> D["D"]
+-[392]- kiểu A điền:#f9f,đột quỵ:#333
+-[393]- kiểu B điền:#ccf,đột quỵ:#333
+-[394]- kiểu C điền:#cfc,đột quỵ:#333
+-[395]- kiểu D điền:#fcc,đột quỵ:#333
+-[396]- nốt bên phải của dải C Radio
+-[397]-```
+-[398]-</details>
+-[400]-(a)
+-[404]-<chi tiết>
+-[405]-<summary>sơ đồ</summary>
+-[407]-```nàng tiên cá
+-[408]-đồ thị LR
+-[409]- A["A"] <--> B["B"]
+-[410]- B --> C["C"]
+-[411]- C --> D["D"]
+-[412]- D -.-> C
+-[413]- C --> B
+-[414]- B --> A
+-[415]- kiểu A điền:#fff,đột quỵ:#000
+-[416]- kiểu B điền:#fff,đột quỵ:#000
+-[417]- kiểu C điền:#fff,đột quỵ:#000
+-[418]- kiểu D điền:#fff,đột quỵ:#000
+-[419]- nốt bên phải của dải A Radio
+-[420]-```
+-[421]-</details>
+-[423]-(b)   
+-[440]-<chi tiết>
+-[441]-<summary>text_image</summary>
+-[443]-Phạm vi phát của A
+-[444]-C
+-[445]-A RTS B
+-[446]-D
+-[447]-E
+-[448]-</details>
+-[450]-(a)
+-[454]-<chi tiết>
+-[455]-<summary>text_image</summary>
+-[457]-Phạm vi phát của B
+-[458]-C
+-[459]-A CTS B
+-[460]-D
+-[461]-E
+-[462]-</details>
+-[464]-(b)   
+-[473]-# 4.3 ETHERNET
+-[481]-# 4.3.1 Lớp vật lý Ethernet cổ điển
+-[495]-<chi tiết>
+-[496]-<summary>sơ đồ</summary>
+-[498]-```nàng tiên cá
+-[499]-đồ thị LR
+-[500]- A["Màn hình máy tính"] --> B["Bộ thu phát"]
+-[501]- B --> C["Cáp giao diện"]
+-[502]- C --> D["Màn hình máy tính"]
+-[503]- D --> E["Bộ thu phát"]
+-[504]- E --> F["Cáp giao diện"]
+-[505]- F --> G["Màn hình máy tính"]
+-[506]- G --> H["Bộ thu phát"]
+-[507]- H --> I["Cáp giao diện"]
+-[508]- I --> J["Màn hình máy tính"]
+-[509]- J --> K["Bộ thu phát"]
+-[510]- K --> L["Cáp giao diện"]
+-[511]- L --> M["Màn hình máy tính"]
+-[512]- M --> N["Bộ thu phát"]
+-[513]- N --> O["Cáp giao diện"]
+-[514]- O --> P["Màn hình máy tính"]
+-[515]- P --> Q["Bộ thu phát"]
+-[516]- Q --> R["Cáp giao diện"]
+-[517]- R --> S["Màn hình máy tính"]
+-[518]- S --> T["Bộ thu phát"]
+-[519]- T --> U["Cáp giao diện"]
+-[520]- U --> V["Màn hình máy tính"]
+-[521]- V --> W["Bộ thu phát"]
+-[522]- W --> X["Cáp giao diện"]
+-[523]-```
+-[524]-</details>
+-[526]-Hình 4-13. Kiến trúc của Ethernet cổ điển.
+-[534]-# 4.3.2 Giao thức lớp con MAC Ethernet cổ điển
+-[539]-/
+-[544]-<chi tiết>
+-[545]-<summary>text_image</summary>
+-[547]-Byte 8 6 6 2 0-1500 0-46 4
+-[549]-tổng
+-[551]-tổng
+-[552]-</details>
+-[561]-/
+-[579]-/
+-[583]-/
+-[587]-/
+-[592]-<chi tiết>
+-[593]-<summary>text_image</summary>
+-[595]-Gói bắt đầu
+-[596]-tại thời điểm 0
+-[597]-A
+-[598]-B
+-[599]-(a)
+-[600]-</details>
+-[604]-<chi tiết>
+-[605]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[607]-Gói gần như
+-[608]-tại B tại τ - ε
+-[609]-(b)
+-[610]-</details>
+-[614]-<chi tiết>
+-[615]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[617]-A
+-[618]-(b)
+-[619]-Va chạm ở
+-[620]-thời gian τ
+-[621]-B
+-[622]-</details>
+-[626]-<chi tiết>
+-[627]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[629]-Tiếng ồn bùng nổ
+-[630]-trở lại A ở 2τ
+-[631]-(d)
+-[632]-</details>
+-[634]-Hình 4-15. Việc phát hiện va chạm có thể mất nhiều thời gian
+-[637]-/
+-[638]-.
+-[643]-/
+-[647]-/
+-[651]-/
+-[658]-# CSMA/CD với Backoff lũy thừa nhị phân
+-[665]-/
+-[669]-/
+-[670]-giây.
+-[675]-/
+-[676]-.
+-[681]-/
+-[690]-# 4.3.3 Hiệu suất Ethernet
+-[696]-A đạt giá trị lớn nhất khi
+-[699]-/
+-[700]-, với
+-[703]-/
+-[704]-như
+-[707]-/
+-[711]-/
+-[716]-Vì mỗi vị trí có thời lượng
+-[719]-/
+-[720]-, khoảng tranh chấp trung bình, w, là
+-[723]-/
+-[727]-/
+-[728]-.
+-[745]-/
+-[749]-/
+-[750]-. Kết quả này tốt hơn nhiều so với
+-[753]-/
+-[754]-hiệu quả của ALOHA có rãnh.
+-[758]-<chi tiết>
+-[759]-<tóm tắt>dòng</tóm tắt>
+-[769]-</details>
+-[775]-# 4.3.4 Chuyển mạch Ethernet
+-[783]-<chi tiết>
+-[784]-<tóm tắt>sơ đồ</tóm tắt>
+-[786]-```nàng tiên cá
+-[787]-đồ thị TD
+-[788]- A["Cổng"] --> B["Dòng"]
+-[789]- A --> C["Dòng"]
+-[790]- A --> D["Dòng"]
+-[791]- A --> E["Dòng"]
+-[792]- A --> F["Dòng"]
+-[793]- A --> G["Dòng"]
+-[794]- H["Hub"] --> I["Line"]
+-[795]- H --> J["Dòng"]
+-[796]- H --> K["Dòng"]
+-[797]- H --> L["Dòng"]
+-[798]- H --> M["Dòng"]
+-[799]-```
+-[800]-</details>
+-[802]-(a)
+-[806]-<chi tiết>
+-[807]-<tóm tắt>sơ đồ</tóm tắt>
+-[809]-```nàng tiên cá
+-[810]-đồ thị TD
+-[811]- A["Cổng"] --> B["Lưới"]
+-[812]- C["Dòng"] --> B
+-[813]- D["Chuyển"] --> B
+-[814]- B --> E["Lưới"]
+-[815]- kiểu A điền:#f9f,đột quỵ:#333
+-[816]- kiểu C điền:#f9f,đột quỵ:#333
+-[817]- kiểu D điền:#f9f,đột quỵ:#333
+-[818]- kiểu E điền:#ccf,đột quỵ:#333
+-[819]-```
+-[820]-</details>
+-[822]-(b)   
+-[823]-Hình 4-17. (a) Trung tâm. (b) Chuyển đổi.
+-[835]-<chi tiết>
+-[836]-<summary>text_image</summary>
+-[838]-Chuyển đổi
+-[839]-Chuyển cổng
+-[840]-Hub
+-[841]-Đôi xoắn
+-[842]-</details>
+-[844]-Hình 4-18. Một bộ chuyển mạch Ethernet.
+-[858]-# 4.3.5 Ethernet nhanh
+-[878]-Hình 4-19. Cáp Ethernet nhanh ban đầu.
+-[883]-/
+-[884]-, chỉ
+-[887]-/
+-[888]-nhanh hơn Ethernet tiêu chuẩn
+-[891]-/
+-[904]-# 4.3.6 Gigabit Ethernet
+-[924]-/
+-[925]-.
+-[937]-Hình 4-21. Cáp Gigabit Ethernet.
+-[953]-# 4.3.7 Ethernet 10 Gigabit
+-[964]-/
+-[968]-/
+-[969]-(dài) và
+-[972]-/
+-[976]-/
+-[981]-Hình 4-22. Cáp Ethernet 10 Gigabit.
+-[989]-# 4.3.8 Ethernet 40 và 100 Gigabit
+-[995]-1. Khả năng tương thích ngược với tiêu chuẩn 802.3 tới 1 gigabit/giây.   
+-[997]-3. Xử lý tỷ lệ lỗi bit của
+-[1000]-/
+-[1001]-và tốt hơn nữa.   
+-[1002]-4. Hoạt động tốt trên mạng quang.   
+-[1010]-# 4.3.9 Hồi cứu trên Ethernet
+-[1029]-/
+-[1034]-# 4.4 MẠNG LAN KHÔNG DÂY
+-[1040]-# 4.4.1 Ngăn xếp giao thức và kiến trúc 802.11
+-[1046]-<chi tiết>
+-[1047]-<tóm tắt>sơ đồ</tóm tắt>
+-[1049]-```nàng tiên cá
+-[1050]-đồ thị TD
+-[1051]- Máy khách -->|Điểm truy cập| Chuyển đổi1["Chuyển đổi"]
+-[1052]- Switch1 -->|sang mạng| Chuyển2["Chuyển đổi"]
+-[1053]- Switch2 -->|Điểm truy cập| khách hàng
+-[1054]- Switch1 -->|Điểm truy cập| Máy tính xách tay1["Máy tính xách tay"]
+-[1055]- Switch2 -->|Điểm truy cập| Máy tính xách tay2["Máy tính xách tay"]
+-[1056]- Switch1 -->|Điểm truy cập| Máy tính xách tay3["Máy tính xách tay"]
+-[1057]- Switch2 -->|Điểm truy cập| Máy tính xách tay4["Máy tính xách tay"]
+-[1058]-```
+-[1059]-</details>
+-[1061]-(a)
+-[1065]-<chi tiết>
+-[1066]-<tóm tắt>sơ đồ</tóm tắt>
+-[1068]-```nàng tiên cá
+-[1069]-đồ thị TD
+-[1070]- A[" "] --> B[" "]
+-[1071]- C[" "] --> D[" "]
+-[1072]- E[" "] --> F[" "]
+-[1073]-```
+-[1074]-</details>
+-[1076]-(b)   
+-[1087]-<chi tiết>
+-[1088]-<tóm tắt>bar_stacked</tóm tắt>
+-[1091]-|---|---|---|---|---|---|---|---|
+-[1094]-Ngày phát hành: 1997—1999 1999 1999 2003 2009 2013 2019
+-[1095]-Các lớp trên
+-[1096]-Lớp liên kết dữ liệu
+-[1097]-Lớp liên kết dữ liệu
+-[1098]-Lớp vật lý
+-[1099]-</details>
+-[1101]-Hình 4-24. Một phần của ngăn xếp giao thức 802.11.
+-[1113]-# 4.4.2 Lớp vật lý 802.11
+-[1132]-/
+-[1153]-# 4.4.3 Giao thức lớp con MAC 802.11
+-[1167]-<chi tiết>
+-[1168]-<tóm tắt>sơ đồ</tóm tắt>
+-[1170]-```nàng tiên cá
+-[1171]-đồ thị TD
+-[1172]- A["Trạm A"] -->|A gửi tới D Ack| B["Dữ liệu"]
+-[1173]- B --> C["B sẵn sàng gửi"]
+-[1174]- C --> D["Chờ thời gian chờ không hoạt động"]
+-[1175]- D --> E["Dữ liệu"]
+-[1176]- E --> F["B gửi tới D Ack"]
+-[1177]- F --> G["D acks B"]
+-[1178]- G --> H["Phần còn lại"]
+-[1179]- H --> I["Dữ liệu"]
+-[1180]- I --> J["C sẵn sàng gửi"]
+-[1181]- J --> K["Chờ thời gian chờ không hoạt động"]
+-[1182]- K --> L["Dữ liệu"]
+-[1183]- L --> M["C gửi tới D Ack"]
+-[1184]- M --> N["D acks C"]
+-[1185]- N --> O["Thời gian"]
+-[1186]-```
+-[1187]-</details>
+-[1189]-Hình 4-25. Gửi khung với CSMA/CA.
+-[1212]-<chi tiết>
+-[1213]-<tóm tắt>sơ đồ</tóm tắt>
+-[1215]-```nàng tiên cá
+-[1216]-đồ thị TD
+-[1217]- A["RTS"] --> B["CTS"]
+-[1218]- B --> C["NAV"]
+-[1219]- D["Dữ liệu"] --> E["ACK"]
+-[1220]- C --> F["NAV"]
+-[1221]- kiểu A điền:#f9f,đột quỵ:#333
+-[1222]- kiểu B điền:#ccf,đột quỵ:#333
+-[1223]- kiểu C điền:#cfc,đột quỵ:#333
+-[1224]- kiểu D điền:#fcc,đột quỵ:#333
+-[1225]- kiểu E điền:#ffc,đột quỵ:#333
+-[1226]- kiểu F điền:#fcc,đột quỵ:#333
+-[1227]-```
+-[1228]-</details>
+-[1230]-Hình 4-27. Cảm biến kênh ảo sử dụng CSMA/CA.
+-[1247]-/
+-[1248]-. Ví dụ, đối với
+-[1251]-/
+-[1257]-/
+-[1280]-<chi tiết>
+-[1281]-<tóm tắt>sơ đồ</tóm tắt>
+-[1283]-```nàng tiên cá
+-[1284]-đồ thị LR
+-[1285]- SIFS --> AIFS1
+-[1286]- AIFS1 --> DIFS
+-[1287]- DIFS --> AIFS4
+-[1288]- AIFS4 --> EIFS
+-[1289]- EIFS -->|Đã khôi phục xong khung hình lỗi| DIFS
+-[1290]- DIFS -->|Khung DCF thông thường tại đây| AIFS1
+-[1291]- AIFS1 -->|Khung có mức độ ưu tiên cao tại đây| SIFS
+-[1293]- IIFS1 -->|ACK| SIFS
+-[1294]- kiểu SIFS điền:#f9f,đột quỵ:#333
+-[1295]- kiểu điền IIFS:#ccf,đột quỵ:#333
+-[1296]-```
+-[1297]-</details>
+-[1299]-Hình 4-28. Khoảng cách giữa các khung trong 802.11.
+-[1304]-/
+-[1308]-/
+-[1317]-# 4.4.4 Cấu trúc khung 802.11
+-[1324]-Hình 4-29. Định dạng của khung dữ liệu 802.11.
+-[1334]-# 4.4.5 Dịch vụ
+-[1338]-# Liên kết và phân phối dữ liệu
+-[1351]-/
+-[1354]-# Bảo mật và quyền riêng tư
+-[1368]-# Ưu tiên và kiểm soát nguồn
+-[1376]-# 4.5 BLUETOOTH
+-[1388]-# 4.5.1 Kiến trúc Bluetooth
+-[1398]-<chi tiết>
+-[1399]-<tóm tắt>sơ đồ</tóm tắt>
+-[1401]-```nàng tiên cá
+-[1402]-đồ thị TD
+-[1403]- subgraph_Piconet_1["1"]
+-[1404]- A["W"] --> B["C"]
+-[1405]- C["W"] --> B
+-[1406]- D["W"] --> B
+-[1407]- E["Nhân viên tích cực"] --> B
+-[1408]- F["W"] --> B
+-[1409]- G["W"] --> B
+-[1410]- kết thúc
+-[1411]- subgraph_Piconet_2["2"]
+-[1412]- H["W"] --> I["C"]
+-[1413]- J["W"] --> Tôi
+-[1414]- K["W"] --> Tôi
+-[1415]- L["W"] --> Tôi
+-[1416]- M["Nhân viên đỗ xe"] --> N["W"]
+-[1417]- O["W"] --> N
+-[1418]- P["Nhân viên cầu đường"] --> Q["W"]
+-[1419]- kết thúc
+-[1420]-```
+-[1421]-</details>
+-[1425]-# 4.5.2 Ứng dụng Bluetooth
+-[1441]-# 4.5.3 Ngăn xếp giao thức Bluetooth
+-[1447]-<chi tiết>
+-[1448]-<tóm tắt>sơ đồ</tóm tắt>
+-[1450]-```nàng tiên cá
+-[1451]-đồ thị TD
+-[1452]- A["Giao diện bộ điều khiển máy chủ"] --> B["Hồ sơ"]
+-[1453]- B --> C["Ứng dụng"]
+-[1454]- C --> D["RFcomm"]
+-[1455]- C --> E["..."]
+-[1456]- C --> F["Khám phá dịch vụ"]
+-[1457]- B --> G["L2CAP"]
+-[1458]- G --> H["Trình quản lý liên kết"]
+-[1459]- H --> I["Kiểm soát liên kết (Băng cơ sở)"]
+-[1460]- Tôi --> J["Radio"]
+-[1461]- kiểu A điền:#f9f,đột quỵ:#333
+-[1462]- kiểu B điền:#ccf,đột quỵ:#333
+-[1463]- kiểu C điền:#cfc,đột quỵ:#333
+-[1464]- kiểu D điền:#fcc,đột quỵ:#333
+-[1465]- kiểu E điền:#cff,đột quỵ:#333
+-[1466]- kiểu F điền:#ffc,đột quỵ:#333
+-[1467]- kiểu G điền:#fcc,đột quỵ:#333
+-[1468]- kiểu H điền:#cff,đột quỵ:#333
+-[1469]- kiểu tôi điền:#ffc,đột quỵ:#333
+-[1470]- kiểu J điền:#fcc,đột quỵ:#333
+-[1471]-```
+-[1472]-</details>
+-[1474]-Hình 4-31. Kiến trúc giao thức Bluetooth.
+-[1488]-# 4.5.4 Lớp vô tuyến Bluetooth
+-[1493]-/
+-[1502]-# 4.5.5 Lớp liên kết Bluetooth
+-[1507]-/
+-[1511]-/
+-[1526]-# 4.5.6 Cấu trúc khung Bluetooth
+-[1536]-<chi tiết>
+-[1537]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1539]-Bit 72 54 0-2744
+-[1540]-Mã truy cập Dữ liệu tiêu đề (ở tốc độ 1X)
+-[1541]-3 4 1 1 1 8 Lặp lại 3 lần
+-[1542]-Addr Loại F A S CRC
+-[1543]-Bit 72 54 16 0-8184 2
+-[1545]-5 x 675 khe microsec
+-[1547]-</details>
+-[1557]-# 4.5.7 Bluetooth 5
+-[1563]-1. Hỗ trợ cho các thiết bị Internet of Things.   
+-[1567]-5. Yêu cầu về năng lượng đã giảm đi một chút.   
+-[1569]-7. An ninh tốt hơn một chút.
+-[1573]-# 4.6 TÀI LIỆU
+-[1577]-# 4.6.1 Tổng quan
+-[1583]-# 4.6.2 Phạm vi
+-[1587]-# 4.6.3 Phân bổ băng thông kênh
+-[1591]-# Luồng dịch vụ
+-[1595]-# Quy trình yêu cầu-cấp và DOCSIS có độ trễ thấp
+-[1601]-độ chi tiết để truyền ngược dòng, thường ở mức 6,25
+-[1604]-/
+-[1611]-# 4.7 CHUYỂN ĐỔI LỚP LIÊN KẾT DỮ LIỆU
+-[1619]-# 4.7.1 Công dụng của cầu
+-[1639]-# 4.7.2 Cầu nối học tập
+-[1645]-<chi tiết>
+-[1646]-<tóm tắt>sơ đồ</tóm tắt>
+-[1648]-```nàng tiên cá
+-[1649]-đồ thị TD
+-[1650]- A["A"] --> B["B"]
+-[1651]- B --> C["C"]
+-[1652]- B --> D["D"]
+-[1653]- B --> E["E"]
+-[1654]- B --> F["F"]
+-[1655]- B --> G["G"]
+-[1656]- B --> B1["B1"]
+-[1657]- B1 -->|Cầu| B1
+-[1658]- B1 -->|Cổng| B1
+-[1659]-```
+-[1660]-</details>
+-[1662]-(a)
+-[1666]-<chi tiết>
+-[1667]-<tóm tắt>sơ đồ</tóm tắt>
+-[1669]-```nàng tiên cá
+-[1670]-đồ thị TD
+-[1671]- A["A"] -->|1| B1["B1"]
+-[1672]- B["B"] -->|2| B1
+-[1673]- B -->|3| B1
+-[1674]- C["C"] -->|4| B1
+-[1675]- B1 -->|4| B2["B2"]
+-[1676]- B2 -->|1| D["D"]
+-[1677]- B2 -->|2| H1["H1"]
+-[1678]- B2 -->|3| H1
+-[1679]- D --> E["E"]
+-[1680]- H1 --> F["F"]
+-[1681]- B1 -->|Cổng| B2
+-[1682]- B2 -->|Cầu| C
+-[1683]- D --> Hub["Hub"]
+-[1684]- H1 --> Hub
+-[1685]- F --> Hub
+-[1686]-```
+-[1687]-</details>
+-[1689]-(b)   
+-[1728]-<chi tiết>
+-[1729]-<tóm tắt>sơ đồ</tóm tắt>
+-[1731]-```nàng tiên cá
+-[1732]-đồ thị TD
+-[1733]- subgraph_Station_A["Trạm A"]
+-[1734]- A1["Mạng"] --> B1["Gói"]
+-[1735]- B1 --> C1["Eth"]
+-[1736]- B1 --> D1["Vật lý"]
+-[1737]- C1 --> E1["Eth"]
+-[1738]- D1 --> F1["Gói"]
+-[1739]- kết thúc
+-[1741]- subgraph_Station_D["Trạm D"]
+-[1742]- D1 --> E2["Eth"]
+-[1743]- D1 --> F2["Eth"]
+-[1744]- D1 --> G2["Gói"]
+-[1745]- kết thúc
+-[1747]- B1 --> H1["Eth"]
+-[1748]- B1 --> I1["Gói"]
+-[1749]- C1 --> J1["Eth"]
+-[1750]- C1 --> K1["Gói"]
+-[1751]- I1 --> L1["Eth"]
+-[1752]- I1 --> M1["Gói"]
+-[1753]- J1 --> N1["Eth"]
+-[1754]- J1 --> O1["Gói"]
+-[1755]- K1 --> P1["Eth"]
+-[1756]- K1 --> Q1["Gói"]
+-[1757]- L1 --> R1["Eth"]
+-[1758]- L1 --> S1["Gói"]
+-[1759]- M1 --> T1["Eth"]
+-[1760]- M1 --> U1["Gói"]
+-[1761]- N1 --> V1["Eth"]
+-[1762]- N1 --> W1["Gói"]
+-[1763]- O1 --> X1["Eth"]
+-[1764]- O1 --> Y1["Gói"]
+-[1765]- P1 --> Z1["Eth"]
+-[1766]- P1 --> AA1["Gói"]
+-[1767]- Q1 --> AB1["Eth"]
+-[1768]- Q1 --> AC1["Gói"]
+-[1769]- R1 --> AD1["Eth"]
+-[1770]- R1 --> AE1["Gói"]
+-[1771]- S1 --> AF1["Eth"]
+-[1772]- S1 --> AG1["Gói"]
+-[1773]- T1 --> AH1["Eth"]
+-[1774]- T1 --> AI1["Gói"]
+-[1775]- U1 --> AJ1["Eth"]
+-[1776]- U1 --> AK1["Gói"]
+-[1777]- V1 --> AL1["Eth"]
+-[1778]- V1 --> AM1["Gói"]
+-[1779]- W1 --> ANE1["Eth"]
+-[1780]- W1 --> AO1["Gói"]
+-[1781]- X1 --> AP1["Eth"]
+-[1782]- X1 --> AQ["Gói"]
+-[1783]- Y1 --> ARE1["Eth"]
+-[1784]- Y1 --> AS["Gói"]
+-[1785]- Z1 --> ATEN["Eth"]
+-[1786]- Z1 --> AU["Gói"]
+-[1787]- AA1 --> AVEN["Eth"]
+-[1788]- AA1 --> AWEN["Gói"]
+-[1789]- AB1 --> AXEN["Eth"]
+-[1790]- AB1 --> AYEN["Gói"]
+-[1791]- AC1 --> AZEN["Eth"]
+-[1792]- AC1 --> BAEN["Gói"]
+-[1793]- AD1 --> Bben["Eth"]
+-[1794]- AD1 --> BCEN["Gói"]
+-[1795]- AE1 --> BDEN["Eth"]
+-[1796]- AE1 --> BEEN["Gói"]
+-[1797]- AFEN --> BFEN["Eth"]
+-[1798]- AFEN --> BGEN["Gói"]
+-[1799]- AGEN --> BHEN["Eth"]
+-[1800]- AGEN --> BIEN["Gói"]
+-[1801]-```
+-[1802]-</details>
+-[1804]-Hình 4-34. Xử lý giao thức tại bridge.
+-[1812]-# 4.7.3 Cầu cây kéo dài
+-[1818]-<chi tiết>
+-[1819]-<tóm tắt>sơ đồ</tóm tắt>
+-[1821]-```nàng tiên cá
+-[1822]-đồ thị TD
+-[1823]- A["Khung F0"] --> B["B1"]
+-[1824]- B --> C["F1"]
+-[1825]- B --> D["F2"]
+-[1826]- B --> E["F3"]
+-[1827]- B --> F["B2"]
+-[1828]- B --> G["F4"]
+-[1829]- B --> H["Cầu"]
+-[1830]- tô màu kiểu B:#f9f,đột quỵ:#333
+-[1831]- tô kiểu B1:#ccf,đột quỵ:#333
+-[1832]- tô kiểu B2:#cfc,đột quỵ:#333
+-[1833]- tô kiểu B1:#ffc,đột quỵ:#333
+-[1834]- tô kiểu B2:#fcc,đột quỵ:#333
+-[1835]- tô kiểu B1:#cfc,đột quỵ:#333
+-[1836]- tô kiểu B2:#cfc,đột quỵ:#333
+-[1837]- tô kiểu B1:#cfc,đột quỵ:#333
+-[1838]- tô kiểu B2:#cfc,đột quỵ:#333
+-[1839]- tô kiểu B1:#cfc,đột quỵ:#333
+-[1840]- tô kiểu B2:#cfc,đột quỵ:#333
+-[1841]- tô kiểu B1:#cfc,đột quỵ:#333
+-[1842]- tô kiểu B2:#cfc,đột quỵ:#333
+-[1843]- kiểu A điền:#fff,đột quỵ:#000
+-[1844]- kiểu điền F0:#fff,đột quỵ:#000
+-[1845]- kiểu điền F1:#fff,đột quỵ:#000
+-[1846]- kiểu điền F2:#fff,đột quỵ:#000
+-[1847]- kiểu điền F3:#fff,đột quỵ:#000
+-[1848]- kiểu điền F4:#fff,đột quỵ:#000
+-[1849]- lưu ý bên phải Cầu B: Liên kết dư thừa
+-[1850]-```
+-[1851]-</details>
+-[1853]-Hình 4-35. Cầu có hai mắt xích song song.
+-[1858]-/
+-[1862]-/
+-[1863]-và
+-[1866]-/
+-[1867]-.
+-[1872]-/
+-[1876]-/
+-[1880]-/
+-[1881]-và
+-[1884]-/
+-[1895]-<chi tiết>
+-[1896]-<tóm tắt>sơ đồ</tóm tắt>
+-[1898]-```nàng tiên cá
+-[1899]-đồ thị TD
+-[1900]- A["Cầu gốc"] --> B1["B1"]
+-[1901]- B1 --> C1["B3"]
+-[1902]- C1 --> D1["B5"]
+-[1903]- D1 --> E["B4"]
+-[1904]- E --> F["B2"]
+-[1905]- F --> G1["B1"]
+-[1906]- C3 -.-> D3["B3"]
+-[1907]- D3 -.-> E
+-[1908] - mảng nét vẽ kiểu C3: 5 5
+-[1909] - mảng nét vẽ kiểu D3: 5 5
+-[1911]- nốt bên phải của D3: Cầu
+-[1912]- nốt bên phải của E: Bridge
+-[1913]- nốt bên phải của C4
+-[1914]- nốt bên phải của D4
+-[1915]- nốt bên phải của E
+-[1916]- nốt bên phải của F
+-[1917]- nốt bên phải của G4
+-[1918]- nốt bên phải của G5
+-[1919]- nốt bên phải của G6
+-[1920]- nốt quyền của G7
+-[1921]- nốt bên phải của G8
+-[1922]- nốt bên phải của G9
+-[1923]- nốt bên phải của G10
+-[1924]- nốt bên phải của G11
+-[1925]- nốt bên phải của G12
+-[1926]- nốt bên phải của G13
+-[1927]- nốt bên phải của G14
+-[1928]- nốt bên phải của G15
+-[1929]- nốt bên phải của G16
+-[1930]- nốt bên phải của G17
+-[1931]- nốt bên phải của G18
+-[1932]- nốt bên phải của G19
+-[1933]- nốt quyền của G20
+-[1934]- nốt quyền của G21
+-[1935]- nốt quyền của G22
+-[1936]- nốt bên phải của G23
+-[1937]- nốt quyền của G24
+-[1938]- nốt quyền của G25
+-[1939]- nốt quyền của G26
+-[1940]- nốt bên phải của G27
+-[1941]- nốt bên phải của G28
+-[1942]- nốt bên phải của G29
+-[1943]- nốt quyền của G30
+-[1944]- nốt bên phải của G31
+-[1945]- nốt bên phải của G32
+-[1946]- nốt bên phải của G33
+-[1947]- nốt bên phải của G34
+-[1948]- nốt bên phải của G35
+-[1949]- nốt bên phải của G36
+-[1950]- nốt bên phải của G37
+-[1951]- nốt bên phải của G38
+-[1952]- nốt bên phải của G39
+-[1953]- nốt bên phải của G40
+-[1954]- nốt bên phải của G41
+-[1955]- nốt bên phải của G42
+-[1956]- nốt bên phải của G43
+-[1957]- nốt bên phải của G44
+-[1958]- nốt bên phải của G45
+-[1959]- nốt bên phải của G46
+-[1960]- nốt bên phải của G47
+-[1961]- nốt bên phải của G48
+-[1962]- nốt bên phải của G49
+-[1963]- nốt bên phải của G50
+-[1964]-```
+-[1965]-</details>
+-[1981]-Tôi nghĩ rằng tôi sẽ không bao giờ nhìn thấy
+-[1983]-Một đồ thị đáng yêu hơn một cái cây.
+-[1985]-Một loại cây có đặc tính quan trọng
+-[1987]-Là kết nối không vòng lặp.
+-[1989]-Một cái cây phải chắc chắn vươn dài.
+-[1991]-Vì vậy các gói tin có thể đến được mọi mạng LAN.
+-[1993]-Đầu tiên phải chọn Root
+-[1995]-Theo ID thì được bầu.
+-[1997]-Các đường dẫn có chi phí thấp nhất từ Root được truy tìm
+-[1999]-Trong cây những đường dẫn này được đặt.
+-[2001]-Một tấm lưới được tạo ra bởi những người như tôi
+-[2003]-Rồi những cây cầu tìm được cây bao trùm.
+-[2007]-# 4.7.4 Bộ lặp, Hub, Cầu nối, Bộ chuyển mạch, Bộ định tuyến và Cổng
+-[2017]-<chi tiết>
+-[2018]-<summary>sơ đồ</summary>
+-[2020]-```nàng tiên cá
+-[2021]-đồ thị TD
+-[2022]- A["Lớp vật lý"] --> B["Lớp liên kết dữ liệu"]
+-[2023]- B --> C["Lớp mạng"]
+-[2024]- C --> D["Lớp vận chuyển"]
+-[2025]- D --> E["Lớp ứng dụng"]
+-[2027]- sơ đồ con Physical_layer
+-[2028]- F["Bộ lặp, trung tâm"]
+-[2029]- kết thúc
+-[2031]- sơ đồ con Data_link_layer
+-[2032]- G["Cầu, công tắc"]
+-[2033]- kết thúc
+-[2035]- sơ đồ con Network_layer
+-[2036]- H["Bộ định tuyến"]
+-[2037]- kết thúc
+-[2039]- sơ đồ con Transport_layer
+-[2040]- I["Cửa ngõ giao thông"]
+-[2041]- kết thúc
+-[2043]- sơ đồ con Application_layer
+-[2044]- J["Cổng ứng dụng"]
+-[2045]- kết thúc
+-[2046]-```
+-[2047]-</details>
+-[2049]-(a)
+-[2053]-<chi tiết>
+-[2054]-<summary>text_image</summary>
+-[2056]-Packet (được cung cấp bởi lớp mạng)
+-[2057]-Tiêu đề khung Tiêu đề gói Tiêu đề TCP Dữ liệu người dùng CRC
+-[2058]-Frame (được xây dựng bởi lớp liên kết dữ liệu)
+-[2059]-</details>
+-[2061]-(b)   
+-[2088]-# 4.7.5 Mạng LAN ảo
+-[2102]-<chi tiết>
+-[2103]-<tóm tắt>sơ đồ</tóm tắt>
+-[2105]-```nàng tiên cá
+-[2106]-đồ thị TD
+-[2107]- A["Trạm Máy Tính 1"] --> B["Ống cáp"]
+-[2108]- C["Trạm Máy Tính 2"] --> B
+-[2109]- D["Trạm Máy Tính 3"] --> B
+-[2110]- E["Trạm Máy Tính 4"] --> B
+-[2111]- F["Trạm Máy Tính 5"] --> B
+-[2112]- G["Trạm Máy Tính 6"] --> B
+-[2113]- H["Trạm Máy Tính 7"] --> B
+-[2114]- I["Trạm Máy Tính 8"] --> B
+-[2115]- J["Switch Hub"] --> K["Hub"]
+-[2116]- L["Tháp văn phòng"] --> M["Tháp văn phòng"]
+-[2117]- N["Cặp xoắn vào trục"] --> O["Tháp văn phòng"]
+-[2118]- kiểu A điền:#f9f,đột quỵ:#333
+-[2119]- kiểu C điền:#f9f,đột quỵ:#333
+-[2120]- kiểu D điền:#f9f,đột quỵ:#333
+-[2121]- kiểu E điền:#f9f,đột quỵ:#333
+-[2122]- kiểu F điền:#f9f,đột quỵ:#333
+-[2123]- kiểu G tô:#f9f,đột quỵ:#333
+-[2124]- kiểu H tô màu:#f9f,đột quỵ:#333
+-[2125]- kiểu tôi điền:#f9f,đột quỵ:#333
+-[2126]- kiểu J điền:#f9f,đột quỵ:#333
+-[2127]- kiểu K điền:#ccf,đột quỵ:#333
+-[2128]- kiểu L điền:#ccf,đột quỵ:#333
+-[2129]- kiểu M điền:#ccf,đột quỵ:#333
+-[2130]- kiểu N điền:#ccf,đột quỵ:#333
+-[2131]-```
+-[2132]-</details>
+-[2160]-<chi tiết>
+-[2161]-<tóm tắt>sơ đồ</tóm tắt>
+-[2163]-```nàng tiên cá
+-[2164]-đồ thị TD
+-[2165]- A["Trạm xám"] --> B["G"]
+-[2166]- C["Cổng xám"] --> D["G"]
+-[2167]- E["Cầu"] --> F["G"]
+-[2168]- B --> G["B1"]
+-[2169]- D --> G
+-[2170]- F --> G
+-[2171]- G --> H["GW"]
+-[2172]- H --> I["Cổng Xám và Trắng"]
+-[2173]- Tôi --> J["W"]
+-[2174]- J --> K["B2"]
+-[2175]- K --> L["W"]
+-[2176]- L --> M["Hub"]
+-[2177]- M --> N["Cổng trắng"]
+-[2178]- N --> O["Trạm trắng"]
+-[2179]- kiểu A điền:#f9f,đột quỵ:#333
+-[2180]- kiểu C điền:#f9f,đột quỵ:#333
+-[2181]- kiểu E điền:#f9f,đột quỵ:#333
+-[2182]- kiểu K điền:#ccf,đột quỵ:#333
+-[2183]- kiểu M điền:#ccf,đột quỵ:#333
+-[2184]-```
+-[2185]-</details>
+-[2193]-# Tiêu chuẩn IEEE 802.1Q
+-[2202]-2. Nếu không, ai tạo ra các trường mới?   
+-[2215]-<chi tiết>
+-[2216]-<tóm tắt>sơ đồ</tóm tắt>
+-[2218]-```nàng tiên cá
+-[2219]-đồ thị TD
+-[2220]- A["Khung được gắn thẻ"] --> B1
+-[2221]- B1 --> B2
+-[2222]- B2 --> B3
+-[2223]- B3 --> B5
+-[2224]- B5 --> B6
+-[2225]- B6 --> B4
+-[2226]- B4 --> B1
+-[2227]- B4 --> B2
+-[2228]- B4 --> B3
+-[2229]- B3 --> B6
+-[2230]- B6 --> B5
+-[2231]- B5 --> B6
+-[2232]- B4 -->|Máy chủ và cầu nối nhận biết Vlan| B1
+-[2233]- B6 -->|Cầu nối và máy chủ cũ| B5
+-[2234]-```
+-[2235]-</details>
+-[2253]-<chi tiết>
+-[2254]-<tóm tắt>sơ đồ</tóm tắt>
+-[2256]-```nàng tiên cá
+-[2257]-đồ thị TD
+-[2258]- A["Địa chỉ đích 802.3"] --> B["Địa chỉ đích 802.1Q"]
+-[2259]- B --> C["6000 Địa chỉ nguồn"]
+-[2260]- C --> D["Thẻ"]
+-[2261]- D --> E["Chiều dài"]
+-[2262]- E --> F["Dữ liệu"]
+-[2263]- F --> G["Pad"]
+-[2264]- G --> H["Tổng kiểm tra"]
+-[2265]- I["ID giao thức Vlan (0x8100)"] --> J["Pri"]
+-[2266]- J --> K["C FI"]
+-[2267]- K --> L["Mã định danh Vlan"]
+-[2268]-```
+-[2269]-</details>
+-[2283]-# 4.8 TÓM TẮT
+-[2301]-# VẤN ĐỀ
+-[2305]-(a) 90 khung hình/giây.   
+-[2306]-(b) 900 khung hình/giây.   
+-[2307]-(c) 9000 khung hình/giây.
+-[2315]-(b) Xác suất chính xác của
+-[2318]-/
+-[2319]-va chạm rồi thành công?
+-[2328]-/
+-[2332]-/
+-[2333]-của tốc độ truyền tín hiệu trong chân không)?
+-[2354]-(b) Mạng LAN 802.3 cổ điển?
+-[2361]-/
+-[2374]-(a) TXOP không được sử dụng?   
+-[2375]-(b) TXOP được sử dụng?   
+-[2379]-/
+-[2394]-/
+-[2400]-(a) B gửi khung tới E.
+-[2402]-(b) F gửi khung tới A.
+-[2404]-(c) A gửi khung cho B.
+-[2406]-(d) G gửi khung tới E.
+-[2408]-(e) D gửi khung tới C.
+-[2410]-(f) C gửi khung cho A.
+-[2416]-(a) A gửi khung tới C.
+-[2418]-(b) B gửi khung cho E.
+-[2420]-(c) C gửi khung cho B.
+-[2422]-(d) G gửi khung tới C.
+-[2424]-(e) E gửi khung tới F.
+-[2426]-(f) D gửi gói tin đến C.
+-[2432]-(a) A gửi gói tin đến C.   
+-[2433]-(b) E gửi gói tin đến F.   
+-[2434]-(c) F gửi gói tin đến E.   
+-[2435]-(d) G gửi gói tin đến E.
+-[2437]-(e) D gửi gói tin đến A.   
+-[2438]-(f) B gửi gói tin đến F.
+-[2450]-/
+-[2456]-/
+-[2462]-# 5
+-[2464]-# LỚP MẠNG
+-[2470]-# 5.1 VẤN ĐỀ THIẾT KẾ LỚP MẠNG
+-[2474]-# 5.1.1 Chuyển mạch gói lưu trữ và chuyển tiếp
+-[2480]-<chi tiết>
+-[2481]-<tóm tắt>sơ đồ</tóm tắt>
+-[2483]-```nàng tiên cá
+-[2484]-đồ thị LR
+-[2485]- Host_H1["Host H1"] --> A["A"]
+-[2486]- Host_H1 --> B["B"]
+-[2487]- Host_H1 --> C["C"]
+-[2488]- Host_H1 --> D["D"]
+-[2489]- Host_H1 --> E["E"]
+-[2490]- Host_H1 --> F["F"]
+-[2491]- Host_H1 --> H2["H2"]
+-[2492]- Host_H1 --> I["Process P1"]
+-[2493]- Tôi --> Bộ định tuyến["Bộ định tuyến"]
+-[2494]- Bộ định tuyến --> ISP_Equipment["Thiết bị của ISP"]
+-[2495]- Thiết bị ISP --> D
+-[2496]- Thiết bị ISP --> E
+-[2497]- Thiết bị ISP --> F
+-[2498]- IP2["P2"] --> H2
+-[2499]- IP2 --> F
+-[2500]- IP2 --> A
+-[2501]- IP2 --> C
+-[2502]- IP2 --> D
+-[2503]- IP2 --> E
+-[2504]- IP2 --> F
+-[2505]- IP2 --> A
+-[2506]- IP2 --> C
+-[2507]- IP2 --> D
+-[2508]- IP2 --> E
+-[2509]- IP2 --> F
+-[2510]-```
+-[2511]-</details>
+-[2513]-Hình 5-1. Môi trường của các giao thức lớp mạng.
+-[2517]-# 5.1.2 Dịch vụ được cung cấp cho Lớp vận chuyển
+-[2537]-# 5.1.3 Triển khai dịch vụ không kết nối
+-[2545]-Tại
+-[2548]-/
+-[2552]-/
+-[2553]-'s, trên liên kết gửi đi tới
+-[2556]-/
+-[2560]-/
+-[2561]-và sau đó đến
+-[2564]-/
+-[2565]-. Khi nó đến
+-[2568]-/
+-[2572]-/
+-[2573]-. Gói 2 và 3 theo cùng một lộ trình.
+-[2577]-<chi tiết>
+-[2578]-<tóm tắt>sơ đồ</tóm tắt>
+-[2580]-```nàng tiên cá
+-[2581]-đồ thị TD
+-[2582]- A["Máy chủ H1"] --> B["Bộ định tuyến"]
+-[2583]- B --> C["Thiết bị của ISP"]
+-[2584]- C --> D["Thiết bị IP"]
+-[2585]- D --> E["LAN"]
+-[2586]- E --> F["Máy tính"]
+-[2587]- G["Quy trình P1"] --> B
+-[2588]- H["H2"] --> I["Máy tính"]
+-[2593]-```
+-[2594]-</details>
+-[2596]-Hình 5-2. Định tuyến trong mạng datagram.
+-[2602]-# 5.1.4 Triển khai dịch vụ hướng kết nối
+-[2611]-/
+-[2612]-đã thiết lập kết nối 1 với máy chủ
+-[2615]-/
+-[2619]-/
+-[2623]-/
+-[2624]-, nó sẽ được gửi đến bộ định tuyến
+-[2627]-/
+-[2631]-/
+-[2632]-định tuyến gói tới
+-[2635]-/
+-[2636]-, cũng có mã định danh kết nối 1.
+-[2640]-<chi tiết>
+-[2641]-<tóm tắt>sơ đồ</tóm tắt>
+-[2643]-```nàng tiên cá
+-[2644]-đồ thị TD
+-[2645]- Host_H1["Host H1"] --> Process_P1["Process P1"]
+-[2646]- Quá trình P1 --> A["A"]
+-[2647]- A --> B["B"]
+-[2648]- B --> D["D"]
+-[2649]- D --> E["E"]
+-[2650]- E --> F["F"]
+-[2651]- F --> LAN["P2"]
+-[2652]- LAN --> H2["H2"]
+-[2653]- H3["H3"] --> Quy trình P1
+-[2654]- A -->|4| C["C"]
+-[2655]- A -->|3| C
+-[2656]- B -->|2| C
+-[2657]- D -->|1| F
+-[2658]- E -->|1| F
+-[2659]- F -->|LAN| H2
+-[2660]- kiểu Máy chủ H1 điền:#f9f,đột quỵ:#333
+-[2661]- kiểu Quy trình P1 điền:#ccf,đột quỵ:#333
+-[2662]- kiểu A điền:#cfc,đột quỵ:#333
+-[2663]- kiểu B điền:#fcc,đột quỵ:#333
+-[2664]- kiểu D điền:#cff,đột quỵ:#333
+-[2665]- kiểu E điền:#ffc,đột quỵ:#333
+-[2666]- kiểu F điền:#cfc,đột quỵ:#333
+-[2667]- kiểu điền H2:#fcc,đột quỵ:#333
+-[2668]-```
+-[2669]-</details>
+-[2671]-Hình 5-3. Định tuyến trong mạng mạch ảo.
+-[2679]-# 5.1.5 So sánh mạng mạch ảo và mạng datagram
+-[2685]-Hình 5-4. So sánh datagram và mạng mạch ảo.
+-[2701]-# 5.2 Thuật toán định tuyến trong một mạng duy nhất
+-[2718]-/
+-[2719]-, giữa B và
+-[2722]-/
+-[2723]-, và giữa C và
+-[2726]-/
+-[2730]-/
+-[2731]-giao thông phải bị tắt hoàn toàn. Thật không may, X và
+-[2734]-/
+-[2741]-<chi tiết>
+-[2742]-<tóm tắt>sơ đồ</tóm tắt>
+-[2744]-```nàng tiên cá
+-[2745]-đồ thị TD
+-[2746]- X --> A
+-[2747]- A --> B
+-[2748]- B --> C
+-[2749]- C --> X'
+-[2750]- A --> A'
+-[2751]- A --> A'
+-[2752]- B --> B'
+-[2753]- B --> B'
+-[2754]- C --> C'
+-[2755]- C --> C'
+-[2756]-```
+-[2757]-</details>
+-[2768]-/
+-[2773]-# 5.2.1 Nguyên tắc tối ưu
+-[2780]-/
+-[2781]-và phần còn lại của lộ trình
+-[2784]-/
+-[2785]-. Nếu một tuyến đường tốt hơn
+-[2788]-/
+-[2792]-/
+-[2796]-/
+-[2797]-là tối ưu.
+-[2803]-<chi tiết>
+-[2804]-<tóm tắt>sơ đồ</tóm tắt>
+-[2806]-```nàng tiên cá
+-[2807]-đồ thị TD
+-[2808]- A --> B
+-[2809]- A --> D
+-[2810]- A --> G
+-[2811]- F --> H
+-[2812]- F --> L
+-[2813]- K --> M
+-[2814]- K --> L
+-[2815]- D --> E
+-[2816]- D --> Tôi
+-[2817]- G --> H
+-[2818]- G --> L
+-[2819]- H --> Tôi
+-[2820]- H --> M
+-[2821]- E --> C
+-[2822]- E --> J
+-[2823]- Tôi --> N
+-[2824]- Tôi --> O
+-[2825]- M --> O
+-[2826]- M --> N
+-[2827]- O --> N
+-[2828]-```
+-[2829]-</details>
+-[2831]-(a)
+-[2835]-<chi tiết>
+-[2836]-<tóm tắt>sơ đồ</tóm tắt>
+-[2838]-```nàng tiên cá
+-[2839]-đồ thị TD
+-[2840]- A --> B
+-[2841]- A --> D
+-[2842]- A --> F
+-[2843]- A --> K
+-[2844]- D --> G
+-[2845]-D -->H
+-[2846]- D --> L
+-[2847]- E --> C
+-[2848]- E --> J
+-[2849]- Tôi --> N
+-[2850]- J --> O
+-[2851]- K --> M
+-[2852]- L --> M
+-[2853]- M --> O
+-[2854]-```
+-[2855]-</details>
+-[2857]-(b)   
+-[2864]-# 5.2.2 Thuật toán đường đi ngắn nhất
+-[2874]-<chi tiết>
+-[2875]-<tóm tắt>sơ đồ</tóm tắt>
+-[2877]-```nàng tiên cá
+-[2878]-đồ thị TD
+-[2879]- A["Nút A"] --|2| B["Nút B"]
+-[2880]- A -->|6| G["Nút G"]
+-[2881]- B -->|2| E["Nút E"]
+-[2882]- B -->|7| C["Nút C"]
+-[2883]- E -->|1| G
+-[2884]- E -->|2| F["Nút F"]
+-[2885]- F -->|3| C
+-[2886]- F -->|2| H["Nút H"]
+-[2887]- H -->|2| D["Nút D"]
+-[2888]- H -->|4| G
+-[2889]- C -->|3| D
+-[2890]- kiểu A tô màu:#000,đột quỵ:#000,màu:#fff
+-[2891]- tô màu kiểu B:#000,đột quỵ:#000,màu:#fff
+-[2892]- tô màu kiểu E:#000,đột quỵ:#000,màu:#fff
+-[2893]- tô màu kiểu F:#000,đột quỵ:#000,màu:#fff
+-[2894]- kiểu G tô màu:#000,đột quỵ:#000,màu:#fff
+-[2895]- kiểu H tô màu:#000,đột quỵ:#000,màu:#fff
+-[2896]- tô màu kiểu D:#000,đột quỵ:#000,màu:#fff
+-[2897]-```
+-[2898]-</details>
+-[2902]-<chi tiết>
+-[2903]-<tóm tắt>sơ đồ</tóm tắt>
+-[2905]-```nàng tiên cá
+-[2906]-đồ thị TD
+-[2907]- A[""] --> B["B (2, A)"]
+-[2908]- B --> C["C (∞, -)"]
+-[2909]- B --> E["E (∞, -)"]
+-[2910]- E --> F["F (∞, -)"]
+-[2911]- F --> D["D (∞, -)"]
+-[2912]- E --> G["G (6, A)"]
+-[2913]- G --> H["H (∞, -)"]
+-[2914]- H --> D
+-[2915]- kiểu A điền:#000,đột quỵ:#000
+-[2916]- kiểu B điền:#000,đột quỵ:#000
+-[2917]- kiểu C điền:#000,đột quỵ:#000
+-[2918]- kiểu D điền:#000,đột quỵ:#000
+-[2919]- kiểu E điền:#000,đột quỵ:#000
+-[2920]- kiểu F điền:#000,đột quỵ:#000
+-[2921]- kiểu G điền:#000,đột quỵ:#000
+-[2922]- kiểu H điền:#000,đột quỵ:#000
+-[2923]-```
+-[2924]-</details>
+-[2928]-<chi tiết>
+-[2929]-<tóm tắt>sơ đồ</tóm tắt>
+-[2931]-```nàng tiên cá
+-[2932]-đồ thị TD
+-[2933]- A["A"] --> B["B (2, A)"]
+-[2934]- B --> E["E (4, B)"]
+-[2935]- E --> F["F (∞, -)"]
+-[2936]- F --> H["H (∞, -)"]
+-[2937]- H --> D["D (∞, -)"]
+-[2938]- D --> C["C (9, B)"]
+-[2939]- C --> B
+-[2940]- G["G(6,A)"] --> E
+-[2941]- kiểu A điền:#fff,đột quỵ:#000
+-[2942]- kiểu B điền:#fff,đột quỵ:#000
+-[2943]- kiểu E điền:#fff,đột quỵ:#000
+-[2944]- kiểu F điền:#fff,đột quỵ:#000
+-[2945]- kiểu G điền:#fff,đột quỵ:#000
+-[2946]- kiểu H điền:#fff,đột quỵ:#000
+-[2947]- kiểu C điền:#fff,đột quỵ:#000
+-[2948]- kiểu D điền:#fff,đột quỵ:#000
+-[2949]- kiểu E điền:#fff,đột quỵ:#000
+-[2950]- kiểu F điền:#fff,đột quỵ:#000
+-[2951]- kiểu G điền:#fff,đột quỵ:#000
+-[2952]- kiểu H điền:#fff,đột quỵ:#000
+-[2953]-```
+-[2954]-</details>
+-[2958]-<chi tiết>
+-[2959]-<tóm tắt>sơ đồ</tóm tắt>
+-[2961]-```nàng tiên cá
+-[2962]-đồ thị TD
+-[2963]- A --> B["2, A"]
+-[2964]- A --> G["5, E"]
+-[2965]- B --> E["4,B"]
+-[2966]- E --> F["6, E"]
+-[2967]- F --> H["∞, -"]
+-[2968]- C["9, B"] --> D["∞, 1"]
+-[2969]- D --> H
+-[2970]- G --> H
+-[2971]- kiểu A điền:#000,đột quỵ:#000
+-[2972]- kiểu B điền:#fff,đột quỵ:#000
+-[2973]- kiểu C điền:#fff,đột quỵ:#000
+-[2974]- kiểu D điền:#fff,đột quỵ:#000
+-[2975]- kiểu E điền:#fff,đột quỵ:#000
+-[2976]- kiểu F điền:#fff,đột quỵ:#000
+-[2977]- kiểu G điền:#fff,đột quỵ:#000
+-[2978]- kiểu H điền:#fff,đột quỵ:#000
+-[2979]-```
+-[2980]-</details>
+-[2984]-<chi tiết>
+-[2985]-<summary>sơ đồ</summary>
+-[2987]-```nàng tiên cá
+-[2988]-đồ thị TD
+-[2989]- A --> B["2, A"]
+-[2990]- B --> C["9, B"]
+-[2991]- A --> G["5, E"]
+-[2992]- G --> H["9, G"]
+-[2993]- B --> E["4,B"]
+-[2994]- E --> F["6, E"]
+-[2995]- F --> D["∞,-"]
+-[2996]- C --> D
+-[2997]- H --> D
+-[2998]- kiểu A điền:#000,đột quỵ:#000
+-[2999]- kiểu G điền:#000,đột quỵ:#000
+-[3000]- kiểu B điền:#000,đột quỵ:#000
+-[3001]- kiểu E điền:#000,đột quỵ:#000
+-[3002]- kiểu F điền:#000,đột quỵ:#000
+-[3003]- kiểu H điền:#000,đột quỵ:#000
+-[3004]- linkStyle 0 nét:#000,độ rộng nét:2px
+-[3005]- linkStyle 1 nét:#000,độ rộng nét:2px
+-[3006]- linkStyle 2 nét:#000,độ rộng nét:2px
+-[3007]- linkStyle 3 nét:#000,độ rộng nét:2px
+-[3008]- linkStyle 4 nét:#000,độ rộng nét:2px
+-[3009]- linkStyle 5 nét:#000,độ rộng nét:2px
+-[3010]- linkStyle 6 nét:#000,độ rộng nét:2px
+-[3011]- linkStyle 7 nét:#000,độ rộng nét:2px
+-[3012]- linkStyle 8 nét:#000,độ rộng nét:2px
+-[3013]- linkStyle 9 nét:#000,độ rộng nét:2px
+-[3014]- linkStyle 10 nét:#000,độ rộng nét:2px
+-[3015]-```
+-[3016]-</details>
+-[3020]-<chi tiết>
+-[3021]-<tóm tắt>sơ đồ</tóm tắt>
+-[3023]-```nàng tiên cá
+-[3024]-đồ thị TD
+-[3025]- A --> B["2, A"]
+-[3026]- B --> E["4,B"]
+-[3027]- E --> F["6, E"]
+-[3028]- F --> D["∞, -"]
+-[3029]- D --> H["8,F"]
+-[3030]- H --> H
+-[3031]- G["5, E"] --> F
+-[3032]- C["9, B"] --> D
+-[3033]- kiểu A điền:#000,đột quỵ:#000
+-[3034]- kiểu B điền:#000,đột quỵ:#000
+-[3035]- kiểu C điền:#000,đột quỵ:#000
+-[3036]- kiểu D điền:#000,đột quỵ:#000
+-[3037]- kiểu E điền:#000,đột quỵ:#000
+-[3038]- kiểu F điền:#000,đột quỵ:#000
+-[3039]- kiểu G điền:#000,đột quỵ:#000
+-[3040]- kiểu H điền:#000,đột quỵ:#000
+-[3041]-```
+-[3042]-</details>
+-[3057]-/
+-[3058]-đến
+-[3061]-/
+-[3062]-. Chúng tôi bắt đầu bằng cách đánh dấu nút
+-[3065]-/
+-[3069]-/
+-[3073]-/
+-[3077]-/
+-[3078]-đến
+-[3081]-/
+-[3100]-# 5.2.3 Lũ lụt
+-[3110]-```c
+-[3111]-#define MAX_NODES 1024 /* số lượng nút tối đa */
+-[3115]-void short_path(int s, int t, int path[])
+-[3116]-{ trạng thái cấu trúc {
+-[3117]- int tiền thân;    /* nút trước đó */
+-[3119]- nhãn enum {vĩnh viễn, dự kiến};    /*trạng thái nhãn */
+-[3120]-} trạng thái[MAX_NODES];
+-[3122]- int i, k, min;
+-[3123]- trạng thái cấu trúc *p;
+-[3126]- p->người tiền nhiệm = -1;
+-[3127]- p->length = INFINITY;
+-[3128]- p->label = thăm dò;
+-[3129]-}
+-[3130]- trạng thái[t].length = 0; state[t].label = vĩnh viễn;
+-[3132]- làm {
+-[3134]- if (dist[k][i] != 0 && state[i].label == dự kiến) {
+-[3135]- if (state[k].length + dist[k][i] < state[i].length) {
+-[3136]- state[i].tiền thân = k;
+-[3137]- state[i].length = state[k].length + dist[k][i];
+-[3138]- }
+-[3139]- }
+-[3142]- k = 0; phút = VÔ CÙNG;
+-[3143]- cho (i = 0; i < n; i++)
+-[3144]- if (state[i].label == dự kiến && state[i].length < min) {
+-[3145]- min = state[i].length;
+-[3146]- k = i;
+-[3147]- }
+-[3148]- state[k].label = vĩnh viễn;
+-[3149]-} while (k != s);
+-[3151]-/* Sao chép đường dẫn vào mảng đầu ra. */
+-[3152]-i = 0; k = s;
+-[3154]-} 
+-[3155]-```  
+-[3158]-danh sách đầy đủ bên dưới
+-[3161]-/
+-[3162]-không cần thiết, vì
+-[3165]-/
+-[3166]-tóm tắt nó một cách hiệu quả.
+-[3174]-# 5.2.4 Định tuyến vectơ khoảng cách
+-[3191]-/
+-[3195]-/
+-[3205]-# Bài toán đếm đến vô cực
+-[3213]-<chi tiết>
+-[3214]-<tóm tắt>dòng</tóm tắt>
+-[3216]-| Sân khấu | Giá trị |
+-[3217]-|---|---|
+-[3218]-| A | 1 |
+-[3219]-| B | 2 |
+-[3220]-| C | 3 |
+-[3221]-| D | 4 |
+-[3222]-| E | 5 |
+-[3223]-| Ban đầu | 6 |
+-[3224]-(a)
+-[3225]-</details>
+-[3229]-<chi tiết>
+-[3230]-<tóm tắt>dòng</tóm tắt>
+-[3232]-| Điểm thời gian | Giá trị |
+-[3233]-| :--- | :--- |
+-[3234]-| A | 1 |
+-[3235]-| B | 2 |
+-[3236]-| C | 3 |
+-[3237]-| D | 4 |
+-[3238]-| E | Ban đầu |
+-[3239]-| 1 | 3 |
+-[3240]-| 2 | 2 |
+-[3241]-| 3 | 3 |
+-[3242]-| 4 | 4 |
+-[3243]-| 5 | 4 |
+-[3244]-| 6 | 5 |
+-[3245]-| 7 | 6 |
+-[3246]-| 8 | 7 |
+-[3247]-| 9 | 8 |
+-[3248]-| 10 | Sau 1 lần trao đổi |
+-[3249]-| 11 | Sau 2 lần trao đổi |
+-[3250]-| 12 | Sau 3 lần trao đổi |
+-[3251]-| 13 | Sau 4 lần trao đổi |
+-[3252]-| 14 | Sau 5 lần trao đổi |
+-[3253]-| 15 | Sau 6 lần trao đổi |
+-[3254]-| . | . |
+-[3255]-| . | . |
+-[3256]-(b)
+-[3257]-</details>
+-[3259]-Hình 5-10. Vấn đề đếm đến vô cùng.
+-[3265]-hop tương ứng. Đột nhiên, hoặc
+-[3268]-/
+-[3269]-đi xuống hoặc liên kết giữa
+-[3272]-/
+-[3273]-và
+-[3276]-/
+-[3277]-bị cắt (điều này thực sự giống với
+-[3280]-/
+-[3281]- quan điểm của).
+-[3291]-# 5.2.5 Định tuyến trạng thái liên kết
+-[3297]-1. Khám phá hàng xóm của nó và tìm hiểu địa chỉ mạng của họ.
+-[3301]-5. Tính toán đường đi ngắn nhất tới mọi bộ định tuyến khác.
+-[3305]-# Tìm hiểu về hàng xóm
+-[3313]-<chi tiết>
+-[3314]-<tóm tắt>sơ đồ</tóm tắt>
+-[3316]-```nàng tiên cá
+-[3317]-đồ thị TD
+-[3318]- A["A"] --> B["B"]
+-[3319]- B --> C["C"]
+-[3320]- C --> D["D"]
+-[3321]- D --> E["E"]
+-[3322]- E --> F["F"]
+-[3323]- F --> G["G"]
+-[3324]- G --> H["H"]
+-[3325]- H --> I["I"]
+-[3326]- Tôi --> J["Bộ định tuyến"]
+-[3327]- kiểu A điền:#fff,đột quỵ:#000
+-[3328]- kiểu B điền:#fff,đột quỵ:#000
+-[3329]- kiểu C điền:#fff,đột quỵ:#000
+-[3330]- kiểu D điền:#fff,đột quỵ:#000
+-[3331]- kiểu E điền:#fff,đột quỵ:#000
+-[3332]- kiểu F điền:#fff,đột quỵ:#000
+-[3333]- kiểu G điền:#fff,đột quỵ:#000
+-[3334]- kiểu H tô màu:#fff,đột quỵ:#000
+-[3335]- kiểu tôi điền:#fff,đột quỵ:#000
+-[3336]- đồ thị con LAN
+-[3337]- A
+-[3338]-B
+-[3339]-C
+-[3340]-D
+-[3341]-E
+-[3342]- F
+-[3343]- G
+-[3344]-H
+-[3345]- kết thúc
+-[3346]- đồ thị con (a)
+-[3347]-H
+-[3348]- Tôi
+-[3349]- F
+-[3350]-G
+-[3351]-D
+-[3352]-E
+-[3353]-B
+-[3354]- kết thúc
+-[3355]-```
+-[3356]-</details>
+-[3360]-<chi tiết>
+-[3361]-<tóm tắt>sơ đồ</tóm tắt>
+-[3363]-```nàng tiên cá
+-[3364]-đồ thị TD
+-[3365]- B --> A
+-[3366]- A --> C
+-[3367]- C --> N
+-[3368]- D --> E
+-[3369]- E --> G
+-[3370]- G --> H
+-[3371]- H --> Tôi
+-[3372]- Tôi --> F
+-[3373]- F --> N
+-[3374]- kiểu A điền:#000,đột quỵ:#000
+-[3375]- kiểu C điền:#000,đột quỵ:#000
+-[3376]- kiểu N điền:#000,đột quỵ:#000
+-[3377]- kiểu D điền:#000,đột quỵ:#000
+-[3378]- kiểu E điền:#000,đột quỵ:#000
+-[3379]- kiểu G điền:#000,đột quỵ:#000
+-[3380]- kiểu H điền:#000,đột quỵ:#000
+-[3381]- kiểu tôi điền:#000,đột quỵ:#000
+-[3382]-```
+-[3383]-</details>
+-[3389]-# Đặt chi phí liên kết
+-[3395]-# Gói trạng thái liên kết xây dựng
+-[3401]-<chi tiết>
+-[3402]-<tóm tắt>sơ đồ</tóm tắt>
+-[3404]-```nàng tiên cá
+-[3405]-đồ thị TD
+-[3406]- A -->|4| B
+-[3407]- A -->|5| E
+-[3408]- B -->|2| C
+-[3409]- B -->|3| D
+-[3410]- C -->|6| E
+-[3411]- C -->|7| F
+-[3412]- E -->|8| F
+-[3413]- E -->|1| A
+-[3414]- F -->|2| B
+-[3415]-```
+-[3416]-</details>
+-[3418]-(a)
+-[3422]-<chi tiết>
+-[3423]-<summary>text_image</summary>
+-[3425]-Liên kết các gói trạng thái
+-[3426]-A B C D E F
+-[3427]-Seq. Thứ tự. Thứ tự. Thứ tự. Thứ tự.
+-[3428]-Tuổi Tuổi Tuổi Tuổi
+-[3431]-F 6 E 1 F 8 E 8
+-[3432]-</details>
+-[3434]-(b)   
+-[3439]-# Phân phối các gói trạng thái liên kết
+-[3467]-# Tính toán các tuyến đường mới
+-[3481]-# 5.2.6 Định tuyến phân cấp trong mạng
+-[3492]-/
+-[3496]-/
+-[3500]-/
+-[3504]-Hình 5-14. Định tuyến phân cấp.
+-[3509]-/
+-[3510]-đến
+-[3513]-/
+-[3514]-là qua vùng 2,
+-[3521]-/
+-[3522]-, yêu cầu tổng số e
+-[3525]-/
+-[3528]-# 5.2.7 Định tuyến phát sóng
+-[3544]-<chi tiết>
+-[3545]-<summary>text_image</summary>
+-[3547]-A
+-[3548]-B
+-[3549]-C
+-[3550]-D
+-[3551]-E
+-[3552]-F
+-[3553]-G
+-[3554]-H
+-[3555]-Tôi
+-[3556]-J
+-[3557]-L
+-[3558]-N
+-[3559]-K
+-[3560]-M
+-[3561]-O
+-[3562]-</details>
+-[3564]-(a)
+-[3568]-<chi tiết>
+-[3569]-<tóm tắt>sơ đồ</tóm tắt>
+-[3571]-```nàng tiên cá
+-[3572]-đồ thị TD
+-[3573]- A --> E
+-[3574]- A --> Tôi
+-[3575]- B --> C
+-[3576]- B --> D
+-[3577]- C --> F
+-[3578]- D --> G
+-[3579]- E --> H
+-[3580]- F --> I
+-[3581]- G --> J
+-[3582]- H --> K
+-[3583]- Tôi --> L
+-[3584]- J --> M
+-[3585]- K --> M
+-[3586]- L --> N
+-[3587]- M --> N
+-[3588]-```
+-[3589]-</details>
+-[3591]-(b)
+-[3595]-<chi tiết>
+-[3596]-<tóm tắt>sơ đồ</tóm tắt>
+-[3598]-```nàng tiên cá
+-[3599]-đồ thị TD
+-[3600]- Tôi --> F
+-[3601]- Tôi --> H
+-[3602]- Tôi --> J
+-[3603]- Tôi --> N
+-[3604]- F --> A
+-[3605]- F --> D
+-[3606]- H --> E
+-[3607]- H --> K
+-[3608]- J --> G
+-[3609]- J --> O
+-[3610]- N --> M
+-[3611]- N --> O
+-[3612]- E --> H
+-[3613]- C --> B
+-[3614]- G --> L
+-[3615]- D --> H
+-[3616]- O --> N
+-[3617]- M --> K
+-[3618]- K --> L
+-[3619]- L --> B
+-[3620]-```
+-[3621]-</details>
+-[3623]-(c)   
+-[3634]-# 5.2.8 Định tuyến đa hướng
+-[3650]-<chi tiết>
+-[3651]-<summary>text_image</summary>
+-[3653]-1,2
+-[3654]-1,2
+-[3655]-2
+-[3656]-2
+-[3657]-1
+-[3658]-2
+-[3659]-1
+-[3660]-</details>
+-[3662]-(a)
+-[3666]-<chi tiết>
+-[3667]-<tóm tắt>sơ đồ</tóm tắt>
+-[3669]-```nàng tiên cá
+-[3670]-đồ thị TD
+-[3671]- A["1,2"] --> B["1,2"]
+-[3672]- A --> C["1,2"]
+-[3673]- B --> D["2"]
+-[3674]- C --> E["2"]
+-[3675]- D --> F["1"]
+-[3676]- E --> G["2"]
+-[3677]- F --> H["1"]
+-[3678]- G --> I["2"]
+-[3679]-```
+-[3680]-</details>
+-[3682]-(b)
+-[3686]-<chi tiết>
+-[3687]-<tóm tắt>sơ đồ</tóm tắt>
+-[3689]-```nàng tiên cá
+-[3690]-đồ thị TD
+-[3691]- A["1"] --> B["1"]
+-[3692]- B --> C["1"]
+-[3693]- C --> D["1"]
+-[3694]- D --> E["1"]
+-[3695]- E --> F["1"]
+-[3696]- F --> G["1"]
+-[3697]- G --> H["1"]
+-[3698]- H --> I["1"]
+-[3699]- Tôi --> J["1"]
+-[3700]- J --> K["1"]
+-[3701]- K --> L["1"]
+-[3702]- L --> M["1"]
+-[3703]- M --> N["1"]
+-[3704]- N --> O["1"]
+-[3705]- O --> P["1"]
+-[3706]- P --> Q["1"]
+-[3707]- Q --> R["1"]
+-[3708]- R --> S["1"]
+-[3709]- S --> T["1"]
+-[3710]- T --> U["1"]
+-[3711]- U --> V["1"]
+-[3712]- V --> W["1"]
+-[3713]- W --> X["1"]
+-[3714]- X --> Y["1"]
+-[3715]- Y --> Z["1"]
+-[3716]-```
+-[3717]-</details>
+-[3719]-(c)
+-[3723]-<chi tiết>
+-[3724]-<tóm tắt>sơ đồ</tóm tắt>
+-[3726]-```nàng tiên cá
+-[3727]-đồ thị TD
+-[3728]- A["1"] --> B["2"]
+-[3729]- A --> C["2"]
+-[3730]- C --> D["3"]
+-[3731]- D --> E["2"]
+-[3732]- E --> F["2"]
+-[3733]-```
+-[3734]-</details>
+-[3736]-(d)   
+-[3748]-/
+-[3749]-nhóm, mỗi nhóm có giá trị trung bình là
+-[3752]-/
+-[3753]-node. Tại mỗi bộ định tuyến và cho mỗi nhóm
+-[3756]-/
+-[3760]-/
+-[3769]-<chi tiết>
+-[3770]-<tóm tắt>sơ đồ</tóm tắt>
+-[3772]-```nàng tiên cá
+-[3773]-đồ thị TD
+-[3774]- A["1"] --> B["1"]
+-[3775]- B --> C["1"]
+-[3776]- C --> D["Lõi"]
+-[3777]- D --> E["1"]
+-[3778]- E --> F["1"]
+-[3779]-```
+-[3780]-</details>
+-[3782]-(a)
+-[3786]-<chi tiết>
+-[3787]-<tóm tắt>sơ đồ</tóm tắt>
+-[3789]-```nàng tiên cá
+-[3790]-đồ thị TD
+-[3791]- Cốt lõi -->|1| Người gửi1["Người gửi"]
+-[3792]- Cốt lõi -->|1| Người gửi2["Người gửi"]
+-[3793]- Cốt lõi -->|1| Người gửi3["Người gửi"]
+-[3794]- Cốt lõi -->|1| Người gửi4["Người gửi"]
+-[3795]- Cốt lõi -->|1| Người gửi5["Người gửi"]
+-[3796]- Cốt lõi -->|1| Người gửi6["Người gửi"]
+-[3797]- Cốt lõi -->|1| Người gửi7["Người gửi"]
+-[3798]- Cốt lõi -->|1| Người gửi8["Người gửi"]
+-[3799]- Cốt lõi -->|1| Người gửi9["Người gửi"]
+-[3800]- Cốt lõi -->|1| Người gửi10["Người gửi"]
+-[3801]-```
+-[3802]-</details>
+-[3804]-(b)   
+-[3809]-# 5.2.9 Định tuyến Anycast
+-[3819]-<chi tiết>
+-[3820]-<tóm tắt>sơ đồ</tóm tắt>
+-[3822]-```nàng tiên cá
+-[3823]-đồ thị TD
+-[3824]- A["1"] --> B["1"]
+-[3825]- B --> C["1"]
+-[3826]- C --> D["1"]
+-[3827]- D --> E["1"]
+-[3828]- E --> F["1"]
+-[3829]- F --> G["1"]
+-[3830]- G --> H["1"]
+-[3831]- H --> I["1"]
+-[3832]- Tôi --> J["1"]
+-[3833]- J --> K["1"]
+-[3834]- K --> L["1"]
+-[3835]- L --> M["1"]
+-[3836]- M --> N["1"]
+-[3837]- N --> O["1"]
+-[3838]- O --> P["1"]
+-[3839]- P --> Q["1"]
+-[3840]- Q --> R["1"]
+-[3841]- R --> S["1"]
+-[3842]- S --> T["1"]
+-[3843]- T --> U["1"]
+-[3844]- U --> V["1"]
+-[3845]- V --> W["1"]
+-[3846]- W --> X["1"]
+-[3847]- X --> Y["1"]
+-[3848]- Y --> Z["1"]
+-[3849]- Z --> A
+-[3850]-```
+-[3851]-</details>
+-[3853]-(a)
+-[3857]-<chi tiết>
+-[3858]-<tóm tắt>sơ đồ</tóm tắt>
+-[3860]-```nàng tiên cá
+-[3861]-đồ thị TD
+-[3862]- A["Ã"] --> B["Ã"]
+-[3863]- B --> C["Ã"]
+-[3864]- C --> D["Ã"]
+-[3865]- D --> E["Ã"]
+-[3866]- E --> F["Ã"]
+-[3867]- F --> G["Ã"]
+-[3868]- G --> H["Ã"]
+-[3869]- H --> I["Ã"]
+-[3870]- Tôi --> J["Ã"]
+-[3871]- J --> K["Ã"]
+-[3872]- K --> L["Ã"]
+-[3873]- L --> M["Ã"]
+-[3874]- M --> N["Ã"]
+-[3875]- N --> O["Ã"]
+-[3876]- O --> P["Ã"]
+-[3877]- P --> Q["Ã"]
+-[3878]- Q --> R["Ã"]
+-[3879]- R --> S["Ã"]
+-[3880]- S --> T["Ã"]
+-[3881]- T --> U["Ã"]
+-[3882]- U --> V["Ã"]
+-[3883]- V --> W["Ã"]
+-[3884]- W --> X["Ã"]
+-[3885]- X --> Y["Ã"]
+-[3886]- Y --> Z["Ã"]
+-[3887]- Z --> A
+-[3888]- kiểu A tô màu:#000,đột quỵ:#000,màu:#fff
+-[3889]- tô màu kiểu B:#000,đột quỵ:#000,màu:#fff
+-[3890]- tô màu kiểu C:#000,đột quỵ:#000,màu:#fff
+-[3891]- tô màu kiểu D:#000,đột quỵ:#000,màu:#fff
+-[3892]- tô màu kiểu E:#000,đột quỵ:#000,màu:#fff
+-[3893]- tô màu kiểu F:#000,đột quỵ:#000,màu:#fff
+-[3894]- kiểu G tô màu:#000,đột quỵ:#000,màu:#fff
+-[3895]- kiểu H tô màu:#000,đột quỵ:#000,màu:#fff
+-[3896]- kiểu tôi điền:#000,đột quỵ:#000,color:#fff
+-[3897]- kiểu J tô màu:#000,đột quỵ:#000,màu:#fff
+-[3898]- kiểu K tô màu:#000,đột quỵ:#000,màu:#fff
+-[3899]- kiểu L tô:#000,đột quỵ:#000,màu:#fff
+-[3900]- kiểu M tô:#000,đột quỵ:#000,màu:#fff
+-[3901]- kiểu N tô:#000,đột quỵ:#000,màu:#fff
+-[3902]- kiểu O điền:#000,đột quỵ:#000,màu:#fff
+-[3903]- kiểu P tô màu:#000,đột quỵ:#000,màu:#fff
+-[3904]- kiểu Q điền:#000,đột quỵ:#000,màu:#fff
+-[3905]- kiểu R tô màu:#000,đột quỵ:#000,màu:#fff
+-[3906]- kiểu S tô màu:#000,đột quỵ:#000,màu:#fff
+-[3907]- kiểu chữ T tô:#000,đột quỵ:#000,màu:#fff
+-[3908]- kiểu chữ U tô:#000,đột quỵ:#000,màu:#fff
+-[3909]- tô màu kiểu V:#000,đột quỵ:#000,màu:#fff
+-[3910]- kiểu W tô màu:#000,đột quỵ:#000,màu:#fff
+-[3911]-```
+-[3912]-</details>
+-[3914]-(b)   
+-[3919]-# 5.3 QUẢN LÝ GIAO THÔNG TẠI LỚP MẠNG
+-[3923]-# 5.3.1 Nhu cầu quản lý giao thông: Tắc nghẽn
+-[3933]-<chi tiết>
+-[3934]-<tóm tắt>dòng</tóm tắt>
+-[3936]-| Tải được cung cấp (gói/giây) | Goodput (gói/giây) |
+-[3937]-| ------------------------- | --------------------- |
+-[3938]-| 0 | 0 |
+-[3939]-| Bắt đầu tắc nghẽn | Đỉnh |
+-[3940]-| Lý tưởng | Tối đa |
+-[3941]-| Phản hồi mong muốn | Tối thiểu |
+-[3942]-| tắc nghẽn sụp đổ | Tối thiểu |
+-[3943]-</details>
+-[3965]-# 5.3.2 Các phương pháp tiếp cận quản lý giao thông
+-[3971]-<chi tiết>
+-[3972]-<tóm tắt>sơ đồ</tóm tắt>
+-[3974]-```nàng tiên cá
+-[3975]-đồ thị LR
+-[3976]- A["Cung cấp mạng"] --> B["Định tuyến nhận biết lưu lượng"]
+-[3977]- B --> C["Kiểm soát nhập học"]
+-[3978]- C --> D["Điều chỉnh lưu lượng"]
+-[3979]- D --> E["Giảm tải"]
+-[3980]- kiểu A điền:#f9f,đột quỵ:#333
+-[3981]- tô màu kiểu E:#f9f,đột quỵ:#333
+-[3982]- sơ đồ con "Chậm hơn (Phòng ngừa)"
+-[3983]- A
+-[3984]-B
+-[3985]-C
+-[3986]-D
+-[3987]-E
+-[3988]- kết thúc
+-[3989]- sơ đồ con "Nhanh hơn (Phản ứng)"
+-[3990]-E
+-[3991]- kết thúc
+-[3992]-```
+-[3993]-</details>
+-[4010]-/
+-[4015]-# Định tuyến nhận biết lưu lượng truy cập
+-[4027]-<chi tiết>
+-[4028]-<summary>text_image</summary>
+-[4030]-Tây
+-[4031]-Đông
+-[4032]-A
+-[4033]-B
+-[4034]-C
+-[4035]-D
+-[4036]-E
+-[4037]-F
+-[4038]-G
+-[4039]-H
+-[4040]-Tôi
+-[4041]-J
+-[4042]-</details>
+-[4050]-# Kiểm soát nhập học
+-[4066]-<chi tiết>
+-[4067]-<tóm tắt>sơ đồ</tóm tắt>
+-[4069]-```nàng tiên cá
+-[4070]-đồ thị TD
+-[4071]- A["Nút A"] --> B["Nút B"]
+-[4072]- A --> C["Nút C"]
+-[4073]- A --> D["Nút D"]
+-[4074]- A --> E["Nút E"]
+-[4075]- A --> F["Nút F"]
+-[4076]- A --> G["Nút G"]
+-[4077]- A --> H["Nút H"]
+-[4078]- B --> I["Nút I"]
+-[4079]- B --> J["Nút J"]
+-[4080]- B --> K["Nút K"]
+-[4081]- B --> L["Nút L"]
+-[4082]- B --> M["Nút M"]
+-[4083]- B --> N["Nút N"]
+-[4084]- B --> O["Nút O"]
+-[4085]- B --> P["Nút P"]
+-[4086]- C --> Q["Nút Q"]
+-[4087]- C --> R["Nút R"]
+-[4088]- C --> S["Nút S"]
+-[4089]- C --> T["Nút T"]
+-[4090]- C --> U["Nút U"]
+-[4091]- C --> V["Nút V"]
+-[4092]- C --> W["Nút W"]
+-[4093]- C --> X["Nút X"]
+-[4094]- D --> Y["Nút Y"]
+-[4095]- D --> Z["Nút Z"]
+-[4096]- D --> AA["Nút AA"]
+-[4097]- D --> AB["Nút AB"]
+-[4098]- D --> AC["Nút AC"]
+-[4099]- E --> AD["Nút D"]
+-[4100]- E --> AE["Nút E"]
+-[4101]- E --> AF["Nút F"]
+-[4102]- E --> AG["Nút G"]
+-[4103]- E --> AH["Nút H"]
+-[4104]- F --> AI["Nút I"]
+-[4105]- F --> AJ["Nút J"]
+-[4106]- F --> AK["Nút K"]
+-[4107]- F --> AL["Nút L"]
+-[4108]- F --> AM["Nút M"]
+-[4109]- G --> AN["Nút N"]
+-[4110]- G --> AO["Nút O"]
+-[4111]-```
+-[4112]-</details>
+-[4114]-(a)
+-[4118]-<chi tiết>
+-[4119]-<tóm tắt>sơ đồ</tóm tắt>
+-[4121]-```nàng tiên cá
+-[4122]-đồ thị TD
+-[4123]- A["Nút A"] --> B["Nút B"]
+-[4124]- A --> C["Nút C"]
+-[4125]- A --> D["Nút D"]
+-[4126]- A --> E["Nút E"]
+-[4127]- A --> F["Nút F"]
+-[4128]- A --> G["Nút G"]
+-[4129]- A --> H["Nút H"]
+-[4130]- A --> I["Nút I"]
+-[4131]- A --> J["Nút J"]
+-[4132]- A --> K["Nút K"]
+-[4133]- A --> L["Nút L"]
+-[4134]- A --> M["Nút M"]
+-[4135]- A --> N["Nút N"]
+-[4136]- A --> O["Nút O"]
+-[4137]- A --> P["Nút P"]
+-[4138]- A --> Q["Nút Q"]
+-[4139]- A --> R["Nút R"]
+-[4140]- A --> S["Nút S"]
+-[4141]- A --> T["Nút T"]
+-[4142]- A --> U["Nút U"]
+-[4143]- A --> V["Nút V"]
+-[4144]- A --> W["Nút W"]
+-[4145]- A --> X["Nút X"]
+-[4146]- A --> Y["Nút Y"]
+-[4147]- A --> Z["Nút Z"]
+-[4148]- A --> AA["Nút AA"]
+-[4149]- A --> AB["Nút AB"]
+-[4150]- A --> AC["Nút AC"]
+-[4151]- A --> AD["Nút AD"]
+-[4152]- A --> AE["Nút AE"]
+-[4153]- A --> AF["Nút AF"]
+-[4154]- A --> AG["Nút AG"]
+-[4155]- A --> AH["Nút AH"]
+-[4156]-```
+-[4157]-</details>
+-[4159]-(b)
+-[4164]-# Giảm tải
+-[4178]-# Định hình giao thông
+-[4183]-/
+-[4200]-<chi tiết>
+-[4201]-<tóm tắt>sơ đồ</tóm tắt>
+-[4203]-```nàng tiên cá
+-[4204]-đồ thị TD
+-[4205]- A["Máy chủ"] --> B["Gói"]
+-[4206]- B --> C["Kiểm tra nhóm tại đây"]
+-[4207]- C --> D["Mạng"]
+-[4208]-```
+-[4209]-</details>
+-[4211]-(a)
+-[4215]-<chi tiết>
+-[4216]-<summary>text_image</summary>
+-[4218]-Cho vào nước
+-[4219]-B
+-[4220]-Rate R
+-[4221]-</details>
+-[4223]-(b)
+-[4227]-<chi tiết>
+-[4228]-<summary>text_image</summary>
+-[4230]-Tỷ lệ
+-[4231]-R
+-[4232]-Lấy ra
+-[4233]-nước/mã thông báo
+-[4234]-B
+-[4235]-</details>
+-[4237]-(c)   
+-[4250]-<chi tiết>
+-[4251]-<tóm tắt>thanh</tóm tắt>
+-[4253]-| Tốc độ (Mbps) | Giá trị |
+-[4254]-| :--- | :--- |
+-[4255]-| 125 | 125 |
+-[4256]-| 250 | 250 |
+-[4257]-</details>
+-[4259]-(a)
+-[4263]-<chi tiết>
+-[4264]-<tóm tắt>dòng</tóm tắt>
+-[4266]-| Điểm | Xô (KB) |
+-[4267]-|-------|-------------|
+-[4268]-| 1 | 16000 |
+-[4269]-| 2 | 0 |
+-[4270]-| 3 | 16000 |
+-[4271]-| 4 | 16000 |
+-[4272]-| 5 | 16000 |
+-[4273]-| 6 | 16000 |
+-[4274]-| 7 | 16000 |
+-[4275]-| 8 | 16000 |
+-[4276]-| 9 | 16000 |
+-[4277]-| 10 | 16000 |
+-[4278]-</details>
+-[4280]-(d)
+-[4284]-<chi tiết>
+-[4285]-<tóm tắt>thanh</tóm tắt>
+-[4287]-| Danh mục | Giá trị |
+-[4288]-| -------- | --------- |
+-[4289]-| Với R | 25 MB/giây |
+-[4290]-| B | 9600 KB |
+-[4291]-</details>
+-[4293]-(b)
+-[4297]-<chi tiết>
+-[4298]-<tóm tắt>dòng</tóm tắt>
+-[4300]-| Thời gian | Giá trị |
+-[4301]-|------|-------|
+-[4302]-| Bắt đầu | 9600 |
+-[4303]-| Giữa | Thấp |
+-[4304]-| Kết thúc | Cao |
+-[4305]-</details>
+-[4307]-(e)
+-[4311]-<chi tiết>
+-[4312]-<summary>text_image</summary>
+-[4314]-Với R = 25 MB/s, B = 0
+-[4315]-Thời gian (msec) 1000
+-[4316]-</details>
+-[4318]-(c)
+-[4322]-<chi tiết>
+-[4323]-<summary>text_image</summary>
+-[4325]-Xô luôn trống
+-[4326]-0
+-[4327]-Thời gian (msec) 1000
+-[4328]-</details>
+-[4330]-(f)   
+-[4340]-/
+-[4341]-, 200 Mbps và dung lượng,
+-[4344]-/
+-[4354]-/
+-[4355]-đơn vị ở mỗi tích tắc đồng hồ
+-[4358]-/
+-[4368]-/
+-[4372]-/
+-[4373]-giây, tốc độ đầu ra tối đa
+-[4376]-/
+-[4377]-byte/giây, dung lượng nhóm mã thông báo
+-[4380]-/
+-[4381]-byte và tốc độ đến của mã thông báo
+-[4384]-/
+-[4388]-/
+-[4392]-/
+-[4393]-giây là
+-[4396]-/
+-[4397]-. Do đó, chúng tôi có
+-[4401]-Chúng ta có thể giải phương trình này để có được
+-[4404]-/
+-[4405]-. Đối với các thông số của chúng tôi về
+-[4408]-/
+-[4409]-KB,
+-[4412]-/
+-[4413]-MB/giây và
+-[4416]-/
+-[4423]-# Quản lý hàng đợi hoạt động
+-[4435]-trong đó hằng số
+-[4438]-/
+-[4443]-# Phát hiện sớm ngẫu nhiên
+-[4453]-# Gói sặc
+-[4461]-# Thông báo tắc nghẽn rõ ràng
+-[4469]-<chi tiết>
+-[4470]-<tóm tắt>sơ đồ</tóm tắt>
+-[4472]-```nàng tiên cá
+-[4473]-đồ thị LR
+-[4474]- A["Máy chủ"] --> B["Gói"]
+-[4475]- B --> C["Tín hiệu tắc nghẽn"]
+-[4476]- C --> D["Bộ định tuyến bị tắc nghẽn"]
+-[4477]- D --> E["Gói được đánh dấu"]
+-[4478]- E --> F["Máy chủ"]
+-[4479]-```
+-[4480]-</details>
+-[4482]-Hình 5-25. Thông báo tắc nghẽn rõ ràng
+-[4484]-# Áp suất ngược từng bước
+-[4491]-/
+-[4492]-,
+-[4495]-/
+-[4496]-được yêu cầu để giảm lưu lượng xuống
+-[4499]-/
+-[4500]-. Làm như vậy sẽ yêu cầu
+-[4503]-/
+-[4507]-/
+-[4511]-/
+-[4512]-, cho biết
+-[4515]-/
+-[4516]-để giảm lưu lượng xuống
+-[4519]-/
+-[4520]-. Hoạt động này đặt ra yêu cầu lớn hơn
+-[4523]-/
+-[4524]-'s bộ đệm nhưng cung cấp
+-[4527]-/
+-[4528]-giảm đau ngay lập tức. Cuối cùng, gói sặc đến
+-[4531]-/
+-[4532]-và dòng chảy thực sự chậm lại.
+-[4536]-# 5.4 CHẤT LƯỢNG DỊCH VỤ VÀ QOE ỨNG DỤNG
+-[4540]-# 5.4.1 Yêu cầu QoS của ứng dụng
+-[4553]-Hình 5-27. Yêu cầu nghiêm ngặt về chất lượng dịch vụ của ứng dụng.
+-[4567]-1. Tốc độ bit không đổi (ví dụ: điện thoại).   
+-[4568]-2. Tốc độ bit thay đổi theo thời gian thực (ví dụ: hội nghị truyền hình nén).   
+-[4570]-4. Tốc độ bit khả dụng (ví dụ: truyền tệp).
+-[4574]-# 5.4.2 Cung cấp quá mức
+-[4582]-1. Những ứng dụng nào cần từ mạng.   
+-[4585]-4. Liệu mạng có thể chấp nhận lưu lượng truy cập nhiều hơn một cách an toàn hay không.
+-[4589]-# 5.4.3 Lập kế hoạch gói
+-[4595]-1. Băng thông.   
+-[4596]-2. Không gian đệm.   
+-[4597]-3. Chu kỳ CPU.
+-[4605]-# Lập kế hoạch nhập trước xuất trước (FIFO)
+-[4611]-# Xếp hàng công bằng
+-[4619]-<chi tiết>
+-[4620]-<summary>sơ đồ</summary>
+-[4622]-```nàng tiên cá
+-[4623]-đồ thị TD
+-[4624]- A["Hàng đợi đầu vào"] --> B["Dịch vụ quay vòng"]
+-[4625]- B --> C["Dòng đầu ra"]
+-[4626]- kiểu A điền:#f9f,đột quỵ:#333
+-[4627]- kiểu B điền:#ccf,đột quỵ:#333
+-[4628]- kiểu C điền:#cfc,đột quỵ:#333
+-[4629]-```
+-[4630]-</details>
+-[4632]-Hình 5-28. Xếp hàng công bằng theo vòng tròn.
+-[4640]-<chi tiết>
+-[4641]-<tóm tắt>sơ đồ</tóm tắt>
+-[4643]-```nàng tiên cá
+-[4644]-đồ thị TD
+-[4645]- A["Đến muộn"] --> B["F"]
+-[4646]- B --> C["A"]
+-[4647]- D["H"] --> E["D"]
+-[4648]- E --> F["B"]
+-[4649]- G["G"] --> H["E"]
+-[4650]- H --> I["C"]
+-[4651]- J["Đến sau D nhưng đi trước"] --> K["F"]
+-[4652]- K --> L["A"]
+-[4653]- M["Hàng đợi đầu vào"] --> N["2X"]
+-[4654]- N --> O["Xếp hàng công bằng"]
+-[4655]- O --> P["Trọng lượng là 2"]
+-[4656]-```
+-[4657]-</details>
+-[4659]-(a)
+-[4663]-(b)   
+-[4670]-# Xếp hàng công bằng có trọng số
+-[4676]-ở đâu
+-[4679]-/
+-[4680]-là thời gian đến,
+-[4683]-/
+-[4684]-là thời điểm kết thúc, và
+-[4687]-/
+-[4688]-là độ dài của gói tin
+-[4691]-/
+-[4697]-/
+-[4701]-/
+-[4710]-# Đặt nó lại với nhau
+-[4730]-Hình 5-30. Ví dụ về đặc tả luồng.
+-[4743]-/
+-[4747]-/
+-[4752]-ở đâu
+-[4755]-/
+-[4756]-là việc sử dụng CPU. Yếu tố đầu tiên,
+-[4759]-/
+-[4763]-/
+-[4764]-packets/giây và
+-[4767]-/
+-[4768]-packets/giây, sau đó
+-[4771]-/
+-[4775]-/
+-[4776]-thay vì
+-[4779]-/
+-[4783]-/
+-[4787]-/
+-[4788]-của sự chậm trễ.
+-[4793]-/
+-[4798]-<chi tiết>
+-[4799]-<tóm tắt>sơ đồ</tóm tắt>
+-[4801]-```nàng tiên cá
+-[4802]-đồ thị LR
+-[4803]- A["(R, B) Nguồn lưu lượng"] --> B["Bộ định tuyến"]
+-[4805]- B --> D["Hàng đợi công bằng có trọng số"]
+-[4806]- B --> E["Dung lượng C"]
+-[4807]- B --> F["Wi"]
+-[4808]- B --> G["Wi"]
+-[4809]-```
+-[4810]-</details>
+-[4822]-# 5.4.4 Dịch vụ tích hợp
+-[4828]-# RSVP—Giao thức dự trữ tài nguyên
+-[4840]-<chi tiết>
+-[4841]-<tóm tắt>sơ đồ</tóm tắt>
+-[4843]-```nàng tiên cá
+-[4844]-đồ thị TD
+-[4845]- 1["Người gửi"] --> A["A"]
+-[4846]- 1 --> B["B"]
+-[4847]- 2["Người gửi"] --> C["C"]
+-[4848]- 2 --> D["D"]
+-[4849]- 2 --> E["E"]
+-[4850]- 2 --> F["F"]
+-[4851]- 3["Gửi"] --> J["J"]
+-[4852]- 4["Gửi"] --> K["K"]
+-[4853]- 5["Gửi"] --> L["L"]
+-[4854]- 6["Gửi"] --> H["H"]
+-[4855]- 7["Gửi"] --> Tôi["Tôi"]
+-[4856]- 8["Gửi"] --> J["J"]
+-[4857]- 9["Gửi"] --> K["K"]
+-[4858]- 10["Gửi"] --> L["L"]
+-[4859]- 11["Gửi"] --> H["H"]
+-[4860]- 12["Gửi"] --> Tôi["Tôi"]
+-[4861]- 13["Gửi"] --> J["J"]
+-[4862]- 14["Gửi"] --> K["K"]
+-[4863]- 15["Gửi"] --> L["L"]
+-[4864]- 16["Gửi"] --> H["H"]
+-[4865]- 17["Gửi"] --> Tôi["Tôi"]
+-[4866]- 18["Gửi"] --> J["J"]
+-[4867]- 19["Gửi"] --> K["K"]
+-[4868]- 20["Gửi"] --> L["L"]
+-[4869]- 21["Gửi"] --> H["H"]
+-[4870]- 22["Gửi"] --> Tôi["Tôi"]
+-[4871]- 23["Gửi"] --> J["J"]
+-[4872]- 24["Gửi"] --> K["K"]
+-[4873]- 25["Gửi"] --> L["L"]
+-[4874]- 26["Gửi"] --> H["H"]
+-[4875]- 27["Gửi"] --> Tôi["Tôi"]
+-[4876]- 28["Gửi"] --> J["J"]
+-[4877]- 29["Gửi"] --> K["K"]
+-[4878]- 30["Gửi"] --> L["L"]
+-[4879]- 31["Gửi"] --> H["H"]
+-[4880]- 32["Gửi"] --> Tôi["Tôi"]
+-[4881]- 33["Gửi"] --> J["J"]
+-[4882]- 34["Gửi"] --> K["K"]
+-[4883]- 35["Gửi"] --> L["L"]
+-[4884]- 36["Gửi"] --> H["H"]
+-[4885]- 37["Gửi"] --> Tôi["Tôi"]
+-[4886]- 38["Gửi"] --> J["J"]
+-[4887]- 39["Gửi"] --> K["K"]
+-[4888]-```
+-[4889]-</details>
+-[4891]-(a)
+-[4895]-<chi tiết>
+-[4896]-<tóm tắt>sơ đồ</tóm tắt>
+-[4898]-```nàng tiên cá
+-[4899]-đồ thị TD
+-[4900]- A["1"] --> B["A"]
+-[4901]- B --> E["E"]
+-[4902]- E --> H["H"]
+-[4903]- H --> J["J"]
+-[4904]- H --> K["K"]
+-[4905]- H --> L["L"]
+-[4906]- J --> 3["3"]
+-[4907]- K --> 4["4"]
+-[4908]- L --> 5["5"]
+-[4909]- B --> B
+-[4910]- C["2"] --> F["F"]
+-[4911]- D["D"] --> E
+-[4912]- G["G"] --> H
+-[4913]- Tôi["Tôi"] --> H
+-[4914]- kiểu A điền:#f9f,đột quỵ:#333
+-[4915]- kiểu B điền:#ccf,đột quỵ:#333
+-[4916]- kiểu C điền:#cfc,đột quỵ:#333
+-[4917]- kiểu D điền:#cfc,đột quỵ:#333
+-[4918]- kiểu E điền:#fcc,đột quỵ:#333
+-[4919]- kiểu F điền:#fcc,đột quỵ:#333
+-[4920]- kiểu G điền:#fcc,đột quỵ:#333
+-[4921]- kiểu H điền:#fcc,đột quỵ:#333
+-[4922]- kiểu J điền:#cff,đột quỵ:#333
+-[4923]- kiểu K điền:#cff,đột quỵ:#333
+-[4924]- kiểu L điền:#cff,đột quỵ:#333
+-[4925]-```
+-[4926]-</details>
+-[4928]-(b)
+-[4932]-<chi tiết>
+-[4933]-<tóm tắt>sơ đồ</tóm tắt>
+-[4935]-```nàng tiên cá
+-[4936]-đồ thị TD
+-[4937]- 1 --> A
+-[4938]- 2 --> C
+-[4939]- A --> E
+-[4940]- B --> E
+-[4941]- C --> E
+-[4942]- D --> E
+-[4943]- E --> H
+-[4944]- F --> H
+-[4945]- G --> H
+-[4946]- H --> J
+-[4947]- H --> K
+-[4948]- H --> L
+-[4949]- J --> 3
+-[4950]- K --> 4
+-[4951]- L --> 5
+-[4952]-```
+-[4953]-</details>
+-[4955]-(c)   
+-[4966]-<chi tiết>
+-[4967]-<tóm tắt>sơ đồ</tóm tắt>
+-[4969]-```nàng tiên cá
+-[4970]-đồ thị TD
+-[4971]- A["1"] --> B["B"]
+-[4972]- B --> C["C"]
+-[4973]- D["D"] --> E["E"]
+-[4974]- E --> F["F"]
+-[4975]- G["G"] --> H["H"]
+-[4976]- H --> I["I"]
+-[4977]- J["J"] --> K["K"]
+-[4978]- K --> L["L"]
+-[4979]- kiểu A điền:#f9f,đột quỵ:#333
+-[4980]- kiểu B điền:#ccf,đột quỵ:#333
+-[4981]- kiểu C điền:#cfc,đột quỵ:#333
+-[4982]- kiểu D điền:#fff,đột quỵ:#333
+-[4983]- kiểu E điền:#fff,đột quỵ:#333
+-[4984]- kiểu F điền:#fff,đột quỵ:#333
+-[4985]- kiểu G tô màu:#fff,đột quỵ:#333
+-[4986]- kiểu H tô màu:#fff,đột quỵ:#333
+-[4987]- kiểu tôi điền:#fff,đột quỵ:#333
+-[4988]- lưu ý quyền H Bandwidth dành riêng cho nguồn 1
+-[4989]-```
+-[4990]-</details>
+-[4992]-(a)
+-[4996]-<chi tiết>
+-[4997]-<tóm tắt>sơ đồ</tóm tắt>
+-[4999]-```nàng tiên cá
+-[5000]-đồ thị TD
+-[5001]- A["Nút A"] --> B["Nút B"]
+-[5002]- B --> C["Nút C"]
+-[5003]- C --> D["Nút D"]
+-[5004]- D --> E["Nút E"]
+-[5005]- E --> F["Nút F"]
+-[5006]- F --> G["Nút G"]
+-[5007]- G --> H["Nút H"]
+-[5008]- H --> I["Nút I"]
+-[5009]- Tôi --> J["Nút J"]
+-[5010]- J --> K["Nút K"]
+-[5011]- K --> L["Nút L"]
+-[5012]- L --> M["Nút M"]
+-[5013]- M --> N["Nút N"]
+-[5014]- N --> O["Nút O"]
+-[5015]- O --> P["Nút P"]
+-[5016]- P --> Q["Nút Q"]
+-[5017]- Q --> R["Nút R"]
+-[5018]- R --> S["Nút S"]
+-[5019]- S --> T["Nút T"]
+-[5020]- T --> U["Nút U"]
+-[5021]- U --> V["Nút V"]
+-[5022]- V --> W["Nút W"]
+-[5023]- W --> X["Nút X"]
+-[5024]- X --> Y["Nút Y"]
+-[5025]- Y --> Z["Nút Z"]
+-[5026]-```
+-[5027]-</details>
+-[5029]-(b)
+-[5033]-<chi tiết>
+-[5034]-<tóm tắt>sơ đồ</tóm tắt>
+-[5036]-```nàng tiên cá
+-[5037]-đồ thị TD
+-[5038]- 1 --> A
+-[5039]- 2 --> C
+-[5040]- A --> E
+-[5041]- E --> H
+-[5042]- H --> K
+-[5043]- K --> L
+-[5044]- L --> 4
+-[5045]- 4 --> 3
+-[5046]- 3 --> J
+-[5047]- J --> G
+-[5048]- G --> D
+-[5049]- D --> B
+-[5050]- B --> C
+-[5051]- C --> F
+-[5052]- F --> I
+-[5053]- Tôi --> 5
+-[5054]-```
+-[5055]-</details>
+-[5057]-(c)   
+-[5068]-# 5.4.5 Dịch vụ khác biệt
+-[5082]-# Chuyển tiếp nhanh
+-[5092]-<chi tiết>
+-[5093]-<tóm tắt>sơ đồ</tóm tắt>
+-[5095]-```nàng tiên cá
+-[5096]-đồ thị LR
+-[5097]- A["Gói nhanh"] --> B["Gói thông thường"]
+-[5098]- B --> C["Các hạt được phân bố trong cấu trúc hình trụ"]
+-[5099]-```
+-[5100]-</details>
+-[5102]-Hình 5-34. Các gói gửi nhanh trải nghiệm mạng không có lưu lượng truy cập.
+-[5106]-# Chuyển tiếp được đảm bảo
+-[5118]-<chi tiết>
+-[5119]-<tóm tắt>sơ đồ</tóm tắt>
+-[5121]-```nàng tiên cá
+-[5122]-đồ thị LR
+-[5123]- A["Nguồn gói"] --> B["Bộ phân loại"]
+-[5124]- B --> C["Cảnh sát"]
+-[5125]- C --> D["Mười hai lớp ưu tiên/loại bỏ"]
+-[5126]- D --> E["Bộ định tuyến"]
+-[5127]- E --> F["Hàng đợi công bằng có trọng số"]
+-[5128]- G["Gói có dấu DiffServ"] --> E
+-[5129]- H["Vàng"] --> E
+-[5130]- I["Silver"] --> E
+-[5131]- J["Đồng"] --> E
+-[5132]-```
+-[5133]-</details>
+-[5135]-Hình 5-35. Có thể triển khai chuyển tiếp đảm bảo.
+-[5139]-# 5.5 INTERNETWORK
+-[5143]-# 5.5.1 Internetworks: Tổng quan
+-[5154]-/
+-[5161]-# 5.5.2 Mạng khác nhau như thế nào
+-[5177]-# 5.5.3 Kết nối các mạng không đồng nhất

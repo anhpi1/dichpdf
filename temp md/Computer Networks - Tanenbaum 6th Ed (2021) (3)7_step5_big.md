@@ -1,0 +1,269 @@
+-[1]-CROVELLA, M., and KRISHNAMURTHY, B.: Internet Measurement, New York: John Wiley & Sons, 2006.   
+-[2]-CUEVAS, R., KRYCZKA, M., GINZALEZ, R., CUEVAS, A., and AZCORRZ, A.: “Torrent-Guard: Stopping Scam and Malware Distribution in the BitTorrent Ecosystem,” Computer Networks, vol. 59, pp. 77–90, 2014.   
+-[3]-DAEMEN, J., and RIJMEN, V.: The Design of Rijndael, Berlin: Springer-Verlag, 2002.   
+-[4]-DAGON, D., ANTONAKAKIS, M., VIXIE, P., JINMEI, T., and LEE, W.: “Increased DNS Forgery Resistance Through 0x20-bit Encoding,” Proceedings of the 15th ACM Conf. on Computer and Commun. Security, ACM, pp. 211–222, 2008.   
+-[5]-DALAL, Y., and METCLFE, R.: “Reverse Path Forwarding of Broadcast Packets,” Commun. of the ACM, vol. 21, pp. 1040–1048, Dec. 1978.   
+-[6]-DAN, K., KITAGAWA, N., SAKURABA, S., and YAMAI, N.: “Spam Domain Detection Method Using Active DNS Data and E-Mail Reception Log,” Proc. 43rd Computer Softw. and Appl. Conf., IEEE, pp. 896–899, 2019.   
+-[7]-DAVIE, B., and FARREL, A.: MPLS: Next Steps, San Francisco: Morgan Kaufmann, 2008.   
+-[8]-DAVIE, B., and REKHTER, Y.: MPLS Technology and Applications, San Francisco: Morgan Kaufmann, 2000.   
+-[9]-DAVIES, J.: Understanding IPv6, 2nd ed., Redmond, WA: Microsoft Press, 2008.   
+-[10]-DAVIS, J.: Wifi Technology: Advances and Applications, New York: NY Research Press, 2018.   
+-[11]-DAY, J.D.: “The (Un)Revised OSI Reference Model,” Computer Commun. Rev., vol. 25, pp. 39–55, Oct. 1995.   
+-[12]-DAY, J.D., and ZIMMERMANN, H.: “The OSI Reference Model,” Proc. of the IEEE, vol. 71, pp. 1334–1340, Dec. 1983.   
+-[13]-DE MARCO, G., and KOWALSKI, D.: “Contention Resolution in a Nonsynchronized Multiple Access Channel,” J. of Theoretical Computer Science, vol. 689, pp. 1–13, Aug. 2017.   
+-[14]-DEAN, J., and GHEMAWAT, S.: “MapReduce: a Flexible Data Processing Tool,” Commun. of the ACM, vol. 53, pp. 72–77, Jan. 2008.   
+-[15]-DEERING, S.E.: “SIP: Simple Internet Protocol,” IEEE Network Magazine, vol. 7, pp. 16–28, May/June 1993.   
+-[16]-DEERING, S.E., and CHERITON, D.: “Multicast Routing in Datagram Networks and Extended LANs,” ACM Trans. on Computer Systems, vol. 8, pp. 85–110, May 1990.   
+-[17]-DEMERS, A., KESHAV, S., and SHENKER, S.: “Analysis and Simulation of a Fair Queueing Algorithm,” Internetwork: Research and Experience, vol. 1, pp. 3–26, Sept. 1990.   
+-[18]-DENNING, D.E., and SACCO, G.M.: “Timestamps in Key Distribution Protocols,” Commun. of the ACM, vol. 24, pp. 533–536, Aug. 1981.   
+-[19]-DIFFIE, W., and HELLMAN, M.E.: “Exhaustive Cryptanalysis of the NBS Data Encryption Standard,” IEEE Computer, vol. 10, pp. 74–84, June 1977.
+-[21]-DIFFIE, W., and HELLMAN, M.E.: “New Directions in Cryptography,” IEEE Trans. on Information Theory, vol. IT-2, pp. 644–654, Nov. 1976.   
+-[22]-DIJKSTRA, E.W.: “A Note on Two Problems in Connexion with Graphs,” Numer. Math., vol. 1, pp. 269–271, Oct. 1959.   
+-[23]-DIZDAREVIC, J., CARPIO, D., JUKAN, A., and MASIP-BRUIN, X.: “A Survey of Communication Protocols for Internet of Things and Related Challenges of Fog and Cloud Computing Integration,” ACM Computing Surveys, vol. 51, Art. 116, Jan. 2019.   
+-[24]-DONAHOO, M., and CALVERT, K.: TCP/IP Sockets in C, 2nd ed., San Francisco: Morgan Kaufmann, 2009.   
+-[25]-DONAHOO, M., and CALVERT, K.: TCP/IP Sockets in Java, 2nd ed., San Francisco: Morgan Kaufmann, 2008.   
+-[26]-DORFMAN, R.: “Detection of Defective Members of a Large Population,” Annals Math. Statistics, vol. 14, pp. 436–440, 1943.   
+-[27]-DU, W.: Computer & Internet Security: A Hands-on Approach, 2nd ed." , Seattle: Amazon, 2019.   
+-[28]-DUTCHER, B.: The NAT Handbook, New York: John Wiley & Sons, 2001.   
+-[29]-EL GAMAL, T.: “A Public-Key Cryptosystem and a Signature Scheme Based on Discrete Logarithms,” IEEE Trans. on Information Theory, vol. IT-1, pp. 469–472, July 1985.   
+-[30]-ESPOSITO, V.: Cryptography for Beginners: a Useful Support for Understanding, Seattle: Amazon Digital Services, 2018.   
+-[31]-FALL, K.: “A Delay-Tolerant Network Architecture for Challenged Internets,” Proc. SIGCOMM 2003 Conf., ACM, pp. 27–34, Aug. 2003.   
+-[32]-FAWAZ, K., and SHIN, K.G.: “Security and Privacy in the Internet of Things,” IEEE Computer, vol. 52, pp. 40–49, Apr. 2019.   
+-[33]-FEAMSTER, N., BALAKRISHNAN, H., REXFORD, J., SHAIKH, A., and VAN DER MERWE, J.: “The Case for Separating Routing from Routers,” Proc. SIGCOMM Workshop on Future Directions in Network Architecture, ACM, pp. 5–12, 2004.   
+-[34]-FEAMSTER, N., and LIVINGOOD, J.: “Internet Speed Measurement: Current Challenges and Future Recommendations,” Commun. of the ACM, ACM, 2020.   
+-[35]-FEAMSTER, N., REXFORD, J., and ZEGURA, E.: “The Road to SDN,” ACM Queue, vol. 11, p. 20, Dec. 2013.   
+-[36]-FENNER, B., HANDLEY, M., HOLBROOK, H., and KOUVELAS, I.: “Protocol Independent Multicast-Sparse Mode (PIM-SM),” RFC 4601, Aug. 2006.   
+-[37]-FERGUSON, N., SCHNEIER, B., and KOHNO, T.: Cryptography Engineering: Design Principles and Practical Applications, New York: John Wiley & Sons, 2010.   
+-[38]-FLETCHER, J.: “An Arithmetic Checksum for Serial Transmissions,” IEEE Trans. on Commun., vol. COM-0, pp. 247–252, Jan. 1982.   
+-[39]-FLOYD, S., HANDLEY, M., PADHYE, J., and WIDMER, J.: “Equation-Based Congestion Control for Unicast Applications,” Proc. SIGCOMM 2000 Conf., ACM, pp. 43–56, Aug. 2000.
+-[41]-FLOYD, S., and JACOBSON, V.: “Random Early Detection for Congestion Avoidance,” IEEE/ACM Trans. on Networking, vol. 1, pp. 397–413, Aug. 1993.   
+-[42]-FLUHRER, S., MANTIN, I., and SHAMIR, A.: “Weakness in the Key Scheduling Algorithm of RC4,” Proc. Eighth Ann. Workshop on Selected Areas in Cryptography, Springer-Verlag LNCS 2259, pp. 1–24, 2001.   
+-[43]-FONTUGNE, R., ABRY, P., FUKUDA, K., VEITCH, D., BORGNAT, P., and WENDT, H.: “Scaling in Internet Traffic: A 14 Year and 3 Day Longitudinal Study, With Multiscale Analyses and Random Projections,” IEEE/ACM Trans. on Networking, vol. 25, pp. 2152–2165, Aug. 2017.   
+-[44]-FORD, B.: “Structured Streams: A New Transport Abstraction,” Proc. SIGCOMM 2007 Conf., ACM, pp. 361–372, 2007.   
+-[45]-FORD, L.R., Jr., and FULKERSON, D.R.: Flows in Networks, Princeton, NJ: Princeton University Press, 1962.   
+-[46]-FORD, W., and BAUM, M.S.: Secure Electronic Commerce, Upper Saddle River, NJ: Prentice Hall, 2000.   
+-[47]-FORNEY, G.D.: “The Viterbi Algorithm,” Proc. of the IEEE, vol. 61, pp. 268–278, Mar. 1973.   
+-[48]-FOSTER, N., HARRISON, R., FREEDMAN, M., MONSANTO, C., REXFORD, J., STORY, A., and WALKER, D.: “Frenetic: A Network Programming Language,” ACM Sigplan Notices, vol. 46, pp. 279–291, Sep. 2011.   
+-[49]-FRANCIS, P.: “A Near-Term Architecture for Deploying Pip,” IEEE Network Magazine, vol. 7, pp. 30–37, May/June 1993.   
+-[50]-FRASER, A.G.: “Towards a Universal Data Transport System,” IEEE J. on Selected Areas in Commun., vol. 5, pp. 803–816, Nov. 1983.   
+-[51]-FRIDRICH, J.: Steganography in Digital Media: Principles, Algorithms, and Applications, Cambridge: Cambridge University Press, 2009.   
+-[52]-FULLER, V., and LI, T.: “Classless Inter-domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan,” RFC 4632, Aug. 2006.   
+-[53]-GALLAGHER, R.G.: “A Minimum Delay Routing Algorithm Using Distributed Computation,” IEEE Trans. on Commun., vol. COM-5, pp. 73–85, Jan. 1977.   
+-[54]-GALLAGHER, R.G.: “Low-Density Parity Check Codes,” IRE Trans. on Information Theory, vol. 8, pp. 21–28, Jan. 1962.   
+-[55]-GARCIA-LUNA-ACEVES, J.: “Carrier-Sense Multiple Access with Collision Avoidance and Detection,” Proc. 20th Int’l Conf. on Modelling, Analysis, and Simulation of Wireless and Mobile Systems, ACM, pp. 53–61, Nov. 2017.   
+-[56]-GETTYS, J.: “Bufferbloat: Dark Buffers in the Internet,” IEEE Internet Computing, IEEE, p. 96, 2011.   
+-[57]-GILDER, G.: “Metcalfe’s Law and Legacy,” Forbes ASAP, Sept. 13, 1993.   
+-[58]-GORALSKI, W.: The Illustrated Network: How TCP/IP Works in a Modern Network, 2nd ed., San Francisco: Morgan Kaufmann, 2017.
+-[60]-GRAYSON, M., SHATZKAMER, K., and WAINER, S.: IP Design for Mobile Networks, Indianapolis, IN: Cisco Press, 2009.   
+-[61]-GROBE, K., and EISELT, M.: Wavelength Division Multiplexing: A Practical Engineering Guide, New York: John Wiley & Sons, 2013.   
+-[62]-GROBE, K., and ELBERS, J.: “PON in Adolescence: From TDMA to WDM-PON,” IEEE Commun. Magazine, vol. 46, pp. 26–34, Jan. 2008.   
+-[63]-GROSS, G., KAYCEE, M., LIN, A., MALIS, A., and STEPHENS, J.: “The PPP Over AAL5,” RFC 2364, July 1998.   
+-[64]-GUPTA, A., HARRISON, R., CANINI, M., FEAMSTER, N., REXFORD, J., and WILLINGER, W.: “Sonata: Query-driven Streaming Network Telemetry,” Proc. SIGCOMM 2018 Conf., ACM, pp. 357–371, 2018.   
+-[65]-HA, S., RHEE, I., and LISONG, X.: “CUBIC: A New TCP-Friendly High-Speed TCP Variant,” SIGOPS Oper. Syst. Rev., vol. 42, pp. 64–74, June 2008.   
+-[66]-HALLBERG, G: Quality of Service in Modern Packet Networks, Seattle: Amazon, 2019.   
+-[67]-HALPERIN, D., HEYDT-BENJAMIN, T., RANSFORD, B., CLARK, S., DEFEND, B., MORGAN, W., FU, K., KOHNO, T., and MAISEL, W.: “Pacemakers and Implantable Cardiac Defibrillators: Software Radio Attacks and Zero-Power Defenses,” IEEE Symp. on Security and Privacy, pp. 129–142, May 2008.   
+-[68]-HALPERIN, D., HU, W., SHETH, A., and WETHERALL, D.: “802.11 with Multiple Antennas for Dummies,” Computer Commun. Rev., vol. 40, pp. 19–25, Jan. 2010.   
+-[69]-HAMMING, R.W.: “Error Detecting and Error Correcting Codes,” Bell System Tech. J., vol. 29, pp. 147–160, Apr. 1950.   
+-[70]-HARTE, L: Introduction to Cable TV (Catv): Systems, Services, Operation, and Technology, Morrisville, NC: DiscoverNet Publishing, 2017.   
+-[71]-HARTE, L, BROMLEY, B, and DAVIS, M.: Introduction to CDMA, Fayetteville, NC: Phoenix Global Support, 2012.   
+-[72]-HARTE, L., KELLOGG, S., DREHER, R., and SCHAFFNIT, T.: The Comprehensive Guide to Wireless Technology, Fuquay-Varina, NC: APDG Publishing, 2000.   
+-[74]-HAWLEY, G.T.: “Historical Perspectives on the U.S. Telephone Loop,” IEEE Commun. Magazine, vol. 29, pp. 24–28, Mar. 1991.   
+-[75]-HEGARTY, M.T., and KEANE, A.J.: Steganography, The World of Secret Communications, Amazon CreateSpace, 2018.   
+-[76]-HELD, G.: A Practical Guide to Content Delivery Networks, 2nd ed., Boca Raton, FL: CRC Press, 2010.   
+-[77]-HEUSSE, M., ROUSSEAU, F., BERGER-SABBATEL, G., DUDA, A.: “Performance Anomaly of 802.11b,” Proc. INFOCOM Conf., IEEE, pp. 836–843, 2003.   
+-[78]-HIERTZ, G., DENTENEER, D., STIBOR, L., ZANG, Y., COSTA, X., and WALKE, B.: “The IEEE 802.11 Universe,” IEEE Commun. Magazine, vol. 48, pp. 62–70, Jan. 2010.
+-[80]-HOE, J.: “Improving the Start-up Behavior of a Congestion Control Scheme for TCP,” Proc. SIGCOMM ’96 Conf., ACM, pp. 270–280, 1996.   
+-[81]-HU, Y., and LI, V.O.K.: “Satellite-Based Internet: A Tutorial,” IEEE Commun. Magazine, vol. 30, pp. 154–162, Mar. 2001.   
+-[82]-HUANG, T.Y., JOHARI, R., MCKEOWN, N., TRUNNELL, M. and WATSON, M.: “A Buffer-based Approach to Rate Adaptation: Evidence from a Large Video Streaming Service,” Proc. SIGCOMM 2014 Conf., ACM, pp. 187–198, 2014.   
+-[83]-HUI, R.: Introduction to Fiber-Optic Communications, London: Academic Press, 2020.   
+-[84]-HUITEMA, C.: Routing in the Internet, 2nd ed., Upper Saddle River, NJ: Prentice Hall, 1999.   
+-[85]-HULL, B., BYCHKOVSKY, V., CHEN, K., GORACZKO, M., MIU, A., SHIH, E., ZHANG, Y., BALAKRISHNAN, H., and MADDEN, S.: “CarTel: A Distributed Mobile Sensor Computing System,” Proc. Sensys 2006 Conf., ACM, pp. 125–138, Nov. 2006.   
+-[87]-IRMER, T.: “Shaping Future Telecommunications: The Challenge of Global Standardization,” IEEE Commun. Magazine, vol. 32, pp. 20–28, Jan. 1994.   
+-[88]-JACOBSON, V.: “Compressing TCP/IP Headers for Low-Speed Serial Links,” RFC 1144, Feb. 1990.   
+-[89]-JACOBSON, V.: “Congestion Avoidance and Control,” Proc. SIGCOMM ’88 Conf., ACM, pp. 314–329, 1988.   
+-[90]-JUANG, P., OKI, H., WANG, Y., MARTONOSI, M., PEH, L., and RUBENSTEIN, D.: “Energy-Efficient Computing for Wildlife Tracking: Design Tradeoffs and Early Experiences with ZebraNet,” SIGOPS Oper. Syst. Rev., vol. 36, pp. 96–107, Oct. 2002.   
+-[91]-KAMOUN, F., and KLEINROCK, L.: “Stochastic Performance Evaluation of Hierarchical Routing for Large Networks,” Computer Networks, vol. 3, pp. 337–353, Nov. 1979.   
+-[92]-KARAGIANNIS, V., VENITO, A., COELHO, R., BORKOWSKI, M, and FOHLER, G.: “Edge Computing with Peer to Peer Interactions: Use Cases and Impact,” Proc. Workshop on Fog Computing and the IoT, ACM, pp. 46–50, Apr. 2019.   
+-[93]-KARN, P.: “MACA—A New Channel Access Protocol for Packet Radio,” ARRL/CRRL Amateur Radio Ninth Computer Networking Conf., pp. 134–140, 1990.   
+-[94]-KARN, P. and PARTRIDGE, C.: “Improving Round-Trip Time Estimates in Reliable Transport Protocols,” ACM SIGCOMM Computer Commun. Review, ACM, pp. 2–7, 1987.   
+-[95]-KASIM, A.: Delivering Carrier Ethernet: Extending Ethernet Beyond the LAN, New York: McGraw-Hill, 2008.   
+-[96]-KATABI, D., HANDLEY, M., and ROHRS, C.: “Congestion Control for High Bandwidth-Delay Product Networks,” Proc. SIGCOMM 2002 Conf., ACM, pp. 89–102, 2002.   
+-[97]-KATZ, D., and FORD, P.S.: “TUBA: Replacing IP with CLNP,” IEEE Network Magazine, vol. 7, pp. 38–47, May/June 1993.   
+-[98]-KAUFMAN, C., PERLMAN, R., and SPECINER, M.: Network Security, Upper Saddle River, NJ: Prentice Hall, 2002.
+-[100]-KENT, C., and MOGUL, J.: “Fragmentation Considered Harmful,” Proc. SIGCOMM ’87 Conf., ACM, pp. 390–401, 1987.   
+-[101]-KHANNA, A. and ZINKY, J.: “The Revised ARPANET Routing Metric,” Proc. SIGCOMM ’89 Conf., ACM, pp. 45–56, 1989.   
+-[102]-KIM, H., REICH, J., GUPTA, A., SHAHBAZ, M., FEAMSTER, N. and CLARK, R.: “Kinetic: Verifiable Dynamic Network Control,” 12th USENIX Sym. on Networked Systems Design and Implementation, ACM, pp. 59–72, 2015.   
+-[103]-KINNEAR, E., McMANUS, P., and WOOD, C: “Oblivious DNS over HTTPS,” IETF Network Working Group Internet Draft, 2019.   
+-[104]-KLEINROCK, L.: “Power and Other Deterministic Rules of Thumb for Probabilistic Problems in Computer Communications,” Proc. Int’l Conf. on Commun., pp. 43.1.1--43.1.10, 1979.   
+-[105]-KLEINROCK, L., and TOBAGI, F.: “Random Access Techniques for Data Transmission over Packet-Switched Radio Channels,” Proc. Nat. Computer Conf., pp. 187–201, 1975.   
+-[106]-KOHLER, E., HANDLEY, H., and FLOYD, S.: “Designing DCCP: Congestion Control without Reliability,” Proc. SIGCOMM 2006 Conf., ACM, pp. 27–38, 2006.   
+-[107]-KOOPMAN, P.: “32-Bit Cyclic Redundancy Codes for Internet Applications,” Proc. Intl. Conf. on Dependable Systems and Networks., IEEE, pp. 459–472, 2002.   
+-[108]-KRAFT, J, and WASHINGTON, L.: An Introduction to Number Theory with Cryptography, 2nd ed., London: Chapman and Hall, 2018.   
+-[109]-KUMAR, R.: All about Steganography and Detection of Stegano Images, Riga, Latvia: Lap Lambert Academic Publishing, 2018.   
+-[110]-KUROSE, J., and ROSS, K: Computer Networking: A Top-Down Approach, 7th ed. Upper Saddle River, NJ: Pearson, 2016.   
+-[111]-KUSZYK, A., and HAMMOUDEH, M.: “Contemporary Alternatives to Traditional Processor Design in the Post Moore’s Law Era,” Proc. Second Int’l Conf. on Future Networks and Distributed Systems,, ACM, Art. 46, 2018.   
+-[112]-LABOVITZ, C., AHUJA, A., BOSE, A., and JAHANIAN, F.: “Delayed Internet Routing Convergence,” IEEE/ACM Trans. on Networking, vol. 9, pp. 293–306, June 2001.   
+-[113]-LAINO, J.: The Telecom Handbook, New York: CMP Books, 2017.   
+-[114]-LAM, C.K.M., and TAN, B.C.Y.: “The Internet Is Changing the Music Industry,” Commun. of the ACM, vol. 44, pp. 62–66, Aug. 2001.   
+-[115]-LAMPARTER, O., FANG, L., BISCHOFF, J.-C., REITMANN, M., SCHWENDENER, R., ZASOWSKI, T.: “Multi-Gigabit over Copper Access Networks: Architectural Evolution and Techno-Economic Analysis,” IEEE Commun. Magazine, vol. 57, pp 22–27, Aug. 2019.   
+-[116]-LE FEUVRE, J., CONCOLATO, C., BOUZAKARIA, N., and NGUYEN, V.: “MPEG-DASH for Low Latency and Hybrid Streaming Services,” Proc. 23rd Int’l conf. on Multimedia, ACM, pp. 751–752, June 2015.
+-[118]-LEMON, J.: “Resisting SYN Flood DOS Attacks with a SYN Cache,” Proc. BSDCon Conf., USENIX, pp. 88–98, 2002.   
+-[120]-LI, B., WANG, Z., LIU, J., and ZHU, W.: “Two Decades of Internet Video Streaming: A Retrospective View,” ACM Trans. on Multimedia Computing, vol. 9, Art. 33, Oct. 2013.   
+-[121]-LI, M., AGRAWAL, D., GANESAN, D., and VENKATARAMANI, A.: “Block-Switched Networks: A New Paradigm for Wireless Transport,” Proc. NSDI 2009 Conf., USENIX, pp. 423–436, 2009.   
+-[122]-LI, Z., LEVIN, D., SPRING, N., and BHATTACHARJEE, B: “Internet Anycast: Performance, Problems, and Potential,” Proc. SIGCOMM 2018 Conf., pp. 59–73, Aug. 2018.   
+-[123]-LIN, S., and COSTELLO, D.: Error Control Coding, 2nd ed., Upper Saddle River, NJ: Pearson Education, 2004.   
+-[124]-LUBACZ, J., MAZURCZYK, W., and SZCZYPIORSKI, K.: “Vice over IP,” IEEE Spectrum, pp. 42–47, Feb. 2010.   
+-[125]-McKEOWN, N., ANDERSON, T., BALAKRISHNAN, H., PARULKAR, G., PETERSON, L., REXFORD, J., SHENKER, S. and TURNER, J.: “OpenFlow: Enabling Innovation in Campus Networks,” Computer Commun. Review, vol. 38, pp. 69–74, Apr. 2008.   
+-[126]-MACEDONIA, M.R.: “Distributed File Sharing,” IEEE Computer, vol. 33, pp. 99–101, 2000.   
+-[127]-MALIS, A., and SIMPSON, W.: “PPP over SONET/SDH,” RFC 2615, June 1999.   
+-[128]-MANGLA, T., HALEPOVIC, E., AMMAR, M. and ZEGURA, E.: “eMIMIC: Estimating HTTP-Based Video QoE Metrics from Encrypted Network Traffic,” Network Traffic Measurement and Analysis Conf., IEEE, pp. 1–8, 2018.   
+-[129]-MASSEY, J.L.: “Shift-Register Synthesis and BCH Decoding,” IEEE Trans. on Information Theory, vol. IT-5, pp. 122–127, Jan. 1969.   
+-[130]-MATSUI, M.: “Linear Cryptanalysis Method for DES Cipher,” Advances in Cryptology—Eurocrypt 1993 Proceedings, Springer-Verlag LNCS 765, pp. 386–397, 1994.   
+-[131]-MAZIERES, D., and KAASHOEK, M.F.: “The Design, Implementation, and Operation of an Email Pseudonym Server,” Proc. Fifth Conf. on Computer and Commun. Security, ACM, pp. 27–36, 1998.   
+-[132]-McCULLOUGH, B.: How the Internet Happened: From Netscape to the iPhone, New York: Liveright, 2018.   
+-[133]-MENASCHE, D.S., ROCHA, D.A., ANTONIO, A., LI, B., TOWSLEY, D. and VENKATARAMANI, A.: “Content Availability and Bundling in Swarming Systems,” IEEE/ACM Trans. on Networking, IEEE, pp.580–593, 2013.   
+-[134]-MENEZES, A.J., and VANSTONE, S.A.: “Elliptic Curve Cryptosystems and Their Implementation,” Journal of Cryptology, vol. 6, pp. 209–224, 1993.   
+-[135]-MERKLE, R.C., and HELLMAN, M.: “Hiding and Signatures in Trapdoor Knapsacks,” IEEE Trans. on Information Theory, vol. IT-4, pp. 525–530, Sept. 1978.
+-[137]-METCALFE, R.M.: “Metcalfe’s Law after 40 Years of Ethernet,” IEEE Computer, vol. 46, pp. 26–31, 2013.   
+-[138]-METCALFE, R.M.: “Computer/Network Interface Design: Lessons from Arpanet and Ethernet,” IEEE J. on Selected Areas in Commun., vol. 11, pp. 173–179, Feb. 1993.   
+-[139]-METCALFE, R.M., and BOGGS, D.R.: “Ethernet: Distributed Packet Switching for Local Computer Networks,” Commun. of the ACM, vol. 19, pp. 395–404, July 1976.   
+-[140]-METZ, C: “Interconnecting ISP Networks,” IEEE Internet Computing, vol. 5, pp. 74–80, Mar.–Apr. 2001.   
+-[141]-MISHRA, P.P., KANAKIA, H., and TRIPATHI, S.: “On Hop by Hop Rate-Based Congestion Control,” IEEE/ACM Trans. on Networking, vol. 4, pp. 224–239, Apr. 1996.   
+-[142]-MITRA, J., and NAYAK, T.: “Reconfigurable Very High Throughput Low Latency VLSI (FPGA Design Architecture of CRC 32,” Integration, vol. 56, pp. 1–14, Jan. 2017.   
+-[143]-MOGUL, J.: “IP Network Performance,” in Internet System Handbook, D.C. Lynch and M.Y. Rose (eds.), Boston: Addison-Wesley, pp. 575–575, 1993.   
+-[144]-MOGUL, J., and DEERING, S.: “Path MTU Discovery,” RFC 1191, Nov. 1990.   
+-[145]-MOGUL, J., and MINSHALL, G.: “Rethinking the Nagle Algorithm,” Comput. Commun. Rev., vol. 31, pp. 6–20, Jan. 2001.   
+-[146]-MOY, J.: “Multicast Routing Extensions for OSPF,” Commun. of the ACM, vol. 37, pp. 61–66, Aug. 1994.   
+-[147]-MUYCO, S.D., and HERNANDEZ, A.A.: “Least Significant Bit Hash Algorithm for Digital Image Watermarking Authentication,” Proc. Fifth Int’l Conf. on Computing and Art. Intell, ACM, pp. 150–154, 2019.   
+-[148]-NAGLE, J.: “On Packet Switches with Infinite Storage,” IEEE Trans. on Commun., vol. COM-5, pp. 435–438, Apr. 1987.   
+-[149]-NAGLE, J.: “Congestion Control in TCP/IP Internetworks,” Computer Commun. Rev., vol. 14, pp. 11–17, Oct. 1984.   
+-[150]-NAUGHTON, J.: A Brief History of the Future, Woodstock, NY: Overlook Press, 2000.   
+-[151]-NEEDHAM, R.M., and SCHROEDER, M.D.: “Authentication Revisited,” Operating Systems Rev., vol. 21, p. 7, Jan. 1987.   
+-[152]-NEEDHAM, R.M., and SCHROEDER, M.D.: “Using Encryption for Authentication in Large Networks of Computers,” Commun. of the ACM, vol. 21, pp. 993–999, Dec. 1978.   
+-[153]-NELAKUDITI, S., and ZHANG, Z.-L.: “A Localized Adaptive Proportioning Approach to QoS Routing,” IEEE Commun. Magazine, vol. 40, pp. 66–71, June 2002.   
+-[154]-NIST: “Secure Hash Algorithm,” U.S. Government Federal Information Processing Standard 180, 1993.   
+-[155]-NORTON, W.B.: The Internet Peering Playbook: Connecting to the Core of the Internet, DrPeering Press, 2011.   
+-[156]-NUCCI, A., and PAPAGIANNAKI, D.: Design, Measurement and Management of Large-Scale IP Networks, Cambridge: Cambridge University Press, 2008.
+-[158]-NUGENT, R., MUNAKANA, R., CHIN, A., COELHO, R., and PUIG-SUARI, J.: “The CubeSat: The PicoSatellite Standard for Research and Education,” Proc. SPACE 2008 Conf., AIAA, 2008.   
+-[159]-OLEJNIK, L., CASTELLUCIA, C., and DIAZ, C.: “The Leaking Battery,” Data Privacy Management and Security Assurance Springer, pp. 254–263.   
+-[160]-ORAN, D.: “OSI IS-IS Intra-domain Routing Protocol,” RFC 1142, Feb. 1990.   
+-[161]-OSTERHAGE, W.: Wireless Network Security, 2nd ed., Boca Raton, FL: CRC Press, 2018.   
+-[162]-OTWAY, D., and REES, O.: “Efficient and Timely Mutual Authentication,” Operating Systems Rev., pp. 8–10, Jan. 1987.   
+-[163]-PADHYE, J., FIROIU, V., TOWSLEY, D., and KUROSE, J.: “Modeling TCP Throughput: A Simple Model and Its Empirical Validation,” Proc. SIGCOMM '98 Conf., ACM, pp. 303–314, 1998.   
+-[164]-PALMER, M., KRUGER, T., CHANDRASEKARAN, N., and FELDMANN, A.: “The QUIC Fix for Optimal Video Streaming,” Proc. Workshop on Evolution, Performance, and Interoperability of QUIC, ACM, pp. 43–49, Dec. 2018.   
+-[165]-PARAMESWARAN, M., SUSARLA, A., and WHINSTON, A.B.: “P2P Networking: An Information-Sharing Alternative,” IEEE Computer, vol. 34, pp. 31–38, July 2001.   
+-[166]-PAREKH, A., and GALLAGHER, R.: “A Generalized Processor Sharing Approach to Flow Control in Integrated Services Networks: The Multiple-Node Case,” IEEE/ACM Trans. on Networking, vol. 2, pp. 137–150, Apr. 1994.   
+-[167]-PAREKH, A., and GALLAGHER, R.: “A Generalized Processor Sharing Approach to Flow Control in Integrated Services Networks: The Single-Node Case,” IEEE/ACM Trans. on Networking, vol. 1, pp. 344–357, June 1993.   
+-[168]-PARTRIDGE, C., HUGHES, J., and STONE, J.: “Performance of Checksums and CRCs over Real Data,” Proc. SIGCOMM ’95 Conf., ACM, pp. 68–76, 1995.   
+-[169]-PARTRIDGE, C., MENDEZ, T., and MILLIKEN, W.: “Host Anycasting Service,” RFC 1546, Nov. 1993.   
+-[170]-PATIL, P., BUBANE, V., and PANDHARE, N.: Audio Steganography, Riga, Latvia: Lap Lambert Academic Publishing, 2019.   
+-[171]-PAXSON, V., and FLOYD, S.: “Wide-Area Traffic: The Failure of Poisson Modeling,” IEEE/ACM Trans. on Networking, vol. 3, pp. 226–244, June 1995.   
+-[172]-PEARSON, E.: Fiber Optic Communications For Beginners: The Basics, Fiber Optic Assoc., 2015.   
+-[173]-PERKINS, C.E.: RTP: Audio and Video for the Internet, Boston: Addison-Wesley, 2003.   
+-[174]-PERKINS, C.E.: “IP Mobility Support for IPv4,” RFC 3344, Aug. 2002.   
+-[176]-PERKINS, C.E.: Mobile IP Design Principles and Practices, Upper Saddle River, NJ: Prentice Hall, 1998.
+-[178]-PERKINS, C.E., and ROYER, E.: “The Ad Hoc On-Demand Distance-Vector Protocol,” in Ad Hoc Networking, edited by C. Perkins, Boston: Addison-Wesley, 2001.   
+-[180]-PERLMAN, R.: Network Layer Protocols with Byzantine Robustness, Ph.D. thesis, M.I.T., 1988.   
+-[181]-PERLMAN, R.: “An Algorithm for the Distributed Computation of a Spanning Tree in an Extended LAN,” Proc. SIGCOMM ’85 Conf., ACM, pp. 44–53, 1985.   
+-[182]-PERLMAN, R., and KAUFMAN, C.: “Key Exchange in IPsec,” IEEE Internet Computing, vol. 4, pp. 50–56, Nov.–Dec. 2000.   
+-[183]-PERROS, H.G.: Connection-Oriented Networks: SONET/SDH, ATM, MPLS and Optical Networks, New York: John Wiley & Sons, 2005.   
+-[184]-PETERSON, L., ANDERSON, T., KATTI, S., McKEOWN, N. PARULKAR, G., REXFORD, J., SATYANARAYANAN, M., SUNAY, O. and VAHDAT, A.: “Democratizing the Network Edge,” Computer Commun. Review, vol. 49, pp. 31–36, Apr. 2019.   
+-[185]-PETERSON, W.W., and BROWN, D.T.: “Cyclic Codes for Error Detection,” Proc. IRE, vol. 49, pp. 228–235, Jan. 1961.   
+-[186]-PIATEK, M., ISDAL, T., ANDERSON, T., KRISHNAMURTHY, A., and VENKATARAMANI, V.: “Do Incentives Build Robustness in BitTorrent?,” Proc. NSDI 2007 Conf., USENIX, pp. 1–14, 2007.   
+-[187]-PIATEK, M., KOHNO, T., and KRISHNAMURTHY, A.: “Challenges and Directions for Monitoring P2P File Sharing Networks—or Why My Printer Received a DMCA Take-down Notice,” Third Workshop on Hot Topics in Security, USENIX, July 2008.   
+-[188]-POSTEL, J.: “Internet Control Message Protocols,” RFC 792, Sept. 1981.   
+-[189]-PYLES, J., CARRELL, J.L., and TITTEL, E.: Guide to TCP/IP: IPv6 and IPv4, 5th ed., Boston: Cengage Learning, 2017.   
+-[190]-QUINLAN, J., and SREENAN, C.: “Multi-profile Ultra High Definition (UHD) AVC and HEVC 4K DASH Datasets,” Proc. Ninth Multimedia Systems Conf., ACM, pp. 375–380, June 2018.   
+-[191]-RABIN, J., and McCATHIENEVILE, C.: “Mobile Web Best Practices 1.0,” W3C Recommendation, July 2008.   
+-[192]-RAMACHANDRAN, A., DAS SARMA, A., FEAMSTER, N.: “Bit Store: An Incentive-Compatible Solution for Blocked Downloads in BitTorrent,” Proc. Joint Workshop on Econ. Networked Syst. and Incentive-Based Computing, 2007.   
+-[193]-RAMACHANDRAN, S., GRYYA, T., DAPENA, K., and THOMAS, P.: “The Truth about Faster Internet: It’s Not Worth It,” The Wall Street Journal, p. A1, 2019.   
+-[194]-RAMAKRISHNAN, K.K., FLOYD, S., and BLACK, D.: “The Addition of Explicit Congestion Notification (ECN) to IP,” RFC 3168, Sept. 2001.   
+-[195]-RAMAKRISHNAN, K.K., and JAIN, R.: “A Binary Feedback Scheme for Congestion Avoidance in Computer Networks with a Connectionless Network Layer,” Proc. SIGCOMM '88 Conf., ACM, pp. 303–313, 1988.
+-[197]-RIBEZZO, G., SAMELA, G., PALMISANO, V., DE CICCO, L., and MASCOLO, S.: “A DASH Video Streaming for Immersive Contents,” Proc. Ninth Multimedia Systems Conf., ACM, pp. 525–528, June 2018.   
+-[198]-RIVEST, R.L.: “The MD5 Message-Digest Algorithm,” RFC 1320, Apr. 1992.   
+-[199]-RIVEST, R.L., SHAMIR, A., and ADLEMAN, L.: “On a Method for Obtaining Digital Signatures and Public Key Cryptosystems,” Commun. of the ACM, vol. 21, pp. 120–126, Feb. 1978.   
+-[200]-ROBERTS, L.G.: “Extensions of Packet Communication Technology to a Hand Held Personal Terminal,” Proc. Spring Joint Computer Conf., AFIPS, pp. 295–298, 1972.   
+-[201]-ROBERTS, L.G.: “Multiple Computer Networks and Intercomputer Communication,” Proc. First Symp. on Operating Systems Prin., ACM, pp. 3.1–3.6, 1967.   
+-[202]-ROSE, M.T.: The Simple Book, Upper Saddle River, NJ: Prentice Hall, 1994.   
+-[203]-ROSE, M.T.: The Internet Message, Upper Saddle River, NJ: Prentice Hall, 1993.   
+-[204]-RUIZ-SANCHEZ, M.A., BIER SACK, E.W., and DABBOUS, W.: “Survey and Taxonomy of IP Address Lookup Algorithms,” IEEE Network Magazine, vol. 15, pp. 8–23, Mar.–Apr. 2001.   
+-[205]-SALTZER, J.H., REED, D.P., and CLARK, D.D.: “End-to-End Arguments in System Design,” ACM Trans. on Computer Systems, vol. 2, pp. 277–288, Nov. 1984.   
+-[206]-SANTOS, F.R., DA COSTA CORDEIRO, W.L., GASPARY, L.P., and BARCELLOS, M.P.: "Funnel: Choking Polluters in BitTorrent File Sharing Communities," IEEE Trans. on Network and Service Management, vol. 8, pp. 310–321, April 2011.   
+-[207]-SAROIU, S., GUMMADI, K., and GRIBBLE, S.: “Measuring and Analyzing the Characteristics of Napster & Gnutella Hosts,” Multim. Syst., vol. 9, pp. 170–184, Aug. 2003.   
+-[208]-SCHMITT, P., EDMUNDSON, A., MANKIN, A. and FEAMSTER, N.: “Oblivious DNS: Practical Privacy for DNS Queries,” Proc. on Privacy Enhancing Technologies, pp. 228–244, 2019.   
+-[209]-SCHNEIER, B.: Secrets and Lies, New York: John Wiley & Sons, 2004.   
+-[210]-SCHNORR, C.P.: “Efficient Signature Generation for Smart Cards,” Journal of Cryptology, vol. 4, pp. 161–174, 1991.   
+-[211]-SCHWARTZ, M., and ABRAMSON, N.: “The AlohaNet: Surfing for Wireless Data,” IEEE Commun. Magazine, vol. 47, pp. 21–25, Dec. 2009.   
+-[212]-SENN, J.A.: “The Emergence of M-Commerce,” IEEE Computer, vol. 33, pp. 148–150, Dec. 2000.   
+-[213]-SEVERANCE, C.R.: Introduction to Networking: How the Internet Works, Amazon CreateSpace, 2015.   
+-[214]-SHAIKH, A., REXFORD, J., and SHIN, K.: “Load-Sensitive Routing of Long-Lived IP Flows,” Proc. SIGCOMM ’99 Conf., ACM, pp. 215–226, Sept. 1999.   
+-[215]-SHALUNOV, S., and CARLSON, R.: “Detecting Duplex Mismatch on Ethernet,” Passive and Active Network Measurement, Springer-Verlag LNCS 3431, pp. 3135–3148, 2005.
+-[217]-SHANNON, C.: “A Mathematical Theory of Communication,” Bell System Tech. J., vol. 27, pp. 379–423, July 1948; and pp. 623–656, Oct. 1948.   
+-[218]-SHREEDHAR, M., and VARGHESE, G.: “Efficient Fair Queueing Using Deficit Round Robin,” Proc. SIGCOMM ’95 Conf., ACM, pp. 231–243, 1995.   
+-[219]-SIGANOS, G., FALOUTSOS, M., FALOUTSOS, P., and FALOUTSOS, C.: “Power Laws and the AS-level Internet Topology,” IEEE/ACM Trans. on Networking, vol. 11, pp. 514–524, Aug. 2003.   
+-[220]-SIMPSON, W.: Video Over IP, 2nd ed., Burlington, MA: Focal Press, 2008.   
+-[221]-SIMPSON, W.: “The Point-to-Point Protocol (PPP),” RFC 1661, July 1994a.   
+-[222]-SIMPSON, W.: “PPP in HDLC-like Framing,” RFC 1662, July 1994b.   
+-[223]-SIU, K., and JAIN, R.: “A Brief Overview of ATM: Protocol Layers, LAN Emulation, and Traffic,” Computer Commun. Review, vol. 25, pp. 6–20, Apr. 1995.   
+-[224]-SKOUDIS, E., and LISTON, T.: Counter Hack Reloaded, 2nd ed., Upper Saddle River, NJ: Prentice Hall, 2006.   
+-[225]-SMITH, D.K., and ALEXANDER, R.C.: Fumbling the Future, New York: William Morrow, 1988.   
+-[226]-SOOD, K: Kerberos Authentication Protocol: Cryptography and Network Security, Riga, Latvia: Lap Lambert Academic Publishing, 2012.   
+-[227]-SOTIROV, A., STEVENS, M., APPELBAUM, J., LENSTRA, A., MOLNAR, D., OSVIK, D., and DE WEGER, B.: “MD5 Considered Harmful Today,” Proc. 25th Chaos Commun. Congress, Verlag Art d’Ameublement, 2008.   
+-[228]-SOUTHEY, R.: The Doctors, London: Longman, Brown, Green and Longmans, 1848.   
+-[229]-SPURGEON, C., and ZIMMERMAN, A.: Ethernet: The Definitive Guide, 2nd ed." , Sebastapol, CA: O'Reilly, 2014.   
+-[230]-STALLINGS, W.: Data and Computer Commun., 10th ed., Upper Saddle River, NJ: Pearson Education, 2013.   
+-[231]-STAPLETON, J., and EPSTEIN, W.C.: Security without Obscurity: A Guide to PKI Operations, Boca Raton, FL: CRC Press, 2016.   
+-[232]-STEVENS, W.R.: TCP/IP Illustrated: The Protocols, Boston: Addison Wesley, 1994.   
+-[233]-STEVENS, W.R., FENNER, B., and RUDOFF, A.M.: UNIX Network Programming: The Sockets Network API, Boston: Addison-Wesley, 2004.   
+-[234]-STOCKMAN, G.-J., and COOMANS, W.: “Fiber to the Tap: Pushing Coaxial Cable Networks to Their Limits,” IEEE Commun. Magazine, vol. 57, pp. 34–39, Aug. 2019.   
+-[235]-STUBBLEFIELD, A., IOANNIDIS, J., and RUBIN, A.D.: “Using the Fluhrer, Mantiin, and Shamir Attack to Break WEP,” Proc. Network and Distributed Systems Security Symp., ISOC, pp. 1–11, 2002.   
+-[236]-STUTTARD, D., and PINTO, M.: The Web Application Hacker's Handbook, New York: John Wiley & Sons, 2007.
+-[238]-SU, S.: The UMTS Air Interface in RF Engineering, New York: McGraw-Hill, 2007.   
+-[239]-SUN, S., MKWAWA, I.H., JAMMEH, E., and IFEACHOR, E.: Guide to Voice and Video over IP: For Fixed and Mobile Networks, Berlin: Springer, 2015.   
+-[240]-SUNDARESAN, S., De DONATO, W., FEAMSTER, N., TEIXEIRA, R., CRAWFORD, S. and PESCAPE, A.: “Broadband Internet Performance: A View from the Gateway,” Proc. SIGCOMM 2011 Conf., ACM, pp. 134–145, 2011.   
+-[241]-SUNSHINE, C.A., and DALAL, Y.K.: “Connection Management in Transport Protocols,” Computer Networks, vol. 2, pp. 454–473, 1978.   
+-[242]-SWAMI, R., DAVE, M., and RANGA, V.: “Software-defined Networking-based DDoS Defense Mechanisms,” ACM Computing Surveys, vol. 52, Art. 28, April 2019.   
+-[243]-TAN, K., SONG, J., ZHANG, Q., and SRIDHARN, M.: “A Compound TCP Approach for High-Speed and Long Distance Networks,” Proc. INFOCOM Conf., IEEE, pp. 1–12, 2006.   
+-[244]-TANENBAUM, A.S., and BOS, H.: Modern Operating Systems, 4th ed., Upper Saddle River, NJ: Prentice Hall, 2015.   
+-[245]-TOMLINSON, R.S.: “Selecting Sequence Numbers,” Proc. SIGCOMM/SIGOPS Interprocess Commun. Workshop, ACM, pp. 11–23, 1975.   
+-[246]-TUCHMAN, W.: “Hellman Presents No Shortcut Solutions to DES,” IEEE Spectrum, vol. 16, pp. 40–41, July 1979.   
+-[247]-TURNER, J.S.: “New Directions in Communications (or Which Way to the Information Age),” IEEE Commun. Magazine, vol. 24, pp. 8–15, Oct. 1986.   
+-[248]-VANHOEF, M., and PIESSENS, F: “Key Reinstallation Attacks: Forcing Nonce Reuse in WPA2,” Proc. 2017 SIGSAC Conf. on Computer and Commun. Security, ACM, pp. 1313–1328, 2017   
+-[250]-VARGHESE, G., and LAUCK, T.: “Hashed and Hierarchical Timing Wheels: Data Structures for the Efficient Implementation of a Timer Facility,” Proc. 11th Symp. on Operating Systems Prin., ACM, pp. 25–38, 1987.   
+-[252]-VITERBI, A.: CDMA: Principles of Spread Spectrum Communication, Upper Saddle River, NJ: Prentice Hall, 1995.   
+-[253]-WAITZMAN, D., PARTRIDGE, C., and DEERING, S.: “Distance Vector Multicast Routing Protocol,” RFC 1075, Nov. 1988.   
+-[254]-WALDMAN, M., RUBIN, A.D., and CRANOR, L.F.: “Publius: A Robust, Tamper-Evident, Censorship-Resistant Web Publishing System,” Proc. Ninth USENIX Security Symp., USENIX, pp. 59–72, 2000.   
+-[255]-WALTERS, R: Spread Spectrum: Hedy Lamarr and the Mobile Phone, Kindle, 2013.   
+-[256]-WANG, B., and REN, F.: “Improving Robustness of DASH Against Network Uncertainty,” 2019 Int’l Conf. on Multimedia and Expo, IEEE, pp. 448–753, July 2019.
+-[258]-WANG, Z., and CROWCROFT, J.: “SEAL Detects Cell Misordering,” IEEE Network Magazine, vol. 6, pp. 8–9, July 1992.   
+-[259]-WARNEKE, B., LAST, M., LIEBOWITZ, B., and PISTER, K.S.J.: “Smart Dust: Communicating with a Cubic Millimeter Computer,” IEEE Computer, vol. 34, pp. 44–51, Jan. 2001.   
+-[260]-WEI, D., CHENG, J., LOW, S., and HEGDE, S.: “FAST TCP: Motivation, Architecture, Algorithms, Performance,” IEEE/ACM Trans. on Networking, vol. 14, pp. 1246–1259, Dec. 2006.   
+-[261]-WEISER, M.: “The Computer for the Twenty-First Century,” Scientific American, vol. 265, pp. 94–104, Sept. 1991.   
+-[262]-WITTENBURG, N.: Understanding Voice Over IP Technology, Clifton Park, NY: Delmar Cengage Learning, 2009.   
+-[263]-WOOD, L., IVANCIC, W., EDDY, W., STEWART, D., NORTHAM, J., JACKSON, C., and DA SILVA CURIEL, A.: “Use of the Delay-Tolerant Networking Bundle Protocol from Space,” Proc. 59th Int’l Astronautical Congress, Int’l Astronautical Federation, pp. 3123–3133, 2008.   
+-[264]-WU, T.: “Network Neutrality, Broadband Discrimination,” Journal on Telecom. and High-Tech. Law, vol. 2, pp. 141–179, 2003.   
+-[265]-WYLIE, J., BIGRIGG, M.W., STRUNK, J.D., GANGER, G.R., KILICCOTE, H., and KHOSLA, P.K.: “Survivable Information Storage Systems,” IEEE Computer, vol. 33, pp. 61–68, Aug. 2000.   
+-[266]-YE, Y., LI, T., ADJEROH, D., and ITENGAR, S,S.: “A Survey on Malware Detection Using Data Mining Techniques,” ACM Computing Surveys, vol. 50, Art. 41, June 2017.   
+-[267]-YU, T., HARTMAN, S., and RAEBURN, K.: “The Perils of Unauthenticated Encryption: Kerberos Version 4,” Proc. NDSS Symposium, Internet Society, Feb. 2004.   
+-[268]-YUVAL, G.: “How to Swindle Rabin,” Cryptologia, vol. 3, pp. 187–190, July 1979.   
+-[269]-ZHANG, Y., BRESLAU, L., PAXSON, V., and SHENKER, S.: “On the Characteristics and Origins of Internet Flow Rates,” Proc. SIGCOMM 2002 Conf., ACM, pp. 309–322, 2002.   
+-[270]-ZHANG, Y., YUAN, X., and TZENG, N.-F.: “Pseudo-Honeypot: Toward Efficient and Scalable Spam Sniffer,” Proc. 49th Int’l Conf. on Dependable Systems and Networks, IEEE, pp. 435–446, 2019.   
+-[271]-ZIMMERMANN, P.R.: The Official PGP User's Guide, Cambridge, MA: M.I.T. Press, 1995a.   
+-[272]-ZIPF, G.K.: Human Behavior and the Principle of Least Effort: An Introduction to Human Ecology, Boston: Addison-Wesley, 1949.   
+-[273]-ZIV, J., and LEMPEL, Z.: “A Universal Algorithm for Sequential Data Compression,” IEEE Trans. on Information Theory, vol. IT-3, pp. 337–343, May 1977.
+-[1467]-Denial of service attack, 77, 437, 733, 7387–738, 745, 755
+-[4067]-Queueing delay, 153, 269, 367, 394, 395, 403, 416–417, 602
+-[5356]-This worldwide best-seller incorporates the latest developments in operating systems. The book starts with chapters on the principles, including processes, memory management, file systems, I/O, and so on. Then it covers virtualization, multiples processor systems, and security. Two case studies—UNIX/Linux and Windows come next. Tanenbaum’s experience as the designer of three operating systems (Amoeba, Globe, and MINIX) gives him a background few other authors can match, so the final chapter distills his long experience into advice for operating system designers.
+-[5362]-A computer can be structured as a hierarchy of levels, from the hardware up through the operating system. This book treats all of them, starting with how a transistor works and ending with operating system design. No previous experience with either hardware or software is needed to follow this book, however, as all the topics are self contained and explained in simple terms starting right at the beginning. The running examples used throughout the book are the ever-popular Intel x86 and the ARM.
+-[5366]-Andrew S. Tanenbaum has an S.B. degree from M.I.T. and a Ph.D. from the University of California at Berkeley. He is currently an emeritus Professor of Computer Science at the Vrije Universiteit where he taught operating systems, networks, and related topics for over 40 years. His research was on highly reliable operating systems although he also worked on compilers, distributed systems, security, and other topics over the years. These research projects have led to over 200 refereed papers in journals and conferences.
+-[5368]-Prof. Tanenbaum has also (co)authored five books which have now appeared in 24 editions. The books have been translated into 21 languages, including Basque, Chinese, French, German, Japanese, Korean, Romanian, Serbian, Spanish, and Thai, and are used at universities all over the world.
+-[5370]-He is also the author of MINIX, a UNIX clone initially intended for use in student programming labs. It was the direct inspiration for Linux and the platform on which Linux was initially developed.
+-[5372]-Tanenbaum is a Fellow of the ACM, a Fellow of the IEEE, and a member of the Royal Netherlands Academy of Arts and Sciences. He has won numerous scientific prizes from ACM, IEEE, and USENIX, which are listed on his Wikipedia page. He also has two honorary doctorates. His home page is at www.cs.vu.nl/\~ast.
+-[5374]-Nick Feamster is Neubauer Professor of Computer Science and the Director of Center for Data and Computing (CDAC) at the University of Chicago. His research focuses on many aspects of computer networking and networked systems, with a focus on network operations, network security, and Internet censorship, and applications of machine learning to computer networks.
+-[5376]-He received his Ph.D. in Computer science from MIT in 2005, and his S.B. and M.Eng. degrees in Electrical Engineering and Computer Science from MIT in 2000 and 2001, respectively. He was an early-stage employee at Looksmart (which became the directory service for AltaVista), where he wrote the company's first web crawler. At Damballa, he helped design the company's first botnet-detection algorithm.
+-[5378]-Prof. Feamster is an ACM Fellow. He received the Presidential Early Career Award for Scientists and Engineers (PECASE) for his contributions to data-driven approaches to network security. His early work on the Routing Control Platform won the USENIX Test of Time Award for its influence on software defined networking. He created the first online course on this topic. He was also a founding instructor in Georgia Tech's online Masters in Computer Science program.
+-[5380]-Feamster is an avid distance runner, having completed 20 marathons, including Boston, New York, and Chicago.
+-[5382]-David J. Wetherall works at Google. He was formerly an Associate Professor of Computer Science and Engineering at the University of Washington in Seattle, and advisor to Intel Labs in Seattle. He hails from Australia, where he received his B.E. in electrical engineering from the University of Western Australia and his Ph.D. in computer science from M.I.T.
+-[5384]-Dr. Wetherall has worked in the area of networking for the past two decades. His research is focused on network systems, especially wireless networks and mobile computing, the design of Internet protocols, and network measurement.
+-[5386]-He received the ACM SIGCOMM Test-of-Time award for research that pioneered active networks, an architecture for rapidly introducing new network services. He received the IEEE William Bennett Prize for breakthroughs in Internet mapping. His research was recognized with an NSF CAREER award in 2002, and he became a Sloan Fellow in 2004.
+-[5388]-Wetherall participates in the networking research community. He has co-chaired the program committees of SIGCOMM, NSDI and MobiSys, and co-founded the ACM HotNets workshops. He has served on numerous program committees for networking conferences, and is an editor for ACM Computer Communication Review.

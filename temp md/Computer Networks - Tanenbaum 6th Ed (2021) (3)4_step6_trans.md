@@ -1,0 +1,1522 @@
+-[3]-<chi tiết>
+-[4]-<summary>sơ đồ</summary>
+-[6]-```nàng tiên cá
+-[7]-đồ thị LR
+-[8]- Nguồn -->|Gói| Bộ định tuyến1["Bộ định tuyến"]
+-[9]- Router1 -->|Mạch ảo| MPLS["MPLS"]
+-[10]- MPLS -->|Mạch ảo| Bộ định tuyến2["Bộ định tuyến"]
+-[11]- Router2 --> Ethernet["Ethernet"]
+-[12]- Ethernet --> Đích["Destination"]
+-[13]- Nguồn -->|802.11| Bộ định tuyến1
+-[14]-```
+-[15]-</details>
+-[17]-(a)
+-[21]-<chi tiết>
+-[22]-<summary>sơ đồ</summary>
+-[24]-```nàng tiên cá
+-[25]-đồ thị TD
+-[26]- A["Dữ liệu từ lớp vận chuyển"] --> B["802.11 IP"]
+-[27]- B --> C["Vật lý"]
+-[28]- C --> D["MPLS IP"]
+-[29]- D --> E["802.11IP"]
+-[30]- E --> F["IP"]
+-[31]- F --> G["MPLS IP"]
+-[32]- G --> H["Eth IP"]
+-[33]- H --> I["IP"]
+-[34]- Tôi --> J["Eth IP"]
+-[35]- J --> K["Đầu Ra"]
+-[36]-```
+-[37]-</details>
+-[39]-(b)   
+-[56]-# 5.5.4 Kết nối điểm cuối trên các mạng không đồng nhất
+-[64]-<chi tiết>
+-[65]-<summary>sơ đồ</summary>
+-[67]-```nàng tiên cá
+-[68]-đồ thị TD
+-[69]- A["Paris"] -->|IPv6| B["Bộ định tuyến"]
+-[70]- B -->|IPv4| C["Bộ định tuyến"]
+-[71]- C -->|IPv6| D["Luân Đôn"]
+-[72]- B -->|Đường hầm| E["Gói IPv4 IPv4"]
+-[73]- C -->|Đường hầm| F["Gói IPv6"]
+-[74]- E --> G["Gói IPv6"]
+-[75]- F --> H["Gói IPv6"]
+-[76]-```
+-[77]-</details>
+-[79]-Hình 5-38. Chuyển gói tin từ Paris tới London.
+-[91]-<chi tiết>
+-[92]-<summary>sơ đồ</summary>
+-[94]-```nàng tiên cá
+-[95]-đồ thị LR
+-[96]- A["Ô tô"] --> B["Paris"]
+-[97]- B --> C["Kênh Tiếng Anh"]
+-[98]- C --> D["Toa xe lửa"]
+-[99]- D --> E["London"]
+-[100]- E --> F["Đường ray"]
+-[101]- kiểu A điền:#f9f,đột quỵ:#333
+-[102]- kiểu B điền:#ccf,đột quỵ:#333
+-[103]- kiểu C điền:#cfc,đột quỵ:#333
+-[104]- kiểu D điền:#fcc,đột quỵ:#333
+-[105]- kiểu E điền:#cff,đột quỵ:#333
+-[106]- kiểu F điền:#ffc,đột quỵ:#333
+-[107]-```
+-[108]-</details>
+-[110]-Hình 5-39. Đào hầm một chiếc ô tô từ Pháp sang Anh.
+-[112]-# 5.5.5 Định tuyến Internetwork: Định tuyến qua nhiều mạng
+-[132]-# 5.5.6 Hỗ trợ các kích cỡ gói khác nhau: Phân mảnh gói
+-[136]-1. Phần cứng (ví dụ: kích thước của khung Ethernet).   
+-[137]-2. Hệ điều hành (ví dụ: tất cả bộ đệm là 512 byte).   
+-[139]-4. Tuân thủ một số tiêu chuẩn quốc gia (quốc tế).   
+-[140]-5. Mong muốn giảm việc truyền lại do lỗi ở một mức độ nào đó.   
+-[156]-/
+-[160]-/
+-[171]-<chi tiết>
+-[172]-<summary>sơ đồ</summary>
+-[174]-```nàng tiên cá
+-[175]-đồ thị LR
+-[176]- A["Gói"] --> B["Mạng 1"]
+-[177]- B --> C["G1 phân mảnh một gói lớn"]
+-[178]- C --> D["G2"]
+-[179]- D --> E["Mạng 2"]
+-[180]- E --> F["Lại mảnh G3"]
+-[181]- F --> G["G4"]
+-[182]- G --> H["Tái hợp"]
+-[183]- kiểu B điền:#f9f,đột quỵ:#333
+-[184]- kiểu E điền:#ccf,đột quỵ:#333
+-[185]-```
+-[186]-</details>
+-[188]-(a)   
+-[191]-<chi tiết>
+-[192]-<summary>sơ đồ</summary>
+-[194]-```nàng tiên cá
+-[195]-đồ thị LR
+-[196]- A["Gói"] --> B["G1 phân mảnh một gói lớn"]
+-[197]- B --> C["G2"]
+-[198]- C --> D["G3"]
+-[199]- D --> E["G4"]
+-[200]- kiểu A điền:#fff,đột quỵ:#000
+-[201]- kiểu B điền:#fff,đột quỵ:#000
+-[202]- kiểu C điền:#fff,đột quỵ:#000
+-[203]- kiểu D điền:#fff,đột quỵ:#000
+-[204]- kiểu E điền:#fff,đột quỵ:#000
+-[206]-```
+-[207]-</details>
+-[209]-(b)   
+-[210]-Hình 5-40. ( a ) Phân mảnh trong suốt. (b) Phân mảnh không trong suốt.
+-[218]-Số của đoạn cơ bản đầu tiên trong gói này
+-[222]-<chi tiết>
+-[223]-<summary>text_image</summary>
+-[225]-Số gói
+-[226]-Kết thúc
+-[227]-bit gói
+-[229]-Tiêu đề
+-[230]-1 byte
+-[231]-</details>
+-[233]-(a)
+-[237]-<chi tiết>
+-[238]-<summary>text_image</summary>
+-[241]-Tiêu đề
+-[242]-</details>
+-[246]-<chi tiết>
+-[247]-<summary>text_image</summary>
+-[249]-27 8 1 I J
+-[250]-Tiêu đề
+-[251]-</details>
+-[253]-(b)   
+-[256]-<chi tiết>
+-[257]-<summary>text_image</summary>
+-[259]-27 0 0 A B C D E
+-[260]-Tiêu đề
+-[261]-</details>
+-[265]-<chi tiết>
+-[266]-<summary>text_image</summary>
+-[268]-27 5 0 F G H
+-[269]-Tiêu đề
+-[270]-</details>
+-[274]-<chi tiết>
+-[275]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[277]-27 8 1 I J
+-[278]-Tiêu đề
+-[279]-</details>
+-[281]-(c)   
+-[288]-<chi tiết>
+-[289]-<tóm tắt>sơ đồ</tóm tắt>
+-[291]-```nàng tiên cá
+-[292]-đồ thị LR
+-[293]- A["Nguồn"] --> B["Gói 1400 (có độ dài)"]
+-[294]- B --> C["Mạng 1200"]
+-[295]- C --> D["900 Đích"]
+-[296]- D --> E["Thử 1200"]
+-[297]- E --> F["Thử 900"]
+-[298]- F --> G["Destination"]
+-[299]-```
+-[300]-</details>
+-[302]-Hình 5-42. Đường dẫn khám phá MTU.
+-[310]-# 5.6 MẠNG ĐƯỢC XÁC ĐỊNH PHẦN MỀM
+-[314]-# 5.6.1 Tổng quan
+-[324]-<chi tiết>
+-[325]-<summary>sơ đồ</summary>
+-[327]-```nàng tiên cá
+-[328]-đồ thị TD
+-[329]- A["Mặt phẳng điều khiển"] --> B["Mặt phẳng dữ liệu"]
+-[330]- B --> C["Công tắc phần cứng"]
+-[331]- D["Bộ điều khiển phần mềm"] --> B
+-[332]- E["Giao thức điều khiển được tiêu chuẩn hóa (ví dụ: OpenFlow)"] --> B
+-[333]-```
+-[334]-</details>
+-[336]-Hình 5-43. Phân tách mặt phẳng điều khiển và dữ liệu trong SDN.
+-[358]-# 5.6.3 Mặt phẳng dữ liệu SDN: Phần cứng có thể lập trình
+-[368]-<chi tiết>
+-[369]-<summary>sơ đồ</summary>
+-[371]-```nàng tiên cá
+-[372]-đồ thị LR
+-[373]- A["Trong gói"] --> B["Trình phân tích cú pháp có thể lập trình"]
+-[374]- B --> C["Trạng thái"]
+-[375]- C --> D["Đọc/Sửa đổi"]
+-[376]- D --> E["Trạng thái"]
+-[377]- E --> F["Đọc/Sửa đổi"]
+-[378]- F --> G["Trạng thái"]
+-[379]- G --> H["Đọc/Sửa đổi"]
+-[380]- H --> I["Bộ phân tích cú pháp có thể lập trình"]
+-[381]- I --> J["Gói Ra"]
+-[382]-```
+-[383]-</details>
+-[395]-<chi tiết>
+-[396]-<tóm tắt>sơ đồ</tóm tắt>
+-[398]-```nàng tiên cá
+-[399]-đồ thị LR
+-[400]- A["Đường ống đi vào"] --> B["Thanh ngang"]
+-[401]- B --> C["Đang xếp hàng"]
+-[402]- C --> D["Đường ống đi ra"]
+-[403]- kiểu A điền:#f9f,đột quỵ:#333
+-[404]- kiểu B điền:#ccf,đột quỵ:#333
+-[405]- kiểu C điền:#cfc,đột quỵ:#333
+-[406]- kiểu D điền:#fcc,đột quỵ:#333
+-[407]-```
+-[408]-</details>
+-[416]-# 5.6.4 Đo từ xa mạng có thể lập trình
+-[426]-# 5.7 LỚP MẠNG TRÊN INTERNET
+-[450]-<chi tiết>
+-[451]-<summary>sơ đồ</summary>
+-[453]-```nàng tiên cá
+-[454]-đồ thị TD
+-[455]- A["Xương sống của Hoa Kỳ"] --> B["Các tuyến xuyên Đại Tây Dương được thuê"]
+-[456]- A --> C["Xương sống châu Âu"]
+-[457]- D["Mạng khu vực"] --> E["Cáp"]
+-[458]- D --> F["Mạng gia đình"]
+-[459]- G["5G"] --> H["Mạng di động"]
+-[460]- I["Bộ định tuyến IP"] --> J["Mạng công ty"]
+-[461]- K["Ethernet"] --> L["Mạng"]
+-[462]- kiểu A điền:#f9f,đột quỵ:#333
+-[463]- kiểu B điền:#ccf,đột quỵ:#333
+-[464]- kiểu C điền:#ccf,đột quỵ:#333
+-[465]- kiểu D điền:#cfc,đột quỵ:#333
+-[466]- kiểu E điền:#fcc,đột quỵ:#333
+-[467]- kiểu F điền:#fcc,đột quỵ:#333
+-[468]- kiểu G điền:#cff,đột quỵ:#333
+-[469]- kiểu H điền:#ffc,đột quỵ:#333
+-[470]- kiểu tôi điền:#ffc,đột quỵ:#333
+-[471]- kiểu J điền:#ffc,đột quỵ:#333
+-[472]- kiểu K điền:#ffc,đột quỵ:#333
+-[473]-```
+-[474]-</details>
+-[486]-# 5.7.1 Giao thức IP Phiên bản 4
+-[493]-/
+-[498]-<chi tiết>
+-[499]-<summary>sơ đồ</summary>
+-[501]-```nàng tiên cá
+-[502]-đồ thị TD
+-[503]- A["Phiên bản"] --> B["IHL"]
+-[504]- B --> C["Dịch vụ khác biệt"]
+-[505]- C --> D["Tổng chiều dài"]
+-[506]- E["Identification"] --> F["Fragment offset"]
+-[507]- G["Thời gian tồn tại"] --> H["Giao thức"]
+-[508]- H --> I["Tổng kiểm tra tiêu đề"]
+-[509]- J["Địa chỉ nguồn"] --> K["Địa chỉ đích"]
+-[510]- L["Tùy chọn (0 từ trở lên)"] --> M["..."]
+-[511]-```
+-[512]-</details>
+-[514]-Hình 5-47. Tiêu đề IPv4 (Giao thức Internet phiên bản 4).
+-[526]-Sau đó đến hai trường 1 bit liên quan đến phân mảnh.
+-[529]-/
+-[533]-/
+-[552]-Hình 5-48. Một số tùy chọn IP.
+-[566]-# 5.7.2 Địa chỉ IP
+-[570]-# Tiền tố
+-[577]-/
+-[586]-<chi tiết>
+-[587]-<summary>text_image</summary>
+-[589]-32 bit
+-[590]-Độ dài tiền tố = L bit
+-[591]-32 - L bit
+-[592]-Máy chủ mạng
+-[593]-Mạng con
+-[595]-</details>
+-[597]-Hình 5-49. Tiền tố IP và mặt nạ mạng con.
+-[605]-# Mạng con
+-[623]-<chi tiết>
+-[624]-<tóm tắt>sơ đồ</tóm tắt>
+-[626]-```nàng tiên cá
+-[627]-đồ thị TD
+-[628]- EE["EE"] -->|128.208.0.0/18| R["Bộ định tuyến"]
+-[629]- CS["CS"] -->|128.208.128.0/17| R
+-[630]- Nghệ thuật["Nghệ thuật"] -->|128.208.96.0/19| R
+-[631]- R -->|128.208.0.0/16 (đến Internet)| Internet
+-[632]-```
+-[633]-</details>
+-[645]-# CIDR—Định tuyến giữa các miền không phân loại
+-[664]-/
+-[668]-/
+-[679]-Hình 5-51. Một tập hợp các bài tập địa chỉ IP.
+-[683]-<chi tiết>
+-[684]-<tóm tắt>sơ đồ</tóm tắt>
+-[686]-```nàng tiên cá
+-[687]-đồ thị LR
+-[688]- A["New York\n192.24.0.0/19 (1 tiền tố tổng hợp)"] --> B["London\n(3 tiền tố)"]
+-[689]- B --> C["192.24.0.0/21"] --> D["Cambridge"]
+-[690]- B --> E["192.24.16.0/20"] --> F["Oxford"]
+-[691]- B --> G["192.24.8.0/22"] --> H["Edinburgh"]
+-[692]-```
+-[693]-</details>
+-[695]-Hình 5-52. Tổng hợp các tiền tố IP.
+-[707]-<chi tiết>
+-[708]-<tóm tắt>sơ đồ</tóm tắt>
+-[710]-```nàng tiên cá
+-[711]-đồ thị LR
+-[712]- A["San Francisco"] -->|192.24.12.0/22| B["New York"]
+-[713]- B -->|192.24.0.0/19| C["Luân Đôn"]
+-[714]- C -->|192.24.8.0/22| D["Kết thúc"]
+-[715]- A -->|192.24.12.0/22| A
+-[716]- B -->|192.24.0.0/19| B
+-[717]- C -->|192.24.0.0/21| C
+-[718]- D -->|192.24.16.0/20| D
+-[719]-```
+-[720]-</details>
+-[726]-# Địa chỉ phân loại và đặc biệt
+-[736]-<chi tiết>
+-[737]-<tóm tắt>khác</tóm tắt>
+-[739]-| Lớp | 0 | Mạng | Máy chủ |
+-[740]-|-------|---|----------|------|
+-[741]-| A | 0 | Mạng | Máy chủ |
+-[742]-| B | 10 | Mạng | Máy chủ |
+-[743]-| C | 110 | Mạng | Máy chủ |
+-[746]-</details>
+-[748]-Hình 5-54. Các định dạng địa chỉ IP.
+-[766]-# NAT—Dịch địa chỉ mạng
+-[771]-/
+-[772]-trong số họ và tất cả đều biến mất.
+-[776]-<chi tiết>
+-[777]-<summary>text_image</summary>
+-[780]-Chủ nhà này
+-[783]-Phát sóng trên
+-[784]-mạng cục bộ
+-[786]-mạng xa
+-[787]-127 (Bất cứ thứ gì) Vòng lặp ngược
+-[788]-</details>
+-[790]-Hình 5-55. Địa chỉ IP đặc biệt.
+-[812]-<chi tiết>
+-[813]-<tóm tắt>sơ đồ</tóm tắt>
+-[815]-```nàng tiên cá
+-[816]-đồ thị LR
+-[817]- A["Người dùng"] --> B["IP = 10.0.0.1 cổng = 5544"]
+-[818]- B --> C["IP = 198.60.42.12 cổng = 3344"]
+-[819]- C --> D["Hộp NAT/tường lửa"]
+-[820]- D --> E["Bộ định tuyến ISP"]
+-[821]- E --> F["(vào Internet)"]
+-[822]- B --> G["Bộ định tuyến và mạng LAN của khách hàng"]
+-[823]- G --> H["Ranh giới cơ sở khách hàng"]
+-[824]- kiểu A điền:#f9f,đột quỵ:#333
+-[825]- kiểu B điền:#ccf,đột quỵ:#333
+-[826]- kiểu C điền:#cfc,đột quỵ:#333
+-[827]- kiểu D điền:#fcc,đột quỵ:#333
+-[828]- kiểu E điền:#cff,đột quỵ:#333
+-[829]- kiểu F điền:#ffc,đột quỵ:#333
+-[830]- kiểu G tô:#cfc,đột quỵ:#333
+-[831]- kiểu H tô màu:#fcc,đột quỵ:#333
+-[832]-```
+-[833]-</details>
+-[835]-Hình 5-56. Vị trí và hoạt động của hộp NAT.
+-[862]-/
+-[873]-# 5.7.3 IP Phiên bản 6
+-[880]-/
+-[881]-14 triệu) và bán chúng trên thị trường chợ đen.
+-[888]-2. Giảm kích thước của bảng định tuyến.   
+-[890]-4. Cung cấp bảo mật tốt hơn (xác thực và quyền riêng tư).   
+-[892]-6. Hỗ trợ phát đa hướng bằng cách cho phép chỉ định phạm vi.   
+-[894]-8. Cho phép giao thức phát triển trong tương lai.   
+-[902]-/
+-[919]-# Tiêu đề IPv6 chính
+-[929]-<chi tiết>
+-[930]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[932]-32 Bit
+-[933]-Phiên bản khác biệt. nhãn luồng dịch vụ
+-[934]-Độ dài tải trọng Tiêu đề tiếp theo Giới hạn bước nhảy
+-[935]-Địa chỉ nguồn
+-[936]-(16 byte)
+-[937]-Địa chỉ đích
+-[938]-(16 byte)
+-[939]-</details>
+-[941]-Hình 5-57. Tiêu đề cố định IPv6 (bắt buộc).
+-[948]-/
+-[963]-8000:0000:0000:0000:0123:4567:89AB:CDEF
+-[967]-8000::123:4567:89AB:CDEF
+-[971]-::192.31.20.46
+-[976]-/
+-[977]-trong số đó, xấp xỉ
+-[980]-/
+-[984]-/
+-[997]-# Tiêu đề mở rộng
+-[1007]-Hình 5-58. Tiêu đề mở rộng IPv6.
+-[1025]-<chi tiết>
+-[1026]-<tóm tắt>sơ đồ</tóm tắt>
+-[1028]-```nàng tiên cá
+-[1029]-đồ thị TD
+-[1030]- A["Tiêu đề tiếp theo"] --> B["Độ dài phần mở rộng tiêu đề"]
+-[1031]- B --> C["Loại định tuyến"]
+-[1032]- C --> D["Còn đoạn"]
+-[1033]-```
+-[1034]-</details>
+-[1036]-Hình 5-60. Tiêu đề mở rộng để định tuyến.
+-[1044]-# Tranh cãi
+-[1074]-# 5.7.4 Giao thức điều khiển Internet
+-[1078]-# ICMP—Giao thức thông báo điều khiển Internet
+-[1084]-Hình 5-61. Các loại bản tin ICMP chính
+-[1108]-# ARP—Giao thức phân giải địa chỉ
+-[1118]-<chi tiết>
+-[1119]-<tóm tắt>sơ đồ</tóm tắt>
+-[1121]-```nàng tiên cá
+-[1122]-đồ thị LR
+-[1123]- A["IP1 = 192.32.65.7"] --> B["E1"]
+-[1124]- B --> C["Máy chủ 1"]
+-[1125]- C --> D["Mạng CS 192.32.65.0/24"]
+-[1126]- D --> E["E2"]
+-[1127]- E --> F["Máy chủ 2"]
+-[1128]- F --> G["IP2 = 192.32.65.5"]
+-[1129]- G --> H["E3"]
+-[1130]- H --> I["E4"]
+-[1131]- Tôi --> J["Bộ định tuyến"]
+-[1132]- J --> K["Mạng CS 192.32.63.1"]
+-[1133]- K --> L["E5"]
+-[1134]- L --> M["Host 3"]
+-[1135]- M --> N["EE Mạng 192.32.63.0/24"]
+-[1136]- N --> O["E6"]
+-[1137]- O --> P["Host 4"]
+-[1138]- P --> Q["IP3 = 192.32.63.3"]
+-[1139]- Q --> R["IP4 = 192.32.63.8"]
+-[1140]-```
+-[1141]-</details>
+-[1166]-/
+-[1173]-# DHCP—Giao thức cấu hình máy chủ động
+-[1187]-# 5.7.5 Chuyển mạch nhãn và MPLS
+-[1201]-<chi tiết>
+-[1202]-<tóm tắt>sơ đồ</tóm tắt>
+-[1204]-```nàng tiên cá
+-[1205]-đồ thị TD
+-[1206]- A["Tiêu đề"] --> B["PPP"]
+-[1207]- A --> C["MPLS"]
+-[1208]- A --> D["IP"]
+-[1209]- A --> E["TCP"]
+-[1210]- A --> F["Dữ liệu người dùng"]
+-[1211]- A --> G["CRC"]
+-[1212]- H["Bits"] --> I["Label"]
+-[1213]- Tôi --> J["20"]
+-[1214]- Tôi --> K["3"]
+-[1215]- Tôi --> L["1"]
+-[1216]- Tôi --> M["8"]
+-[1217]- N["QoS"] --> O["S"]
+-[1218]- P["TtL"] --> Q["S"]
+-[1219]- kiểu nét gạch ngang H: 5 5
+-[1220]- kiểu I đột quỵ-dasharray: 5 5
+-[1221]- kiểu nét gạch ngang kiểu J: 5 5
+-[1222]- kiểu nét gạch ngang kiểu K: 5 5
+-[1223]- kiểu nét gạch ngang kiểu L: 5 5
+-[1224]- kiểu M đột quỵ-dasharray: 5 5
+-[1225]-```
+-[1226]-</details>
+-[1242]-<chi tiết>
+-[1243]-<tóm tắt>sơ đồ</tóm tắt>
+-[1245]-```nàng tiên cá
+-[1246]-đồ thị TD
+-[1247]- A["IP"] --> B["Nhãn"]
+-[1248]- B --> C["Bộ định tuyến biên nhãn"]
+-[1249]- C --> D["Bộ định tuyến chuyển nhãn"]
+-[1250]- D --> E["Bộ định tuyến chuyển nhãn"]
+-[1251]- E --> F["Nhãn"]
+-[1252]- F --> G["Xóa nhãn"]
+-[1253]- G --> H["Nhãn"]
+-[1254]- H --> I["(sang mạng tiếp theo)"]
+-[1255]- B --> J["Thêm nhãn"]
+-[1256]- D --> K["Chỉ chuyển đổi nhãn"]
+-[1257]-```
+-[1258]-</details>
+-[1274]-# 5.7.6 OSPF—Giao thức định tuyến cổng nội bộ
+-[1300]-<chi tiết>
+-[1301]-<tóm tắt>sơ đồ</tóm tắt>
+-[1303]-```nàng tiên cá
+-[1304]-đồ thị LR
+-[1305]- LAN1["LAN 1"] --> R1["R1"]
+-[1306]- LAN2["LAN 2"] --> R2["R2"]
+-[1307]- R1 --> R3["R3"]
+-[1308]- R2 --> R3
+-[1309]- R3 --> R4["R4"]
+-[1310]- R4 --> LAN3["LAN 3"]
+-[1311]- R5["R5"] --> LAN4["LAN 4"]
+-[1312]-```
+-[1313]-</details>
+-[1317]-<chi tiết>
+-[1318]-<tóm tắt>sơ đồ</tóm tắt>
+-[1320]-```nàng tiên cá
+-[1321]-đồ thị TD
+-[1322]- LAN1["LAN 1"] --|1| R1["R1"]
+-[1323]- LAN2["LAN 2"] --|1| R2["R2"]
+-[1324]- R1 -->|5| R3["R3"]
+-[1325]- R2 -->|4| R1
+-[1326]- R2 -->|8| R3
+-[1327]- R3 -->|3| LAN3["LAN 3"]
+-[1328]- R3 --|0| R5["R5"]
+-[1329]- R4["R4"] --|3| LAN3
+-[1330]- R4 --|0| LAN3
+-[1331]- R5 -->|4| LAN4["LAN 4"]
+-[1332]- R5 --|0| LAN3
+-[1333]-```
+-[1334]-</details>
+-[1354]-<chi tiết>
+-[1355]-<tóm tắt>sơ đồ</tóm tắt>
+-[1357]-```nàng tiên cá
+-[1358]-đồ thị TD
+-[1359]- A["Một hệ thống tự trị"] --> B["Khu vực 0 (xương sống)"]
+-[1360]- A --> C["Khu 1"]
+-[1361]- A --> D["Khu vực 2 (sơ khai)"]
+-[1362]- B --> E["Bộ định tuyến đường trục"]
+-[1363]- B --> F["Bộ định tuyến ranh giới AS"]
+-[1364]- C --> G["Bộ định tuyến nội bộ"]
+-[1365]- D --> H["Bộ định tuyến biên giới khu vực"]
+-[1366]- kiểu A điền:#f9f,đột quỵ:#333
+-[1367]- kiểu B điền:#ccf,đột quỵ:#333
+-[1368]- kiểu C điền:#cfc,đột quỵ:#333
+-[1369]- kiểu D điền:#fcc,đột quỵ:#333
+-[1370]- kiểu E điền:#ffc,đột quỵ:#333
+-[1371]- kiểu F điền:#cfc,đột quỵ:#333
+-[1372]- kiểu G điền:#cfc,đột quỵ:#333
+-[1373]- kiểu H điền:#cfc,đột quỵ:#333
+-[1374]-```
+-[1375]-</details>
+-[1399]-Hình 5-67. Năm loại thông báo OSPF.
+-[1403]-# 5.7.7 BGP—Giao thức định tuyến cổng bên ngoài
+-[1425]-<chi tiết>
+-[1426]-<tóm tắt>sơ đồ</tóm tắt>
+-[1428]-```nàng tiên cá
+-[1429]-đồ thị TD
+-[1430]- A["AS1"] -->|CU| AS2["AS2"]
+-[1431]- A -->|TR| AS3["AS3"]
+-[1432]- A -->|CU| AS4["AS4"]
+-[1433]- AS2 -->|PE| A
+-[1434]- AS3 -->|PE| B["B"]
+-[1435]- AS4 -->|C| C["C"]
+-[1436]- AS2 -.->|Đường dẫn của gói IP (rắn)| A
+-[1437]- AS3 -.->|Đường dẫn quảng cáo định tuyến BGP (dấu gạch ngang)| AS2
+-[1439]-```
+-[1440]-</details>
+-[1442]-Hình 5-68. Chính sách định tuyến giữa bốn hệ thống tự trị.
+-[1468]-<chi tiết>
+-[1469]-<tóm tắt>sơ đồ</tóm tắt>
+-[1471]-```nàng tiên cá
+-[1472]-đồ thị TD
+-[1473]- đồ thị con AS1
+-[1474]- A1["AS1"] -->|C, AS2, AS3, R1a| R1a["R1a"]
+-[1475]- B1["AS1"] -->|C, AS2, AS3, R1b| R1b["R1b"]
+-[1476]- A1 -.->|R1a| R2a["R2a"]
+-[1477]- B1 -.->|R1b| R2b["R2b"]
+-[1478]- A1 -.->|R1a| R2c["R2c"]
+-[1479]- B1 -.->|R1b| R2d["R2d"]
+-[1480]- A1 -.->|R2a| R3a["R3a"]
+-[1481]- B1 -.->|R2b| R3b["R3b"]
+-[1482]- A1 -.->|R2c| R3a
+-[1483]- B1 -.->|R2d| R3b
+-[1484]- kết thúc
+-[1485]- đồ thị con AS2
+-[1486]- A2["AS2"] -->|C, AS2, AS3, R2a| R2a["R2a"]
+-[1487]- B2["AS2"] -->|C, AS2, AS3, R2b| R2b["R2b"]
+-[1488]- A2 -.->|R2a| R3a["R3a"]
+-[1489]- B2 -.->|R2b| R3b["R3b"]
+-[1490]- A2 -.->|R2c| R3a
+-[1491]- B2 -.->|R2d| R3b
+-[1492]- kết thúc
+-[1493]- đồ thị con AS3
+-[1494]- A3["AS3"] -->|C, AS3, R3a| R3a["R3a"]
+-[1495]- B3["AS3"] -->|C, AS3, R3b| R3b["R3b"]
+-[1496]- A3 -.->|Đường dẫn của gói tin| Kết thúc
+-[1497]- kết thúc
+-[1499]-```
+-[1500]-</details>
+-[1502]-Hình 5-69. Tuyên truyền quảng cáo tuyến đường BGP.
+-[1535]-# Kỹ thuật lưu lượng truy cập liên miền
+-[1543]-# 5.7.8 Internet đa tuyến
+-[1551]-224.0.0.1 Tất cả hệ thống trên mạng LAN
+-[1553]-224.0.0.2 Tất cả các bộ định tuyến trên mạng LAN
+-[1555]-224.0.0.5 Tất cả các bộ định tuyến OSPF trên mạng LAN
+-[1557]-224.0.0.251 Tất cả máy chủ DNS trên mạng LAN
+-[1565]-# 5.8 CHÍNH SÁCH TẠI LỚP MẠNG
+-[1569]-# 5.8.1 Tranh chấp ngang hàng
+-[1579]-# 5.8.2 Ưu tiên lưu lượng truy cập
+-[1589]-1. Không chặn.
+-[1590]-2. Không điều tiết.   
+-[1591]-3. Không ưu tiên trả phí.   
+-[1592]-4. Tiết lộ bất kỳ thực hành ưu tiên nào.
+-[1596]-# 5.9 TÓM TẮT
+-[1614]-# VẤN ĐỀ
+-[1633]-/
+-[1634]-: từ
+-[1637]-/
+-[1638]-: (5, 0, 8, 12, 6, 2); từ
+-[1641]-/
+-[1642]-: (16, 12, 6, 0, 9, 10); và từ
+-[1645]-/
+-[1649]-/
+-[1650]-đến
+-[1653]-/
+-[1654]-,
+-[1657]-/
+-[1658]-, và
+-[1661]-/
+-[1662]-, lần lượt là 6, 3 và 5. cái gì là
+-[1665]-/
+-[1670]-11. Giải thích sự khác biệt giữa định tuyến, chuyển tiếp và chuyển mạch.
+-[1675]-/
+-[1681]-/
+-[1687]-/
+-[1688]-cụm của
+-[1691]-/
+-[1692]-vùng của
+-[1695]-/
+-[1696]-routers gần đạt mức tối ưu, có nghĩa là
+-[1699]-/
+-[1707]-/
+-[1708]-, sử dụng
+-[1710]-(a) chuyển tiếp đường dẫn ngược?   
+-[1711]-(b) cây chìm?
+-[1716]-/
+-[1717]-và
+-[1720]-/
+-[1723]-18. Tính toán cây bao trùm multicast cho bộ định tuyến
+-[1726]-/
+-[1730]-/
+-[1731]-, và
+-[1734]-/
+-[1735]-.
+-[1739]-<chi tiết>
+-[1740]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[1742]-A
+-[1743]-B
+-[1744]-C
+-[1745]-D
+-[1746]-E
+-[1747]-F
+-[1748]-K
+-[1749]-G
+-[1750]-H
+-[1751]-Tôi
+-[1752]-J
+-[1753]-L
+-[1754]-</details>
+-[1760]-/
+-[1764]-/
+-[1770]-/
+-[1798]-(a) 135.46.63.10   
+-[1799]-(b) 135.46.57.14   
+-[1800]-(c) 135.46.52.2   
+-[1801]-(d) 192.53.40.7   
+-[1802]-(e) 192.53.56.7
+-[1804]-41. Tổng hợp ba dải địa chỉ sau:
+-[1806]-37.60.64.0/18   
+-[1807]-37.60.96.0/19   
+-[1808]-37.60.128.0/17
+-[1831]-/
+-[1832]-đường bị ngập. So sánh việc tràn ngập với định tuyến xác định (
+-[1835]-/
+-[1841]-www.berkeley.edu (California)
+-[1843]-www.mit.edu (Massachusetts)
+-[1845]-www.vu.nl (Amsterdam)
+-[1847]-www.ucl.ac.uk (London)
+-[1849]-www.usyd.edu.au (Sydney)
+-[1851]-www.u-tokyo.ac.jp (Tokyo)
+-[1853]-www.uct.ac.za (Cape Town)
+-[1855]-# 6
+-[1857]-# LỚP VẬN CHUYỂN
+-[1861]-# 6.1 DỊCH VỤ VẬN TẢI
+-[1865]-# 6.1.1 Dịch vụ được cung cấp cho các lớp trên
+-[1871]-<chi tiết>
+-[1872]-<tóm tắt>sơ đồ</tóm tắt>
+-[1874]-```nàng tiên cá
+-[1875]-đồ thị LR
+-[1876]- subgraph_Host1["Host 1"]
+-[1877]- A["Lớp ứng dụng (hoặc phiên)"] --> B["Thực thể vận chuyển"]
+-[1878]- B --> C["Lớp mạng"]
+-[1879]- D["Địa chỉ mạng"] --> B
+-[1880]- E["Địa chỉ vận chuyển"] --> B
+-[1881]- kết thúc
+-[1883]- subgraph_Host2["Host 2"]
+-[1884]- F["Lớp ứng dụng (hoặc phiên)"] --> G["Thực thể vận chuyển"]
+-[1885]- G --> H["Lớp mạng"]
+-[1886]- I["Giao thức vận chuyển"] --> G
+-[1887]- kết thúc
+-[1889]- B --> J["Đoạn"]
+-[1890]- J --> G
+-[1891]- kiểu Host1 điền:#f9f,đột quỵ:#333
+-[1892]- kiểu Host2 điền:#bbf,đột quỵ:#333
+-[1893]-```
+-[1894]-</details>
+-[1896]-Hình 6-1. Các lớp mạng, vận chuyển và ứng dụng.
+-[1914]-# 6.1.2 Dịch vụ vận tải nguyên thủy
+-[1934]-Hình 6-2. Nguyên thủy cho một dịch vụ vận chuyển đơn giản.
+-[1944]-<chi tiết>
+-[1945]-<summary>text_image</summary>
+-[1947]-Khung tiêu đề
+-[1948]-Tiêu đề gói
+-[1949]-Segment tiêu đề
+-[1950]-Segment tải trọng
+-[1951]-Tải trọng gói
+-[1952]-Tải trọng khung
+-[1953]-</details>
+-[1955]-Hình 6-3. Lồng ghép các phân đoạn, gói và khung.
+-[1971]-# 6.1.3 Ổ cắm Berkeley
+-[1977]-<chi tiết>
+-[1978]-<tóm tắt>sơ đồ</tóm tắt>
+-[1980]-```nàng tiên cá
+-[1981]-đồ thị TD
+-[1982]- A["IDLE"] --|Kết nối nguyên thủy được thực thi| B["ĐANG CHỜ THÀNH LẬP HOẠT ĐỘNG"]
+-[1983]- B -->|Kết nối nguyên thủy được thực thi| C["Đang chờ THÀNH LẬP THỤ ĐỘNG"]
+-[1984]- C -->|Thực thi kết nối nguyên thủy| D["THÀNH LẬP"]
+-[1985]- D -->|Đã nhận được phân đoạn được chấp nhận kết nối| E["ĐANG NGẮT KẾT NỐI HOẠT ĐỘNG"]
+-[1986]- E -->|Đã nhận được đoạn yêu cầu ngắt kết nối| F["ĐỪNG"]
+-[1987]- F -->|Ngắt kết nối nguyên thủy được thực thi| G["ĐANG NGẮT KẾT NỐI THỤ ĐỘNG"]
+-[1988]- G -->|Đã nhận được phân đoạn yêu cầu ngắt kết nối| H["THÀNH LẬP"]
+-[1989]- H -->|Ngắt kết nối nguyên thủy được thực thi| Tôi["ĐANG NGẮT KẾT NỐI Đang hoạt động"]
+-[1990]- Tôi -->|Đã nhận được đoạn yêu cầu ngắt kết nối| J["ĐANG RỖI"]
+-[1991]- J -->|Đã nhận được phân đoạn yêu cầu ngắt kết nối| K["ĐANG NGẮT KẾT NỐI THỤ ĐỘNG"]
+-[1992]- K -->|Thực thi kết nối nguyên thủy| L["ĐANG RỖI"]
+-[1993]- L -->|Nhận được phân đoạn yêu cầu kết nối| M["Đang chờ THÀNH LẬP THỤ ĐỘNG"]
+-[1994]- M -->|Kết nối nguyên thủy được thực thi| N["ĐANG CHỜ THÀNH LẬP HOẠT ĐỘNG"]
+-[1995]- N -->|Đã nhận được phân đoạn được chấp nhận kết nối| O["THÀNH LẬP"]
+-[1996]- O -->|Đã nhận được phân đoạn yêu cầu ngắt kết nối| P["ĐỪNG"]
+-[1997]-```
+-[1998]-</details>
+-[2006]-Hình 6-5. Ổ cắm nguyên thủy cho TCP.
+-[2040]-```c
+-[2043]-*/
+-[2045]-#include <sys/types.h>
+-[2046]-#include <unistd.h>
+-[2047]-#include <string.h>
+-[2048]-#include <stdio.h>
+-[2049]-#include <stdlib.h>
+-[2050]-#include <sys/socket.h>
+-[2051]-#include <netinet/in.h>
+-[2052]-#include <netdb.h>
+-[2055]-#define BUF_SIZE 4096 /* kích thước truyền khối */
+-[2057]-int main(int argc, char * *argv)
+-[2058]-{
+-[2059]- int c, s, byte;
+-[2060]- char buf[BUF_SIZE];    /* vùng đệm cho tập tin đến */
+-[2061]- cấu trúc máy chủ *h;    /*thông tin về máy chủ */
+-[2062]- struct sockaddr_in kênh;    /* chứa địa chỉ IP */
+-[2064]- if (argc != 3) {printf("Cách sử dụng: client-server-name file-name0); exit(-1);}
+-[2066]- if (!h) {printf("gethostbyname không định vị được %s0, argv[1]); thoát(-1);}
+-[2067]- s = socket(PF_INET, SOCK_STREAM, IPPROTO_TCP);
+-[2068]- if (s < 0) {printf("socket call failed0); exit(-1);}
+-[2069]- memset(&channel, 0, sizeof(channel));
+-[2070]- kênh.sin_family= AF_INET;
+-[2071]- memcpy(&channel.sin_addr.s_addr, h->h_addr, h->h_length);
+-[2072]- kênh.sin_port= htons(SERVER_PORT);
+-[2073]- c = connect(s, (struct sockaddr *) &channel, sizeof(channel));
+-[2074]- if (c < 0) {printf("kết nối thất bại0); thoát(-1);}
+-[2076]- write(s, argv[2], strlen(argv[2])+1);
+-[2079]- trong khi (1) {
+-[2082]- write(1, buf, byte);    /*ghi vào đầu ra tiêu chuẩn */
+-[2083]- }
+-[2084]-} 
+-[2085]-```  
+-[2088]-```c
+-[2089]-#include <sys/types.h> /* Đây là mã máy chủ */
+-[2090]-#include <string.h>
+-[2091]-#include <stdio.h>
+-[2092]-#include <stdlib.h>
+-[2093]-#include <sys/fcntl.h>
+-[2094]-#include <sys/socket.h>
+-[2095]-#include <netinet/in.h>
+-[2096]-#include <netdb.h>
+-[2099]-#define BUF_SIZE 4096 /* kích thước truyền khối */
+-[2101]-#xác định QUEUE_SIZE 10
+-[2103]-int main(int argc, char *argv[])
+-[2105]-char buf[BUF_SIZE];    /* vùng đệm cho tập tin gửi đi */
+-[2106]-struct sockaddr_in kênh;    /* chứa địa chỉ IP */
+-[2108]-/* Xây dựng cấu trúc địa chỉ để liên kết với socket. */
+-[2109]-memset(&channel, 0, sizeof(channel));    /* kênh 0 */
+-[2110]-channel.sin_family = AF_INET;
+-[2111]-channel.sin_addr.s_addr = htonl(INADDR_ANY);
+-[2112]-channel.sin_port = htons(SERVER_PORT);
+-[2114]-/* Mở thụ động. Chờ kết nối. */
+-[2115]-s = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);    /* tạo ổ cắm */
+-[2116]-if (s < 0) {printf("socket call failed0); exit(-1);}
+-[2117]-setsockopt(s, SOL_SOCKET, SO_REUSEADDR, (char *) &on, sizeof(on));
+-[2118]-b = bind(s, (struct sockaddr *) &channel, sizeof(channel));
+-[2119]-if (b < 0) {printf("bind failed0); thoát(-1).}
+-[2121]-l = nghe (các) QUEUE_SIZE);    /*chỉ định kích thước hàng đợi */
+-[2122]-if (l < 0) {printf("listen failed0); exit(-1).}
+-[2125]-trong khi (1) {
+-[2127]- if (sa < 0) {printf("chấp nhận thất bại0); thoát(-1).}
+-[2131]- /* Lấy và trả lại file. */
+-[2133]- if (fd < 0) {printf("mở thất bại");
+-[2135]- trong khi (1) {
+-[2138]- write(sa, buf, byte);    /*ghi byte vào socket */
+-[2139]- }
+-[2140]- đóng(fd);    /*đóng tập tin */
+-[2141]- đóng(sa);    /*đóng kết nối */
+-[2142]-} 
+-[2143]-```
+-[2148]-/
+-[2157]-client flits.cs.vu.nl /usr/tom/filename >f
+-[2173]-# 6.2 CÁC YẾU TỐ CỦA GIAO THỨC VẬN CHUYỂN
+-[2181]-<chi tiết>
+-[2182]-<tóm tắt>sơ đồ</tóm tắt>
+-[2184]-```nàng tiên cá
+-[2185]-đồ thị TD
+-[2186]- A["Bộ định tuyến"] --> B["Kênh liên lạc vật lý"]
+-[2187]- B --> C["Kết thúc"]
+-[2188]-```
+-[2189]-</details>
+-[2191]-(a)
+-[2195]-<chi tiết>
+-[2196]-<tóm tắt>sơ đồ</tóm tắt>
+-[2198]-```nàng tiên cá
+-[2199]-đồ thị LR
+-[2200]- Bộ định tuyến --> Mạng
+-[2201]- Mạng --> Máy chủ
+-[2202]- kiểu Bộ định tuyến điền:#f9f,đột quỵ:#333
+-[2203]- style Điền vào mạng:#ccf,đột quỵ:#333
+-[2204]- kiểu Máy chủ điền:#cfc,đột quỵ:#333
+-[2205]-```
+-[2206]-</details>
+-[2208]-(b)   
+-[2221]-# 6.2.1 Đánh địa chỉ
+-[2231]-<chi tiết>
+-[2232]-<tóm tắt>sơ đồ</tóm tắt>
+-[2234]-```nàng tiên cá
+-[2235]-đồ thị TD
+-[2236]- sơ đồ con Máy chủ 1
+-[2237]- A["Quy trình đăng ký"] --> B["TSAP 1208"]
+-[2238]- B --> C["Kết nối giao thông"]
+-[2239]- C --> D["NSAP"]
+-[2240]- kết thúc
+-[2241]- sơ đồ con Máy chủ 2
+-[2242]- E["Server 1"] --> F["TSAP 1522"]
+-[2243]- G["Server 2"] --> H["TSAP1836"]
+-[2244]- I["Lớp mạng"] --> J["NSAP"]
+-[2245]- K["Lớp liên kết dữ liệu"] --> L["Lớp vật lý"]
+-[2246]- kết thúc
+-[2247]- A -.-> C
+-[2248]- E -.-> G
+-[2249]- F -.-> Tôi
+-[2250]- H -.-> K
+-[2251]-```
+-[2252]-</details>
+-[2254]-Hình 6-8. TSAP, NSAP và kết nối vận chuyển.
+-[2260]-3. Quá trình ứng dụng sẽ gửi qua tin nhắn thư.
+-[2262]-5. Kết nối vận chuyển được giải phóng.
+-[2283]-# 6.2.2 Thiết lập kết nối
+-[2287]-# Vấn đề: Gói bị trễ và trùng lặp
+-[2313]-1. Thiết kế mạng bị hạn chế   
+-[2314]-2. Đặt một bộ đếm bước nhảy trong mỗi gói.   
+-[2315]-3. Đánh dấu thời gian cho từng gói.
+-[2338]-/
+-[2343]-<chi tiết>
+-[2344]-<tóm tắt>dòng</tóm tắt>
+-[2346]-| Thời gian | Số thứ tự |
+-[2347]-| ---- | ---------------- |
+-[2348]-| 60 | 70 |
+-[2349]-</details>
+-[2351]-(a)
+-[2355]-<chi tiết>
+-[2356]-<tóm tắt>dòng</tóm tắt>
+-[2358]-| Thời gian | Số thứ tự |
+-[2359]-| ---- | ---------------- |
+-[2360]-| 0 | 0 |
+-[2361]-| T | 1 |
+-[2362]-</details>
+-[2364]-(b)   
+-[2367]-tốc độ xung nhịp của
+-[2370]-/
+-[2371]-và một không gian số thứ tự có kích thước
+-[2374]-/
+-[2375]-, chúng ta phải có
+-[2378]-/
+-[2385]-# Giải pháp: Bắt tay ba chiều
+-[2393]-<chi tiết>
+-[2394]-<tóm tắt>sơ đồ</tóm tắt>
+-[2396]-```nàng tiên cá
+-[2397]-đồ thị TD
+-[2398]- A["Host 1"] --|CR (seq = x)| B["Máy chủ 2"]
+-[2399]- B -->|ACK (seq = y, ACK = x)| A
+-[2400]- A -->|DỮ LIỆU (seq = x, ACK = y)| B
+-[2401]- kiểu A điền:#f9f,đột quỵ:#333
+-[2402]- kiểu B điền:#bbf,đột quỵ:#333
+-[2403]-```
+-[2404]-</details>
+-[2406]-(a)
+-[2410]-<chi tiết>
+-[2411]-<tóm tắt>sơ đồ</tóm tắt>
+-[2413]-```nàng tiên cá
+-[2414]-đồ thị TD
+-[2415]- A["Host 1"] --|CR (seq = x)| B["Máy chủ 2"]
+-[2416]- B -->|ACK (seq = y, ACK = x)| A
+-[2417]- A -->|TỪ CHỐI (ACK = y)| B
+-[2418]- kiểu A điền:#f9f,đột quỵ:#333
+-[2419]- kiểu B điền:#bbf,đột quỵ:#333
+-[2420]-```
+-[2421]-</details>
+-[2423]-(b)
+-[2427]-<chi tiết>
+-[2428]-<tóm tắt>sơ đồ</tóm tắt>
+-[2430]-```nàng tiên cá
+-[2431]-đồ thị TD
+-[2432]- A["Host 1"] --|CR (seq = x)| B["Máy chủ 2"]
+-[2433]- B -->|ACK (seq = y, ACK = x)| A
+-[2434]- A -->|ACK (seq = y, ACK = z)| B
+-[2435]- B -->|DỮ LIỆU (seq = x, ACK = z)| A
+-[2436]- A -->|Bản sao cũ| B
+-[2437]- B -->|Bản sao cũ| A
+-[2438]- A -->|TỪ CHỐI (ACK = y)| B
+-[2439]- B -->|TỪ CHỐI (ACK = y)| A
+-[2440]- A -->|Thời gian| A
+-[2441]-```
+-[2442]-</details>
+-[2444]-(c)   
+-[2453]-# 6.2.3 Phát hành kết nối
+-[2463]-<chi tiết>
+-[2464]-<tóm tắt>sơ đồ</tóm tắt>
+-[2466]-```nàng tiên cá
+-[2467]-đồ thị TD
+-[2468]- A["Host 1"] --|CR| B["Máy chủ 2"]
+-[2469]- B -->|ACK| A
+-[2470]- A -->|DỮ LIỆU| B
+-[2471]- B -->|DỮ LIỆU| A
+-[2472]- A -->|DR| B
+-[2474]-```
+-[2475]-</details>
+-[2477]-Hình 6-12. Ngắt kết nối đột ngột kèm theo mất dữ liệu.
+-[2489]-6.2
+-[2491]-ELEMEN GIAO THỨC VẬN CHUYỂN
+-[2495]-<chi tiết>
+-[2496]-<tóm tắt>văn bản_hình ảnh</tóm tắt>
+-[2498]-Xanh
+-[2499]-Quân đội
+-[2500]-B
+-[2501]-</details>
+-[2505]-<chi tiết>
+-[2506]-<summary>text_image</summary>
+-[2508]-W
+-[2509]-Quân đội
+-[2510]-</details>
+-[2512]-6-13. Vấn đề hai quân đội
+-[2528]-<chi tiết>
+-[2529]-<tóm tắt>sơ đồ</tóm tắt>
+-[2531]-```nàng tiên cá
+-[2532]-đồ thị LR
+-[2534]- C["Giải phóng kết nối"] -->|DR| B
+-[2535]- D["Gửi ACK"] -->|ACK| B
+-[2536]-```
+-[2537]-</details>
+-[2539]-(a)
+-[2543]-<chi tiết>
+-[2544]-<tóm tắt>sơ đồ</tóm tắt>
+-[2546]-```nàng tiên cá
+-[2547]-đồ thị LR
+-[2548]- A["Host 1"] -->|DR| B["Máy chủ 2"]
+-[2549]- C["Gửi DR + bộ đếm thời gian bắt đầu"] -->|DR| B
+-[2550]- D["Giải phóng kết nối"] -->|DR| B
+-[2551]- E["Gửi ACK"] -->|ACK| F["Mất tích"]
+-[2552]- B --> G["Gửi DR + bộ đếm thời gian bắt đầu"]
+-[2553]- G --> H["(Timeout) giải phóng kết nối"]
+-[2554]-```
+-[2555]-</details>
+-[2557]-(b)
+-[2561]-<chi tiết>
+-[2562]-<tóm tắt>sơ đồ</tóm tắt>
+-[2564]-```nàng tiên cá
+-[2565]-đồ thị LR
+-[2566]- sơ đồ con Máy chủ 1
+-[2569]- E["Giải phóng kết nối"] -->|DR| F["Giải phóng kết nối"]
+-[2570]- G["Gửi ACK"] -->|ACK| H["Gửi ACK"]
+-[2571]- kết thúc
+-[2572]- sơ đồ con Máy chủ 2
+-[2575]- M["Giải phóng kết nối"] -->|DR| N["Giải phóng kết nối"]
+-[2576]- O["Gửi ACK"] -->|ACK| P["Gửi ACK"]
+-[2577]- kết thúc
+-[2578]-```
+-[2579]-</details>
+-[2581]-(c)
+-[2585]-<chi tiết>
+-[2586]-<tóm tắt>sơ đồ</tóm tắt>
+-[2588]-```nàng tiên cá
+-[2589]-đồ thị LR
+-[2590]- sơ đồ con Máy chủ 1
+-[2592]- B --> C["(N Timeouts) giải phóng kết nối"]
+-[2593]- D["DR"] --> E["Gửi DR & bắt đầu hẹn giờ"]
+-[2594]- E --> F["(Hết thời gian chờ) giải phóng kết nối"]
+-[2595]- kết thúc
+-[2596]- sơ đồ con Máy chủ 2
+-[2597]- G["Lost"] --> H["Gửi DR & bắt đầu hẹn giờ"]
+-[2598]- H --> I["(Timeout) giải phóng kết nối"]
+-[2599]- J["Lost"] --> K["Gửi DR & bắt đầu hẹn giờ"]
+-[2600]- K --> L["(Hết thời gian chờ) giải phóng kết nối"]
+-[2601]- kết thúc
+-[2602]-```
+-[2603]-</details>
+-[2605]-(d)   
+-[2626]-# 6.2.4 Kiểm soát lỗi và kiểm soát luồng
+-[2661]-<chi tiết>
+-[2662]-<summary>sơ đồ</summary>
+-[2664]-```nàng tiên cá
+-[2665]-đồ thị LR
+-[2666]- A[" "] --> B[" "]
+-[2667]- B --> C[" "]
+-[2668]-```
+-[2669]-</details>
+-[2671]-(a)
+-[2675]-<chi tiết>
+-[2676]-<tóm tắt>sơ đồ</tóm tắt>
+-[2678]-```nàng tiên cá
+-[2679]-đồ thị TD
+-[2680]- A[" "] --> B[" "]
+-[2681]- B --> C[" "]
+-[2682]- C --> D[" "]
+-[2683]- D --> E[" "]
+-[2684]- kiểu A điền:#fff,đột quỵ:#000
+-[2685]- kiểu B điền:#fff,đột quỵ:#000
+-[2686]- kiểu C điền:#fff,đột quỵ:#000
+-[2687]- kiểu D điền:#fff,đột quỵ:#000
+-[2688]- kiểu E điền:#fff,đột quỵ:#000
+-[2689]- lưu ý bên phải B: Dung lượng chưa sử dụng
+-[2690]-```
+-[2691]-</details>
+-[2693]-(c)   
+-[2713]-/
+-[2714]-</td><td>
+-[2717]-/
+-[2718]-</td><td>
+-[2721]-/
+-[2722]-</td><td>A muốn 8 bộ đệm</td></tr><tr><td>2</td><td>
+-[2725]-/
+-[2726]-</td><td></td><td>
+-[2729]-/
+-[2730]-</td><td>B chỉ cấp tin nhắn 0-3</td></tr><tr><td>3</td><td>
+-[2733]-/
+-[2734]-</td><td></td><td>
+-[2737]-/
+-[2738]-</td><td>A hiện còn lại 3 bộ đệm</td></tr><tr><td>4</td><td>
+-[2741]-/
+-[2742]-</td><td></td><td>
+-[2745]-/
+-[2746]-</td><td>A hiện còn 2 bộ đệm</td></tr><tr><td>5</td><td>
+-[2749]-/
+-[2750]-</td><td></td><td>
+-[2753]-/
+-[2754]-</td><td>Tin nhắn bị mất nhưng A cho rằng còn 1 tin</td></tr><tr><td>6</td><td>
+-[2757]-/
+-[2758]-</td><td></td><td>
+-[2761]-/
+-[2762]-</td><td>B thừa nhận 0 và 1, cho phép 2-4</td></tr><tr><td>7</td><td>
+-[2765]-/
+-[2766]-</td><td></td><td>
+-[2769]-/
+-[2770]-</td><td>A còn 1 bộ đệm</td></tr><tr><td>8</td><td>
+-[2773]-/
+-[2774]-</td><td></td><td>
+-[2777]-/
+-[2778]-</td><td>A còn 0 bộ đệm và phải dừng</td></tr><tr><td>9</td><td>
+-[2781]-/
+-[2782]-</td><td></td><td>
+-[2785]-/
+-[2786]-</td><td>Hết thời gian và truyền lại</td></tr><tr><td>10</td><td>
+-[2789]-/
+-[2790]-</td><td></td><td>
+-[2793]-/
+-[2794]-</td><td>Mọi chuyện đã được thừa nhận nhưng A vẫn bị chặn</td></tr><tr><td>11</td><td>
+-[2797]-/
+-[2798]-</td><td></td><td>
+-[2801]-/
+-[2802]-</td><td>A bây giờ có thể gửi 5</td></tr><tr><td>12</td><td>
+-[2805]-/
+-[2806]-</td><td></td><td>
+-[2809]-/
+-[2810]-</td><td>B tìm thấy bộ đệm mới ở đâu đó</td></tr><tr><td>13</td><td>
+-[2813]-/
+-[2814]-</td><td></td><td>
+-[2817]-/
+-[2818]-</td><td>A còn 1 bộ đệm</td></tr><tr><td>14</td><td>
+-[2821]-/
+-[2822]-</td><td></td><td>
+-[2825]-/
+-[2826]-</td><td>A hiện lại bị chặn</td></tr><tr><td>15</td><td>
+-[2829]-/
+-[2830]-</td><td></td><td>
+-[2833]-/
+-[2834]-</td><td>A vẫn bị chặn</td></tr><tr><td>16</td><td>
+-[2837]-/
+-[2838]-</td><td></td><td>
+-[2841]-/
+-[2842]-</td><td>Tiềm ẩn bế tắc</td></tr></table>
+-[2852]-# 6.2.5 Ghép kênh
+-[2858]-<chi tiết>
+-[2859]-<tóm tắt>sơ đồ</tóm tắt>
+-[2861]-```nàng tiên cá
+-[2862]-đồ thị TD
+-[2863]- A["Lớp 1"] --> B["Các đường định tuyến"]
+-[2864]- B --> C["Lớp 2"]
+-[2865]- C --> D["Lớp 3"]
+-[2866]- D --> E["Lớp 4"]
+-[2867]- E --> F["Dòng bộ định tuyến"]
+-[2868]- kiểu A điền:#f9f,đột quỵ:#333
+-[2869]- kiểu B điền:#ccf,đột quỵ:#333
+-[2870]- tô màu kiểu C:#cfc,đột quỵ:#333
+-[2871]- kiểu D điền:#fcc,đột quỵ:#333
+-[2872]- kiểu E điền:#cff,đột quỵ:#333
+-[2873]- kiểu F điền:#ffc,đột quỵ:#333
+-[2874]-```
+-[2875]-</details>
+-[2877]-(a)
+-[2881]-<chi tiết>
+-[2882]-<tóm tắt>sơ đồ</tóm tắt>
+-[2884]-```nàng tiên cá
+-[2885]-đồ thị TD
+-[2886]- A["Nút trung tâm"] --> B["Nút 1"]
+-[2887]- A --> C["Nút 2"]
+-[2888]- A --> D["Nút 3"]
+-[2889]- A --> E["Nút 4"]
+-[2890]- A --> F["Nút 5"]
+-[2891]- G["Địa chỉ vận chuyển"] --> A
+-[2892]- H["Địa chỉ mạng"] --> A
+-[2893]- I["Mũi tên hướng xuống"] --> A
+-[2894]- J["Mũi tên hướng xuống"] --> A
+-[2895]-```
+-[2896]-</details>
+-[2898]-(b)   
+-[2899]-Hình 6-17. (a) Ghép kênh. (b) Ghép kênh nghịch đảo.
+-[2903]-# 6.2.6 Khôi phục sự cố
+-[2916]-/
+-[2920]-/
+-[2930]-/
+-[2931]-, ghi vào tiến trình đầu ra
+-[2934]-/
+-[2935]-, và gặp sự cố
+-[2938]-/
+-[2939]-. Ba sự kiện có thể xảy ra trong sáu
+-[2941]-thứ tự khác nhau:
+-[2944]-/
+-[2945]-, AWC,
+-[2948]-/
+-[2949]-,
+-[2952]-/
+-[2953]-, WAC, và
+-[2956]-/
+-[2959]-Chiến lược được sử dụng bởi máy chủ nhận 
+-[2963]-OK = Giao thức hoạt động chính xác
+-[2964]-DUP = Giao thức tạo ra một thông báo trùng lặp
+-[2965]-LOST = Giao thức mất tin nhắn
+-[2967]-Hình 6-18. Sự kết hợp khác nhau của chiến lược máy khách và máy chủ.
+-[2974]-/
+-[2981]-# 6.3 KIỂM SOÁT TẮC TẮC
+-[2987]-# 6.3.1 Phân bổ băng thông mong muốn
+-[2991]-# Hiệu quả và sức mạnh
+-[2999]-<chi tiết>
+-[3000]-<tóm tắt>dòng</tóm tắt>
+-[3002]-| Tải được cung cấp (gói/giây) | Goodput (gói/giây) |
+-[3003]-| -------------------------- | --------------------- |
+-[3004]-| 0 | 0 |
+-[3005]-| Thấp | Thấp |
+-[3006]-| Trung bình | Trung bình |
+-[3007]-| Cao | Cao |
+-[3008]-</details>
+-[3010]-(a)
+-[3014]-<chi tiết>
+-[3015]-<tóm tắt>dòng</tóm tắt>
+-[3017]-| Tải được cung cấp (gói/giây) | Độ trễ (giây) |
+-[3018]-| -------------------------- | --------------- |
+-[3019]-| 0 | 0 |
+-[3020]-| 1 | ~5 |
+-[3021]-| 2 | ~10 |
+-[3022]-| 3 | ~15 |
+-[3023]-| 4 | ~20 |
+-[3024]-| 5 | ~25 |
+-[3025]-| 6 | ~30 |
+-[3026]-| 7 | ~35 |
+-[3027]-| 8 | ~40 |
+-[3028]-| 9 | ~45 |
+-[3029]-| 10 | ~50 |
+-[3030]-| 11 | ~55 |
+-[3031]-| 12 | ~60 |
+-[3032]-| 13 | ~65 |
+-[3033]-| 14 | ~70 |
+-[3034]-| 15 | ~75 |
+-[3035]-| 16 | ~80 |
+-[3036]-| 17 | ~85 |
+-[3037]-| 18 | ~90 |
+-[3038]-| 19 | ~95 |
+-[3039]-| 20 | ~100 |
+-[3040]-</details>
+-[3042]-(b)   
+-[3055]-# Công bằng tối đa-tối thiểu
+-[3064]-/
+-[3068]-/
+-[3078]-/
+-[3079]-,
+-[3082]-/
+-[3083]-,
+-[3086]-/
+-[3087]-, và
+-[3090]-/
+-[3094]-/
+-[3101]-<chi tiết>
+-[3102]-<tóm tắt>sơ đồ</tóm tắt>
+-[3104]-```nàng tiên cá
+-[3105]-đồ thị LR
+-[3106]- A["Bộ định tuyến A"] --|2/3| R1["Bộ định tuyến R1"]
+-[3107]- R1 -->|2/3| R2["Bộ định tuyến R2"]
+-[3108]- R2 -->|1/3| R3["Bộ định tuyến R3"]
+-[3109]- R3 -->|A| B["Bộ định tuyến B"]
+-[3110]- R4["Bộ định tuyến C"] -->|1/3| R5["Bộ định tuyến R5"]
+-[3111]- R5 -->|1/3| R6["Bộ định tuyến R6"]
+-[3112]- R6 -->|C| D["Bộ định tuyến D"]
+-[3113]- R4 -->|1/3| R5
+-[3114]- R5 -->|1/3| R6
+-[3115]-```
+-[3116]-</details>
+-[3118]-Hình 6-20. Phân bổ băng thông tối đa tối thiểu cho bốn luồng.
+-[3124]-# Hội tụ
+-[3135]-/
+-[3139]-/
+-[3143]-/
+-[3147]-/
+-[3152]-<chi tiết>
+-[3153]-<tóm tắt>dòng</tóm tắt>
+-[3155]-| Thời gian (giây) | Phân bổ băng thông |
+-[3156]-|-------------|----------------------|
+-[3157]-| 0 | 1 |
+-[3158]-| 1 | 0,5 |
+-[3159]-| 4 | 0,5 |
+-[3160]-| 9 | 0,8 |
+-[3161]-</details>
+-[3163]-Hình 6-21. Thay đổi phân bổ băng thông theo thời gian.
+-[3165]-# 6.3.2 Điều chỉnh tốc độ gửi
+-[3184]-Hình 6-23. Tín hiệu của một số giao thức điều khiển tắc nghẽn.
+-[3194]-<chi tiết>
+-[3195]-<tóm tắt>dòng</tóm tắt>
+-[3197]-| Băng thông của người dùng 1 | Băng thông của người dùng 2 |
+-[3198]-| ------------------ | ------------------ |
+-[3199]-| 0 | 0 |
+-[3200]-| 100 | 100 |
+-[3201]-</details>
+-[3203]-Hình 6-24. Điều chỉnh băng thông cộng và nhân.
+-[3215]-<chi tiết>
+-[3216]-<tóm tắt>dòng</tóm tắt>
+-[3218]-| Băng thông của người dùng 1 | Băng thông của người dùng 2 |
+-[3219]-| ------------------ | ------------------ |
+-[3220]-| 0 | 0 |
+-[3221]-| 100% | 100% |
+-[3222]-</details>
+-[3224]-Hình 6-25. Luật điều khiển tăng nhân giảm (AIMD).
+-[3232]-# 6.3.3 Sự cố không dây
+-[3246]-<chi tiết>
+-[3247]-<tóm tắt>sơ đồ</tóm tắt>
+-[3249]-```nàng tiên cá
+-[3250]-đồ thị LR
+-[3251]- Người gửi["Người gửi"] -->|Liên kết có dây| Bộ định tuyến1["Bộ định tuyến"]
+-[3252]- Router1 -->|Liên kết không dây| Bộ định tuyến2["Bộ định tuyến"]
+-[3253]- Router2 -.-> Bộ thu["Bộ thu"]
+-[3254]- Router1 -.-> Packet["Truyền lại lớp liên kết (mất = lỗi truyền)"]
+-[3256]-```
+-[3257]-</details>
+-[3275]-# 6.4 GIAO THỨC VẬN CHUYỂN INTERNET: UDP
+-[3283]-# 6.4.1 Giới thiệu về UDP
+-[3291]-<chi tiết>
+-[3292]-<summary>text_image</summary>
+-[3294]-32 Bit
+-[3295]-Cổng nguồn Cổng đích
+-[3296]-UDP tổng kiểm tra UDP
+-[3297]-</details>
+-[3299]-Hình 6-27. Tiêu đề UDP.
+-[3313]-<chi tiết>
+-[3314]-<summary>text_image</summary>
+-[3316]-32 Bit
+-[3317]-Địa chỉ nguồn
+-[3318]-Địa chỉ đích
+-[3320]-</details>
+-[3332]-# 6.4.2 Cuộc gọi thủ tục từ xa
+-[3346]-<chi tiết>
+-[3347]-<tóm tắt>sơ đồ</tóm tắt>
+-[3349]-```nàng tiên cá
+-[3350]-đồ thị TD
+-[3351]- subgraph_Client_CPU["CPU khách"]
+-[3352]- A["Khách hàng"] -->|1| B["Sơ khai khách hàng"]
+-[3353]- B -->|2| C["Hệ điều hành"]
+-[3354]- kết thúc
+-[3355]- subgraph_Server_CPU["CPU máy chủ"]
+-[3356]- D["Server"] --|5| E["sơ khai máy chủ"]
+-[3357]- E -->|4| F["Hệ điều hành"]
+-[3358]- kết thúc
+-[3359]- C -->|3| G["Mạng"]
+-[3360]- E -->|4| G
+-[3361]- kiểu Client_CPU điền:#f9f,đột quỵ:#333
+-[3362]- kiểu Server_CPU điền:#bbf,đột quỵ:#333
+-[3363]-```
+-[3364]-</details>
+-[3386]-# 6.4.3 Giao thức truyền tải thời gian thực
+-[3394]-<chi tiết>
+-[3395]-<tóm tắt>sơ đồ</tóm tắt>
+-[3397]-```nàng tiên cá
+-[3398]-đồ thị TD
+-[3399]- A["Không gian người dùng"] --> B["Ứng dụng đa phương tiện"]
+-[3400]- B --> C["RTP"]
+-[3401]- C --> D["Giao diện ổ cắm"]
+-[3402]- E["Hạt nhân hệ điều hành"] --> F["UDP"]
+-[3403]- E --> G["IP"]
+-[3404]- E --> H["Ethernet"]
+-[3405]-```
+-[3406]-</details>
+-[3410]-<chi tiết>
+-[3411]-<tóm tắt>sơ đồ</tóm tắt>
+-[3413]-```nàng tiên cá
+-[3414]-đồ thị TD
+-[3415]- A["Tiêu đề Ethernet"] --> B["Tiêu đề IP"]
+-[3416]- B --> C["Tiêu đề UDP"]
+-[3417]- C --> D["Tiêu đề RTP"]
+-[3418]- D --> E["tải trọng RTP"]
+-[3419]- E --> F["tải trọng UDP"]
+-[3420]- F --> G["IP tải trọng"]
+-[3421]- G --> H["Tải trọng Ethernet"]
+-[3422]- kiểu A điền:#ccc,đột quỵ:#333
+-[3423]- kiểu B điền:#ccc,đột quỵ:#333
+-[3424]- kiểu C điền:#ccc,đột quỵ:#333
+-[3425]- kiểu D điền:#ccc,đột quỵ:#333
+-[3426]- kiểu E điền:#ccc,đột quỵ:#333
+-[3427]- kiểu F điền:#ccc,đột quỵ:#333
+-[3428]- kiểu G điền:#ccc,đột quỵ:#333
+-[3429]- kiểu H điền:#ccc,đột quỵ:#333
+-[3430]-```
+-[3431]-</details>
+-[3441]-# RTP—Giao thức truyền tải thời gian thực
+-[3459]-<chi tiết>
+-[3460]-<summary>text_image</summary>
+-[3462]-32 bit
+-[3463]-Ver. P X CC M Loại tải Số thứ tự
+-[3464]-Dấu thời gian
+-[3465]-Định danh nguồn đồng bộ
+-[3466]-Định danh nguồn đóng góp
+-[3467]-</details>
+-[3469]-Hình 6-31. Tiêu đề RTP.
+-[3479]-# RTCP—Giao thức điều khiển vận chuyển thời gian thực
+-[3493]-# Phát bằng bộ đệm và kiểm soát jitter
+-[3503]-<chi tiết>
+-[3504]-<tóm tắt>sơ đồ</tóm tắt>
+-[3506]-```nàng tiên cá
+-[3507]-đồ thị TD
+-[3512]- I["Khoảng cách khi phát lại"] --> J["8"]
+-[3513]-```
+-[3514]-</details>
+-[3516]-Hình 6-32. Làm mịn luồng đầu ra bằng cách đệm các gói.
+-[3526]-<chi tiết>
+-[3527]-<tóm tắt>dòng</tóm tắt>
+-[3529]-| Trì hoãn | Phần của gói |
+-[3530]-|-------|----------------------|
+-[3531]-| Thấp | 0 |
+-[3532]-| Cao | Đỉnh |
+-[3533]-</details>
+-[3535]-(a)
+-[3539]-<chi tiết>
+-[3540]-<tóm tắt>dòng</tóm tắt>
+-[3542]-| Trì hoãn | Phần của gói |
+-[3543]-|-------|----------------------|
+-[3544]-| Độ giật thấp | Đỉnh (xấp xỉ) |
+-[3545]-</details>
+-[3547]-(b)   
+-[3548]-Hình 6-33. (a) Độ biến động cao. (b) Độ biến động thấp.
+-[3554]-# 6.5 GIAO THỨC VẬN CHUYỂN INTERNET: TCP
+-[3558]-# 6.5.1 Giới thiệu về TCP
+-[3568]-# 6.5.2 Mô hình dịch vụ TCP
+-[3580]-Hình 6-34. Một số cổng được chỉ định
+-[3592]-<chi tiết>
+-[3593]-<summary>text_image</summary>
+-[3595]-IP tiêu đề
+-[3596]-TCP tiêu đề
+-[3597]-A B C D
+-[3598]-(a)
+-[3599]-A B C D
+-[3600]-(b)
+-[3601]-</details>
+-[3615]-# 6.5.3 Giao thức TCP
+-[3633]-# 6.5.4 Tiêu đề phân đoạn TCP
+-[3647]-<chi tiết>
+-[3648]-<summary>text_image</summary>
+-[3650]-32 Bit
+-[3651]-Cổng nguồn
+-[3652]-Cổng đích
+-[3653]-Số thứ tự
+-[3654]-Số xác nhận
+-[3655]-TCP
+-[3656]-tiêu đề
+-[3657]-chiều dài
+-[3659]-Kích thước cửa sổ
+-[3660]-Tổng kiểm tra
+-[3661]-Con trỏ khẩn cấp
+-[3662]-Options (0 hoặc nhiều từ 32 bit)
+-[3663]-Data (tùy chọn)
+-[3664]-</details>
+-[3666]-Hình 6-36. Tiêu đề TCP.
+-[3678]-Cái
+-[3681]-/
+-[3703]-/
+-[3709]-/
+-[3710]-byte. Hầu hết các triển khai TCP đều hỗ trợ tùy chọn này.
+-[3716]-# 6.5.5 Thiết lập kết nối TCP
+-[3726]-<chi tiết>
+-[3727]-<tóm tắt>sơ đồ</tóm tắt>
+-[3729]-```nàng tiên cá
+-[3730]-đồ thị TD
+-[3731]- A["Host 1"] -->|SYN (SEQ = x)| B["Máy chủ 2"]
+-[3734]- B -->|Thời gian| A
+-[3735]-```
+-[3736]-</details>
+-[3738]-(a)
+-[3742]-<chi tiết>
+-[3743]-<tóm tắt>sơ đồ</tóm tắt>
+-[3745]-```nàng tiên cá
+-[3746]-đồ thị TD
+-[3747]- A["Host 1"] -->|SYN (SEQ = x)| B["Máy chủ 2"]
+-[3748]- B -->|SYN (SEQ = y)| A
+-[3751]-```
+-[3752]-</details>
+-[3754]-(b)   
+-[3762]-/
+-[3766]-/
+-[3767]-.
+-[3772]-/
+-[3773]-giây.
+-[3779]-# 6.5.6 Phát hành kết nối TCP
+-[3787]-# 6.5.7 Mô hình quản lý kết nối TCP
+-[3805]-<chi tiết>
+-[3806]-<tóm tắt>sơ đồ</tóm tắt>
+-[3808]-```nàng tiên cá
+-[3809]-đồ thị TD
+-[3810]- A["ĐÃ ĐÓNG"] -->|BẮT ĐẦU| B["LẮNG NGHE"]
+-[3811]- B -->|ĐÓNG/-| C["CONNECT/SYN (Bước 1 của bắt tay 3 bước)"]
+-[3812]- C --> D["SYN SENT"]
+-[3813]- D -->|ĐÓNG/-| B
+-[3814]- B -->|RST/-| E["SYN RCVD"]
+-[3815]- E -->|ĐÓNG/FIN| F["ĐỜI CUỐI 1"]
+-[3816]- F -->|FIN/ACK| G["ĐÓNG"]
+-[3817]- G -->|ACK/-| H["CHỜ ĐỢI"]
+-[3818]- H -->|FIN/ACK| Tôi["ĐÃ ĐÓNG"]
+-[3819]- Tôi -->|ACK/-| J["ACK CUỐI CÙNG"]
+-[3820]- J -->|ĐÓNG/FIN| K["ĐÓNG chờ"]
+-[3821]- K -->|ĐÓNG/FIN| L["FIN/ACK"]
+-[3822]- L -->|FIN/ACK| M["FIN WAIT 2"]
+-[3823]- M -->|FIN/ACK| N["FIN WAIT 1"]
+-[3824]- N -->|FIN/ACK| O["ĐÃ ĐÓNG"]
+-[3825]- O -->|Quay lại từ đầu| P["ACK/-"]
+-[3826]- P --> Q["Trạng thái truyền DỮ LIỆU"]
+-[3827]- Q -->|SYN/SYN + ACK| R["LẮNG NGHE"]
+-[3828]- R -->|SYN/SYN + ACK| S["SYN RCVD"]
+-[3829]- S -->|SYN/SYN + ACK| T["THÀNH LẬP"]
+-[3831]- U -->|SEND/SYN| D
+-[3832]- kiểu A điền:#f9f,đột quỵ:#333
+-[3833]- kiểu C điền:#f9f,đột quỵ:#333
+-[3834]- kiểu D điền:#f9f,đột quỵ:#333
+-[3835]- kiểu E điền:#ccf,đột quỵ:#333
+-[3836]- kiểu F điền:#cfc,đột quỵ:#333
+-[3837]- kiểu G điền:#fcc,đột quỵ:#333
+-[3838]- kiểu H điền:#fcc,đột quỵ:#333
+-[3839]- kiểu tôi điền:#fcc,đột quỵ:#333
+-[3840]- kiểu J điền:#fcc,đột quỵ:#333
+-[3841]- kiểu K điền:#fcc,đột quỵ:#333
+-[3842]- kiểu L tô:#fcc,đột quỵ:#333
+-[3843]- kiểu M điền:#fcc,đột quỵ:#333
+-[3844]- kiểu N điền:#fcc,đột quỵ:#333
+-[3845]- kiểu O điền:#fcc,đột quỵ:#333
+-[3846]- kiểu P điền:#fcc,đột quỵ:#333
+-[3847]- kiểu Q điền:#fcc,đột quỵ:#333
+-[3848]- kiểu R điền:#fcc,đột quỵ:#333
+-[3849]- kiểu S điền:#fcc,đột quỵ:#333
+-[3850]- kiểu chữ T điền:#fcc,đột quỵ:#333
+-[3851]- kiểu chữ U điền:#fcc,đột quỵ:#333
+-[3852]- tô màu kiểu V:#fcc,đột quỵ:#333
+-[3853]- kiểu W điền:#fcc,đột quỵ:#333
+-[3854]- kiểu X điền:#fcc,đột quỵ:#333
+-[3855]-```
+-[3856]-</details>
+-[3868]-# 6.5.8 Cửa sổ trượt TCP
+-[3882]-<chi tiết>
+-[3883]-<tóm tắt>sơ đồ</tóm tắt>
+-[3885]-```nàng tiên cá
+-[3886]-đồ thị TD
+-[3887]- A["Sender"] --> B["Ứng dụng ghi 2-KB"]
+-[3888]- B --> C{ACK=2048 THẮNG=2048}
+-[3889]- C --> D["2 KB SEQ=0"]
+-[3890]- C --> E["2 KB SEQ=2048"]
+-[3891]- D --> F["Bộ thu: Trống 0 4 KB"]
+-[3892]- E --> G["Bộ thu: Đầy đủ 0 4 KB"]
+-[3893]- H["Người gửi bị chặn"] --> I["ACK=4096 WIN=0"]
+-[3894]- Tôi --> J["ACK=4096 THẮNG=2048"]
+-[3895]- J --> K["Người gửi có thể gửi tối đa 2-KB"]
+-[3896]- K --> L["1 KB SEQ=4096"]
+-[3898]- M --> N["Trống 0 4 KB"]
+-[3899]- M --> O["Đầy đủ 0 4 KB"]
+-[3900]-```
+-[3901]-</details>
+-[3903]-Hình 6-40. Quản lý cửa sổ trong TCP.
+-[3925]-<chi tiết>
+-[3926]-<tóm tắt>sơ đồ</tóm tắt>
+-[3928]-```nàng tiên cá
+-[3929]-đồ thị TD
+-[3930]- A["Bộ đệm của người nhận đã đầy"] --> B["Ứng dụng đọc 1 byte"]
+-[3931]- B --> C["Có chỗ cho một byte nữa"]
+-[3932]- C --> D["Đã gửi phân đoạn cập nhật cửa sổ"]
+-[3933]- D --> E["Byte mới đến"]
+-[3934]- E --> F["Bộ đệm của máy thu đã đầy"]
+-[3935]- G["Tiêu đề"] --> H["1 Byte"]
+-[3936]- I["Tiêu đề"] --> J["1 Byte"]
+-[3937]- K["Tiêu đề"] --> L["1 Byte"]
+-[3938]- M["Tiêu đề"] --> N["1 Byte"]
+-[3939]- O["Tiêu đề"] --> P["1 Byte"]
+-[3940]-```
+-[3941]-</details>
+-[3943]-Hình 6-41. Hội chứng cửa sổ ngớ ngẩn.
+-[3951]-# 6.5.9 Quản lý hẹn giờ TCP
+-[3961]-<chi tiết>
+-[3962]-<tóm tắt>dòng</tóm tắt>
+-[3964]-| Thời gian khứ hồi (micro giây) | Xác suất |
+-[3965]-| ------------------------------ | ----------- |
+-[3966]-| 20 | 0,28 |
+-[3967]-</details>
+-[3969]-(a)
+-[3973]-<chi tiết>
+-[3974]-<tóm tắt>dòng</tóm tắt>
+-[3976]-| Thời gian khứ hồi (mili giây) | Xác suất |
+-[3977]-| ------------------------------ | ----------- |
+-[3978]-| 0 | 0,0 |
+-[3979]-| 10 | ~0,03 |
+-[3980]-| 20 | ~0,04 |
+-[3981]-| 30 | ~0,03 |
+-[3982]-| 40 | ~0,01 |
+-[3983]-| 50 | 0,0 |
+-[3984]-</details>
+-[3986]-(b)   
+-[3992]-/
+-[3996]-/
+-[4005]-ở đâu
+-[4008]-/
+-[4012]-/
+-[4021]-Đây là EWMA như trước đây và thường
+-[4024]-/
+-[4025]-. Hết thời gian truyền lại,
+-[4028]-/
+-[4029]-, được đặt thành
+-[4036]-/
+-[4049]-# 6.5.10 Kiểm soát tắc nghẽn TCP

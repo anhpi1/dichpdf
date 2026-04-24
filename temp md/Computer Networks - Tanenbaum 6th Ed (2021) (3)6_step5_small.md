@@ -1,0 +1,1475 @@
+-[11]-firstname.lastname@lawfirm.com,
+-[34]-(c) Graphing a polynomial from user-supplied coefficients.
+-[51]-/
+-[56]-42. What is the bit rate for transmitting uncompressed
+-[59]-/
+-[60]-pixel color frames with 16 bits/pixel at 50 frames/sec?   
+-[77]-# 8
+-[79]-# NETWORK SECURITY
+-[103]-# 8.1 FUNDAMENTALS OF NETWORK SECURITY
+-[119]-# 8.1.1 Fundamental Security Principles
+-[138]-# 8.1.2 Fundamental Attack Principles
+-[156]-# 8.1.3 From Threats to Solutions
+-[172]-# 8.2 THE CORE INGREDIENTS OF AN ATTACK
+-[176]-# 8.2.1 Reconnaissance
+-[184]-# Port Scanning
+-[196]-<details>
+-[197]-<summary>flowchart</summary>
+-[199]-```mermaid
+-[200]-graph TD
+-[201]-    A["SYN"] --> B["Port 80"]
+-[202]-    C["SYN/ACK"] --> B
+-[203]-    D["ACK"] --> E["Server"]
+-[204]-```
+-[205]-</details>
+-[207]-(a) Connect scan: connection established implies port is open
+-[211]-<details>
+-[212]-<summary>flowchart</summary>
+-[214]-```mermaid
+-[215]-graph TD
+-[216]-    A["SYN"] --> C["Server"]
+-[217]-    B["SYN/ACK"] --> C["Server"]
+-[218]-    A -->|Port 80| C
+-[219]-```
+-[220]-</details>
+-[222]-(b) Half open scan: SYN/ACK reply implies port open
+-[226]-<details>
+-[227]-<summary>flowchart</summary>
+-[229]-```mermaid
+-[230]-graph TD
+-[231]-    A["FIN"] --> B["Port 80"]
+-[232]-    C["RST"] --> B
+-[233]-    B --> D["Server"]
+-[234]-```
+-[235]-</details>
+-[237]-(c) FIN scan: RST reply implies port is closed   
+-[248]-# Traceroute
+-[256]-# Sniffing in Switched Networks
+-[274]-# 8.2.3 Spoofing (beyond ARP)
+-[282]-# DNS Spoofing
+-[290]-# Birthday Attack
+-[303]-/
+-[304]-inputs (people, identifiers, etc.) and
+-[307]-/
+-[308]-possible outputs (birthdays, identifiers, etc.), there are
+-[311]-/
+-[312]-input pairs. If
+-[315]-/
+-[319]-/
+-[326]-# Kaminsky Attack
+-[334]-<details>
+-[335]-<summary>text_image</summary>
+-[337]-UDP source port = x
+-[338]-UDP destination port = 53
+-[339]-Transaction ID = 1337
+-[340]-Flags
+-[341]-Number of question = 1
+-[342]-What is the A record of www.cs.vu.nl?
+-[343]-The flags indicate things like:
+-[344]-this is a standard query and
+-[345]-recursion is desired (RD = 1)
+-[346]-</details>
+-[348]-Figure 8-3. A DNS request for www.cs.vu.nl.
+-[356]-<details>
+-[357]-<summary>flowchart</summary>
+-[359]-```mermaid
+-[360]-graph TD
+-[362]-    B --> C["Transaction ID = 1337"]
+-[363]-    C --> D["Flags"]
+-[364]-    D --> E["Number of question = 1"]
+-[365]-    E --> F["Number of answers = 0"]
+-[367]-    G --> H["What is the A record of www.cs.vu.nl?"]
+-[368]-    H --> I["Authoritative server: ns1.vu.nl"]
+-[369]-    I --> J["Authoritative server: ns2.vu.nl"]
+-[370]-    J --> K["Additional/glue record: ns1.vu.nl --> 130.37.129.4"]
+-[371]-    K --> L["Additional/glue record: ns2.vu.nl --> 130.37.129.5"]
+-[373]-```
+-[374]-</details>
+-[388]-# TCP Spoofing
+-[414]-<details>
+-[415]-<summary>flowchart</summary>
+-[417]-```mermaid
+-[418]-graph TD
+-[419]-    A["X-terminal"] --> B["Trusted server"]
+-[420]-    B --> C["Mitnick"]
+-[421]-    C -->|1. Guess ISN| A
+-[422]-```
+-[423]-</details>
+-[425]-(a)
+-[429]-<details>
+-[430]-<summary>flowchart</summary>
+-[432]-```mermaid
+-[433]-graph TD
+-[434]-    A["X-terminal"] -->|4. SYN/ACK| B["Trusted server"]
+-[435]-    B -->|2. KILL! KILL! KILL!| C["Mitnick"]
+-[436]-    C -->|3. Spoofed SYN| A
+-[437]-    style A fill:#f9f,stroke:#333
+-[438]-    style B fill:#ccf,stroke:#333
+-[439]-    style C fill:#cfc,stroke:#333
+-[440]-```
+-[441]-</details>
+-[443]-(b)
+-[447]-<details>
+-[448]-<summary>flowchart</summary>
+-[450]-```mermaid
+-[451]-graph TD
+-[453]-    C["Mitnick"] --> B
+-[454]-    D["Trusted server"] --> B
+-[455]-    B --> E["..."]
+-[456]-```
+-[457]-</details>
+-[459]-(c)   
+-[460]-Figure 8-6. Mitnick's attack
+-[464]-# TCP Connection Hijacking
+-[474]-# Off-Path TCP Exploits
+-[480]-3. Finally, they need the sequence numbers.
+-[495]-/
+-[499]-/
+-[522]-Q: What does NSA stand for?
+-[524]-A: No Such Agency
+-[526]-# 8.2.4 Disruption
+-[536]-# SYN Flooding
+-[542]-1. The top 5 bits are the value of
+-[545]-/
+-[546]-modulo 32, where
+-[549]-/
+-[559]-# Reflection and Amplification in DDoS Attacks
+-[572]-Figure 8-7. Amplification factors for popular protocols
+-[574]-# Defending against DDoS Attacks
+-[588]-# 8.3 FIREWALLS AND INTRUSION DETECTION SYSTEMS
+-[598]-# 8.3.1 Firewalls
+-[604]-<details>
+-[605]-<summary>flowchart</summary>
+-[607]-```mermaid
+-[608]-graph LR
+-[609]-    A["Internal network"] --> B["Firewall"]
+-[610]-    B --> C["DeMilitarized zone"]
+-[611]-    C --> D["External"]
+-[612]-    subgraph Security perimeter
+-[613]-        E["Computer"] --> F["Server"]
+-[614]-        G["Computer"] --> H["Server"]
+-[615]-    end
+-[616]-    subgraph External
+-[617]-        I["Internet"]
+-[618]-    end
+-[619]-    style A fill:#f9f,stroke:#333
+-[620]-    style B fill:#ccf,stroke:#333
+-[621]-    style C fill:#cfc,stroke:#333
+-[622]-    style D fill:#fcc,stroke:#333
+-[623]-    style E fill:#ffc,stroke:#333
+-[624]-    style F fill:#cfc,stroke:#333
+-[625]-    style G fill:#ffc,stroke:#333
+-[626]-    style H fill:#cfc,stroke:#333
+-[627]-    style I fill:#fcc,stroke:#333
+-[628]-```
+-[629]-</details>
+-[631]-Figure 8-8. A firewall protecting an internal network.
+-[653]-# 8.3.2 Intrusion Detection and Prevention
+-[678]-/
+-[682]-/
+-[686]-/
+-[690]-/
+-[691]-.
+-[700]-/
+-[701]-accuracy: if a patient is sick
+-[704]-/
+-[708]-/
+-[709]-of the cases, while for healthy patients
+-[712]-/
+-[713]-, the test will be negative (
+-[716]-/
+-[717]-) in
+-[720]-/
+-[724]-/
+-[730]-/
+-[731]-. What we know is:
+-[739]-To calculate
+-[742]-/
+-[743]-, we use the famous Bayes theorem:
+-[759]-so that
+-[768]-/
+-[774]-/
+-[779]-# 8.4 CRYPTOGRAPHY
+-[789]-# 8.4.1 Introduction to Cryptography
+-[797]-<details>
+-[798]-<summary>flowchart</summary>
+-[800]-```mermaid
+-[801]-graph TD
+-[802]-    A["Plaintext, P"] --> B["Encryption method, E"]
+-[803]-    B --> C["Ciphertext, C = E_K(P)"]
+-[804]-    C --> D["Decryption method, D"]
+-[805]-    D --> E["Plaintext, P"]
+-[806]-    F["Passive intruder just listens"] --> G["Intruder"]
+-[807]-    H["Active intruder can alter messages"] --> I["Intruder"]
+-[808]-    J["Encryption key, K"] --> B
+-[809]-    K["Decryption key, K"] --> D
+-[810]-```
+-[811]-</details>
+-[813]-Figure 8-9. The encryption model (for a symmetric-key cipher).
+-[822]-/
+-[826]-/
+-[851]-# 8.4.2 Two Fundamental Cryptographic Principles
+-[855]-# Redundancy
+-[865]-# Cryptographic principle 1: Messages must contain some redundancy
+-[875]-# Freshness
+-[883]-# 8.4.3 Substitution Ciphers
+-[888]-/
+-[889]-becomes
+-[892]-/
+-[893]-,
+-[896]-/
+-[897]-becomes
+-[900]-/
+-[901]-,
+-[904]-/
+-[905]-becomes
+-[908]-/
+-[909]-,
+-[912]-/
+-[913]-, and
+-[916]-/
+-[917]-becomes
+-[920]-/
+-[927]-plaintext
+-[928]-plaintext
+-[929]-plaintext
+-[930]-plaintext
+-[931]-plaintext
+-[932]-ciphertext:
+-[941]-/
+-[950]-CTBMN BYCTC BTJDS QXBNS GSTJC BTSWX CTQTZ CQVUJ
+-[951]-QJSGS TJQZZ MNQJS VLNSX VSZJU JDSTS JQUUS JUBXJ
+-[952]-DSKSU JSNTK BGAQJ ZBGYQ TLCTZ BNYBN QJSW
+-[956]-# 8.4.4 Transposition Ciphers
+-[962]-<details>
+-[963]-<summary>text_image</summary>
+-[965]-M E G A B U C K
+-[966]-7 4 5 1 2 8 3 6
+-[967]-p l e a s e t r
+-[968]-a n s f e r o n
+-[969]-e m i l l i o n
+-[970]-d o l l a r s t
+-[971]-o m y s w i s s
+-[972]-b a n k a c c o
+-[973]-u n t s i x t w
+-[974]-o t w o a b c d
+-[975]-Plaintext
+-[976]-pleasetransferonemilliondollarsto
+-[977]-myswissbankaccountsixtwotwo
+-[978]-Ciphertext
+-[979]-AFLLSKSOSELAWAIATOOSSCTCLNMOMANT
+-[980]-ESILYNTWRNNTSOWDPAEDOBUOERIRICXB
+-[981]-</details>
+-[983]-Figure 8-10. A transposition cipher.
+-[992]-/
+-[998]-/
+-[1002]-/
+-[1003]-, and so on.
+-[1005]-# 8.4.5 One-Time Pads
+-[1021]-# Quantum Cryptography
+-[1040]-Figure 8-12. An example of quantum cryptography.
+-[1058]-# 8.5 SYMMETRIC-KEY ALGORITHMS
+-[1068]-<details>
+-[1069]-<summary>text_image</summary>
+-[1071]-P-box
+-[1072]-</details>
+-[1074]-(a)
+-[1078]-<details>
+-[1079]-<summary>flowchart</summary>
+-[1081]-```mermaid
+-[1082]-graph LR
+-[1083]-    A["Decoder: 3 to 8"] --> B["P-box"]
+-[1084]-    C["Encoder: 8 to 3"] --> B
+-[1085]-    B --> D["Output"]
+-[1086]-    style A fill:#f9f,stroke:#333
+-[1087]-    style C fill:#f9f,stroke:#333
+-[1088]-    style B fill:#ccf,stroke:#333
+-[1089]-```
+-[1090]-</details>
+-[1092]-(b)
+-[1096]-<details>
+-[1097]-<summary>flowchart</summary>
+-[1099]-```mermaid
+-[1100]-graph TD
+-[1101]-    P1[" P₁ "] --> S1[" S₁ "]
+-[1102]-    P1 --> S2[" S₂ "]
+-[1103]-    P1 --> S3[" S₃ "]
+-[1104]-    P1 --> S4[" S₄ "]
+-[1105]-    P2[" P₂ "] --> S5[" S₅ "]
+-[1106]-    P2 --> S6[" S₆ "]
+-[1107]-    P2 --> S7[" S₇ "]
+-[1108]-    P2 --> S8[" S₈ "]
+-[1109]-    P3[" P₃ "] --> S9[" S₉ "]
+-[1110]-    P3 --> S10[" S₁₀ "]
+-[1111]-    P3 --> S11[" S₁₁ "]
+-[1112]-    P3 --> S12[" S₁₂ "]
+-[1113]-    P4[" P₄ "] --> S9
+-[1114]-    P4 --> S10
+-[1115]-    P4 --> S11
+-[1116]-    P4 --> S12
+-[1117]-```
+-[1118]-</details>
+-[1120]-(c)   
+-[1130]-/
+-[1134]-/
+-[1135]-to
+-[1138]-/
+-[1142]-/
+-[1147]-# 8.5.1 The Data Encryption Standard
+-[1159]-<details>
+-[1160]-<summary>flowchart</summary>
+-[1162]-```mermaid
+-[1163]-graph LR
+-[1164]-    P --> E1["E"]
+-[1165]-    E1 --> D["D"]
+-[1166]-    D --> E2["E"]
+-[1167]-    E2 --> C
+-[1168]-    K1 --> E1
+-[1169]-    K2 --> D
+-[1170]-    K1 --> E2
+-[1171]-```
+-[1172]-</details>
+-[1174]-(a)
+-[1178]-<details>
+-[1179]-<summary>flowchart</summary>
+-[1181]-```mermaid
+-[1182]-graph LR
+-[1183]-    C --> D1["D"]
+-[1184]-    K1 --> D1
+-[1185]-    D1 --> E["E"]
+-[1186]-    K2 --> E
+-[1187]-    E --> D2["D"]
+-[1188]-    K1 --> D2
+-[1189]-    D2 --> P
+-[1190]-```
+-[1191]-</details>
+-[1193]-(b)   
+-[1194]-Figure 8-14. (a) Triple encryption using DES. (b) Decryption.
+-[1198]-# 8.5.2 The Advanced Encryption Standard
+-[1204]-1. The algorithm must be a symmetric block cipher.   
+-[1205]-2. The full design must be public.   
+-[1207]-4. Both software and hardware implementations must be possible.   
+-[1221]-/
+-[1225]-/
+-[1228]-# Rijndael
+-[1236]-# 8.5.3 Cipher Modes
+-[1240]-# Electronic Code Book Mode
+-[1248]-<details>
+-[1249]-<summary>text_image</summary>
+-[1251]-Name
+-[1252]-Position
+-[1253]-Bonus
+-[1259]-8
+-[1260]-</details>
+-[1270]-# Cipher Block Chaining Mode
+-[1275]-Figure 8-16. Cipher block chaining. (a) Encryption. (b) Decryption.
+-[1280]-/
+-[1281]-. Then we compute
+-[1284]-/
+-[1288]-/
+-[1292]-/
+-[1296]-/
+-[1301]-# Cipher Feedback Mode
+-[1306]-/
+-[1310]-/
+-[1311]-to fall off the left end, and
+-[1314]-/
+-[1318]-/
+-[1319]-.
+-[1323]-<details>
+-[1324]-<summary>flowchart</summary>
+-[1326]-```mermaid
+-[1327]-graph TD
+-[1329]-    B --> C["Encryption box"]
+-[1330]-    C --> D["Select leftmost byte"]
+-[1331]-    D --> E["+"]
+-[1332]-    E --> F["P10"]
+-[1333]-    F --> G["Exclusive OR"]
+-[1334]-    G --> H["C10"]
+-[1335]-    I["Key"] --> B
+-[1336]-    J["C10"] --> H
+-[1337]-```
+-[1338]-</details>
+-[1340]-(a)
+-[1344]-<details>
+-[1345]-<summary>flowchart</summary>
+-[1347]-```mermaid
+-[1348]-graph TD
+-[1350]-    B --> C["Encryption box"]
+-[1351]-    C --> D["Select leftmost byte"]
+-[1352]-    D --> E["+"]
+-[1353]-    E --> F["P10"]
+-[1354]-    G["Key"] --> B
+-[1355]-    H["C10"] --> E
+-[1356]-    I["64-bit shift register"] --> A
+-[1357]-```
+-[1358]-</details>
+-[1360]-(b)   
+-[1361]-Figure 8-17. Cipher feedback mode. (a) Encryption. (b) Decryption.
+-[1368]-/
+-[1369]-to get
+-[1372]-/
+-[1373]-is the same one that was XORed with
+-[1376]-/
+-[1377]-to generate
+-[1380]-/
+-[1387]-# Stream Cipher Mode
+-[1393]-<details>
+-[1394]-<summary>flowchart</summary>
+-[1396]-```mermaid
+-[1397]-graph TD
+-[1398]-    A["Plaintext"] --> B["+"]
+-[1399]-    B --> C["Ciphertext"]
+-[1400]-    D["Key"] --> E["E"]
+-[1401]-    E --> F["Encryption box"]
+-[1402]-    F --> E
+-[1403]-    E --> G["Keystream"]
+-[1404]-    G --> H["IV"]
+-[1405]-```
+-[1406]-</details>
+-[1408]-(a)
+-[1412]-<details>
+-[1413]-<summary>flowchart</summary>
+-[1415]-```mermaid
+-[1416]-graph TD
+-[1417]-    A["Ciphertext"] --> B["+"]
+-[1418]-    C["Key"] --> D["E"]
+-[1419]-    D --> E["Encryption box"]
+-[1420]-    E --> D
+-[1421]-    D --> F["Keystream"]
+-[1422]-    F --> G["Plaintext"]
+-[1423]-    G --> H["IV"]
+-[1424]-```
+-[1425]-</details>
+-[1427]-(b)   
+-[1428]-Figure 8-18. A stream cipher. (a) Encryption. (b) Decryption.
+-[1435]-/
+-[1436]-, is encrypted with the keystream to get
+-[1439]-/
+-[1440]-XOR
+-[1443]-/
+-[1444]-. Later, a second plaintext block,
+-[1447]-/
+-[1448]-, is encrypted with the same keystream to get
+-[1451]-/
+-[1452]-XOR
+-[1455]-/
+-[1459]-/
+-[1460]-XOR
+-[1463]-/
+-[1468]-# 8.6 PUBLIC-KEY ALGORITHMS
+-[1475]-/
+-[1476]-, and the (keyed) decryption algorithm,
+-[1479]-/
+-[1482]-1.
+-[1485]-/
+-[1487]-2. It is exceedingly difficult to deduce
+-[1490]-/
+-[1491]-from
+-[1494]-/
+-[1495]-.   
+-[1496]-3.
+-[1499]-/
+-[1500]-cannot be broken by a chosen plaintext attack.
+-[1502]-The first requirement says that if we apply
+-[1505]-/
+-[1506]-to an encrypted message,
+-[1509]-/
+-[1510]-, we get the original plaintext message,
+-[1513]-/
+-[1519]-/
+-[1523]-/
+-[1524]-. Bob does the same thing, publicizing
+-[1527]-/
+-[1528]-but keeping
+-[1531]-/
+-[1532]-secret.
+-[1537]-/
+-[1538]-, and Bob's encryption key,
+-[1541]-/
+-[1542]-, are assumed to be in publicly
+-[1547]-/
+-[1551]-/
+-[1552]-[i.e., he computes
+-[1555]-/
+-[1556]-]. No one else can read the encrypted message,
+-[1559]-/
+-[1563]-/
+-[1564]-from the publicly known
+-[1567]-/
+-[1568]-. To send a reply, R, Bob transmits
+-[1571]-/
+-[1572]-. Alice and Bob can now communicate securely.
+-[1576]-# 8.6.1 RSA
+-[1583]-2.
+-[1586]-/
+-[1587]-and
+-[1590]-/
+-[1591]-.   
+-[1593]-4. Find
+-[1596]-/
+-[1597]-such that
+-[1600]-/
+-[1601]-.
+-[1606]-/
+-[1610]-/
+-[1611]-is true.
+-[1613]-To encrypt a message, P, compute
+-[1616]-/
+-[1617]-. To decrypt C, compute
+-[1620]-/
+-[1624]-/
+-[1625]-and the private key consists of
+-[1628]-/
+-[1629]-.
+-[1634]-/
+-[1635]-, he could then find
+-[1638]-/
+-[1639]-and
+-[1642]-/
+-[1643]-, and from these
+-[1646]-/
+-[1647]-. Equipped with knowledge of
+-[1650]-/
+-[1651]-and
+-[1654]-/
+-[1660]-/
+-[1664]-/
+-[1668]-/
+-[1674]-/
+-[1678]-/
+-[1682]-/
+-[1686]-Figure 8-19. An example of the RSA algorithm.
+-[1691]-/
+-[1692]-, we would have
+-[1695]-/
+-[1700]-# 8.6.2 Other Public-Key Algorithms
+-[1707]-/
+-[1716]-# 8.7 DIGITAL SIGNATURES
+-[1732]-# 8.7.1 Symmetric-Key Signatures
+-[1736]-know Alice's secret key,
+-[1739]-/
+-[1745]-/
+-[1746]-</td><td>Random number chosen by Alice</td></tr><tr><td colspan="2">Symmetric key</td></tr><tr><td>
+-[1749]-/
+-[1750]-</td><td>Alice’s secret key (analogous for
+-[1753]-/
+-[1754]-,
+-[1757]-/
+-[1758]-, etc.)</td></tr><tr><td>
+-[1761]-/
+-[1762]-</td><td>Message M encrypted/decrypted with Alice’s secret key</td></tr><tr><td colspan="2">Asymmetric keys</td></tr><tr><td>
+-[1765]-/
+-[1766]-</td><td>Alice’s private key (analogous for
+-[1769]-/
+-[1770]-, etc.)</td></tr><tr><td>
+-[1773]-/
+-[1774]-</td><td>Alice’s public key (analogous for
+-[1777]-/
+-[1778]-, etc.)</td></tr><tr><td>
+-[1781]-/
+-[1782]-</td><td>Message M encrypted/decrypted with Alice’s private key</td></tr><tr><td>
+-[1785]-/
+-[1786]-</td><td>Message M encrypted/decrypted with Alice’s public key</td></tr><tr><td colspan="2">Digest</td></tr><tr><td>
+-[1789]-/
+-[1790]-</td><td>Message Digest of plaintext P)</td></tr></table>
+-[1797]-/
+-[1798]-, where B is Bob's identity,
+-[1801]-/
+-[1805]-/
+-[1806]-is the message encrypted with her key,
+-[1809]-/
+-[1813]-/
+-[1814]-. Bob now carries out Alice's request.
+-[1818]-<details>
+-[1819]-<summary>flowchart</summary>
+-[1821]-```mermaid
+-[1822]-graph LR
+-[1823]-    A["Alice"] -->|1| B["A, K_A(B, R_A, t, P)"]
+-[1824]-    B --> C["BB"]
+-[1825]-    C -->|2| D["K_B(A, R_A, t, P, K_BB(A, t, P))"]
+-[1826]-    D --> E["Bob"]
+-[1827]-```
+-[1828]-</details>
+-[1830]-Figure 8-21. Digital signatures with Big Brother.
+-[1837]-/
+-[1840]-Bob then dramatically produces Exhibit A:
+-[1843]-/
+-[1849]-/
+-[1853]-/
+-[1856]-# 8.7.2 Public-Key Signatures
+-[1863]-/
+-[1867]-/
+-[1871]-/
+-[1872]-, to Bob by transmitting
+-[1875]-/
+-[1879]-/
+-[1880]-, as well as Bob's public key,
+-[1883]-/
+-[1889]-/
+-[1893]-/
+-[1894]-to get the original plaintext.
+-[1899]-/
+-[1903]-/
+-[1904]-and
+-[1907]-/
+-[1911]-/
+-[1912]-by simply applying
+-[1915]-/
+-[1920]-<details>
+-[1921]-<summary>flowchart</summary>
+-[1923]-```mermaid
+-[1924]-graph LR
+-[1925]-    A["Alice's computer"] --> B["Alice's private key, D_A"]
+-[1926]-    B --> C["Bob's public key, E_B"]
+-[1927]-    C --> D["Transmission line"]
+-[1928]-    D --> E["E_B (D_A(P))"]
+-[1929]-    E --> F["Bob's computer"]
+-[1930]-    F --> G["Bob's private key, D_B"]
+-[1931]-    G --> H["Alice's public key, E_A"]
+-[1932]-    H --> I["P"]
+-[1933]-    J["D_A(P)"] --> B
+-[1934]-    K["D_A(P)"] --> F
+-[1935]-```
+-[1936]-</details>
+-[1938]-Figure 8-22. Digital signatures using public-key cryptography.
+-[1943]-/
+-[1951]-/
+-[1952]-to
+-[1955]-/
+-[1965]-4. Too insecure (fixed 512-bit key).
+-[1969]-# 8.7.3 Message Digests
+-[1976]-/
+-[1979]-1. Given
+-[1982]-/
+-[1983]-, it is easy to compute
+-[1986]-/
+-[1987]-.   
+-[1988]-2. Given
+-[1991]-/
+-[1992]-, it is effectively impossible to find P.   
+-[1993]-3. Given P, no one can find
+-[1996]-/
+-[1997]-such that
+-[2000]-/
+-[2001]-.   
+-[2009]-/
+-[2010]-with
+-[2013]-/
+-[2014]-,
+-[2017]-/
+-[2018]-now computes the message digest by applying
+-[2021]-/
+-[2022]-to
+-[2025]-/
+-[2026]-, yielding
+-[2029]-/
+-[2030]-.
+-[2033]-/
+-[2034]-then encloses
+-[2037]-/
+-[2038]-as the fifth item in the list encrypted with
+-[2041]-/
+-[2042]-that is sent to Bob, instead of
+-[2045]-/
+-[2046]-.
+-[2048]-If a dispute arises, Bob can produce both
+-[2051]-/
+-[2052]-and
+-[2055]-/
+-[2059]-/
+-[2063]-/
+-[2069]-/
+-[2073]-/
+-[2074]-.
+-[2076]-# SHA-1, SHA-2 and SHA-3
+-[2082]-<details>
+-[2083]-<summary>flowchart</summary>
+-[2085]-```mermaid
+-[2086]-graph LR
+-[2087]-    A["Alice"] --> B["P, D_A (MD (P))"]
+-[2088]-    B --> C["Bob"]
+-[2089]-```
+-[2090]-</details>
+-[2092]-Figure 8-23. Digital signatures using message digests.
+-[2098]-<details>
+-[2099]-<summary>flowchart</summary>
+-[2101]-```mermaid
+-[2102]-graph LR
+-[2103]-    A["Alice's plaintext message M (arbitrary length)"] --> B["SHA-1 algorithm"]
+-[2104]-    B --> C["H"]
+-[2105]-    C --> D["RSA algorithm"]
+-[2106]-    D --> E["D_A(H)"]
+-[2107]-    E --> F["Sent to Bob"]
+-[2108]-    G["Alice's private key, D_A"] --> D
+-[2109]-    style A fill:#f9f,stroke:#333
+-[2110]-    style F fill:#ccf,stroke:#333
+-[2111]-```
+-[2112]-</details>
+-[2119]-/
+-[2123]-/
+-[2132]-# 8.7.4 The Birthday Attack
+-[2137]-/
+-[2138]-operations to subvert an m-bit message digest. In fact,
+-[2141]-/
+-[2147]-/
+-[2148]-input pairs. If
+-[2151]-/
+-[2155]-/
+-[2159]-/
+-[2168]-# Dear Dean Smith,
+-[2178]-# Dear Dean Smith,
+-[2186]-Now Ellen programs her computer to compute the
+-[2189]-/
+-[2192]-Ellen now emails letter
+-[2195]-/
+-[2196]-to Marilyn for approval. Letter
+-[2199]-/
+-[2203]-/
+-[2204]-to the Dean (not letter
+-[2207]-/
+-[2208]-, as she is supposed to).
+-[2213]-/
+-[2219]-/
+-[2222]-# 8.8 MANAGEMENT OF PUBLIC KEYS
+-[2229]-/
+-[2234]-<details>
+-[2235]-<summary>flowchart</summary>
+-[2237]-```mermaid
+-[2238]-graph LR
+-[2239]-    A["Alice"] -->|1. GET Bob's home page| B["Trudy"]
+-[2240]-    B -->|2. Fake home page with E_T| A
+-[2241]-    A -->|3. E_T(Message)| B
+-[2242]-    B -->|4. E_B(Message)| C["Bob"]
+-[2243]-```
+-[2244]-</details>
+-[2248]-# 8.8.1 Certificates
+-[2260]-Figure 8-26. A possible certificate and its signed hash.
+-[2272]-# 8.8.2 X.509
+-[2286]-Figure 8-27. The basic fields of an X.509 certificate.
+-[2288]-where
+-[2291]-/
+-[2292]-is for country,
+-[2295]-/
+-[2296]-is for organization,
+-[2299]-/
+-[2300]-is for organizational unit, and
+-[2303]-/
+-[2308]-# 8.8.3 Public Key Infrastructures
+-[2320]-<details>
+-[2321]-<summary>flowchart</summary>
+-[2323]-```mermaid
+-[2324]-graph TD
+-[2325]-    A["Root"] --> B["RA 1"]
+-[2326]-    A --> C["RA 2"]
+-[2327]-    B --> D["CA 1"]
+-[2328]-    B --> E["CA 2"]
+-[2329]-    B --> F["CA 3"]
+-[2330]-    C --> G["CA 4"]
+-[2331]-    C --> H["CA 5"]
+-[2332]-    C --> I["RA 2's signature"]
+-[2334]-    C --> K["Root's signature"]
+-[2336]-    H --> M["RA 2's signature"]
+-[2337]-    I --> N["RA 2's signature"]
+-[2338]-```
+-[2339]-</details>
+-[2355]-# Directories
+-[2361]-# Revocation
+-[2377]-# 8.9 AUTHENTICATION PROTOCOLS
+-[2385]-1. Is this actually Mirte's process (authentication)?   
+-[2386]-2. Is Mirte allowed to delete cookbook.old (authorization)?
+-[2396]-# 8.9.1 Authentication Based on a Shared Secret Key
+-[2401]-/
+-[2409]-/
+-[2410]-are the identities of Alice and Bob.
+-[2415]-/
+-[2416]-'s are the challenges, where
+-[2419]-/
+-[2420]-identifies the challenger.
+-[2425]-/
+-[2426]-'s are keys, where
+-[2429]-/
+-[2430]-indicates the owner.
+-[2435]-/
+-[2436]-is the session key.
+-[2441]-/
+-[2445]-/
+-[2449]-/
+-[2450]-and thus could not have generated it. Furthermore, since
+-[2453]-/
+-[2457]-/
+-[2462]-<details>
+-[2463]-<summary>flowchart</summary>
+-[2465]-```mermaid
+-[2466]-graph LR
+-[2467]-    Alice -->|1| Bob
+-[2468]-    Alice -->|2| Bob
+-[2469]-    Alice -->|3| Bob
+-[2470]-    Alice -->|4| Bob
+-[2471]-    Alice -->|5| Bob
+-[2472]-    Bob -->|1| Alice
+-[2473]-    Bob -->|2| Alice
+-[2474]-    Bob -->|3| Alice
+-[2475]-    Bob -->|4| Alice
+-[2476]-    Bob -->|5| Alice
+-[2477]-    Alice -->|1| Bob
+-[2478]-    Alice -->|2| Bob
+-[2479]-    Alice -->|3| Bob
+-[2480]-    Alice -->|4| Bob
+-[2481]-    Alice -->|5| Bob
+-[2482]-```
+-[2483]-</details>
+-[2485]-Figure 8-29. Two-way authentication using a challenge-response protocol.
+-[2490]-/
+-[2494]-/
+-[2498]-/
+-[2502]-/
+-[2503]-, and send it to Bob encrypted with
+-[2506]-/
+-[2507]-.
+-[2515]-<details>
+-[2516]-<summary>flowchart</summary>
+-[2518]-```mermaid
+-[2519]-graph LR
+-[2520]-    Alice -->|1| Bob
+-[2521]-    Bob -->|2| Alice1["Alice"]
+-[2522]-    Alice1 -->|3| Bob1["K_AB(R_B)"]
+-[2523]-    Bob1 -->|2| Alice2["R_B, K_AB(R_A)"]
+-[2524]-    Alice2 -->|1| Bob2["A, R_A"]
+-[2525]-    Bob2 --> Bob3["Bob"]
+-[2526]-```
+-[2527]-</details>
+-[2529]-Figure 8-30. A shortened two-way authentication protocol.
+-[2536]-/
+-[2537]-. Bob responds, as usual, with his own challenge,
+-[2540]-/
+-[2544]-/
+-[2545]-.
+-[2549]-<details>
+-[2550]-<summary>flowchart</summary>
+-[2552]-```mermaid
+-[2553]-graph LR
+-[2554]-    Trudy --> 1["1: A, R_T"]
+-[2555]-    Trudy --> 2["2: R_B, K_AB(R_T)"]
+-[2556]-    Trudy --> 3["3: A, R_B"]
+-[2557]-    Trudy --> 4["4: R_B2, K_AB(R_B)"]
+-[2558]-    Trudy --> 5["5: K_AB(R_B)"]
+-[2559]-    Bob --> First_Session1["First session"]
+-[2560]-    Bob --> Second_Session2["Second session"]
+-[2561]-    Bob --> First_Sessionn1["First session"]
+-[2562]-```
+-[2563]-</details>
+-[2565]-Figure 8-31. The reflection attack.
+-[2570]-/
+-[2574]-/
+-[2579]-The moral of this story is:
+-[2589]-/
+-[2590]-and
+-[2593]-/
+-[2594]-.   
+-[2607]-/
+-[2614]-<details>
+-[2615]-<summary>flowchart</summary>
+-[2617]-```mermaid
+-[2618]-graph LR
+-[2619]-    A["Alice"] -->|1| B["A"]
+-[2620]-    A -->|2| C["B"]
+-[2621]-    A -->|3| D["R_A"]
+-[2622]-    A -->|4| E["R_A"]
+-[2623]-    A -->|5| F["K_AB (R_A)"]
+-[2624]-    A -->|6| G["K_AB (R_A)"]
+-[2625]-    A -->|7| H["R_A2"]
+-[2626]-    A -->|8| I["R_A2"]
+-[2627]-    A -->|9| J["K_AB (R_A2)"]
+-[2628]-    A -->|10| K["K_AB (R_A2)"]
+-[2629]-    B --> L["Trudy"]
+-[2630]-    C --> L
+-[2631]-    D --> L
+-[2632]-    E --> L
+-[2633]-    F --> L
+-[2634]-    G --> L
+-[2635]-    H --> L
+-[2636]-    I --> L
+-[2637]-    J --> L
+-[2638]-    K --> L
+-[2639]-    L --> M["First session"]
+-[2640]-    L --> N["Second session"]
+-[2641]-    L --> O["First session"]
+-[2642]-    L --> P["Second session"]
+-[2643]-    L --> Q["First session"]
+-[2644]-```
+-[2645]-</details>
+-[2652]-/
+-[2653]-as message 8. Alice conveniently encrypts
+-[2656]-/
+-[2663]-Alice starts out by sending Bob a random number,
+-[2666]-/
+-[2670]-/
+-[2674]-/
+-[2678]-/
+-[2679]-(which she picked herself),
+-[2682]-/
+-[2686]-/
+-[2690]-/
+-[2695]-<details>
+-[2696]-<summary>flowchart</summary>
+-[2698]-```mermaid
+-[2699]-graph LR
+-[2700]-    A["Alice"] -->|1| B["Bob"]
+-[2701]-    A -->|2| C["R_B, HMAC(R_A, R_B, A, B, K_AB)"]
+-[2702]-    A -->|3| D["HMAC(R_A, R_B, K_AB)"]
+-[2703]-    C --> B
+-[2704]-    D --> B
+-[2705]-```
+-[2706]-</details>
+-[2708]-Figure 8-33. Authentication using HMACs.
+-[2721]-/
+-[2727]-/
+-[2731]-/
+-[2735]-/
+-[2736]-. Bob performs a similar operation to get
+-[2739]-/
+-[2743]-/
+-[2747]-/
+-[2748]-.
+-[2752]-<details>
+-[2753]-<summary>flowchart</summary>
+-[2755]-```mermaid
+-[2756]-graph LR
+-[2758]-    A -->|2 gy mod n| B
+-[2761]-```
+-[2762]-</details>
+-[2764]-Figure 8-34. The Diffie-Hellman key exchange.
+-[2769]-/
+-[2775]-/
+-[2779]-/
+-[2780]-, which is 4. Bob computes
+-[2783]-/
+-[2787]-/
+-[2796]-<details>
+-[2797]-<summary>flowchart</summary>
+-[2799]-```mermaid
+-[2800]-graph LR
+-[2801]-    A["Alice picks x"] -->|1| B["Trudy picks z"]
+-[2802]-    A -->|3| C["g^z mod n"]
+-[2803]-    B -->|2| D["Bob picks y"]
+-[2804]-    B -->|4| E["g^y mod n"]
+-[2805]-    C --> A
+-[2806]-    D --> B
+-[2807]-    E --> B
+-[2808]-    style A fill:#f9f,stroke:#333
+-[2809]-    style B fill:#ccf,stroke:#333
+-[2810]-    style C fill:#cfc,stroke:#333
+-[2811]-    style D fill:#fcc,stroke:#333
+-[2812]-    style E fill:#cff,stroke:#333
+-[2813]-```
+-[2814]-</details>
+-[2816]-Figure 8-35. The man-in-the-middle attack.
+-[2821]-/
+-[2825]-/
+-[2828]-# 8.9.3 Authentication Using a Key Distribution Center
+-[2836]-<details>
+-[2837]-<summary>flowchart</summary>
+-[2839]-```mermaid
+-[2840]-graph LR
+-[2841]-    A["Alice"] -->|1| B["A, K_A (B, K_S)"]
+-[2842]-    B --> C["KDC"]
+-[2843]-    C -->|2| D["K_B (A, K_S)"]
+-[2844]-    D --> E["Bob"]
+-[2845]-```
+-[2846]-</details>
+-[2853]-/
+-[2857]-/
+-[2861]-/
+-[2865]-/
+-[2884]-<details>
+-[2885]-<summary>flowchart</summary>
+-[2887]-```mermaid
+-[2888]-graph LR
+-[2889]-    Alice -->|1 R_A, A, B| KDC
+-[2890]-    Alice -->|2 K_A (R_A, B, K_S, K_B(A, K_S))| KDC
+-[2891]-    Alice -->|3 K_B(A, K_S), K_S (R_A2)| Bob
+-[2892]-    Alice -->|4 K_S (R_A2 -1), R_B| Bob
+-[2893]-    Alice -->|5 K_S (R_B -1)| Bob
+-[2894]-```
+-[2895]-</details>
+-[2897]-Figure 8-37. The Needham-Schroeder authentication protocol.
+-[2902]-/
+-[2906]-/
+-[2910]-/
+-[2911]-instead of
+-[2914]-/
+-[2915]-. The ticket encrypted with
+-[2918]-/
+-[2924]-/
+-[2925]-, encrypted with the session key,
+-[2928]-/
+-[2929]-. In message 4, Bob sends back
+-[2932]-/
+-[2936]-/
+-[2942]-/
+-[2951]-<details>
+-[2952]-<summary>flowchart</summary>
+-[2954]-```mermaid
+-[2955]-graph LR
+-[2956]-    A["Alice"] -->|1| B["Bob"]
+-[2957]-    A -->|4| C["K_A(R_A, K_S)"]
+-[2958]-    C --> D["KDC"]
+-[2960]-    D -->|3| F["K_B(R_B, K_S)"]
+-[2961]-    B --> G["->"]
+-[2962]-    F --> H["->"]
+-[2963]-```
+-[2964]-</details>
+-[2966]-Figure 8-38. The Otway-Rees authentication protocol (slightly simplified).
+-[2971]-/
+-[2975]-/
+-[2979]-/
+-[2980]-and
+-[2983]-/
+-[2989]-/
+-[2990]-, so the authentication is then complete.
+-[2992]-# 8.9.4 Authentication Using Kerberos
+-[3000]-1. Authentication Server (AS): verifies users during login.   
+-[3001]-2. Ticket-Granting Server (TGS): issues “proof of identity tickets.”   
+-[3009]-/
+-[3013]-/
+-[3021]-/
+-[3025]-/
+-[3029]-/
+-[3033]-/
+-[3034]-, so Bob can read it.
+-[3039]-/
+-[3040]-, the session key Alice uses
+-[3044]-<details>
+-[3045]-<summary>flowchart</summary>
+-[3047]-```mermaid
+-[3048]-graph TD
+-[3049]-    A["Alice"] -->|1| B["A,TGS"]
+-[3050]-    A -->|2| C["K_A(TGS, K_S, t), K_TGS(A, K_S, t)"]
+-[3051]-    A -->|3| D["B, K_S(A, t), K_TGS(A, K_S, t)"]
+-[3052]-    A -->|4| E["K_S(B, K_AB, t), K_B(A, B, K_AB, t)"]
+-[3053]-    A -->|5| F["K_AB(A, t), K_B(A, B, K_AB, t)"]
+-[3054]-    A -->|6| G["K_AB(t)"]
+-[3055]-    B --> H["AS"]
+-[3056]-    C --> H
+-[3057]-    D --> I["TGS"]
+-[3058]-    E --> I
+-[3059]-    F --> J["Bob"]
+-[3060]-    G --> J
+-[3061]-```
+-[3062]-</details>
+-[3064]-Figure 8-39. The operation of Kerberos V5.
+-[3068]-Now Alice can send
+-[3071]-/
+-[3077]-/
+-[3081]-/
+-[3088]-# 8.9.5 Authentication Using Public-Key Cryptography
+-[3094]-<details>
+-[3095]-<summary>flowchart</summary>
+-[3097]-```mermaid
+-[3098]-graph TD
+-[3099]-    A["Alice"] -->|1. Give me E_B| B["Directory"]
+-[3100]-    B -->|2. Here is E_B| A
+-[3101]-    B -->|3. E_B (A, R_A)| C["Bob"]
+-[3102]-    C -->|4. Give me E_A| B
+-[3103]-    C -->|6. E_A (R_A, R_B, K_S)| A
+-[3104]-    A -->|7. K_S (R_B)| C
+-[3105]-```
+-[3106]-</details>
+-[3108]-Figure 8-40. Mutual authentication using public-key cryptography.
+-[3113]-/
+-[3114]-, his own nonce,
+-[3117]-/
+-[3118]-, and a proposed session key,
+-[3121]-/
+-[3122]-.
+-[3127]-/
+-[3131]-/
+-[3135]-/
+-[3139]-/
+-[3143]-/
+-[3144]-. Bob is now happy.
+-[3149]-/
+-[3153]-/
+-[3154]-or
+-[3157]-/
+-[3160]-# 8.10 COMMUNICATION SECURITY
+-[3166]-# 8.10.1 IPsec
+-[3196]-<details>
+-[3197]-<summary>flowchart</summary>
+-[3199]-```mermaid
+-[3200]-graph TD
+-[3201]-    A["IP header"] --> B["AH"]
+-[3202]-    B --> C["TCP header"]
+-[3203]-    C --> D["Payload + padding"]
+-[3204]-    E["Next header"] --> F["Payload len (Reserved)"]
+-[3205]-    F --> G["Security parameters index"]
+-[3206]-    G --> H["Sequence number"]
+-[3207]-    H --> I["Authentication data (HMAC)"]
+-[3208]-    style A fill:#f9f,stroke:#333
+-[3209]-    style B fill:#ccf,stroke:#333
+-[3210]-    style C fill:#cfc,stroke:#333
+-[3211]-    style D fill:#fcc,stroke:#333
+-[3212]-    style E fill:#cff,stroke:#333
+-[3213]-    style F fill:#ffc,stroke:#333
+-[3214]-    style G fill:#cfc,stroke:#333
+-[3215]-    style H fill:#cfc,stroke:#333
+-[3216]-    style I fill:#fcc,stroke:#333
+-[3217]-```
+-[3218]-</details>
+-[3229]-/
+-[3242]-<details>
+-[3243]-<summary>flowchart</summary>
+-[3245]-```mermaid
+-[3246]-graph LR
+-[3247]-    subgraph (a)
+-[3248]-        A["IP header"] --> B["ESP header"]
+-[3249]-        B --> C["TCP header"]
+-[3250]-        C --> D["Payload + padding"]
+-[3251]-        D --> E["Authentication (HMAC)"]
+-[3252]-    end
+-[3254]-    subgraph (b)
+-[3255]-        F["New IP header"] --> G["ESP header"]
+-[3256]-        G --> H["Old IP header"]
+-[3257]-        H --> I["TCP header"]
+-[3258]-        I --> J["Payload + padding"]
+-[3259]-        J --> K["Authentication (HMAC)"]
+-[3260]-    end
+-[3262]-    A <-->|Encrypted| F
+-[3263]-    B <-->|Encrypted| F
+-[3264]-    C <-->|Encrypted| F
+-[3265]-    D <-->|Encrypted| F
+-[3266]-    E <-->|Encrypted| F
+-[3267]-    F <-->|Encrypted| G
+-[3268]-    G <-->|Encrypted| H
+-[3269]-    H <-->|Encrypted| I
+-[3270]-    I <-->|Encrypted| J
+-[3271]-    J <-->|Encrypted| K
+-[3272]-```
+-[3273]-</details>
+-[3285]-# 8.10.2 Virtual Private Networks
+-[3297]-<details>
+-[3298]-<summary>text_image</summary>
+-[3300]-London office
+-[3301]-Internet
+-[3302]-Paris office
+-[3303]-Home
+-[3304]-Travel
+-[3305]-</details>
+-[3307]-(a)
+-[3311]-<details>
+-[3312]-<summary>flowchart</summary>
+-[3314]-```mermaid
+-[3315]-graph TD
+-[3316]-    A["London"] --> B["Router"]
+-[3317]-    C["Paris"] --> D["Home Device"]
+-[3318]-    E["Travel"] --> F["Local Device"]
+-[3319]-```
+-[3320]-</details>
+-[3322]-(b)   
+-[3333]-# 8.10.3 Wireless Security
+-[3356]-/
+-[3363]-<details>
+-[3364]-<summary>flowchart</summary>
+-[3366]-```mermaid
+-[3367]-graph LR
+-[3369]-    B --> C["1: NonceAP"]
+-[3370]-    B --> D["2: NonceC, MICs"]
+-[3371]-    B --> E["3: KS (KG), MICs"]
+-[3372]-    B --> F["4: KS (ACK), MICs"]
+-[3373]-    C --> G["Access Point (AP)"]
+-[3374]-    D --> G
+-[3375]-    E --> G
+-[3376]-    F --> G
+-[3378]-    H --> I["Verify AP has KS"]
+-[3379]-    I --> J["Distribute group key, KG"]
+-[3380]-    J --> K["Acknowledge"]
+-[3381]-    K --> L["Verify client has KS"]
+-[3382]-```
+-[3383]-</details>
+-[3385]-Figure 8-44. The 802.11i key setup handshake.
+-[3390]-/
+-[3399]-# 8.11 EMAIL SECURITY
+-[3403]-# 8.11.1 Pretty Good Privacy
+-[3414]-/
+-[3430]-/
+-[3434]-/
+-[3435]-and public
+-[3438]-/
+-[3443]-<details>
+-[3444]-<summary>flowchart</summary>
+-[3446]-```mermaid
+-[3447]-graph LR
+-[3448]-    A["Original plaintext message from Alice"] --> B["SHA-2"]
+-[3449]-    B --> C["RSA"]
+-[3451]-    D --> E["P1"]
+-[3452]-    E --> F["Zip"]
+-[3453]-    F --> G["P1.Z"]
+-[3454]-    G --> H["AES"]
+-[3456]-    I --> J["Base 64"]
+-[3457]-    J --> K["ASCII text to the network"]
+-[3458]-    L["Alice's private RSA key, D_A"] --> C
+-[3459]-    M["K_M : One-time message key for AES"] --> C
+-[3460]-    N["Bob's public RSA key, E_B"] --> O["RSA"]
+-[3461]-    O --> H
+-[3462]-    P["P"] --> B
+-[3463]-    Q["X"] --> C
+-[3464]-```
+-[3465]-</details>
+-[3467]-Figure 8-45. PGP in operation for sending a message.
+-[3472]-/
+-[3476]-/
+-[3484]-/
+-[3488]-/
+-[3489]-is now used to encrypt
+-[3492]-/
+-[3493]-with AES. In addition,
+-[3496]-/
+-[3497]-is encrypted with Bob's public key,
+-[3500]-/
+-[3508]-/
+-[3519]-<details>
+-[3520]-<summary>flowchart</summary>
+-[3522]-```mermaid
+-[3523]-graph LR
+-[3524]-    A["Message key part"] --> B["Signature part"]
+-[3525]-    B --> C["Compressed, encrypted by AES"]
+-[3526]-    C --> D["Message part"]
+-[3527]-    D --> E["ID of E_B"]
+-[3528]-    E --> F["K_M"]
+-[3529]-    F --> G["Sig. hdr"]
+-[3530]-    G --> H["Time"]
+-[3531]-    H --> I["ID of E_A"]
+-[3532]-    I --> J["Types"]
+-[3533]-    J --> K["RSA hash"]
+-[3534]-    K --> L["Msg hdr"]
+-[3535]-    L --> M["File name"]
+-[3536]-    M --> N["Time"]
+-[3537]-    N --> O["Message"]
+-[3538]-    style A fill:#f9f,stroke:#333
+-[3539]-    style D fill:#ccf,stroke:#333
+-[3540]-    style O fill:#cfc,stroke:#333
+-[3541]-```
+-[3542]-</details>
+-[3544]-Figure 8-46. A PGP message.
+-[3560]-# 8.11.2 S/MIME
+-[3568]-# 8.12 WEB SECURITY
+-[3574]-# 8.12.1 Threats
+-[3589]-/
+-[3594]-# 8.12.2 Secure Naming and DNSSEC
+-[3608]-DNSSEC offers three fundamental services:
+-[3610]-1. Proof of where the data originated.   
+-[3611]-2. Public key distribution.   
+-[3612]-3. Transaction and request authentication.
+-[3627]-/
+-[3648]-# 8.12.3 Transport Layer Security
+-[3654]-SSL builds a secure connection between two sockets, including
+-[3656]-1. Parameter negotiation between client and server.   
+-[3657]-2. Authentication of the server by the client.   
+-[3658]-3. Secret communication.   
+-[3659]-4. Data integrity protection.
+-[3676]-/
+-[3677]-, to be used later.
+-[3682]-/
+-[3689]-<details>
+-[3690]-<summary>flowchart</summary>
+-[3692]-```mermaid
+-[3693]-graph LR
+-[3694]-    A["Alice"] -->|1 SSL version, preferences, R_A| B["Bob"]
+-[3695]-    A -->|2 SSL version, choices, R_B| B
+-[3696]-    A -->|3 X.509 certificate chain| B
+-[3697]-    A -->|4 Server done| B
+-[3698]-    A -->|5 E_B (premaster key)| B
+-[3699]-    A -->|6 Change cipher| B
+-[3700]-    A -->|7 Finished| B
+-[3701]-    A -->|8 Change cipher| B
+-[3702]-    A -->|9 Finished| B
+-[3703]-```
+-[3704]-</details>
+-[3720]-<details>
+-[3721]-<summary>flowchart</summary>
+-[3723]-```mermaid
+-[3724]-graph TD
+-[3725]-    A["Message from browser"] --> B["Fragmentation"]
+-[3726]-    A --> C["Part 1"]
+-[3727]-    A --> D["Part 2"]
+-[3728]-    B --> E["Compression"]
+-[3729]-    E --> F["MAC added"]
+-[3730]-    F --> G["Encryption"]
+-[3731]-    G --> H["Header added"]
+-[3732]-    D --> I["Message authentication code"]
+-[3733]-```
+-[3734]-</details>
+-[3736]-Figure 8-50. Data transmission using SSL.
+-[3748]-# 8.12.4 Running Untrusted Code
+-[3752]-# Scripting Code in the Browser
+-[3766]-# Browser Extensions
+-[3774]-# Trojans and Other Malware
+-[3778]-# 8.13 SOCIAL ISSUES
+-[3782]-# 8.13.1 Confidential and Anonymous Communication
+-[3796]-# Anonymous Remailers
+-[3813]-/
+-[3817]-/
+-[3823]-/
+-[3827]-/
+-[3832]-<details>
+-[3833]-<summary>flowchart</summary>
+-[3835]-```mermaid
+-[3836]-graph LR
+-[3837]-    A["Alice"] --> B["1"]
+-[3838]-    B --> C["2"]
+-[3839]-    C --> D["3"]
+-[3840]-    D --> E["Bob"]
+-[3841]-    B --> F["Anonymous remailer"]
+-[3842]-    F --> B
+-[3843]-    B --> G["Encrypted with E1"]
+-[3844]-    B --> H["Encrypted with E2"]
+-[3845]-    B --> I["Encrypted with E3"]
+-[3847]-    H --> K["To 2 To 3 To Bob M"]
+-[3848]-    I --> L["To 3 To Bob M"]
+-[3849]-```
+-[3850]-</details>
+-[3860]-# 8.13.2 Freedom of Speech
+-[3866]-1. Material inappropriate for children or teenagers.   
+-[3868]-3. Information about democracy and democratic values.   
+-[3869]-4. Accounts of historical events contradicting the government's version.   
+-[3872]-The usual response is to ban the “bad” sites.
+-[3892]-# Steganography
+-[3902]-(a)
+-[3904]-(b)
+-[3911]-/
+-[3915]-/
+-[3932]-# 8.13.3 Copyright
+-[3962]-# 8.14 SUMMARY
+-[3988]-# PROBLEMS
+-[4000]-4. What is an algorithmic complexity DoS attack?
+-[4017]-/
+-[4033]-/
+-[4034]-.   
+-[4039]-/
+-[4043]-/
+-[4050]-/
+-[4054]-/
+-[4060]-/
+-[4066]-/
+-[4067]-, from
+-[4070]-/
+-[4071]-, and which steps are required to do so?   
+-[4075]-/
+-[4076]-and
+-[4079]-/
+-[4080]-respectively. The possible values of
+-[4083]-/
+-[4084]-and
+-[4087]-/
+-[4088]-depend on a value
+-[4091]-/
+-[4092]-,
+-[4097]-/
+-[4100]-26. Trudy's RSA keys are as follows:
+-[4103]-/
+-[4104]-,
+-[4107]-/
+-[4108]-,
+-[4111]-/
+-[4112]-. Trudy finds out that Bob's public key is
+-[4115]-/
+-[4116]-,
+-[4119]-/
+-[4120]-.
+-[4126]-/
+-[4127]-and
+-[4130]-/
+-[4131]-.
+-[4136]-/
+-[4140]-/
+-[4141]-and
+-[4144]-/
+-[4150]-/
+-[4154]-/
+-[4155]-and the signature?
+-[4177]-/
+-[4178]-, is 12, and Bob's secret number,
+-[4181]-/
+-[4184]-43. In the protocol of Fig. 8-36, why is
+-[4187]-/
+-[4188]-sent in plaintext along with the encrypted session key?   
+-[4194]-48. In the Needham-Schroeder protocol, Alice generates two challenges,
+-[4197]-/
+-[4198]-and
+-[4201]-/
+-[4207]-/
+-[4208]-. Trudy now knows the value of
+-[4211]-/
+-[4216]-/
+-[4217]-is encrypted with
+-[4220]-/
+-[4224]-54. Give two reasons why PGP compresses messages.   
+-[4228]-58. Consider an image of
+-[4231]-/
+-[4237]-/
+-[4238]-pixels.
+-[4248]-1. A pointer to the initializing vector; and   
+-[4249]-2. A number,
+-[4252]-/
+-[4256]-/
+-[4257]-th character ahead of it in the alphabet.
+-[4261]-# 9
+-[4263]-# READING LIST AND BIBLIOGRAPHY
+-[4267]-# 9.1 SUGGESTIONS FOR FURTHER READING
+-[4281]-# 9.1.1 Introduction and General Works
+-[4283]-Comer, The Internet Book, 4th ed.
+-[4287]-Computer Communication Review, 50th Anniversary Issue, Oct. 2019
+-[4295]-Crovella and Krishnamurthy, Internet Measurement
+-[4299]-IEEE Internet Computing, Jan.-Feb. 2000
+-[4305]-Kurose and Ross, Computer Networking: A Top-Down Approach
+-[4313]-Naughton, A Brief History of the Future
+-[4317]-Severance, Introduction to Networking: How the Internet Works
+-[4321]-# 9.1.2 The Physical Layer
+-[4323]-Boccardi et al., “Five Disruptive Technology Directions for 5G”
+-[4327]-Hu and Li, “Satellite-Based Internet: A Tutorial”
+-[4331]-Hui, Introduction to Fiber-Optic Communications
+-[4335]-Lamparter et al., “Multi-Gigabit over Copper Access Networks”
+-[4339]-Pearson, Fiber Optic Communication for Beginners: The Basics
+-[4347]-# 9.1.3 The Data Link Layer
+-[4349]-Lin and Costello, Error Control Coding, 2nd ed.
+-[4353]-Kurose and Ross, Computer Networking
+-[4357]-Stallings, Data and Computer Communications, 10th ed.
+-[4361]-# 9.1.4 The Medium Access Control Sublayer
+-[4363]-Alloulah and Huang, “Future Millimeter-Wave Indoor Systems”
+-[4367]-Bing, Wi-Fi Technologies and Applications
+-[4371]-Colbach, Bluetooth Tutorial: Design, Protocol and Specifications for BLE
+-[4375]-Kasim, Delivering Carrier Ethernet
+-[4379]-Perlman, Interconnections, 2nd ed.
+-[4383]-Spurgeon and Zimmerman, Ethernet: The Definitive Guide, 2nd ed.
+-[4387]-# 9.1.5 The Network Layer
+-[4389]-Comer, Internetworking with TCP/IP, Vol. 1, 5th ed.
+-[4393]-Hallberg, Quality of Service in Modern Packet Networks
+-[4397]-Grayson et al., IP Design for Mobile Networks
+-[4405]-Perlman, Interconnections, 2nd ed.
+-[4409]-Stevens, TCP/IP Illustrated, Vol. 1
+-[4413]-Feamster et al. “The Road to SDN”
+-[4417]-Swami et al., “Software-defined Networking-based DDoS Defense Mechanisms”
+-[4421]-# Varghese, Network Algorithms
+-[4425]-# 9.1.6 The Transport Layer
+-[4427]-Comer, Internetworking with TCP/IP, Vol. 1, 5th ed.
+-[4431]-Pyles et al., Guide to TCP/IP: IPv6 and IPv4
+-[4435]-Stevens, TCP/IP Illustrated, Vol. 1
+-[4443]-# 9.1.7 The Application Layer
+-[4445]-Ahsan et a., “DASHing Towards Hollywood”
+-[4449]-Berners-Lee et al., “The World Wide Web”
+-[4453]-Chakraborty et al., VoIP Technology: Applications and Challenges
+-[4473]-Simpson, Video Over IP, 2nd ed.
+-[4477]-Wittenburg, Understanding Voice Over IP Technology
+-[4481]-# 9.1.8 Network Security
+-[4483]-Anderson, “Making Security Sustainable”
+-[4487]-Anderson, Security Engineering, 2nd. ed.
+-[4495]-Ferguson et al., Cryptography Engineering
+-[4499]-Fridrich, Steganography in Digital Media
+-[4505]-Kaufman et al., Network Security, 2nd ed.
+-[4509]-Schneier, Secrets and Lies
+-[4513]-Skoudis and Liston, Counter Hack Reloaded, 2nd ed.
+-[4521]-# 9.2 ALPHABETICAL BIBLIOGRAPHY
+-[4558]-BING, B.: Wi-Fi Technologies and Applications, Seattle: Amazon, 2017.   
+-[4592]-CLARKE, A.C.: “Extra-Terrestrial Relays,” Wireless World, 1945.   
+-[4594]-CODING, M: JavaScript for Beginners, Seattle: Amazon, 2019.   
